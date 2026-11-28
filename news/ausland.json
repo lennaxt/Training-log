@@ -1,13 +1,48 @@
 {
  "name": "Ausland",
- "updated": "2026-11-28T11:47:19+00:00",
+ "updated": "2026-11-28T22:08:51+00:00",
  "items": [
+  {
+   "t": "New York feiert 100. Thanksgiving-Parade nach",
+   "s": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100. Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.",
+   "u": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-28T20:48:28+00:00"
+  },
+  {
+   "t": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
+   "s": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
+   "q": "Tagesschau",
+   "d": "2026-11-28T18:08:12+00:00"
+  },
+  {
+   "t": "Zusammenstöße bei Großdemo in Albaniens Hauptstadt Tirana",
+   "s": "Bei erneuten Protesten in Albanien ist es zu Zusammenstößen zwischen Demonstrierenden und der Polizei gekommen. Der Unmut richtet sich seit Monaten gegen Großinvestoren und vermeintlich korrupte Politiker.",
+   "u": "https://www.tagesschau.de/ausland/europa/proteste-gegen-regierungschef-in-albanien-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-28T15:50:05+00:00"
+  },
+  {
+   "t": "Ölförderung vor Falklandinseln: Seegerichtshof weist Antrag Argentiniens ab",
+   "s": "Seit Jahrzehnten beanspruchen Briten und Argentinier die Kontrolle über die Falklandinseln im Südatlantik. Argentinien wollte nun ein britisches Ölprojekt vor der Küste der Inselgruppe gerichtlich stoppen - ohne Erfolg.",
+   "u": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-28T15:45:16+00:00"
+  },
   {
    "t": "Mehrere Opfer bei Explosion nahe einer Schule in Afghanistan",
    "s": "Nahe einer Schule im Osten Afghanistans hat es eine Explosion gegeben. Durch die Detonation sind offenbar mehrere Schüler getötet worden. Die Behörden sprechen von Fahrlässigkeit.",
    "u": "https://www.tagesschau.de/ausland/asien/explosion-an-schule-in-afghanistan-100.html",
    "q": "Tagesschau",
-   "d": "2026-11-28T11:07:26+00:00"
+   "d": "2026-11-28T14:38:41+00:00"
+  },
+  {
+   "t": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
+   "s": "Russland hält die offiziellen Zahlen zu seinen Verlusten im Ukraine-Krieg unter Verschluss. Nun liefert ein Hackerangriff auf die Statistikbehörde Einblicke - und gibt Hinweise auf Hunderttausende getötete russische Soldaten. Von L. Becker.",
+   "u": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-28T12:16:17+00:00"
   },
   {
    "t": "Mitarbeiter von Ärzte ohne Grenzen im Gazastreifen getötet",
@@ -134,41 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-prozess-bestechungsvorwurf-100.html",
    "q": "Tagesschau",
    "d": "2026-11-26T13:02:45+00:00"
-  },
-  {
-   "t": "Streit um EU-Haushalt: Warum die Slowakei blockieren will",
-   "s": "Beim EU-Sondergipfel geht der slowakische Regierungschef Fico auf Konfrontation. Zusammen mit Polen, Ungarn und Tschechien will er die EU-Haushaltspläne blockieren - insbesondere die Ukraine-Hilfen. Innenpolitisch könnte ihm das nutzen. Von M. Allweiss.",
-   "u": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-26T11:04:32+00:00"
-  },
-  {
-   "t": "EU-Geld für die Ukraine - wie gegen Korruption vorgegangen wird",
-   "s": "Die Ukraine braucht viel Geld wegen der Schäden durch russische Luftangriffe. Das kommt oft von der EU. Journalisten und Politiker decken Fälle mutmaßlicher Korruption auf - und bewegen damit etwas. Von F. Kellermann.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-korruption-118.html",
-   "q": "Tagesschau",
-   "d": "2026-11-26T07:53:31+00:00"
-  },
-  {
-   "t": "Wetterchaos an Thanksgiving in USA befürchtet",
-   "s": "Extreme Springflut und Überschwemmungen in Kalifornien - Sturmwarnung und viel Regen an der Ostküste. Pünktlich zu Thanksgiving könnte das Wetter die Reise- und Feiertagspläne vieler US-Amerikaner durcheinander bringen.",
-   "u": "https://www.tagesschau.de/ausland/amerika/sturm-usa-152.html",
-   "q": "Tagesschau",
-   "d": "2026-11-26T04:41:15+00:00"
-  },
-  {
-   "t": "EU-Haushalt: Kampf um bis zu zwei Billionen Euro",
-   "s": "Die Staats- und Regierungschefs der 27 EU-Länder beraten bei einem Sondergipfel in Brüssel über den langfristigen EU-Haushalt. Dabei geht es auch um mögliche neue Einnahmequellen wie etwa eine Digitalsteuer. Von C. Feld.",
-   "u": "https://www.tagesschau.de/ausland/europa/eu-haushalt-digitalsteuer-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-26T04:00:53+00:00"
-  },
-  {
-   "t": "Ägypten: Mindestens 30 Tote bei Großbrand auf Autobahn in Gizeh",
-   "s": "Ein mit Gasflaschen beladener Lkw hat bei einem Unfall auf einer Autobahn in der ägyptischen Stadt Gizeh einen Großbrand ausgelöst. Mindestens 30 Menschen starben bei dem Unglück, viele wurden verletzt.",
-   "u": "https://www.tagesschau.de/ausland/afrika/aegypten-brand-gizeh-tote-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-25T21:10:04+00:00"
   }
  ]
 }

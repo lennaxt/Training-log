@@ -1,7 +1,14 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-11-28T11:47:20+00:00",
+ "updated": "2026-11-28T22:08:53+00:00",
  "items": [
+  {
+   "t": "Warum die Preise wieder stärker steigen könnten",
+   "s": "Zwar steigen die Preise aktuell nicht mehr so rasant wie 2022 und 2023. Doch Preiserwartungen der Unternehmen und höhere Erzeugerpreise geben Anlass zur Sorge. Was kommt im neuen Jahr auf Verbraucher zu? Von Steffen Clement.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-preisanstieg-ausblick-2027-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-28T17:46:10+00:00"
+  },
   {
    "t": "So einfach kann man schlüssellose Autos mit Keyless Go knacken",
    "s": "Autos, die ohne Schlüssel starten, haben eine Sicherheitslücke. Für Halter stellt sich die Frage: Wenn das Auto geklaut wird, zahlt jemand für den Schaden? Von H. Beckmann und L.-M. Hiltscher.",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/loehne-wachstum-inflation-100.html",
    "q": "Tagesschau",
    "d": "2026-11-26T10:59:34+00:00"
-  },
-  {
-   "t": "Black Weeks: Wie die Rabattschlacht Handel und Kunden verändert",
-   "s": "Früher war es ein einzelner Einkaufstag, heute zieht sich die Schnäppchenjagd über Wochen: Der Black Friday hat sich auf den ganzen Monat ausgedehnt. Verbraucher warten gezielt auf Rabatte, Händler müssen mitziehen. Von Anke Heinhaus.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/black-friday-schnaeppchen-wahnsinn-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-26T10:54:56+00:00"
   }
  ]
 }

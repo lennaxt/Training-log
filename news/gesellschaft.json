@@ -1,7 +1,21 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-11-28T11:47:23+00:00",
+ "updated": "2026-11-28T22:08:56+00:00",
  "items": [
+  {
+   "t": "+++ Nachrichten im Ukrainekrieg +++: Neun Zivilisten bei Angriffen in der Ukraine getötet",
+   "s": "Russische Attacken auf Brücken erreichen im Herbst ein Rekordhoch. Die Zerstörung einer russischen Fregatte in Libyen erfolgte ohne Absprache mit Verbündeten, beteuert Präsident Selenskj.",
+   "u": "https://taz.de/-Nachrichten-im-Ukrainekrieg-/!6234034/",
+   "q": "taz",
+   "d": "2026-11-28T15:27:00+00:00"
+  },
+  {
+   "t": "Jean-Luc Mélenchon in Deutschland: Die Medien warnen, die Jugend jubelt",
+   "s": "Bei einem Besuch in Berlin wirbt Frankreichs prominentester Linker Jean-Luc Mélenchon für eine europäische Zeitenwende – in deren Zentrum er sich selbst sieht.",
+   "u": "https://taz.de/Jean-Luc-Melenchon-in-Deutschland/!6234027/",
+   "q": "taz",
+   "d": "2026-11-28T11:52:00+00:00"
+  },
   {
    "t": "Präsidentschaftswahlkampf in Frankreich: Büro und Wohnung von Marine Le Pens Ex-Bürochef durchsucht",
    "s": "Die Affäre wegen Veruntreuung von EU-Geldern hängt Marine Le Pen nach. Wurden der Kandidatin der Rechtsextremen vertrauliche Infos zugespielt?",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Kriegsverluste-seit-der-Vollinvasion/!6232723/",
    "q": "taz",
    "d": "2026-11-24T19:02:00+00:00"
-  },
-  {
-   "t": "Urteil zu Pushbacks: Weniger Rechte für instrumentalisierte Flüchtlinge",
-   "s": "Polen hat mit der Zurückweisung von Flüchtlingen laut EGMR richtig gehandelt. Belarus habe sie als Teil hybrider Kriegsführung benutzt.",
-   "u": "https://taz.de/Urteil-zu-Pushbacks/!6232747/",
-   "q": "taz",
-   "d": "2026-11-24T17:04:00+00:00"
-  },
-  {
-   "t": "Atomwaffen im All: Eine Explosion wäre viel zu riskant – auch für Russland",
-   "s": "Eine Atombombe im Orbit wäre eine dramatische Eskalationszuspitzung. Frühere Tests zeigen, wohin eine Sprengung führen könnte.",
-   "u": "https://taz.de/Atomwaffen-im-All/!6227623/",
-   "q": "taz",
-   "d": "2026-11-24T17:03:00+00:00"
   }
  ]
 }
