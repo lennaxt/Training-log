@@ -1,7 +1,14 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-11-29T11:57:49+00:00",
+ "updated": "2026-11-29T22:09:39+00:00",
  "items": [
+  {
+   "t": "Experten kritisieren vorzeitige Rente",
+   "s": "Dass viele Menschen Regelungen für einen Vorruhestand nutzen, verschärft den Fachkräftemangel. Doch gerade die Autoindustrie versucht, auf diesem Weg Stellen abzubauen. Experten sehen das kritisch. Von J. Bartlitz.",
+   "u": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/rente-babyboomer-krise-autoindustrie-reformbedarf-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-29T16:11:15+00:00"
+  },
   {
    "t": "Warum die Preise wieder stärker steigen könnten",
    "s": "Zwar steigen die Preise aktuell nicht mehr so rasant wie 2022 und 2023. Doch Preiserwartungen der Unternehmen und höhere Erzeugerpreise geben Anlass zur Sorge. Was kommt im neuen Jahr auf Verbraucher zu? Von Steffen Clement.",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
    "q": "Tagesschau",
    "d": "2026-11-26T11:04:32+00:00"
-  },
-  {
-   "t": "Reallöhne sind im Sommer langsamer gewachsen",
-   "s": "Beschäftigte in Deutschland haben im Schnitt etwas mehr Geld zur Verfügung: Im Sommer sind die Reallöhne weiter gestiegen. Abzüglich der Inflation bleibt ein Plus von 1,3 Prozent - das ist allerdings so wenig wie zuletzt Anfang 2025.",
-   "u": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/loehne-wachstum-inflation-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-26T10:59:34+00:00"
   }
  ]
 }

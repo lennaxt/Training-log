@@ -1,17 +1,59 @@
 {
  "name": "Ausland",
- "updated": "2026-11-29T11:57:48+00:00",
+ "updated": "2026-11-29T22:09:38+00:00",
  "items": [
+  {
+   "t": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
+   "s": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koaliert.",
+   "u": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
+   "q": "Tagesschau",
+   "d": "2026-11-29T20:29:30+00:00"
+  },
   {
    "t": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
    "s": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
    "u": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
    "q": "Tagesschau",
-   "d": "2026-11-29T10:36:45+00:00"
+   "d": "2026-11-29T19:34:37+00:00"
+  },
+  {
+   "t": "Schweizer stimmen für Lockerung der Waffenexporte",
+   "s": "Das Schweizer Recht erlaubte den Export von Rüstungsgütern bislang nur unter engen Vorgaben. Das wird sich jetzt ändern. Die Rüstungsindustrie ist erleichtert über den Ausgang der Volksabstimmung. Die Ukraine wird aber nicht profitieren. Von S. Biegger.",
+   "u": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
+   "q": "Tagesschau",
+   "d": "2026-11-29T18:19:36+00:00"
+  },
+  {
+   "t": "Schweizer beschließen per Volksabstimmung Böllerverbot",
+   "s": "Privatpersonen dürfen in der Schweiz künftig keine Böller oder laute Feuerwerke mehr zünden. In einer Volksabstimmung sprach sich eine deutliche Mehrheit für ein Verbot aus. Begründet wird es in erster Linie mit dem Tierschutz.",
+   "u": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-29T16:41:03+00:00"
+  },
+  {
+   "t": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
+   "s": "Als Deutschland Schweizer Munition an die Ukraine weitergeben wollte, verweigerte die Schweiz dies mit Hinweis auf die Neutralität. Eine Mehrheit der Schweizer hat sich jetzt dafür ausgesprochen, die Waffenexportregelungen zu lockern.",
+   "u": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-29T16:08:50+00:00"
+  },
+  {
+   "t": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
+   "s": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführende Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
+   "u": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
+   "q": "Tagesschau",
+   "d": "2026-11-29T15:44:41+00:00"
+  },
+  {
+   "t": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
+   "s": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
+   "q": "Tagesschau",
+   "d": "2026-11-29T14:22:26+00:00"
   },
   {
    "t": "Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
-   "s": "Vor der Insel Kreta haben die griechische Küstenwache und die Grenzschutzagentur Frontex innerhalb von zwei Tagen rund 1.200 Migranten aufgegriffen und gerettet. Die Regierung in Athen macht Libyen Vorwürfe. Von Moritz Pompl",
+   "s": "Vor der Insel Kreta haben die griechische Küstenwache und die Grenzschutzagentur Frontex innerhalb von zwei Tagen rund 1.200 Migranten aufgegriffen und gerettet. Die Regierung in Athen macht Libyen Vorwürfe. Von Moritz Pompl.",
    "u": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
    "q": "Tagesschau",
    "d": "2026-11-29T10:00:15+00:00"
@@ -127,48 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/asien/iran-usa-frachter-beschuss-golf-oman-100.html",
    "q": "Tagesschau",
    "d": "2026-11-28T03:27:38+00:00"
-  },
-  {
-   "t": "Durchsuchung bei Le Pens früherem Bürochef",
-   "s": "Er soll vertrauliche Informationen aus dem Innenministerium erhalten haben: In Frankreich sind die Parteizentrale des Rassemblement National und die Wohnung des früheren Bürochefs von Präsidentschaftskandidatin Le Pen durchsucht worden.",
-   "u": "https://www.tagesschau.de/ausland/europa/frankreich-durchsuchung-ex-mitarbeiter-le-pen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-28T01:41:50+00:00"
-  },
-  {
-   "t": "Serbiens Studenten nominieren Professor als Staatsoberhaupt",
-   "s": "Die Parlamentswahl im September hatte Serbiens Studentenliste überraschend gewonnen. Nun soll Ende Dezember auch ein neuer Präsident gewählt werden. Ein Universitätsprofessor soll dafür ins Rennen gehen.",
-   "u": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-professor-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-27T13:37:34+00:00"
-  },
-  {
-   "t": "Ursachensuche: EU streitet weiter ums Geld",
-   "s": "Druck aus Frankreich, Widerstand aus Deutschland und der Gastgeber mit einer ungewöhnlichen Verhandlungsstrategie. Es gibt mehrere Gründe, warum der EU-Sondergipfel zum Haushalt gescheitert ist. Von Sabrina Fritz.",
-   "u": "https://www.tagesschau.de/ausland/europa/eu-haushalt-gipfel-analyse-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-27T13:18:17+00:00"
-  },
-  {
-   "t": "Westjordanland: Israelische Politiker sprechen von \"jüdischem Terror\"",
-   "s": "Die Gewalt radikaler Siedler gegen Palästinenser im Westjordanland hat massiv zugenommen. In Israel ist der Begriff \"jüdischer Terror\" kein Tabu mehr. Doch in der Regierung tobt ein Richtungsstreit. Von Julio Segador.",
-   "u": "https://www.tagesschau.de/ausland/asien/westjordanland-gewalt-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-27T09:57:35+00:00"
-  },
-  {
-   "t": "Schwerer Sturm sorgt in den USA an Thanksgiving für massive Einschränkungen",
-   "s": "Gestrichene Flüge, Stromausfälle und Überschwemmungen: Ausgerechnet an Thanksgiving haben Starkregen und heftige Winde in vielen Teilen der USA für Chaos gesorgt. In einigen Bundesstaaten gilt der Notstand.",
-   "u": "https://www.tagesschau.de/ausland/amerika/usa-stuerme-thanksgiving-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-27T06:55:56+00:00"
-  },
-  {
-   "t": "Parlamentswahl: Wie Spaniens Volkspartei die Ära Sánchez abwickeln will",
-   "s": "Spaniens konservative Volkspartei PP hat gute Aussichten, bei der Parlamentswahl am Wochenende stärkste Kraft zu werden. Sie verspricht dem Land tiefgreifende Änderungen. Wo will sie umsteuern? Von F. Welz.",
-   "u": "https://www.tagesschau.de/ausland/europa/spanien-wahl-volkspartei-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-27T05:43:42+00:00"
   }
  ]
 }
