@@ -1,7 +1,84 @@
 {
  "name": "Inland",
- "updated": "2026-11-28T22:08:50+00:00",
+ "updated": "2026-11-29T11:57:47+00:00",
  "items": [
+  {
+   "t": "\"Kluger Kompromiss\": Klingbeil verteidigt Rentenkonzept gegen Kritik",
+   "s": "Arbeitsminister Schweitzer ist mit seinem Vorschlag zur Rentenreform bei der Union auf viel Kritik gestoßen. Sein Vizekanzler und Parteikollege Klingbeil stellt sich hinter den Entwurf. Der Vorschlag sei ein \"kluger Kompromiss\", sagte er.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-29T11:49:46+00:00"
+  },
+  {
+   "t": "Krieg in Myanmar: Etwa 60 Tote bei 3 Luftangriffen",
+   "s": "Luftwaffe der Militärjunta bombardiert eine Hochzeitshalle, einen Markt und eine Klosterschule und tötet dabei viele Zivilisten.",
+   "u": "https://taz.de/Krieg-in-Myanmar/!6234070/",
+   "q": "taz",
+   "d": "2026-11-29T11:05:00+00:00"
+  },
+  {
+   "t": "Gender Pay Gap: Feministin wider Willen",
+   "s": "Wegen ungleicher Bezahlung zieht eine ehemalige Bürgermeisterin bis vor das Bundesverwaltungsgericht. Was das über den Gender Pay Gap erzählt.",
+   "u": "https://taz.de/Gender-Pay-Gap/!6227836/",
+   "q": "taz",
+   "d": "2026-11-29T11:03:00+00:00"
+  },
+  {
+   "t": "+++ Nachrichten im Ukrainekrieg +++: Russland und Ukraine setzen gegenseitige Luftangriffe fort",
+   "s": "Bei russischen Luftangriffen gibt es erneut Tote und Verletzte. Moskau meldet die Abwehr von Hunderten Drohnen. Selenskyj verschärft Medienzensur über Schäden.",
+   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6234094/",
+   "q": "taz",
+   "d": "2026-11-29T10:24:00+00:00"
+  },
+  {
+   "t": "Fehler bei Heizkosten - Wenn Mieter zu viel zahlen müssen",
+   "s": "Hat es sich gelohnt, im vergangenen Winter die Heizung herunterzudrehen? Das erfahren viele Mieter mit der Heizkostenabrechnung. Falls trotzdem eine Nachzahlung ansteht, sollten Mieter die Abrechnung überprüfen. Von J. Sagmeister und M. Wenzel.",
+   "u": "https://www.tagesschau.de/inland/gesellschaft/heizkosten-abrechnung-mieter-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-29T10:17:27+00:00"
+  },
+  {
+   "t": "Verbraucherschützerin: „Stromsteuersenkung darf keine Einjahresfliege sein“",
+   "s": "Der Verbraucherzentrale Bundesverband hat davor gewarnt, die Stromsteuer nur für ein Jahr zu begrenzen. Die Politik müsse sich daran messen lassen, sich an die gegebenen Versprechen zu halten, so Vorständin Ramona Pop.Münchenberg, Jörg",
+   "u": "https://www.deutschlandfunk.de/interview-pop-ramona-vorstaendin-des-verbraucherzentrale-bundesverbandes-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-11-29T10:05:00+00:00"
+  },
+  {
+   "t": "Koalitionsverhandlungen in Israel: Neue Folge der Netanjahu-Telenovela",
+   "s": "Noch-Regierungschef Netanjahu ist nun doch bereit, bei einer Einheitsregierung hinter Oppositionsführer Eisenkot die zweite Geige zu spielen. Und nun?",
+   "u": "https://taz.de/Koalitionsverhandlungen-in-Israel/!6234055/",
+   "q": "taz",
+   "d": "2026-11-29T09:47:00+00:00"
+  },
+  {
+   "t": "Kommunalwahlen in Taiwan: Taiwan bleibt gespalten",
+   "s": "Taiwans Regierungspartei DPP kann Landkreise hinzugewinnen. Die zwei wichtigsten Städte verliert sie jedoch erneut – an die Peking-freundliche KMT.",
+   "u": "https://taz.de/Kommunalwahlen-in-Taiwan/!6234048/",
+   "q": "taz",
+   "d": "2026-11-29T08:18:00+00:00"
+  },
+  {
+   "t": "Vor den Wahlen in Spanien: Stierkämpfe oder Regenbogenflagge?",
+   "s": "Kurz vor den Wahlen ist Spanien tief gespalten: Die einen wollen mehr nationales Brauchtum, die anderen weniger Gewalt gegen Frauen und Queere.",
+   "u": "https://taz.de/Vor-den-Wahlen-in-Spanien/!6232837/",
+   "q": "taz",
+   "d": "2026-11-29T08:04:00+00:00"
+  },
+  {
+   "t": "Wahltag in Spanien: Umfragen sagen Rechtsruck voraus",
+   "s": "Der linke Regierungschef Pedro Sánchez ist mit seiner Minderheitsregierung erstaunlich weit gekommen. Doch laut Umfragen droht ihm bei der Wahl ein Absturz.",
+   "u": "https://taz.de/Wahltag-in-Spanien/!6234058/",
+   "q": "taz",
+   "d": "2026-11-29T07:37:00+00:00"
+  },
+  {
+   "t": "Colonia Dignidad - ein Sekten-Straftäter in der CSU?",
+   "s": "Der Arzt der Sekte Colonia Dignidad war Mitglied der CSU. Unklar ist, ob der in Chile rechtskräftig verurteilte Straftäter es auch heute noch ist. Sein Fall wirft ein Licht auf die Beziehung der CSU unter Strauß zu der Sekte. Von K. Becker und M. Ebert.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-29T04:30:53+00:00"
+  },
   {
    "t": "Analyse: Wagenknecht setzt sich durch und spaltet das BSW",
    "s": "Pfiffe, Buhrufe und Parteiaustritte teils via Saalmikrofon: Beim BSW-Bundesparteitag prallte Wagenknechts Idee vom \"Magdeburger Weg\" auf den Wunsch nach klarer Abgrenzung zur AfD. Durchgesetzt hat sich Wagenknecht - mit Folgen. Von A. Budweg.",
@@ -92,83 +169,6 @@
    "u": "https://taz.de/Aerzte-ohne-Grenzen-im-Gazastreifen/!6234031/",
    "q": "taz",
    "d": "2026-11-28T12:22:00+00:00"
-  },
-  {
-   "t": "BSW-Chef Fabio de Masi wirbt für Zusammenarbeit mit der AfD",
-   "s": "Das BSW berät in Dresden an diesem Wochenende über seinen künftigen Kurs. Der Streit um den Umgang mit der AfD droht die Partei zu entzweien. BSW-Chef de Masi wirbt für mehr Spielraum bei der Zusammenarbeit.",
-   "u": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-28T12:20:29+00:00"
-  },
-  {
-   "t": "Jean-Luc Mélenchon in Deutschland: Die Medien warnen, die Jugend jubelt",
-   "s": "Bei einem Besuch in Berlin wirbt Frankreichs prominentester Linker Jean-Luc Mélenchon für eine europäische Zeitenwende – in deren Zentrum er sich selbst sieht.",
-   "u": "https://taz.de/Jean-Luc-Melenchon-in-Deutschland/!6234027/",
-   "q": "taz",
-   "d": "2026-11-28T11:52:00+00:00"
-  },
-  {
-   "t": "Stadtgespräch aus Seoul: Metalldetektoren gegen KI-Betrug",
-   "s": "Die südkoreanische Aufnahmeprüfung Suneung ist ein Großereignis im Land. Damit Schü­le­r*in­nen keine KI nutzen, gibt es aufwändigste Sicherheitsvorkehrungen.",
-   "u": "https://taz.de/Stadtgespraech-aus-Seoul/!6227894/",
-   "q": "taz",
-   "d": "2026-11-28T10:52:00+00:00"
-  },
-  {
-   "t": "Kritik aus der Union an Rentenplänen von Arbeitsminister Schweitzer",
-   "s": "Der Vorschlag des Arbeitsministers zur Reform der Rente liegt auf dem Tisch - und der Gegenwind aus der Union ist recht rau. Dem Koalitionspartner stößt auf, dass die \"Rente mit 63\" im Kern erhalten bleibt. Doch nicht nur das.",
-   "u": "https://www.tagesschau.de/inland/rentenplaene-reaktionen-102.html",
-   "q": "Tagesschau",
-   "d": "2026-11-28T10:11:40+00:00"
-  },
-  {
-   "t": "Gas-Pipeline in Alaska: Auf wankendem Grund",
-   "s": "Donald Trump will eine 1.300 Kilometer lange Pipeline quer durch Alaska bauen. Doch der Boden, auf dem sie stehen soll, taut.",
-   "u": "https://taz.de/Gas-Pipeline-in-Alaska/!6227863/",
-   "q": "taz",
-   "d": "2026-11-28T09:45:00+00:00"
-  },
-  {
-   "t": "Ärger um Francesca Albanese: Costa Rica verweigert UN-Sonderberichterstatterin Einreise",
-   "s": "Sie sollte die Ehrendoktorwürde einer Uni erhalten, wurde aber aus „Gründen der nationalen Sicherheit“ nicht ins Land gelassen. Das UN-Kommissariat zeigt sich „tief besorgt“.",
-   "u": "https://taz.de/Aerger-um-Francesca-Albanese/!6234022/",
-   "q": "taz",
-   "d": "2026-11-28T09:25:00+00:00"
-  },
-  {
-   "t": "Präsidentschaftswahlkampf in Frankreich: Büro und Wohnung von Marine Le Pens Ex-Bürochef durchsucht",
-   "s": "Die Affäre wegen Veruntreuung von EU-Geldern hängt Marine Le Pen nach. Wurden der Kandidatin der Rechtsextremen vertrauliche Infos zugespielt?",
-   "u": "https://taz.de/Praesidentschaftswahlkampf-in-Frankreich/!6234021/",
-   "q": "taz",
-   "d": "2026-11-28T08:44:00+00:00"
-  },
-  {
-   "t": "Grüne wollen Bürokratie abbauen: Wie viele Verordnungen braucht das Land?",
-   "s": "Weniger Berichtspflicht, mehr Effizienz: Beim Parteitag setzen die Grünen auf Bürokratieabbau. Doch so einfach ist das nicht.",
-   "u": "https://taz.de/Gruene-wollen-Buerokratie-abbauen/!6227920/",
-   "q": "taz",
-   "d": "2026-11-28T07:42:00+00:00"
-  },
-  {
-   "t": "Nach niedrigen Pegelständen im Sommer: Umweltminister will Rhein umbauen",
-   "s": "Niedrige Pegelstände an deutschen Flüssen führten im Sommer zu erheblichen Wirtschaftsschäden. Umweltminister Schneider fordert nun massive Investitionen in die Wasserinfrastruktur. Er will dem Rhein mehr Platz geben.",
-   "u": "https://www.tagesschau.de/inland/umweltminister-schneider-rhein-umbau-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-28T07:16:29+00:00"
-  },
-  {
-   "t": "Schweitzer zu Plänen für Rentenreform: \"Wir können zusammenkommen\"",
-   "s": "In den tagesthemen hat Bundesarbeitsminister Schweitzer seine Rentenpläne als Grundlage für einen Konsens bezeichnet. Man stabilisiere damit die Beiträge und tue etwas \"für die Fleißigen, die lange gearbeitet haben\".",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-interview-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-27T22:10:29+00:00"
-  },
-  {
-   "t": "Reaktionen auf Rentenpläne: \"Frührentner sollen also Haushaltslöcher stopfen\"",
-   "s": "Der Rentenentwurf von Arbeitsminister Schweitzer stößt auf ein geteiltes Echo. DGB-Chefin Fahimi kritisierte steigende Abschläge für Frührentner, lobte aber den Erhalt der \"Rente mit 63\". Aus der Union kommt deutlicher Widerstand.",
-   "u": "https://www.tagesschau.de/inland/rentenplaene-reaktionen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-27T19:45:49+00:00"
   }
  ]
 }

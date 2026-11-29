@@ -1,6 +1,6 @@
 {
  "name": "Wissen",
- "updated": "2026-11-28T22:08:53+00:00",
+ "updated": "2026-11-29T11:57:50+00:00",
  "items": [
   {
    "t": "Deutsche Firmen forschen an Technik für Waffendepots im Weltraum",
@@ -78,13 +78,6 @@
    "u": "https://www.tagesschau.de/video/video-1688464.html",
    "q": "Tagesschau",
    "d": "2026-11-23T13:56:22+00:00"
-  },
-  {
-   "t": "Welklimakonferenz in der Türkei bleibt ohne Abschlusserklärung",
-   "s": "Welklimakonferenz in der Türkei bleibt ohne Abschlusserklärung",
-   "u": "https://www.tagesschau.de/video/video-1688460.html",
-   "q": "Tagesschau",
-   "d": "2026-11-23T13:54:21+00:00"
   },
   {
    "t": "Schaltsekunde abgeschafft - kommt dafür die Schaltstunde?",
@@ -169,6 +162,13 @@
    "u": "https://www.tagesschau.de/wissen/gesundheit/vapes-baller-liquids-drogen-jugendliche-100.html",
    "q": "Tagesschau",
    "d": "2026-11-15T04:11:26+00:00"
+  },
+  {
+   "t": "Wenn Klimaschutz überfordert",
+   "s": "Vielen Menschen ist das Thema Klimaschutz wichtig - das zumindest zeigen Umfragen. Doch häufig werden Maßnahmen, die die Umwelt schützen sollen, abgelehnt. Wie passt das zusammen? Von Magdalena Schmude.",
+   "u": "https://www.tagesschau.de/wissen/klima/klimaschutz-212.html",
+   "q": "Tagesschau",
+   "d": "2026-11-11T11:02:47+00:00"
   }
  ]
 }

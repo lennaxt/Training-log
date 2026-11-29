@@ -1,7 +1,21 @@
 {
  "name": "Sport",
- "updated": "2026-11-28T22:08:58+00:00",
+ "updated": "2026-11-29T11:57:55+00:00",
  "items": [
+  {
+   "t": "Krieg in Myanmar: Etwa 60 Tote bei 3 Luftangriffen",
+   "s": "Luftwaffe der Militärjunta bombardiert eine Hochzeitshalle, einen Markt und eine Klosterschule und tötet dabei viele Zivilisten.",
+   "u": "https://taz.de/Krieg-in-Myanmar/!6234070/",
+   "q": "taz",
+   "d": "2026-11-29T11:05:00+00:00"
+  },
+  {
+   "t": "Kommunalwahlen in Taiwan: Taiwan bleibt gespalten",
+   "s": "Taiwans Regierungspartei DPP kann Landkreise hinzugewinnen. Die zwei wichtigsten Städte verliert sie jedoch erneut – an die Peking-freundliche KMT.",
+   "u": "https://taz.de/Kommunalwahlen-in-Taiwan/!6234048/",
+   "q": "taz",
+   "d": "2026-11-29T08:18:00+00:00"
+  },
   {
    "t": "Stadtgespräch aus Seoul: Metalldetektoren gegen KI-Betrug",
    "s": "Die südkoreanische Aufnahmeprüfung Suneung ist ein Großereignis im Land. Damit Schü­le­r*in­nen keine KI nutzen, gibt es aufwändigste Sicherheitsvorkehrungen.",
@@ -80,13 +94,6 @@
    "d": "2026-11-24T06:11:00+00:00"
   },
   {
-   "t": "Mit Infrastruktur gegen die Randlage: Indiens Nordosten hat Europa einiges zu bieten",
-   "s": "Indiens acht Bundesstaaten östlich von Bangladesch wollen vom Freihandelsabkommen mit der EU profitieren und geplante Projekte endlich verwirklichen.",
-   "u": "https://taz.de/Mit-Infrastruktur-gegen-die-Randlage/!6224691/",
-   "q": "taz",
-   "d": "2026-11-24T06:00:00+00:00"
-  },
-  {
    "t": "Pressefreiheit in der Türkei: İsmail Arı schreibt gegen die Einschüchterung an",
    "s": "Der türkische Investigativjournalist İsmail Arı schreibt über Vetternwirtschaft und Korruption. Nun kam er zum zweiten Mal aus dem Gefängnis frei.",
    "u": "https://taz.de/Pressefreiheit-in-der-Tuerkei/!6232459/",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Historisches-Urteil-Die-Machthaber-in-Myanmar-haben-Voelkermord-an-den-Rohingya-begangen/!6231517/",
    "q": "taz",
    "d": "2026-11-19T19:25:00+00:00"
-  },
-  {
-   "t": "Myanmars Gewalt gegen Rohingya: Erstmals ein Staat für Genozid verurteilt",
-   "s": "Der IGH hat Myanmars Vorgehen gegen die Rohingya als Völkermord verurteilt. Das historische Urteil könnte für den Gazakrieg wegweisend sein.",
-   "u": "https://taz.de/Myanmars-Gewalt-gegen-Rohingya/!6231433/",
-   "q": "taz",
-   "d": "2026-11-19T16:41:00+00:00"
   }
  ]
 }

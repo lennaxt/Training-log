@@ -1,10 +1,66 @@
 {
  "name": "Ausland",
- "updated": "2026-11-28T22:08:51+00:00",
+ "updated": "2026-11-29T11:57:48+00:00",
  "items": [
   {
+   "t": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
+   "s": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
+   "u": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
+   "q": "Tagesschau",
+   "d": "2026-11-29T10:36:45+00:00"
+  },
+  {
+   "t": "Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
+   "s": "Vor der Insel Kreta haben die griechische Küstenwache und die Grenzschutzagentur Frontex innerhalb von zwei Tagen rund 1.200 Migranten aufgegriffen und gerettet. Die Regierung in Athen macht Libyen Vorwürfe. Von Moritz Pompl",
+   "u": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-29T10:00:15+00:00"
+  },
+  {
+   "t": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
+   "s": "In Georgien sind Zehntausende gegen die Regierung auf die Straße gegangen. Die Menschen befürchten, dass sich das Land nach der umstrittenen Wahl vor zwei Jahren wieder Russland annähert. Von Stephan Laack.",
+   "u": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
+   "q": "Tagesschau",
+   "d": "2026-11-29T09:14:56+00:00"
+  },
+  {
+   "t": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
+   "s": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass dieser bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Beide führen derzeit Gespräche.",
+   "u": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-29T08:45:10+00:00"
+  },
+  {
+   "t": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
+   "s": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
+   "u": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
+   "q": "Tagesschau",
+   "d": "2026-11-29T06:12:08+00:00"
+  },
+  {
+   "t": "Was die Wahl in Spanien entscheiden könnte",
+   "s": "Die Parlamentswahl in Spanien scheint ein knappes Rennen zu werden. Wirtschaftswachstum, Wohnungsnot, Zugunglücke und Migration: Vier Themen, die die Wahl heute entscheiden könnten. Von Sebastian Kisters.",
+   "u": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
+   "q": "Tagesschau",
+   "d": "2026-11-29T06:04:05+00:00"
+  },
+  {
+   "t": "Zehntausende demonstrieren in Georgien für EU-Annäherung",
+   "s": "Seit zwei Jahren steckt Georgien in einer politischen Krise. Nun sind nach AFP-Angaben Zehntausende Menschen auf die Straße gegangen. Die Regierung will mehrere pro-europäische Oppositionsparteien verbieten lassen.",
+   "u": "https://www.tagesschau.de/ausland/europa/georgien-proteste-170.html",
+   "q": "Tagesschau",
+   "d": "2026-11-29T03:35:06+00:00"
+  },
+  {
+   "t": "Erdbeben in Kalifornien verursacht leichte Schäden",
+   "s": "Verzögerungen am Flughafen, zerbrochene Scheiben: Ein Erdbeben der Stärke 5.0 hat den Großraum Los Angeles erschüttert. Die Behörden verzeichneten Dutzende kleine Nachbeben.",
+   "u": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html",
+   "q": "Tagesschau",
+   "d": "2026-11-29T01:42:59+00:00"
+  },
+  {
    "t": "New York feiert 100. Thanksgiving-Parade nach",
-   "s": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100. Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.",
+   "s": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100-Jahr-Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.",
    "u": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
    "q": "Tagesschau",
    "d": "2026-11-28T20:48:28+00:00"
@@ -60,7 +116,7 @@
   },
   {
    "t": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
-   "s": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Lage an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C. Hauck.",
+   "s": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C. Hauck.",
    "u": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
    "q": "Tagesschau",
    "d": "2026-11-28T03:34:41+00:00"
@@ -113,62 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/spanien-wahl-volkspartei-100.html",
    "q": "Tagesschau",
    "d": "2026-11-27T05:43:42+00:00"
-  },
-  {
-   "t": "Neuseeland: Konservative verlieren Mehrheit - Labour hat auch keine",
-   "s": "Nach der Wahl zeichnete sich ein sehr knappes Rennen ab. Nun ist klar: Neuseelands rechtsgerichtete Regierungskoalition unter Premier Luxon hat keine Mehrheit mehr. Jetzt spielt eine neue Partei die entscheidende Rolle.",
-   "u": "https://www.tagesschau.de/ausland/ozeanien/neuseeland-parlamentswahl-106.html",
-   "q": "Tagesschau",
-   "d": "2026-11-27T05:09:05+00:00"
-  },
-  {
-   "t": "Bosnien und Herzogowina: Dodik hebt Sohn auf den Thron",
-   "s": "Milorad Dodik war über mehr als 20 Jahre der mächtige Mann in der serbisch dominierten Republika Srpska. 2025 musste er nach internationalem Druck zurücktreten. Nun macht er seinen Sohn zum Regierungschef. Von Oliver Soos.",
-   "u": "https://www.tagesschau.de/ausland/europa/dodik-bosnien-sohn-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-27T01:29:29+00:00"
-  },
-  {
-   "t": "Merz verkündet vorzeitiges Ende des EU-Sondergipfels",
-   "s": "Die Vorstellungen unter den 27 Staats- und Regierungschefs lagen weit auseinander. So weit, dass sie laut Merz den zweiten angesetzten Tag des Gipfels ausfallen lassen. Es geht um viele Milliarden für den EU-Haushalt.",
-   "u": "https://www.tagesschau.de/ausland/europa/eu-haushalt-vorzeitig-beendet-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-27T00:02:22+00:00"
-  },
-  {
-   "t": "Merz fordert weitere Kürzungen der EU-Finanzen",
-   "s": "Um mehr als 200 Milliarden Euro ist der EU-Haushaltsentwurf bereits gekürzt worden. Dem Kanzler reicht das aber noch nicht. Außerdem verknüpft Merz die schwierigen Verhandlungen weiterhin mit der Unterstützung für die Ukraine.",
-   "u": "https://www.tagesschau.de/ausland/europa/eu-haushalt-ukraine-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-26T21:37:41+00:00"
-  },
-  {
-   "t": "Rheinmetall-Arbeiter bei Angriff in Kuwait getötet",
-   "s": "In Kuwait sind bei einem Drohnenangriff zwei Italiener getötet worden, die bei dem deutschen Rüstungskonzern Rheinmetall beschäftigt waren. Italien weist Iran die Verantwortung zu, doch Teheran dementiert den Angriff.",
-   "u": "https://www.tagesschau.de/ausland/asien/kuwait-tote-angriff-kuwait-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-26T18:08:12+00:00"
-  },
-  {
-   "t": "Warum die Bundeswehr im Senegal trainiert",
-   "s": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
-   "u": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-26T17:59:05+00:00"
-  },
-  {
-   "t": "Schiffsunglück vor Ibiza: Tanker mit 7.000 Tonnen Diesel gekentert",
-   "s": "Wegen möglicher Umweltgefahren aktivierten die spanischen Behörden einen Notfallplan: Vor der Küste Ibizas ist ein Tanker mit 7.000 Tonnen Diesel gekentert. Bei dem Unglück kam ein Seemann ums Leben.",
-   "u": "https://www.tagesschau.de/ausland/europa/tanker-ibiza-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-26T13:51:28+00:00"
-  },
-  {
-   "t": "Israel: Staatsanwältin im Netanjahu-Prozess vor Dilemma",
-   "s": "Im Korruptionsprozess gegen Israels Premier Netanjahu haben die Richter empfohlen, den Vorwurf wegen Bestechlichkeit fallen zu lassen. Netanjahus Lager feiert das als Triumph - und die Staatsanwaltschaft steht massiv unter Zugzwang. Von J. Segador.",
-   "u": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-prozess-bestechungsvorwurf-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-26T13:02:45+00:00"
   }
  ]
 }

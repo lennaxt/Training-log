@@ -1,7 +1,28 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-11-28T22:08:56+00:00",
+ "updated": "2026-11-29T11:57:52+00:00",
  "items": [
+  {
+   "t": "+++ Nachrichten im Ukrainekrieg +++: Russland und Ukraine setzen gegenseitige Luftangriffe fort",
+   "s": "Bei russischen Luftangriffen gibt es erneut Tote und Verletzte. Moskau meldet die Abwehr von Hunderten Drohnen. Selenskyj verschärft Medienzensur über Schäden.",
+   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6234094/",
+   "q": "taz",
+   "d": "2026-11-29T10:24:00+00:00"
+  },
+  {
+   "t": "Vor den Wahlen in Spanien: Stierkämpfe oder Regenbogenflagge?",
+   "s": "Kurz vor den Wahlen ist Spanien tief gespalten: Die einen wollen mehr nationales Brauchtum, die anderen weniger Gewalt gegen Frauen und Queere.",
+   "u": "https://taz.de/Vor-den-Wahlen-in-Spanien/!6232837/",
+   "q": "taz",
+   "d": "2026-11-29T08:04:00+00:00"
+  },
+  {
+   "t": "Wahltag in Spanien: Umfragen sagen Rechtsruck voraus",
+   "s": "Der linke Regierungschef Pedro Sánchez ist mit seiner Minderheitsregierung erstaunlich weit gekommen. Doch laut Umfragen droht ihm bei der Wahl ein Absturz.",
+   "u": "https://taz.de/Wahltag-in-Spanien/!6234058/",
+   "q": "taz",
+   "d": "2026-11-29T07:37:00+00:00"
+  },
   {
    "t": "+++ Nachrichten im Ukrainekrieg +++: Neun Zivilisten bei Angriffen in der Ukraine getötet",
    "s": "Russische Attacken auf Brücken erreichen im Herbst ein Rekordhoch. Die Zerstörung einer russischen Fregatte in Libyen erfolgte ohne Absprache mit Verbündeten, beteuert Präsident Selenskj.",
@@ -148,27 +169,6 @@
    "u": "https://taz.de/Mobbing-an-russischen-Schulen/!6232986/",
    "q": "taz",
    "d": "2026-11-25T15:16:00+00:00"
-  },
-  {
-   "t": "Ungarns Magyar besucht die Ukraine: Volleyball statt Eiszeit",
-   "s": "Ungarns Regierungschef Peter Magyar trifft den ukrainischen Präsidenten Wolodymyr Selenskyj in Transkarpatien. Die Beziehungen tauen zumindest ein bisschen auf.",
-   "u": "https://taz.de/Ungarns-Magyar-besucht-die-Ukraine/!6232990/",
-   "q": "taz",
-   "d": "2026-11-25T08:53:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Ukrainekrieg +++: Flugverbot an polnisch-ukrainischer Grenze",
-   "s": "Nach mehreren Luftraumverletzungen führt Polen an der Grenze zur Ukraine eine Flugverbotszone ein. Nordkorea weist Schweizer aus.",
-   "u": "https://taz.de/-Nachrichten-im-Ukrainekrieg-/!6232989/",
-   "q": "taz",
-   "d": "2026-11-25T08:50:00+00:00"
-  },
-  {
-   "t": "Kriegsverluste seit der Vollinvasion: Mehr tote Soldaten als bei Stalins Sturm auf Berlin",
-   "s": "Russlands Verluste beim Angriffskrieg auf die Ukraine sind verheerend. Ein Datenbank-Leak offenbart nun rund 700.000 tote Soldaten.",
-   "u": "https://taz.de/Kriegsverluste-seit-der-Vollinvasion/!6232723/",
-   "q": "taz",
-   "d": "2026-11-24T19:02:00+00:00"
   }
  ]
 }
