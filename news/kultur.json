@@ -1,7 +1,14 @@
 {
  "name": "Kultur",
- "updated": "2026-11-29T22:09:43+00:00",
+ "updated": "2026-11-30T13:43:11+00:00",
  "items": [
+  {
+   "t": "Medienbericht dementiert: SpaceX weist Bericht über Nutzung von Starlink durch den Iran zurück",
+   "s": "Die „Washington Post“ hatte berichtet, dass Iran das Satellitensystem für Angriffe gegen US-Militär genutzt hat. SpaceX und Pentagon widersprechen deutlich.",
+   "u": "https://taz.de/SpaceX-weist-Bericht-ueber-Nutzung-von-Starlink-durch-den-Iran-zurueck/!6234449/",
+   "q": "taz",
+   "d": "2026-11-30T08:22:00+00:00"
+  },
   {
    "t": "Enthüllung über Starlink: Iran soll Musks Starlink im Krieg gegen USA genutzt haben",
    "s": "Elon Musk sei „außer sich“ gewesen, als er von der Nutzung seines Dienstes erfuhr, heißt es in einem US-Medienbericht. Offiziell ist Starlink in Iran verboten.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/US-Demokraten-nach-dem-Wahlsieg/!6230106/",
    "q": "taz",
    "d": "2026-11-15T15:41:00+00:00"
-  },
-  {
-   "t": "Bandengewalt in Haiti: El Salvador schickt Militär",
-   "s": "Auf Anordnung Präsident Bukeles sind 2.000 salvadorianische Soldaten zur Bandenbekämpfung in Haiti einmarschiert – ohne internationales Mandat.",
-   "u": "https://taz.de/Bandengewalt-in-Haiti/!6230128/",
-   "q": "taz",
-   "d": "2026-11-15T13:44:00+00:00"
   }
  ]
 }

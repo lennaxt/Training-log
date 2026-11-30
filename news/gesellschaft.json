@@ -1,7 +1,28 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-11-29T22:09:42+00:00",
+ "updated": "2026-11-30T13:43:10+00:00",
  "items": [
+  {
+   "t": "Unser Fenster nach Aserbaidschan: Repression, Korruption und die Hoffnung auf eine neue Generation",
+   "s": "Wie steht es um die Menschenrechte in Aserbaidschan? Der Aktivist Nijat Imranli spricht im Podcast „Freie Rede“ über Verfolgung, Exil und Korruption.",
+   "u": "https://taz.de/Unser-Fenster-nach-Aserbaidschan/!6234280/",
+   "q": "taz",
+   "d": "2026-11-30T10:49:00+00:00"
+  },
+  {
+   "t": "Wahlen in Spanien: Der Protest wählt seine Gegner",
+   "s": "Die Mietenproteste in Spanien lösten Neuwahlen aus. Nun profitiert ausgerechnet die Rechte von der Unzufriedenheit über Wohnungsnot und steigende Kosten.",
+   "u": "https://taz.de/Unzufriedenheit-wegen-hohe-Mieten-Warum-profitieren-in-Spanien-ausgerechnet-Rechte-davon/!6234466/",
+   "q": "taz",
+   "d": "2026-11-30T10:29:00+00:00"
+  },
+  {
+   "t": "Wahlergebnis in Spanien: Die Rechtswende ist da",
+   "s": "Erstmals seit 1978 sitzen in Spaniens Regierung bald wieder Rechtsextreme. Mit historisch hoher Wahlbeteiligung gewinnen PP und Vox die Mehrheit.",
+   "u": "https://taz.de/Wahlergebnis-in-Spanien/!6234444/",
+   "q": "taz",
+   "d": "2026-11-30T05:42:00+00:00"
+  },
   {
    "t": "Baltische Staaten: Der Weg von Russlands „Blutgetreide“",
    "s": "Russland exportiert immer mehr Getreide über den Transitweg der baltischen Staaten. Die wollen diesen Handel jetzt allerdings strenger kontrollieren.",
@@ -148,27 +169,6 @@
    "u": "https://taz.de/Humanitaere-Lage-in-Ceuta/!6232835/",
    "q": "taz",
    "d": "2026-11-26T09:07:00+00:00"
-  },
-  {
-   "t": "EU-Budget: Showdown um den EU-Haushalt in Rekordhöhe",
-   "s": "In Brüssel geht es zwei Tage lang um das neue EU-Budget. Ein offener Streit zwischen den „Knausrigen“ um Kanzler Merz und dem Rest, die mehr Geld fordern, ist programmiert.",
-   "u": "https://taz.de/EU-Budget/!6233060/",
-   "q": "taz",
-   "d": "2026-11-26T06:20:00+00:00"
-  },
-  {
-   "t": "EU-Gipfel zum Westbalkan: Jetzt oder vielleicht nie",
-   "s": "Nach dem Machtwechsel in Serbien will die EU die Annäherung der Region beschleunigen. Das Zeitfenster für Beitritte schließt sich aber.",
-   "u": "https://taz.de/EU-Gipfel-zum-Westbalkan/!6233359/",
-   "q": "taz",
-   "d": "2026-11-25T18:53:00+00:00"
-  },
-  {
-   "t": "Generalstreik in Griechenland: Geld für Bildung, nicht für Krieg",
-   "s": "Gewerkschaften haben in Griechenland zum Generalstreik aufgerufen. Zehntausende legten die Arbeit nieder aus Protest gegen hohe Lebenshaltungskosten.",
-   "u": "https://taz.de/Generalstreik-in-Griechenland/!6233064/",
-   "q": "taz",
-   "d": "2026-11-25T16:41:00+00:00"
   }
  ]
 }

@@ -1,7 +1,91 @@
 {
  "name": "Ausland",
- "updated": "2026-11-29T22:09:38+00:00",
+ "updated": "2026-11-30T13:43:05+00:00",
  "items": [
+  {
+   "t": "USA melden Zerstörung von iranischer Seedrohne",
+   "s": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
+   "u": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T13:22:46+00:00"
+  },
+  {
+   "t": "Prozess in Den Haag: Duterte plädiert auf nicht schuldig",
+   "s": "Der philippinische Ex-Präsident Duterte muss sich in Den Haag wegen seines \"Kriegs gegen Drogen\" verantworten. Ihm werden Verbrechen gegen die Menschlichkeit vorgeworfen. Zum Prozessauftakt plädierte er auf nicht schuldig.",
+   "u": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T12:51:07+00:00"
+  },
+  {
+   "t": "Flucht über das Meer: Migranten steuern wieder vermehrt die Kanaren an",
+   "s": "Der Seeweg von Afrika auf die Kanaren ist gefährlich. Trotzdem wagen ihn wieder mehr Migranten, oft in nicht hochseetauglichen Booten. Nicht alle erreichen ihr Ziel: Mauretaniens Küstenwache fing zuletzt 3.000 Menschen auf dem Wasser ab.",
+   "u": "https://www.tagesschau.de/ausland/afrika/migranten-afrika-europa-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T12:48:06+00:00"
+  },
+  {
+   "t": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück",
+   "s": "Der abgewählte spanische Ministerpräsident Sánchez zieht Konsequenzen aus der Wahlniederlage: Er tritt als Vorsitzender der Sozialistischen Partei zurück und verzichtet auch auf sein Abgeordnetenmandat.",
+   "u": "https://www.tagesschau.de/ausland/europa/spanien-sanchez-ruecktritt-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T12:28:48+00:00"
+  },
+  {
+   "t": "Taiwan: Rückenwind für Präsident Lai, ein Dämpfer für Peking?",
+   "s": "Die Kommunalwahlen in Taiwan waren ein doppelter Stimmungstest: für die Regierungspartei DPP mit Blick auf die Präsidentschaftswahl 2028, aber auch für China, das Anspruch auf Taiwan erhebt. Welche Erkenntnisse können sie daraus ziehen? Von D. Demes.",
+   "u": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T12:13:37+00:00"
+  },
+  {
+   "t": "Frankreich: Tränengas-Einsatz offenbar mit schweren Folgen für Frauen",
+   "s": "Bei den Protesten in Frankreich wurde massiv Tränengas eingesetzt - offenbar mit schweren Folgen insbesondere für Frauen. Zahlreiche Französinnen berichten von Unterleibskrämpfen, Blutungen und sogar Fehlgeburten. Von C. Dylla.",
+   "u": "https://www.tagesschau.de/ausland/europa/frankreich-traenengas-frauen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T12:11:26+00:00"
+  },
+  {
+   "t": "Nordkoreas Machthaber Kim vor Besuch in China",
+   "s": "Zum zweiten Mal in diesem Jahr trifft sich Nordkoreas Machthaber Kim mit Chinas Staatschefs Xi. Dieses Mal sogar zu einem offiziellen Staatsbesuch - eine besondere Wertschätzung. Und ein Zeichen für die zuletzt verbesserten Beziehungen.",
+   "u": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T09:47:52+00:00"
+  },
+  {
+   "t": "Alberto Núñez Feijóo: Der Anti-Sánchez",
+   "s": "Bereits zum zweiten Mal ist Alberto Núñez Feijóo mit der PP Spaniens stärkste Kraft geworden - und dieses Mal reichen die Stimmen für eine Regierungsbildung. Der Galicier will vieles anders machen als Amtsinhaber Sánchez. Von J. Macher.",
+   "u": "https://www.tagesschau.de/ausland/europa/spanien-portraet-feijoo-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T09:16:27+00:00"
+  },
+  {
+   "t": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
+   "s": "Nach Auszählung fast aller Stimmen liegt die konservative Volkspartei bei der vorgezogenen Parlamentswahl in Spanien klar vorne. Ministerpräsident Sánchez von der Sozialistischen Arbeiterpartei hat seine Niederlage bereits eingeräumt.",
+   "u": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T09:06:09+00:00"
+  },
+  {
+   "t": "Myanmars Militär fliegt Luftangriffe auf zivile Ziele - viele Tote",
+   "s": "Das Militär in Myanmar greift im Konflikt mit Rebellen immer wieder auch zivile Ziele an. In den vergangenen Tagen sollen unter anderem eine Hochzeit und ein Gottesdienst getroffen worden sein. Von 70 Toten ist die Rede - darunter auch Kinder.",
+   "u": "https://www.tagesschau.de/ausland/asien/myanmar-luftangriffe-tote-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T08:23:44+00:00"
+  },
+  {
+   "t": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
+   "s": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
+   "u": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T05:56:56+00:00"
+  },
+  {
+   "t": "Spaniens Konservative scheuen rechten Rand nicht",
+   "s": "Die konservative Volkspartei ist bei der Wahl in Spanien stärkste Kraft geworden. Doch die rechtsnationale VOX konnte am meisten hinzugewinnen. Scheu vor deren Positionen scheinen die Konservativen aber nicht zu haben. Von Julia Macher.",
+   "u": "https://www.tagesschau.de/ausland/europa/spanien-steht-nach-wahl-vor-regierungswechsel-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T04:43:40+00:00"
+  },
   {
    "t": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
    "s": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koaliert.",
@@ -85,90 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
    "q": "Tagesschau",
    "d": "2026-11-29T06:04:05+00:00"
-  },
-  {
-   "t": "Zehntausende demonstrieren in Georgien für EU-Annäherung",
-   "s": "Seit zwei Jahren steckt Georgien in einer politischen Krise. Nun sind nach AFP-Angaben Zehntausende Menschen auf die Straße gegangen. Die Regierung will mehrere pro-europäische Oppositionsparteien verbieten lassen.",
-   "u": "https://www.tagesschau.de/ausland/europa/georgien-proteste-170.html",
-   "q": "Tagesschau",
-   "d": "2026-11-29T03:35:06+00:00"
-  },
-  {
-   "t": "Erdbeben in Kalifornien verursacht leichte Schäden",
-   "s": "Verzögerungen am Flughafen, zerbrochene Scheiben: Ein Erdbeben der Stärke 5.0 hat den Großraum Los Angeles erschüttert. Die Behörden verzeichneten Dutzende kleine Nachbeben.",
-   "u": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html",
-   "q": "Tagesschau",
-   "d": "2026-11-29T01:42:59+00:00"
-  },
-  {
-   "t": "New York feiert 100. Thanksgiving-Parade nach",
-   "s": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100-Jahr-Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.",
-   "u": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-28T20:48:28+00:00"
-  },
-  {
-   "t": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
-   "s": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
-   "q": "Tagesschau",
-   "d": "2026-11-28T18:08:12+00:00"
-  },
-  {
-   "t": "Zusammenstöße bei Großdemo in Albaniens Hauptstadt Tirana",
-   "s": "Bei erneuten Protesten in Albanien ist es zu Zusammenstößen zwischen Demonstrierenden und der Polizei gekommen. Der Unmut richtet sich seit Monaten gegen Großinvestoren und vermeintlich korrupte Politiker.",
-   "u": "https://www.tagesschau.de/ausland/europa/proteste-gegen-regierungschef-in-albanien-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-28T15:50:05+00:00"
-  },
-  {
-   "t": "Ölförderung vor Falklandinseln: Seegerichtshof weist Antrag Argentiniens ab",
-   "s": "Seit Jahrzehnten beanspruchen Briten und Argentinier die Kontrolle über die Falklandinseln im Südatlantik. Argentinien wollte nun ein britisches Ölprojekt vor der Küste der Inselgruppe gerichtlich stoppen - ohne Erfolg.",
-   "u": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-28T15:45:16+00:00"
-  },
-  {
-   "t": "Mehrere Opfer bei Explosion nahe einer Schule in Afghanistan",
-   "s": "Nahe einer Schule im Osten Afghanistans hat es eine Explosion gegeben. Durch die Detonation sind offenbar mehrere Schüler getötet worden. Die Behörden sprechen von Fahrlässigkeit.",
-   "u": "https://www.tagesschau.de/ausland/asien/explosion-an-schule-in-afghanistan-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-28T14:38:41+00:00"
-  },
-  {
-   "t": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
-   "s": "Russland hält die offiziellen Zahlen zu seinen Verlusten im Ukraine-Krieg unter Verschluss. Nun liefert ein Hackerangriff auf die Statistikbehörde Einblicke - und gibt Hinweise auf Hunderttausende getötete russische Soldaten. Von L. Becker.",
-   "u": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-28T12:16:17+00:00"
-  },
-  {
-   "t": "Mitarbeiter von Ärzte ohne Grenzen im Gazastreifen getötet",
-   "s": "Israel wirft der Hamas im Gazastreifen immer wieder vor, sich als humanitäre Helfer auszugeben. Nun hat das Militär bei einem Angriff zwei Wachleute von Ärzte ohne Grenzen getötet. Die Hilfsorganisation zeigt sich empört.",
-   "u": "https://www.tagesschau.de/ausland/asien/gaza-israel-angriff-hamas-aerzte-ohne-grenzen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-28T09:58:16+00:00"
-  },
-  {
-   "t": "Volksabstimmung: Darf die Schweiz bald einfacher Waffen verkaufen?",
-   "s": "Das Schweizer Recht erlaubt den Export von Rüstungsgütern nur unter engen Vorgaben. Das schwäche die Sicherheit des Landes, meint die Regierung. Sie will das ändern - und lässt die Schweizer am Sonntag darüber abstimmen. Von S. Biegger.",
-   "u": "https://www.tagesschau.de/ausland/europa/schweiz-abstimmung-kriegsmaterialgesetz-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-28T09:45:23+00:00"
-  },
-  {
-   "t": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
-   "s": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C. Hauck.",
-   "u": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-28T03:34:41+00:00"
-  },
-  {
-   "t": "US-Militär beschießt Frachter im Golf von Oman",
-   "s": "Im Golf von Oman hat das US-Militär nach eigenen Angaben ein Handelsschiff beschossen. Die Besatzung habe versucht, die US-Blockade iranischer Häfen zu durchbrechen. Das Schiff sei manövrierunfähig, die Crew unverletzt.",
-   "u": "https://www.tagesschau.de/ausland/asien/iran-usa-frachter-beschuss-golf-oman-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-28T03:27:38+00:00"
   }
  ]
 }
