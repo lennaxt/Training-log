@@ -1,7 +1,49 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-11-30T13:43:10+00:00",
+ "updated": "2026-12-01T05:47:37+00:00",
  "items": [
+  {
+   "t": "Wahlergebnis in Spanien: Francos Erben",
+   "s": "Spaniens Sozialist Pedro Sánchez verliert die Wahl. Die konservative PP gewinnt und könnte erstmals seit dem Ende der Diktatur mit Rechtsextremen regieren.",
+   "u": "https://taz.de/Wahlergebnis-in-Spanien/!6234529/",
+   "q": "taz",
+   "d": "2026-11-30T18:51:00+00:00"
+  },
+  {
+   "t": "Ministerpräsidentenwahl in Schweden: Was für eine Niederlage!",
+   "s": "Mit Kristerssons Wiederwahl ist der Machtwechsel in Schweden endgültig gescheitert. Und sie zeigt, wie weit die Normalisierung der radikalen Rechten reicht.",
+   "u": "https://taz.de/Machtwechsel-in-Schweden-endgueltig-gescheitert-Was-fuer-eine-Niederlage/!6234503/",
+   "q": "taz",
+   "d": "2026-11-30T18:48:00+00:00"
+  },
+  {
+   "t": "Mehrheitsführer im US-Senat: Richtungsentscheidung für die Demokraten",
+   "s": "Am Dienstag wählen die Demokraten im US-Senat einen neuen Fraktionsvorsitzenden. Der Progressive Chris Van Hollen tritt gegen Amtsinhaber Chuck Schumer an.",
+   "u": "https://taz.de/Mehrheitsfuehrer-im-US-Senat/!6234451/",
+   "q": "taz",
+   "d": "2026-11-30T18:48:00+00:00"
+  },
+  {
+   "t": "Politthriller in Schweden: Rot-grüner Regierungstraum geplatzt",
+   "s": "Die Wahlsieger müssen zusehen, wie die Konservativen eine Regierung bilden. Ulf Kristersson bleibt Ministerpräsident – geduldet von den Rechtspopulisten.",
+   "u": "https://taz.de/Politthriller-in-Schweden/!6234534/",
+   "q": "taz",
+   "d": "2026-11-30T18:47:00+00:00"
+  },
+  {
+   "t": "Spanien nach Wahlergebnis: Spaniens Rechte und ihr Rechtsaußen",
+   "s": "Die rechtsextreme Vox ging einst aus Spaniens konservativer PP hervor. Heute prägt sie deren Politik und könnte bald mitregieren.",
+   "u": "https://taz.de/Spanien-nach-Wahlergebnis/!6234532/",
+   "q": "taz",
+   "d": "2026-11-30T16:41:00+00:00"
+  },
+  {
+   "t": "Sarkozy-Berufung gescheitert: No merci",
+   "s": "Nicolas Sarkozy ist auch vom Berufungsgericht zu fünf Jahren Haft verurteilt worden. Ob er wirklich zurück ins Gefängnis muss, entscheidet sich noch.",
+   "u": "https://taz.de/Sarkozy-Berufung-gescheitert/!6234536/",
+   "q": "taz",
+   "d": "2026-11-30T16:27:00+00:00"
+  },
   {
    "t": "Unser Fenster nach Aserbaidschan: Repression, Korruption und die Hoffnung auf eine neue Generation",
    "s": "Wie steht es um die Menschenrechte in Aserbaidschan? Der Aktivist Nijat Imranli spricht im Podcast „Freie Rede“ über Verfolgung, Exil und Korruption.",
@@ -127,48 +169,6 @@
    "u": "https://taz.de/Trumps-Einfluss-in-der-Republika-Srpska/!6233805/",
    "q": "taz",
    "d": "2026-11-27T12:28:00+00:00"
-  },
-  {
-   "t": "Warnung an Putin: Trump ändert einseitig Erklärung mit Rutte",
-   "s": "Der US-Präsident ändert eine gemeinsam mit Nato-Generalsekretär Rutte vereinbarte Erklärung im Nachhinein ab. Rutte will davon nichts gewusst haben.",
-   "u": "https://taz.de/Warnung-an-Putin/!6233818/",
-   "q": "taz",
-   "d": "2026-11-27T11:45:00+00:00"
-  },
-  {
-   "t": "Streit ums Geld: EU-Gipfel vorzeitig beendet",
-   "s": "Ein Ende des Streits um den EU-Haushalt ist nicht in Sicht, kurz vor Mitternacht wurden die Verhandlungen abgebrochen. Nächster Versuch: kurz vor Weihnachten.",
-   "u": "https://taz.de/Streit-ums-Geld/!6233780/",
-   "q": "taz",
-   "d": "2026-11-27T07:10:00+00:00"
-  },
-  {
-   "t": "Vergewaltigungsprozess gegen Depardieu: Immer tieferer Absturz",
-   "s": "Der französische Schauspieler Gérard Depardieu muss wegen Vergewaltigung vor Gericht. Aus der Filmwelt ist er bereits verbannt.",
-   "u": "https://taz.de/Vergewaltigungsprozess-gegen-Depardieu/!6233553/",
-   "q": "taz",
-   "d": "2026-11-26T15:51:00+00:00"
-  },
-  {
-   "t": "Justiz in Rumänien: Ex-Präsidentschaftskandidat mit Fußfessel",
-   "s": "In Rumänien wird der ultrarechte Georgescu aus der U-Haft in den Hausarrest entlassen. Die Ermittlungen unter anderem wegen Betrugs laufen weiter.",
-   "u": "https://taz.de/Justiz-in-Rumaenien/!6233554/",
-   "q": "taz",
-   "d": "2026-11-26T14:45:00+00:00"
-  },
-  {
-   "t": "Parlamentswahl in Spanien: Rechter Wahlkampf auf Antimigrationskurs",
-   "s": "Vox und Partido Popular machen Migranten für alle Probleme im Wohnungs-, Gesundheits- und Bildungswesen verantwortlich. Die Sozialisten lassen sich nicht darauf ein.",
-   "u": "https://taz.de/Parlamentswahl-in-Spanien/!6233346/",
-   "q": "taz",
-   "d": "2026-11-26T11:54:00+00:00"
-  },
-  {
-   "t": "Humanitäre Lage in Ceuta: Auf einer Matratze in dornigen Sträuchern",
-   "s": "Vor den Wahlen in Spanien Ende November versuchen die Behörden, Ceuta in einen „Normalzustand“ zurückzuführen. Noch immer harren Tausende Menschen in der Exklave aus.",
-   "u": "https://taz.de/Humanitaere-Lage-in-Ceuta/!6232835/",
-   "q": "taz",
-   "d": "2026-11-26T09:07:00+00:00"
   }
  ]
 }

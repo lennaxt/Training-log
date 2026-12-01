@@ -1,10 +1,52 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-11-30T13:43:07+00:00",
+ "updated": "2026-12-01T05:47:34+00:00",
  "items": [
   {
+   "t": "Wirtschaft vor acht vom 30.11.2026",
+   "s": "Wirtschaft vor acht vom 30.11.2026",
+   "u": "https://www.tagesschau.de/video/video-1692882.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T20:19:42+00:00"
+  },
+  {
+   "t": "Marktbericht: DAX kann Plus nicht halten",
+   "s": "Mit einem ruhigen Handelstag verabschiedet sich der DAX von einem spektakulären Börsenmonat. Trotz einer weiter sinkenden Inflation driftete der Leitindex leicht ins Minus.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T17:08:36+00:00"
+  },
+  {
+   "t": "Nvidia und der KI-Boom: Wie riskant sind die Kreislaufgeschäfte?",
+   "s": "Nvidia und andere Tech-Konzerne haben ein gigantisches Geflecht finanzieller Abhängigkeiten geschaffen. Ökonomen warnen vor Parallelen zur Dotcom-Blase - und vor einem gefährlichen Dominoeffekt. Von Angela Göpfert.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/ki-boom-kreislaufgeschaefte-risiken-nvidia-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T16:18:03+00:00"
+  },
+  {
+   "t": "Preise und Steuern steigen - der Frust auch",
+   "s": "Die sehr hohen Inflationsraten scheinen erstmal vorbei. Dennoch ist die Teuerung immer noch da - und bleibt auf erhöhtem Niveau. Das stellt immer mehr Menschen vor ernsthafte Probleme. Von Axel John.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/preisentwicklung-inflation-102.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T14:27:44+00:00"
+  },
+  {
+   "t": "Deutsche Inflationsrate sinkt im November auf 2,6 Prozent",
+   "s": "Die Inflationsrate in Deutschland ist auch im zweiten Monat des Tankrabatts gesunken. Im November lagen die Verbraucherpreise um 2,6 Prozent über dem Niveau des Vorjahresmonats - nach 2,8 Prozent im Oktober.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T14:27:43+00:00"
+  },
+  {
+   "t": "ICE von Berlin nach Paris fährt ab Mitte Dezember wieder",
+   "s": "Die direkte Zugverbindung zwischen Berlin und Paris kommt zurück. Ab dem 13. Dezember fährt wieder täglich ein ICE ohne Umstieg von Berlin in die französische Hauptstadt.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T13:43:37+00:00"
+  },
+  {
    "t": "Beschwerden auf Instagram und Facebook sollen einfacher werden",
-   "s": "Auf Instagram und Facebook soll es künftig leichter werden, Beiträge wie Morddrohungen oder Fälschungen zu melden. Statt zwanzig Klicks sollen bald nur noch zwei nötig sein, wie Meta ankündigte.",
+   "s": "Auf Instagram und Facebook soll es künftig leichter werden, Beiträge wie Morddrohungen oder Fälschungen zu melden. Statt 20 Klicks sollen bald nur noch zwei nötig sein, wie Meta ankündigte.",
    "u": "https://www.tagesschau.de/wirtschaft/digitales/instagram-facebook-aenderungen-strafe-eu-100.html",
    "q": "Tagesschau",
    "d": "2026-11-30T13:03:31+00:00"
@@ -17,25 +59,11 @@
    "d": "2026-11-30T12:49:24+00:00"
   },
   {
-   "t": "Marktbericht: DAX legt vor Inflationsdaten zu",
-   "s": "Die Kurserholung am Aktienmarkt setzt sich zwar fort, aber das Tempo nimmt ab. Das Thema Geldpolitik wird in den kommenden Tagen immer wichtiger, heute stehen die deutschen Inflationsdaten an.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
-   "q": "Tagesschau",
-   "d": "2026-11-30T09:43:20+00:00"
-  },
-  {
    "t": "Update Wirtschaft vom 30.11.2026",
    "s": "Update Wirtschaft vom 30.11.2026",
    "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1692366.html",
    "q": "Tagesschau",
    "d": "2026-11-30T09:01:48+00:00"
-  },
-  {
-   "t": "ICE von Berlin nach Paris fährt ab Mitte Dezember wieder",
-   "s": "Die direkte Zugverbindung zwischen Berlin und Paris kommt zurück. Ab dem 13. Dezember fährt wieder täglich ein ICE ohne Umstieg von Berlin in die französische Hauptstadt.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-30T07:26:15+00:00"
   },
   {
    "t": "Experten kritisieren vorzeitige Rente",
@@ -129,13 +157,6 @@
    "d": "2026-11-27T04:13:07+00:00"
   },
   {
-   "t": "Wirtschaft vor acht vom 26.11.2026",
-   "s": "Wirtschaft vor acht vom 26.11.2026",
-   "u": "https://www.tagesschau.de/video/video-1690646.html",
-   "q": "Tagesschau",
-   "d": "2026-11-26T19:23:55+00:00"
-  },
-  {
    "t": "Spanier Hernández de Cos soll Nachfolger von EZB-Chefin Lagarde werden",
    "s": "EZB-Chefin Lagarde hatte angekündigt, ihren Posten im Februar aufzugeben. Nun ist die Nachfolge geklärt: Die EU-Spitzen einigten sich auf den Spanier Hernández de Cos. Ein Deutscher ist als Chefvolkswirt vorgesehen.",
    "u": "https://www.tagesschau.de/wirtschaft/ezb-chef-de-cos-100.html",
@@ -148,27 +169,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/konjunktur/nachfolger-ezb-de-cos-portrait-100.html",
    "q": "Tagesschau",
    "d": "2026-11-26T16:12:10+00:00"
-  },
-  {
-   "t": "Hype um Anthropic und Co: Platzt die KI-Blase?",
-   "s": "Gewaltige Kosten, riskante Finanzierung, Billig-Konkurrenz aus China: Wie stabil ist der Boom US-amerikanischer KI-Firmen? Ökonomen sind sich uneins.",
-   "u": "https://www.deutschlandfunk.de/ki-blase-anthropic-openai-aktien-risiko-wirtschaft-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-11-26T15:09:00+00:00"
-  },
-  {
-   "t": "Black Weeks: Wie die Rabattschlacht Handel und Kunden verändert",
-   "s": "Früher war es ein einzelner Einkaufstag, heute zieht sich die Schnäppchenjagd über Wochen: Der Black Friday hat sich auf den ganzen Monat ausgedehnt. Verbraucher warten gezielt auf Rabatte, Händler müssen mitziehen. Von Anke Heinhaus.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/black-friday-schnaeppchen-wahnsinn-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-26T10:54:56+00:00"
-  },
-  {
-   "t": "Lehrstellen bleiben frei – und trotzdem finden Jugendliche keinen Platz",
-   "s": "Zehntausende Ausbildungsplätze bleiben unbesetzt, während ebenso viele junge Menschen keine Stelle finden. Warum kommen Betriebe und Bewerber nicht zusammen?",
-   "u": "https://www.deutschlandfunk.de/lehrstellen-frei-jugendliche-finden-keinen-ausbildungsplatz-mismatch-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-11-24T12:50:00+00:00"
   }
  ]
 }

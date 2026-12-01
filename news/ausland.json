@@ -1,27 +1,83 @@
 {
  "name": "Ausland",
- "updated": "2026-11-30T13:43:05+00:00",
+ "updated": "2026-12-01T05:47:32+00:00",
  "items": [
+  {
+   "t": "Sechs Tote bei US-Angriff auf Boot in der Karibik",
+   "s": "Wieder hat das US-Militär ein Schnellboot in der Karibik angegriffen. Dabei sollen sechs Menschen getötet worden sein. Laut US-Angaben soll es sich um Drogenschmuggler gehandelt haben.",
+   "u": "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T05:06:01+00:00"
+  },
+  {
+   "t": "Vereinte Nationen: Rennen um Guterres-Nachfolge weiter offen",
+   "s": "Wer folgt auf Guterres als UN-Generalsekretär? Auch nach der zehnten Probeabstimmung gibt es kein Ergebnis. Obwohl die Zeit rennt. Guterres verlässt den Posten bei den Vereinten Nationen zum Ende des Jahres. Von Giselle Ucar.",
+   "u": "https://www.tagesschau.de/ausland/amerika/kaum-bewegung-nachfolge-guterres-vereinte-nationen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T04:18:58+00:00"
+  },
+  {
+   "t": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
+   "s": "Nach turbulenten Wochen muss Nvidia-Chef Huang in dieser Woche gleich zweimal vor dem US-Kongress aussagen. Es geht um KI-Technik, die illegal nach China gekommen sein könnte - und was der US-Konzern davon wusste. Von Anne Schneider.",
+   "u": "https://www.tagesschau.de/ausland/amerika/huang-nvidia-anhoerungen-kongress-usa-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T04:11:28+00:00"
+  },
+  {
+   "t": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
+   "s": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. Beckmann.",
+   "u": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T04:09:12+00:00"
+  },
+  {
+   "t": "US-Gericht stoppt Militärhinrichtung von Attentäter vorerst",
+   "s": "US-Verteidigungsminister Hegseth wollte die Hinrichtung des Attentäters Hasan live übertragen - er hatte 2009 auf einem Militärstützpunkt 13 Menschen getötet. Jetzt hat ein Gericht den Vollzug der Todesstrafe vorerst gestoppt.",
+   "u": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T03:54:28+00:00"
+  },
+  {
+   "t": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
+   "s": "Die Abtreibungsgesetze in Polen zählen zu den strengsten in Europa. Die Tusk-Regierung hatte zuletzt eine Lockerung durch das Parlament gebracht. Doch Präsident Nawrocki legte sein Veto gegen die Liberalisierung ein.",
+   "u": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T20:15:22+00:00"
+  },
+  {
+   "t": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+   "s": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna Giordano.",
+   "u": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T17:48:59+00:00"
+  },
+  {
+   "t": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
+   "s": "Mehr als 50 Mal wurden die beiden wichtigsten verbliebenen Kraftwerke in Kiew dieses Jahr von Russland angegriffen. Nun geht die Ukraine in den fünften Kriegswinter. Welche Maßnahmen haben die Behörden ergriffen? Von Tobias Dammers.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-winter-vorbereitungen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T17:37:32+00:00"
+  },
+  {
+   "t": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
+   "s": "Ein Pariser Berufungsgericht hat den früheren französischen Präsidenten Sarkozy in der Affäre um Wahlkampfgelder aus Libyen zu fünf Jahren Haft ohne Bewährung verurteilt. Sarkozy will den Obersten Gerichtshof anrufen.",
+   "u": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T15:23:13+00:00"
+  },
+  {
+   "t": "Schweden: Kristersson wird wieder Ministerpräsident",
+   "s": "Seine Partei wurde nur Zweite bei der Parlamentswahl in Schweden - trotzdem kann Ulf Kristersson jetzt als Ministerpräsident in einer neuen Minderheitsregierung weitermachen. Zuvor hatte die Zentrumspartei die Seiten gewechselt.",
+   "u": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T14:59:06+00:00"
+  },
   {
    "t": "USA melden Zerstörung von iranischer Seedrohne",
    "s": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
    "u": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
    "q": "Tagesschau",
    "d": "2026-11-30T13:22:46+00:00"
-  },
-  {
-   "t": "Prozess in Den Haag: Duterte plädiert auf nicht schuldig",
-   "s": "Der philippinische Ex-Präsident Duterte muss sich in Den Haag wegen seines \"Kriegs gegen Drogen\" verantworten. Ihm werden Verbrechen gegen die Menschlichkeit vorgeworfen. Zum Prozessauftakt plädierte er auf nicht schuldig.",
-   "u": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-30T12:51:07+00:00"
-  },
-  {
-   "t": "Flucht über das Meer: Migranten steuern wieder vermehrt die Kanaren an",
-   "s": "Der Seeweg von Afrika auf die Kanaren ist gefährlich. Trotzdem wagen ihn wieder mehr Migranten, oft in nicht hochseetauglichen Booten. Nicht alle erreichen ihr Ziel: Mauretaniens Küstenwache fing zuletzt 3.000 Menschen auf dem Wasser ab.",
-   "u": "https://www.tagesschau.de/ausland/afrika/migranten-afrika-europa-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-30T12:48:06+00:00"
   },
   {
    "t": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück",
@@ -108,67 +164,11 @@
    "d": "2026-11-29T18:19:36+00:00"
   },
   {
-   "t": "Schweizer beschließen per Volksabstimmung Böllerverbot",
-   "s": "Privatpersonen dürfen in der Schweiz künftig keine Böller oder laute Feuerwerke mehr zünden. In einer Volksabstimmung sprach sich eine deutliche Mehrheit für ein Verbot aus. Begründet wird es in erster Linie mit dem Tierschutz.",
-   "u": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-29T16:41:03+00:00"
-  },
-  {
-   "t": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
-   "s": "Als Deutschland Schweizer Munition an die Ukraine weitergeben wollte, verweigerte die Schweiz dies mit Hinweis auf die Neutralität. Eine Mehrheit der Schweizer hat sich jetzt dafür ausgesprochen, die Waffenexportregelungen zu lockern.",
-   "u": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-29T16:08:50+00:00"
-  },
-  {
    "t": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
    "s": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführende Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
    "u": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
    "q": "Tagesschau",
    "d": "2026-11-29T15:44:41+00:00"
-  },
-  {
-   "t": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
-   "s": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
-   "q": "Tagesschau",
-   "d": "2026-11-29T14:22:26+00:00"
-  },
-  {
-   "t": "Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
-   "s": "Vor der Insel Kreta haben die griechische Küstenwache und die Grenzschutzagentur Frontex innerhalb von zwei Tagen rund 1.200 Migranten aufgegriffen und gerettet. Die Regierung in Athen macht Libyen Vorwürfe. Von Moritz Pompl.",
-   "u": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-29T10:00:15+00:00"
-  },
-  {
-   "t": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
-   "s": "In Georgien sind Zehntausende gegen die Regierung auf die Straße gegangen. Die Menschen befürchten, dass sich das Land nach der umstrittenen Wahl vor zwei Jahren wieder Russland annähert. Von Stephan Laack.",
-   "u": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
-   "q": "Tagesschau",
-   "d": "2026-11-29T09:14:56+00:00"
-  },
-  {
-   "t": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
-   "s": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass dieser bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Beide führen derzeit Gespräche.",
-   "u": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-29T08:45:10+00:00"
-  },
-  {
-   "t": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
-   "s": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
-   "u": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
-   "q": "Tagesschau",
-   "d": "2026-11-29T06:12:08+00:00"
-  },
-  {
-   "t": "Was die Wahl in Spanien entscheiden könnte",
-   "s": "Die Parlamentswahl in Spanien scheint ein knappes Rennen zu werden. Wirtschaftswachstum, Wohnungsnot, Zugunglücke und Migration: Vier Themen, die die Wahl heute entscheiden könnten. Von Sebastian Kisters.",
-   "u": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
-   "q": "Tagesschau",
-   "d": "2026-11-29T06:04:05+00:00"
   }
  ]
 }

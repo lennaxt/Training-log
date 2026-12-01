@@ -1,7 +1,49 @@
 {
  "name": "Umwelt",
- "updated": "2026-11-30T13:43:09+00:00",
+ "updated": "2026-12-01T05:47:36+00:00",
  "items": [
+  {
+   "t": "Der Rentenstreit erklärt: Diskussionen einer Regierung im Unruhestand",
+   "s": "Arbeitsminister Schweitzer preschte mit einem Reformvorschlag für die Rente vor. Die Union ist nicht erfreut. Das sind die aktuellen Streitpunkte:",
+   "u": "https://taz.de/Der-Rentenstreit-erklaert/!6234565/",
+   "q": "taz",
+   "d": "2026-11-30T18:54:00+00:00"
+  },
+  {
+   "t": "Zusammenarbeit mit Rechtsextremisten: FDP rüttelt an der Brandmauer zur AfD",
+   "s": "Offiziell durfte die FDP bisher nicht zusammen mit der extremen Rechten abstimmen. Jetzt hat sich der Parteivorstand von der Brandmauer verabschiedet.",
+   "u": "https://taz.de/FDP-ruettelt-an-der-Brandmauer-zur-AfD/!6234485/",
+   "q": "taz",
+   "d": "2026-11-30T16:35:00+00:00"
+  },
+  {
+   "t": "BGH-Urteil: Bund muss für Schäden aus Covid-Impfungen haften",
+   "s": "Für entstandene Impfschäden müssen nicht die Länder, sondern der Bund haften. Das entschied der Bundesgerichtshof am Montag in einem Urteil.",
+   "u": "https://taz.de/BGH-Urteil/!6234632/",
+   "q": "taz",
+   "d": "2026-11-30T15:56:00+00:00"
+  },
+  {
+   "t": "Vor der Innenministerkonferenz: Eine AfD-Regierung? Offiziell kein Thema",
+   "s": "In einer Woche könnte die AfD in Sachsen-Anhalt regieren. Auf der Innenministerkonferenz steht das indes nicht auf der Tagesordnung.",
+   "u": "https://taz.de/Vor-der-Innenministerkonferenz/!6234601/",
+   "q": "taz",
+   "d": "2026-11-30T15:51:00+00:00"
+  },
+  {
+   "t": "Schwarz-roter Rentenstreit: Regierung sucht „mit Hochdruck“ Kompromiss zur Rentenreform",
+   "s": "Die CDU kritisiert weiter den Rentenreform-Enwurf von Alexander Schweitzer, die SPD verteidigt ihren Minister. Die Regierung betont, eine Einigung zu wollen.",
+   "u": "https://taz.de/Regierung-sucht-mit-Hochdruck-den-Kompromiss-zur-Rentenreform/!6234618/",
+   "q": "taz",
+   "d": "2026-11-30T15:08:00+00:00"
+  },
+  {
+   "t": "US-Kampfjets made in Germany: Rheinmetall fertigt erstes Bauteil für Tarnkappen-Flugzeug",
+   "s": "Für das Radar ist die US-amerikanische F35 nahezu unsichtbar. Sie gilt als modernstes Kampfflugzeug der Welt. Nun mischt eine deutsche Firma als Zulieferer mit.",
+   "u": "https://taz.de/Rheinmetall-fertigt-erstes-Bauteil-fuer-Tarnkappen-Flugzeug/!6234602/",
+   "q": "taz",
+   "d": "2026-11-30T14:33:00+00:00"
+  },
   {
    "t": "SPD, Grüne und Linke: Bundestagsfraktionen demonstrieren in Magdeburg gegen AfD",
    "s": "Nächste Woche könnte der Landtag von Sachsen-Anhalt eine AfD-Regierung ins Amt bringen. Aus Berlin kündigen sich jetzt Gegendemonstranten an.",
@@ -127,48 +169,6 @@
    "u": "https://taz.de/Hoechststand-bei-Verteidigungsausgaben/!6233979/",
    "q": "taz",
    "d": "2026-11-27T15:13:00+00:00"
-  },
-  {
-   "t": "Gesetzentwurf aus dem Arbeitsministerium: Schweitzer will die Rente mit 63 erhalten",
-   "s": "Der Arbeitsminister legt einen Entwurf für die Rentenreform vor. Nun muss das Kabinett sich um einen Kompromiss bemühen.",
-   "u": "https://taz.de/Gesetzentwurf-aus-dem-Arbeitsministerium/!6233988/",
-   "q": "taz",
-   "d": "2026-11-27T15:04:00+00:00"
-  },
-  {
-   "t": "Brandsätze gegen Flensburger Parteibüros: Angeklagter rechtfertigt Anschläge",
-   "s": "Ein Ex-Funktionär der Partei „Die Basis“ und späteres AfD-Mitglied gesteht Angriffe auf Büros von Parteien – und erklärt sie für alternativlos.",
-   "u": "https://taz.de/Prozessauftakt-nach-Brandanschlaegen/!6233324/",
-   "q": "taz",
-   "d": "2026-11-27T14:58:00+00:00"
-  },
-  {
-   "t": "Lobbyismus bei der Bundesregierung: Alle zwei Wochen ein Bänker",
-   "s": "Mindestens 35 Mal trafen Vertreter der Bundesregierung Mitglieder der Deutschen Bank. Was sie in den Treffen besprachen, ist nicht dokumentiert.",
-   "u": "https://taz.de/Lobbyismus-bei-der-Bundesregierung/!6233816/",
-   "q": "taz",
-   "d": "2026-11-27T13:50:00+00:00"
-  },
-  {
-   "t": "Nach Rauswurf von Vanessa Emde: Fahrplan Richtung Rot-Grün-Rot",
-   "s": "Die Bedingung von Grünen und SPD für eine Koalition mit der Linkspartei in Berlin war Vanessa Emdes Fraktionsausschluss. Und jetzt?",
-   "u": "https://taz.de/Nach-Rauswurf-von-Vanessa-Emde/!6233339/",
-   "q": "taz",
-   "d": "2026-11-27T13:36:00+00:00"
-  },
-  {
-   "t": "Kürzungen bei „Demokratie leben“: Initiativen richten sich mit Hilferuf an Prien",
-   "s": "Abgelehnte Demokratie-Initiativen appellieren an die Familienministerin, sie zu retten. Im Ministerium wird die zuständige Abteilungsleiterin abgesetzt.",
-   "u": "https://taz.de/Kuerzungen-bei-Demokratie-leben/!6233810/",
-   "q": "taz",
-   "d": "2026-11-27T11:42:00+00:00"
-  },
-  {
-   "t": "Gesetzentwurf zur Grunderwerbsteuer: Finanzminister will Share-Deals eindämmen",
-   "s": "Über Umwege sparen sich Immobilienunternehmer oft die Grunderwerbsteuer. Finanzminister Klingbeil will solche Steuertricks eindämmen. Bringt das was?",
-   "u": "https://taz.de/Gesetzentwurf-zur-Grunderwerbsteuer/!6233080/",
-   "q": "taz",
-   "d": "2026-11-27T09:22:00+00:00"
   }
  ]
 }
