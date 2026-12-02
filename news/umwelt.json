@@ -1,7 +1,77 @@
 {
  "name": "Umwelt",
- "updated": "2026-12-01T05:47:36+00:00",
+ "updated": "2026-12-02T06:55:50+00:00",
  "items": [
+  {
+   "t": "Bundesländerkonferenz ab Mittwochabend: In­nen­mi­nis­te­r*in­nen beraten Schutz vor Russland",
+   "s": "Neben hybriden Bedrohungen soll es in Hamburg auch um Migration gehen. Die Mi­nis­te­r*in­nen diskutieren zudem harte Regeln für deutsche Geheimdienstler.",
+   "u": "https://taz.de/Bundeslaenderkonferenz-ab-Mittwochabend/!6234795/",
+   "q": "taz",
+   "d": "2026-12-02T06:13:00+00:00"
+  },
+  {
+   "t": "SPD-Grundsatzprogramm: Sozis auf Selbstfindung",
+   "s": "Die SPD stellt 111 Thesen zur künftigen Programmatik der kriselnden Partei vor. Manches klingt nach Klassenkampf, anderes nach Kalenderspruch.",
+   "u": "https://taz.de/SPD-Grundsatzprogramm/!6234841/",
+   "q": "taz",
+   "d": "2026-12-01T18:53:00+00:00"
+  },
+  {
+   "t": "Rentenstreit der Bundesregierung: Einigt euch!",
+   "s": "Will Schwarz-Rot der AfD etwas entgegensetzen, muss sie jetzt in den entscheidenden Fragen Kompromisse finden. Die Rente könnte der Anfang sein.",
+   "u": "https://taz.de/Rentenstreit-der-Bundesregierung/!6229928/",
+   "q": "taz",
+   "d": "2026-12-01T17:47:00+00:00"
+  },
+  {
+   "t": "Kampf gegen Rechtsextremismus: Wehrhafte Demokratie wird weggekürzt",
+   "s": "In Zeiten von zunehmendem Rechtsextremismus leisten zivilgesellschaftliche Vereine Gegenwehr. Doch bald werden sie weniger gefördert.",
+   "u": "https://taz.de/Kampf-gegen-Rechtsextremismus/!6234794/",
+   "q": "taz",
+   "d": "2026-12-01T17:16:00+00:00"
+  },
+  {
+   "t": "Reform der Rente: Auf der Zielgeraden im Rentenstreit",
+   "s": "In der Koalition zeichnet sich ein Kompromiss ab. Die abschlagsfreie Frührente soll zwar erhalten bleiben, aber man soll dafür länger arbeiten.",
+   "u": "https://taz.de/Reform-der-Rente/!6234938/",
+   "q": "taz",
+   "d": "2026-12-01T16:27:00+00:00"
+  },
+  {
+   "t": "Ermittlungen wegen Anschlag: Festgenommener hatte Selbstmordattentat in Trier angekündigt",
+   "s": "In Trier ist wieder ein Stück weit Normalität eingekehrt. Doch die Gefahrenlage von Montag wirkt nach. Jetzt gibt es erste Erkenntnisse über den Verdächtigen.",
+   "u": "https://taz.de/Ermittlungen-wegen-Anschlag/!6234909/",
+   "q": "taz",
+   "d": "2026-12-01T14:07:00+00:00"
+  },
+  {
+   "t": "Kein Geld für Rassismusforschung: Wo ist die Solidarität für Betroffene von Rassismus?",
+   "s": "Ein Bericht veranschaulicht, wie Rassismus in Deutschland funktioniert. Das Projekt dahinter hängt wegen Haushaltskürzungen in der Schwebe.",
+   "u": "https://taz.de/Kein-Geld-fuer-Rassismusforschung/!6234581/",
+   "q": "taz",
+   "d": "2026-12-01T10:23:00+00:00"
+  },
+  {
+   "t": "Vor Innenministerkonferenz: Polizeigewerkschaft fordert Böllerverbot",
+   "s": "In einer Umfrage ist eine Mehrheit für ein Verbot privater Feuerwerkskörper. Die Gewerkschaft der Polizei sieht neuen Rückenwind für ein Böllerverbot.",
+   "u": "https://taz.de/Polizeigewerkschaft-fordert-Boellerverbot/!6234744/",
+   "q": "taz",
+   "d": "2026-12-01T08:28:00+00:00"
+  },
+  {
+   "t": "Demos vor der AfD-Wahl in Magdeburg: Auf der Suche nach ein bisschen Hoffnung",
+   "s": "Zur Wahl des AfD-Ministerpräsidenten gibt es keine Blockaden, aber trotzdem viel Protest. Auch die Bundesfraktionen von SPD, Grüne und Linke machen mit.",
+   "u": "https://taz.de/Vor-der-Ministerpraesidenten-Wahl-in-Magdeburg-Auf-der-Suche-nach-etwas-Hoffnung/!6234500/",
+   "q": "taz",
+   "d": "2026-12-01T06:06:00+00:00"
+  },
+  {
+   "t": "Mouhamed Dramés Brüder müssen gehen: Abschiebung mit netten Worten",
+   "s": "2022 tötete die Polizei ihren Bruder, nun sollen Sidy und Lassana Dramé das Land verlassen. Eine Beileidsbekundung im Abschiebebrief macht das nicht weniger unmenschlich.",
+   "u": "https://taz.de/Mouhamed-Drames-Brueder-muessen-gehen/!6234488/",
+   "q": "taz",
+   "d": "2026-11-30T18:54:00+00:00"
+  },
   {
    "t": "Der Rentenstreit erklärt: Diskussionen einer Regierung im Unruhestand",
    "s": "Arbeitsminister Schweitzer preschte mit einem Reformvorschlag für die Rente vor. Die Union ist nicht erfreut. Das sind die aktuellen Streitpunkte:",
@@ -99,76 +169,6 @@
    "u": "https://taz.de/Gender-Pay-Gap/!6227836/",
    "q": "taz",
    "d": "2026-11-29T11:03:00+00:00"
-  },
-  {
-   "t": "BSW-Bundesparteitag in Dresden: AfD-Zoff bei Wagenknechts",
-   "s": "Im Streit über den „Magdeburger Weg“ geht es beim BSW ruppig zu. Als sich das Lager durchsetzt, das mit der AfD zusammenarbeiten will, folgen Austritte.",
-   "u": "https://taz.de/BSW-Bundesparteitag-in-Dresden/!6234008/",
-   "q": "taz",
-   "d": "2026-11-28T19:08:00+00:00"
-  },
-  {
-   "t": "Juso-Bundeskongress: Wut auf Klingbeil",
-   "s": "Die Jung­so­zia­lis­t:in­nen sehen die SPD am Abgrund – und wollen ihre Partei nach links rücken. SPD-Chef Klingbeil soll durch Manuela Schwesig ersetzt werden.",
-   "u": "https://taz.de/Juso-Bundeskongress/!6234042/",
-   "q": "taz",
-   "d": "2026-11-28T17:01:00+00:00"
-  },
-  {
-   "t": "Bundesparteitag des BSW in Dresden: Das BSW will mit der AfD zusammenarbeiten",
-   "s": "Das BSW billigt die Zusammenarbeit mit der AfD in Sachsen-Anhalt. Die AfD sei indes kein „langfristiger strategischer Partner“, sagt Gründerin Wagenknecht.",
-   "u": "https://taz.de/Bundesparteitag-des-BSW-in-Dresden/!6234033/",
-   "q": "taz",
-   "d": "2026-11-28T15:22:00+00:00"
-  },
-  {
-   "t": "Geplante Rentenreform: Kritik an Schweitzers Gesetzentwurf",
-   "s": "Für sein Festhalten an der „Rente ab 63“ erhält der Arbeitsminister heftige Schelte aus der Union und von Arbeitgebern. Die SPD-Bundestagsfraktion stellt sich hinter ihn.",
-   "u": "https://taz.de/Geplante-Rentenreform/!6234030/",
-   "q": "taz",
-   "d": "2026-11-28T13:44:00+00:00"
-  },
-  {
-   "t": "Grüne wollen Bürokratie abbauen: Wie viele Verordnungen braucht das Land?",
-   "s": "Weniger Berichtspflicht, mehr Effizienz: Beim Parteitag setzen die Grünen auf Bürokratieabbau. Doch so einfach ist das nicht.",
-   "u": "https://taz.de/Gruene-wollen-Buerokratie-abbauen/!6227920/",
-   "q": "taz",
-   "d": "2026-11-28T07:42:00+00:00"
-  },
-  {
-   "t": "Die Linke nach Emde-Rauswurf: Partei in Bewegung",
-   "s": "Der Fall Emde offenbart die Konflikte, die aus dem Erfolg der Linken gewachsen sind. Bei den kommenden Landtagswahlen könnte das für Probleme sorgen.",
-   "u": "https://taz.de/Die-Linke-nach-Emde-Rauswurf-Wie-geht-es-weiter-mit-der-Partei/!6227900/",
-   "q": "taz",
-   "d": "2026-11-27T19:22:00+00:00"
-  },
-  {
-   "t": "Gesetzentwurf zur Rente: Rentenstreit geht in die nächste Runde",
-   "s": "Der SPD-Arbeitsminister legt den lang erwarteten Gesetzentwurf vor. Die „Rente mit 63“ soll bleiben, aber modifiziert. Wie reagiert die CDU?",
-   "u": "https://taz.de/Gesetzentwurf-zur-Rente/!6234001/",
-   "q": "taz",
-   "d": "2026-11-27T18:14:00+00:00"
-  },
-  {
-   "t": "Aktion im Bundestag: Was will die Linke sein?",
-   "s": "Linke Abgeordnete stören eine Veranstaltung eines grünen Parlamentskollegen. Das bricht ein Tabu – und zerstört das Vertrauen in Rot-Grün-Rot.",
-   "u": "https://taz.de/Aktion-im-Bundestag/!6233661/",
-   "q": "taz",
-   "d": "2026-11-27T16:39:00+00:00"
-  },
-  {
-   "t": "Debattenkultur im Deutschen Bundestag: Die gespielte Ohnmacht",
-   "s": "Po­li­ti­ke­r*in­nen machen im Bundestag keine Politik, sondern PR. Warum sind sie dort nicht ideenreicher?",
-   "u": "https://taz.de/Debattenkultur-im-Deutschen-Bundestag/!6232860/",
-   "q": "taz",
-   "d": "2026-11-27T16:33:00+00:00"
-  },
-  {
-   "t": "Höchststand bei Verteidigungsausgaben: Bundestag beschließt Haushalt",
-   "s": "Das Parlament hat den Haushalt für das kommende Jahr auf den Weg gebracht. Der Finanzminister sieht für kommendes Jahr die privaten Investoren am Zug.",
-   "u": "https://taz.de/Hoechststand-bei-Verteidigungsausgaben/!6233979/",
-   "q": "taz",
-   "d": "2026-11-27T15:13:00+00:00"
   }
  ]
 }

@@ -1,7 +1,14 @@
 {
  "name": "Sport",
- "updated": "2026-12-01T05:47:39+00:00",
+ "updated": "2026-12-02T06:55:53+00:00",
  "items": [
+  {
+   "t": "Diplomatie von Autokraten: Warum Kim Jong Un mit Pomp in China empfangen wird",
+   "s": "Beim ersten Staatsbesuch eines nordkoreanischen Machthabers in China seit 1982 folgt Kim Jong Uns diplomatischer Aufstieg einem bewährten Muster.",
+   "u": "https://taz.de/Autokraten-unter-sich/!6234852/",
+   "q": "taz",
+   "d": "2026-12-01T15:45:00+00:00"
+  },
   {
    "t": "Frauen in Afghanistan: Krankenakten ohne Frauennamen?",
    "s": "Die massive Unterdrückung der Rechte von Frauen unter dem Taliban-Regime ist leider bittere Realität. Trotzdem sollten Berichte überprüft werden.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Memoiren-von-Sonia-Gandhi/!6231760/",
    "q": "taz",
    "d": "2026-11-20T18:55:00+00:00"
-  },
-  {
-   "t": "Shenzhen, Miami, Brüssel: Über allen Gipfeln ist Unruh",
-   "s": "Die Diplomatie hat Hochsaison. Trump und Putin zu Besuch bei Xi, ein Ukraine-Gipfel in Berlin, und bald geht es weiter mit G20 in Miami.",
-   "u": "https://taz.de/Shenzhen-Miami-Bruessel/!6223479/",
-   "q": "taz",
-   "d": "2026-11-20T15:43:00+00:00"
   }
  ]
 }

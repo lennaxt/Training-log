@@ -1,7 +1,14 @@
 {
  "name": "Wissen",
- "updated": "2026-12-01T05:47:35+00:00",
+ "updated": "2026-12-02T06:55:49+00:00",
  "items": [
+  {
+   "t": "In Deutschland haben sich 2025 mehr Menschen mit HIV neu infiziert",
+   "s": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
+   "u": "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T12:39:43+00:00"
+  },
   {
    "t": "Deutsche Firmen forschen an Technik für Waffendepots im Weltraum",
    "s": "Angesichts der globalen Bedrohungslage gewinnt der Weltraum beim Thema Verteidigung an Bedeutung. Eine neue Technologie aus Deutschland soll den schnellen Transport von Waffen aus dem Orbit auf die Erde ermöglichen. Von U. Gradwohl und L.Wager.",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/wissen/gesundheit/vapes-baller-liquids-drogen-jugendliche-100.html",
    "q": "Tagesschau",
    "d": "2026-11-15T04:11:26+00:00"
-  },
-  {
-   "t": "Wenn Klimaschutz überfordert",
-   "s": "Vielen Menschen ist das Thema Klimaschutz wichtig - das zumindest zeigen Umfragen. Doch häufig werden Maßnahmen, die die Umwelt schützen sollen, abgelehnt. Wie passt das zusammen? Von Magdalena Schmude.",
-   "u": "https://www.tagesschau.de/wissen/klima/klimaschutz-212.html",
-   "q": "Tagesschau",
-   "d": "2026-11-11T11:02:47+00:00"
   }
  ]
 }

@@ -1,20 +1,132 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-01T05:47:34+00:00",
+ "updated": "2026-12-02T06:55:48+00:00",
  "items": [
   {
-   "t": "Wirtschaft vor acht vom 30.11.2026",
-   "s": "Wirtschaft vor acht vom 30.11.2026",
-   "u": "https://www.tagesschau.de/video/video-1692882.html",
+   "t": "Börsenausblick: Rückenwind für den DAX",
+   "s": "Dem deutschen Aktienmarkt winkt eine weitere Kurserholung. Sowohl in den USA als auch in Asien sind die Kurse wieder gestiegen. Für Schlagzeilen sorgt weiter KI-Vorreiter Nvidia.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html",
    "q": "Tagesschau",
-   "d": "2026-11-30T20:19:42+00:00"
+   "d": "2026-12-02T06:41:12+00:00"
   },
   {
-   "t": "Marktbericht: DAX kann Plus nicht halten",
-   "s": "Mit einem ruhigen Handelstag verabschiedet sich der DAX von einem spektakulären Börsenmonat. Trotz einer weiter sinkenden Inflation driftete der Leitindex leicht ins Minus.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
+   "t": "Kleine Händler brauchen in der EU keine Müll-Bevollmächtigten",
+   "s": "Brüssel hat ein unbeliebtes Gesetz rückgängig gemacht: Händler, die Waren in der EU versenden, brauchen nicht mehr in jedem Land einen Bevollmächtigten, der die Entsorgung der Verpackungen überwacht. Das gilt nur noch für Großhändler. Von S. Fritz.",
+   "u": "https://www.tagesschau.de/wirtschaft/eu-gesetz-verpackungen-abgeschafft-100.html",
    "q": "Tagesschau",
-   "d": "2026-11-30T17:08:36+00:00"
+   "d": "2026-12-01T20:39:04+00:00"
+  },
+  {
+   "t": "Wirtschaft vor acht vom 01.12.2026",
+   "s": "Wirtschaft vor acht vom 01.12.2026",
+   "u": "https://www.tagesschau.de/video/video-1693572.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T20:20:47+00:00"
+  },
+  {
+   "t": "Was der Produktionsstopp bei Ford für Köln und die Region bedeutet",
+   "s": "In Köln endet ein Stück Industriegeschichte: Ab 2028 will Ford dort keine Autos mehr produzieren. Etwa 2.300 Stellen fallen weg. Ein Schlag für die Belegschaft - und ein Problem für die ganze Stadt. Von Katharina Spreier und Jens Gleisberg.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T18:26:56+00:00"
+  },
+  {
+   "t": "Marktbericht: DAX wieder auf Erholungskurs",
+   "s": "Die Unruhe im Technologiesektor hat sich etwas gelegt, und der neue Monat verheißt neuen Schwung. Der DAX konnte seinen Erholungskurs wieder aufnehmen.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T17:20:42+00:00"
+  },
+  {
+   "t": "Vor Befragung im Kongress: Nvidia-Chef Huang weist Vorwürfe zurück",
+   "s": "Vor seiner Befragung im US-Kongress hat der Nvidia-Chef erklärt, er glaube nicht, seiner Geliebten vertrauliche Informationen verraten zu haben. Sein Unternehmen befolge alle Regeln, seine Affären hätten jedoch Unruhe in den Konzern gebracht.",
+   "u": "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T16:03:15+00:00"
+  },
+  {
+   "t": "Teuerung schwankt in Mitgliedsstaaten",
+   "s": "Die Inflationsrate in der Eurozone ist auf 3,7 Prozent gesunken. Grund ist Entspannung an den Energiemärkten. Doch die sehr unterschiedliche Entwicklung in den Mitgliedsstaaten wird zunehmend zur Belastung für die EZB. Von K.-R. Jackisch.",
+   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-322.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T15:49:47+00:00"
+  },
+  {
+   "t": "Sorge vor Flächenbrand: Peking greift in Aktienmärkte ein",
+   "s": "In China fallen die Aktienkurse schon seit fünf Monaten. Die Führung in Peking hat nun mit einer ungewöhnlichen Anordnung in den Markt eingegriffen. Weitere Eingriffe könnten folgen.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-eingriffe-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T12:52:04+00:00"
+  },
+  {
+   "t": "Fast jeder dritte Personaler stellt keine Berufseinsteiger ein",
+   "s": "Die Jobsuche wird gerade für junge Menschen immer schwerer, denn Personaler verzichten bei Neueinstellungen vor allem auf Berufseinsteiger. Dabei spielt nicht nur KI eine wichtige Rolle.",
+   "u": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T12:00:43+00:00"
+  },
+  {
+   "t": "US-Autohersteller Ford beendet 2028 Autoproduktion in Köln",
+   "s": "Der US-Autobauer Ford stellt seine Fahrzeugproduktion 2028 in Köln ein. Etwa 2.300 Jobs sind betroffen. Ford begründet den Schritt mit anhaltenden Verlusten. Damit endet die rund 100-jährige Produktion von Ford-Fahrzeugen in Deutschland.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T11:35:39+00:00"
+  },
+  {
+   "t": "Lufthansa und Flugbegleitergewerkschaft UFO erzielen Tarifeinigung",
+   "s": "Mehrfach hatten Flugbegleiter gestreikt - nun konnten sie sich mit der Lufthansa einigen: Die Gewerkschaft UFO verkündete ein Ende des Tarifkonflikts. Das Kabinenpersonal soll mehr Lohn und mehr Schutz bekommen.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-tarifeinigung-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T11:27:15+00:00"
+  },
+  {
+   "t": "Inflation im Euroraum fällt auf 3,7 Prozent",
+   "s": "Die Inflation in der Eurozone ist im November gesunken. Trotz eines leichten Rückgangs bleibt die Teuerung hoch und dürfte im Dezember für eine Zinserhöhung der Europäischen Zentralbank sorgen.",
+   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T11:17:37+00:00"
+  },
+  {
+   "t": "Schokolade, Kekse und Nüsse vor Nikolaustag günstiger",
+   "s": "Schokolade, Obst, Nüsse: Pünktlich zu Beginn der Weihnachtszeit sind die Preise für Süßwaren gesunken. Käufer müssen allerdings genau hinschauen, denn es gibt deutliche Unterschiede.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-suessigkeiten-preise-schokolade-kekse-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T09:21:26+00:00"
+  },
+  {
+   "t": "Update Wirtschaft vom 01.12.2026",
+   "s": "Update Wirtschaft vom 01.12.2026",
+   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1693100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T09:15:32+00:00"
+  },
+  {
+   "t": "Travel Tuesday: Was hinter dem Rabatt-Tag der Reisebranche steckt",
+   "s": "Nach Black Friday und Cyber Monday soll der Travel Tuesday Menschen zur frühzeitigen Urlaubsbuchung bewegen. Reiseveranstalter und Buchungsportale locken mit Sonderangeboten. Was steckt dahinter? Von Michelle Goddemeier.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/travel-tuesday-rabatte-urlaubsreisen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T09:10:38+00:00"
+  },
+  {
+   "t": "Warum sich KI nur schwer kontrollieren lässt",
+   "s": "Die Fortschritte bei Künstlicher Intelligenz sind rasant. Das wirft Fragen nach Kontrolle und Regulierung auf. Die Branche setzt dabei vor allem auf Selbstregulierung. Wie effektiv ist das? Von L.-M. Hiltscher.",
+   "u": "https://www.tagesschau.de/wirtschaft/digitales/ki-regulierung-grenzen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T07:04:17+00:00"
+  },
+  {
+   "t": "11KM-Podcast: Bereichert sich Trump im Amt?",
+   "s": "Donald Trump hält Nvidia-Aktien und greift als US-Präsident in die Geschäfte des Konzerns ein. Der Podcast 11KM fragt, ob Trump hier Grenzen überschreitet.",
+   "u": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-trump-bereicherung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T05:30:22+00:00"
+  },
+  {
+   "t": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
+   "s": "Nach turbulenten Wochen muss Nvidia-Chef Huang in dieser Woche gleich zweimal vor dem US-Kongress aussagen. Es geht um KI-Technik, die illegal nach China gekommen sein könnte - und was der US-Konzern davon wusste. Von Anne Schneider.",
+   "u": "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T04:11:28+00:00"
   },
   {
    "t": "Nvidia und der KI-Boom: Wie riskant sind die Kreislaufgeschäfte?",
@@ -45,130 +157,18 @@
    "d": "2026-11-30T13:43:37+00:00"
   },
   {
+   "t": "Nebenkostenabrechnung, Bahnfahren, Weihnachten – Das ändert sich im Dezember!",
+   "s": "Für viele gilt: Die Nebenkostenabrechnung für 2025 muss bis zum 31. Dezember zugestellt sein. Damit Weihnachtspost pünktlich ankommt, sollten Fristen beachtet werden. Bei der DB gilt ab 13. Dezember ein neuer Fahrplan.",
+   "u": "https://www.mdr.de/ratgeber/neu-ab/vermieter-geschenke-heizung,aenderungen-dezember-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-30T13:04:51+00:00"
+  },
+  {
    "t": "Beschwerden auf Instagram und Facebook sollen einfacher werden",
    "s": "Auf Instagram und Facebook soll es künftig leichter werden, Beiträge wie Morddrohungen oder Fälschungen zu melden. Statt 20 Klicks sollen bald nur noch zwei nötig sein, wie Meta ankündigte.",
    "u": "https://www.tagesschau.de/wirtschaft/digitales/instagram-facebook-aenderungen-strafe-eu-100.html",
    "q": "Tagesschau",
    "d": "2026-11-30T13:03:31+00:00"
-  },
-  {
-   "t": "Ökonomen kritisieren Schweitzers Rentenkonzept",
-   "s": "In der vergangenen Woche hat Bundesarbeitsminister Alexander Schweitzer ein Rentenkonzept vorgestellt. In der Bewertung dessen sind sich viele Ökonomen einig: Die Reformen gehen nicht weit genug.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-rentenkonzept-schweitzer-kritik-oekonomen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-30T12:49:24+00:00"
-  },
-  {
-   "t": "Update Wirtschaft vom 30.11.2026",
-   "s": "Update Wirtschaft vom 30.11.2026",
-   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1692366.html",
-   "q": "Tagesschau",
-   "d": "2026-11-30T09:01:48+00:00"
-  },
-  {
-   "t": "Experten kritisieren vorzeitige Rente",
-   "s": "Dass viele Menschen Regelungen für einen Vorruhestand nutzen, verschärft den Fachkräftemangel. Doch gerade die Autoindustrie versucht, auf diesem Weg Stellen abzubauen. Experten sehen das kritisch. Von J. Bartlitz.",
-   "u": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/rente-babyboomer-krise-autoindustrie-reformbedarf-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-29T16:11:15+00:00"
-  },
-  {
-   "t": "Warum die Preise wieder stärker steigen könnten",
-   "s": "Zwar steigen die Preise aktuell nicht mehr so rasant wie 2022 und 2023. Doch Preiserwartungen der Unternehmen und höhere Erzeugerpreise geben Anlass zur Sorge. Was kommt im neuen Jahr auf Verbraucher zu? Von Steffen Clement.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-preisanstieg-ausblick-2027-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-28T17:46:10+00:00"
-  },
-  {
-   "t": "Was beim Wechsel der Kfz-Versicherung zu beachten ist",
-   "s": "Um mehr als 60 Prozent sind die Preise für Kfz-Versicherungen in den vergangenen fünf Jahren gestiegen. Wer allerdings seinen Vertrag wechseln will, sollte nicht nur auf die Kündigungsfrist achten. Von C. Dörr und L.-M. Hiltscher.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/auto-kfz-versicherung-wechsel-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-28T07:21:53+00:00"
-  },
-  {
-   "t": "So einfach kann man schlüssellose Autos mit Keyless Go knacken",
-   "s": "Autos, die ohne Schlüssel starten, haben eine Sicherheitslücke. Für Halter stellt sich die Frage: Wenn das Auto geklaut wird, zahlt jemand für den Schaden? Von H. Beckmann und L.-M. Hiltscher.",
-   "u": "https://www.tagesschau.de/wirtschaft/digitales/keyless-cars-sicherheitsluecke-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-28T07:21:53+00:00"
-  },
-  {
-   "t": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
-   "s": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C. Hauck.",
-   "u": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-28T03:34:41+00:00"
-  },
-  {
-   "t": "Kommentar: Hernández de Cos - ein EZB-Chef im Sinne Frankreichs",
-   "s": "Der neue EZB-Rat steht fest - eingefädelt durch Emmanuel Macron. Der künftige EZB-Präsident Pablo Hernández de Cos steht eher für eine lockere Geldpolitik. In Zeiten hoher Inflation sind Konflikte programmiert. Von Klaus-Rainer Jackisch.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/neuer-ezb-chef-de-cos-geldpolitik-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-27T13:20:03+00:00"
-  },
-  {
-   "t": "SAP erwägt offenbar Abbau von Tausenden Stellen",
-   "s": "Der Software-Konzern SAP will Medienberichten zufolge Tausende Stellen streichen. Hintergrund soll auch die Automatisierung durch Künstliche Intelligenz sein.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/sap-stellenabbau-geplant-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-27T11:09:46+00:00"
-  },
-  {
-   "t": "Wie Firmen mit Weiterbildung gegen Fachkräftemangel vorbeugen",
-   "s": "Der demografische Wandel kommt immer stärker am Arbeitsmarkt an. Auch gezielte Zuwanderung kann den Fachkräftemangel nicht mehr ausgleichen. Viele Firmen setzen daher auf Weiterbildung. Von Axel John.",
-   "u": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/demografie-fachkraefte-weiterbildung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-27T09:57:51+00:00"
-  },
-  {
-   "t": "Arbeitslosenzahl sinkt im November nur leicht - wenig Herbstbelebung",
-   "s": "Für die deutsche Wirtschaft sah es zuletzt wieder etwas besser aus. Doch die übliche Belebung des Arbeitsmarktes im Herbst ist größtenteils ausgeblieben. Auch im November ging die Zahl der Arbeitslosen nur leicht zurück.",
-   "u": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/arbeitslosenzahlen-november-108.html",
-   "q": "Tagesschau",
-   "d": "2026-11-27T09:57:19+00:00"
-  },
-  {
-   "t": "Shopping: KI-Agenten werden beliebter",
-   "s": "Das Angebot an digitalen Einkaufshelfern steigt. Experten sehen Wachstumspotenzial. Doch Verbraucherschützer warnen vor Risiken, die Politik vor weiterem Ladensterben in den Städten. Von Heidi Radvilas.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/ki-agenten-einkaufen-handel-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-27T09:32:49+00:00"
-  },
-  {
-   "t": "Textilbranche: Einigung auf Mindestlohn-Erhöhung in Bangladesch",
-   "s": "Beschäftigte der Textilbranche in Bangladesch fordern eine deutliche Verbesserung ihrer Lebens- und Arbeitsbedingungen. Inzwischen gibt es eine erste Einigung. Doch wie viel bleibt den Menschen zum Leben? Von Severine Naeve.",
-   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/bangladesch-fast-fashion-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-27T07:59:40+00:00"
-  },
-  {
-   "t": "SAP meldet verdächtige Aktivitäten",
-   "s": "Mitarbeiter des Softwareriesen sollen prüfen, ob sie Zugangsdaten ändern müssen: Laut einem Medienbericht gab es einen Hackerangriff auf SAP. Das aber will der DAX-Konzern nicht bestätigen.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/sap-hacker-angriff-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-27T06:48:30+00:00"
-  },
-  {
-   "t": "Rekordhohe Arbeitslosigkeit bei Menschen mit Schwerbehinderung",
-   "s": "Menschen mit Schwerbehinderung bekommen die gesamtwirtschaftliche Lage besonders stark zu spüren. Die Arbeitslosenquote bei ihnen lag im Jahresdurchschnitt 2025 mit zwölf Prozent fast doppelt so hoch wie im gesamten Arbeitsmarkt.",
-   "u": "https://www.tagesschau.de/inland/gesellschaft/schwerbehinderung-arbeitslose-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-27T04:13:07+00:00"
-  },
-  {
-   "t": "Spanier Hernández de Cos soll Nachfolger von EZB-Chefin Lagarde werden",
-   "s": "EZB-Chefin Lagarde hatte angekündigt, ihren Posten im Februar aufzugeben. Nun ist die Nachfolge geklärt: Die EU-Spitzen einigten sich auf den Spanier Hernández de Cos. Ein Deutscher ist als Chefvolkswirt vorgesehen.",
-   "u": "https://www.tagesschau.de/wirtschaft/ezb-chef-de-cos-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-26T17:28:08+00:00"
-  },
-  {
-   "t": "Wofür steht der designierte EZB-Präsident Pablo Hernández de Cos?",
-   "s": "Der Spanier Pablo Hernández de Cos bringt viel geldpolitische Erfahrung mit. Welcher Kurs ist von dem 55-Jährigen Ökonomen zu erwarten, wenn er an die Spitze der Europäischen Zentralbank rückt?",
-   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/nachfolger-ezb-de-cos-portrait-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-26T16:12:10+00:00"
   }
  ]
 }
