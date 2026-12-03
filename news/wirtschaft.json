@@ -1,27 +1,97 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-02T06:55:48+00:00",
+ "updated": "2026-12-03T11:37:51+00:00",
  "items": [
   {
-   "t": "Börsenausblick: Rückenwind für den DAX",
-   "s": "Dem deutschen Aktienmarkt winkt eine weitere Kurserholung. Sowohl in den USA als auch in Asien sind die Kurse wieder gestiegen. Für Schlagzeilen sorgt weiter KI-Vorreiter Nvidia.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html",
+   "t": "Strompreis steigt auf Rekordhoch",
+   "s": "Die Strompreise an der Börse erreichen heute einen Rekordwert für das laufende Jahr. Gerade Verbraucher mit dynamischen Tarifen sollten deshalb auf ihren Verbrauch achten.",
+   "u": "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-02T06:41:12+00:00"
+   "d": "2026-12-03T11:05:25+00:00"
   },
   {
-   "t": "Kleine Händler brauchen in der EU keine Müll-Bevollmächtigten",
-   "s": "Brüssel hat ein unbeliebtes Gesetz rückgängig gemacht: Händler, die Waren in der EU versenden, brauchen nicht mehr in jedem Land einen Bevollmächtigten, der die Entsorgung der Verpackungen überwacht. Das gilt nur noch für Großhändler. Von S. Fritz.",
-   "u": "https://www.tagesschau.de/wirtschaft/eu-gesetz-verpackungen-abgeschafft-100.html",
+   "t": "Marktbericht: US-Geldpolitik steht im Fokus der Anleger",
+   "s": "Der DAX rückt weiter vor - trotz schwacher US-Technologietitel. Vor dem US-Arbeitsmarktbericht am Freitag könnten die Anleger aber eher zurückhaltend bleiben.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html",
    "q": "Tagesschau",
-   "d": "2026-12-01T20:39:04+00:00"
+   "d": "2026-12-03T09:48:37+00:00"
   },
   {
-   "t": "Wirtschaft vor acht vom 01.12.2026",
-   "s": "Wirtschaft vor acht vom 01.12.2026",
-   "u": "https://www.tagesschau.de/video/video-1693572.html",
+   "t": "Nvidia-Chefjurist bringt Konzernchef Huang unter Druck",
+   "s": "Nvidia-Chef Jensen Huang bekommt kurz vor seiner öffentlichen Anhörung vor dem US-Senat Gegenwind aus den eigenen Reihen. Chefjustiziar Tim Teter widersprach offenbar in einer Befragung vor dem Repräsentantenhaus Aussagen Huangs.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjurist-us-kongress-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-01T20:20:47+00:00"
+   "d": "2026-12-03T09:47:12+00:00"
+  },
+  {
+   "t": "Update Wirtschaft vom 03.12.2026",
+   "s": "Update Wirtschaft vom 03.12.2026",
+   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1694340.html",
+   "q": "Tagesschau",
+   "d": "2026-12-03T09:37:25+00:00"
+  },
+  {
+   "t": "Wirtschaft vor acht vom 02.12.2026",
+   "s": "Wirtschaft vor acht vom 02.12.2026",
+   "u": "https://www.tagesschau.de/video/video-1694128.html",
+   "q": "Tagesschau",
+   "d": "2026-12-02T18:55:29+00:00"
+  },
+  {
+   "t": "Was Anleger von Warren Buffett lernen können",
+   "s": "Warren Buffett prägte Generationen von Anlegern. Mit der Idee des \"Value Investing\" baute er Berkshire Hathaway zur Rendite-Maschine auf - und zeigte, dass Kapitalismus und Menschlichkeit zusammenpassen. Von Constantin Röse.",
+   "u": "https://www.tagesschau.de/wirtschaft/warren-buffet-anleger-lernen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-02T18:06:32+00:00"
+  },
+  {
+   "t": "Ford, Opel, VW: Was Regionen bleibt, wenn das Werk schließt",
+   "s": "Ford beendet nach fast 100 Jahren die Produktion in Köln. Was wird aus einer Region, wenn der Autobauer die Bänder stoppt? Antworten lassen sich am ehemalige Opel-Standort Bochum und in der \"VW-Stadt\" Zwickau finden.",
+   "u": "https://www.deutschlandfunk.de/ford-koeln-autoindustrie-werksschliessung-vw-zwickau-opel-bochum-strukturwandel-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-02T17:39:00+00:00"
+  },
+  {
+   "t": "Paket-Boom: DHL sortiert so viele Pakete am Tag wie noch nie",
+   "s": "Nach den Rabattaktionen im Handel ist die Zahl der Pakete pro Tag auf einen neuen Höchststand gestiegen. Das Unternehmen DHL hat von Dienstag auf Mittwoch nach eigenen Angaben so viele Pakete sortiert wie noch nie.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/dhl-pakete-rekord-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-02T14:30:26+00:00"
+  },
+  {
+   "t": "Wie Deutschlands Schulden andere Eurostaaten belasten",
+   "s": "Die Bundesregierung setzt auf neue Schulden, um die Wirtschaft anzukurbeln. Diese Strategie könnte nicht nur Deutschland, sondern auch die übrigen Staaten im Währungsraum teuer zu stehen kommen. Von Angela Göpfert.",
+   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/staatsschulden-deutschland-europa-zinsen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-02T12:13:03+00:00"
+  },
+  {
+   "t": "Haushalte haben 2025 mehr Heizenergie verbraucht",
+   "s": "Der kältere Winter hat die Heizkosten und den Energieverbrauch im vergangenen Jahr steigen lassen. Für viele Menschen in Deutschland ist das Heizen ein finanzielles Problem.",
+   "u": "https://www.tagesschau.de/wirtschaft/energie/heizen-heizkosten-waermemonitor-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-02T09:10:28+00:00"
+  },
+  {
+   "t": "US-Investor Buffett ist tot: Bodenständig - und sehr, sehr reich",
+   "s": "Sein Spitzname \"Orakel von Omaha\" zeugte von seinem legendären Ruf: Warren Buffett ist mit 96 Jahren gestorben. Der US-Investor und -Wohltäter war reich wie sonst fast niemand - und lebte doch bescheiden. Von N. Barth.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-02T06:46:37+00:00"
+  },
+  {
+   "t": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang",
+   "s": "Fast zwölf Stunden haben Abgeordnete im US-Kongress den Nvidia-Chef Huang befragt. Mit ernüchterndem Ergebnis: Bei entscheidenden Punkten habe Huang oft darauf verwiesen, sich nicht erinnern zu können.",
+   "u": "https://www.tagesschau.de/ausland/amerika/huang-anhoerung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-02T06:32:51+00:00"
+  },
+  {
+   "t": "Reaktionen auf Ford-Produktionsstopp in Köln: \"Die Entscheidung von Ford ist bitter\"",
+   "s": "Dass Ford die Produktion am Standort Köln einstellen will, sorgt in der Politik für Bestürzung. NRW-Wirtschaftsministerin Neubaur appellierte an die Verantwortung des Unternehmens - und sicherte den Beschäftigten Hilfe zu.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/ford-aus-reaktionen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-01T20:21:54+00:00"
   },
   {
    "t": "Was der Produktionsstopp bei Ford für Köln und die Region bedeutet",
@@ -29,34 +99,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html",
    "q": "Tagesschau",
    "d": "2026-12-01T18:26:56+00:00"
-  },
-  {
-   "t": "Marktbericht: DAX wieder auf Erholungskurs",
-   "s": "Die Unruhe im Technologiesektor hat sich etwas gelegt, und der neue Monat verheißt neuen Schwung. Der DAX konnte seinen Erholungskurs wieder aufnehmen.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-01T17:20:42+00:00"
-  },
-  {
-   "t": "Vor Befragung im Kongress: Nvidia-Chef Huang weist Vorwürfe zurück",
-   "s": "Vor seiner Befragung im US-Kongress hat der Nvidia-Chef erklärt, er glaube nicht, seiner Geliebten vertrauliche Informationen verraten zu haben. Sein Unternehmen befolge alle Regeln, seine Affären hätten jedoch Unruhe in den Konzern gebracht.",
-   "u": "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-102.html",
-   "q": "Tagesschau",
-   "d": "2026-12-01T16:03:15+00:00"
-  },
-  {
-   "t": "Teuerung schwankt in Mitgliedsstaaten",
-   "s": "Die Inflationsrate in der Eurozone ist auf 3,7 Prozent gesunken. Grund ist Entspannung an den Energiemärkten. Doch die sehr unterschiedliche Entwicklung in den Mitgliedsstaaten wird zunehmend zur Belastung für die EZB. Von K.-R. Jackisch.",
-   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-322.html",
-   "q": "Tagesschau",
-   "d": "2026-12-01T15:49:47+00:00"
-  },
-  {
-   "t": "Sorge vor Flächenbrand: Peking greift in Aktienmärkte ein",
-   "s": "In China fallen die Aktienkurse schon seit fünf Monaten. Die Führung in Peking hat nun mit einer ungewöhnlichen Anordnung in den Markt eingegriffen. Weitere Eingriffe könnten folgen.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-eingriffe-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-01T12:52:04+00:00"
   },
   {
    "t": "Fast jeder dritte Personaler stellt keine Berufseinsteiger ein",
@@ -80,25 +122,11 @@
    "d": "2026-12-01T11:27:15+00:00"
   },
   {
-   "t": "Inflation im Euroraum fällt auf 3,7 Prozent",
-   "s": "Die Inflation in der Eurozone ist im November gesunken. Trotz eines leichten Rückgangs bleibt die Teuerung hoch und dürfte im Dezember für eine Zinserhöhung der Europäischen Zentralbank sorgen.",
-   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-01T11:17:37+00:00"
-  },
-  {
    "t": "Schokolade, Kekse und Nüsse vor Nikolaustag günstiger",
    "s": "Schokolade, Obst, Nüsse: Pünktlich zu Beginn der Weihnachtszeit sind die Preise für Süßwaren gesunken. Käufer müssen allerdings genau hinschauen, denn es gibt deutliche Unterschiede.",
    "u": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-suessigkeiten-preise-schokolade-kekse-100.html",
    "q": "Tagesschau",
    "d": "2026-12-01T09:21:26+00:00"
-  },
-  {
-   "t": "Update Wirtschaft vom 01.12.2026",
-   "s": "Update Wirtschaft vom 01.12.2026",
-   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1693100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-01T09:15:32+00:00"
   },
   {
    "t": "Travel Tuesday: Was hinter dem Rabatt-Tag der Reisebranche steckt",
@@ -115,48 +143,6 @@
    "d": "2026-12-01T07:04:17+00:00"
   },
   {
-   "t": "11KM-Podcast: Bereichert sich Trump im Amt?",
-   "s": "Donald Trump hält Nvidia-Aktien und greift als US-Präsident in die Geschäfte des Konzerns ein. Der Podcast 11KM fragt, ob Trump hier Grenzen überschreitet.",
-   "u": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-trump-bereicherung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-01T05:30:22+00:00"
-  },
-  {
-   "t": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
-   "s": "Nach turbulenten Wochen muss Nvidia-Chef Huang in dieser Woche gleich zweimal vor dem US-Kongress aussagen. Es geht um KI-Technik, die illegal nach China gekommen sein könnte - und was der US-Konzern davon wusste. Von Anne Schneider.",
-   "u": "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-01T04:11:28+00:00"
-  },
-  {
-   "t": "Nvidia und der KI-Boom: Wie riskant sind die Kreislaufgeschäfte?",
-   "s": "Nvidia und andere Tech-Konzerne haben ein gigantisches Geflecht finanzieller Abhängigkeiten geschaffen. Ökonomen warnen vor Parallelen zur Dotcom-Blase - und vor einem gefährlichen Dominoeffekt. Von Angela Göpfert.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/ki-boom-kreislaufgeschaefte-risiken-nvidia-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-30T16:18:03+00:00"
-  },
-  {
-   "t": "Preise und Steuern steigen - der Frust auch",
-   "s": "Die sehr hohen Inflationsraten scheinen erstmal vorbei. Dennoch ist die Teuerung immer noch da - und bleibt auf erhöhtem Niveau. Das stellt immer mehr Menschen vor ernsthafte Probleme. Von Axel John.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/preisentwicklung-inflation-102.html",
-   "q": "Tagesschau",
-   "d": "2026-11-30T14:27:44+00:00"
-  },
-  {
-   "t": "Deutsche Inflationsrate sinkt im November auf 2,6 Prozent",
-   "s": "Die Inflationsrate in Deutschland ist auch im zweiten Monat des Tankrabatts gesunken. Im November lagen die Verbraucherpreise um 2,6 Prozent über dem Niveau des Vorjahresmonats - nach 2,8 Prozent im Oktober.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html",
-   "q": "Tagesschau",
-   "d": "2026-11-30T14:27:43+00:00"
-  },
-  {
-   "t": "ICE von Berlin nach Paris fährt ab Mitte Dezember wieder",
-   "s": "Die direkte Zugverbindung zwischen Berlin und Paris kommt zurück. Ab dem 13. Dezember fährt wieder täglich ein ICE ohne Umstieg von Berlin in die französische Hauptstadt.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-30T13:43:37+00:00"
-  },
-  {
    "t": "Nebenkostenabrechnung, Bahnfahren, Weihnachten – Das ändert sich im Dezember!",
    "s": "Für viele gilt: Die Nebenkostenabrechnung für 2025 muss bis zum 31. Dezember zugestellt sein. Damit Weihnachtspost pünktlich ankommt, sollten Fristen beachtet werden. Bei der DB gilt ab 13. Dezember ein neuer Fahrplan.",
    "u": "https://www.mdr.de/ratgeber/neu-ab/vermieter-geschenke-heizung,aenderungen-dezember-100.html",
@@ -164,11 +150,25 @@
    "d": "2026-11-30T13:04:51+00:00"
   },
   {
-   "t": "Beschwerden auf Instagram und Facebook sollen einfacher werden",
-   "s": "Auf Instagram und Facebook soll es künftig leichter werden, Beiträge wie Morddrohungen oder Fälschungen zu melden. Statt 20 Klicks sollen bald nur noch zwei nötig sein, wie Meta ankündigte.",
-   "u": "https://www.tagesschau.de/wirtschaft/digitales/instagram-facebook-aenderungen-strafe-eu-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-30T13:03:31+00:00"
+   "t": "Hype um Anthropic und Co: Platzt die KI-Blase?",
+   "s": "Gewaltige Kosten, riskante Finanzierung, Billig-Konkurrenz aus China: Wie stabil ist der Boom US-amerikanischer KI-Firmen? Ökonomen sind sich uneins.",
+   "u": "https://www.deutschlandfunk.de/ki-blase-anthropic-openai-aktien-risiko-wirtschaft-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-11-26T15:09:00+00:00"
+  },
+  {
+   "t": "Lehrstellen bleiben frei – und trotzdem finden Jugendliche keinen Platz",
+   "s": "Zehntausende Ausbildungsplätze bleiben unbesetzt, während ebenso viele junge Menschen keine Stelle finden. Warum kommen Betriebe und Bewerber nicht zusammen?",
+   "u": "https://www.deutschlandfunk.de/lehrstellen-frei-jugendliche-finden-keinen-ausbildungsplatz-mismatch-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-11-24T12:50:00+00:00"
+  },
+  {
+   "t": "Rückkehr von Nvidia-Chef – Vertane Chance für einen Neuanfang",
+   "s": "Die Rückkehr von Jensen Huang an die Spitze des Chipherstellers Nvidia zeigt, dass der Verhaltenskodex zwar für die Beschäftigten, nicht aber für den Mann an der Spitze gilt. Die Chance für einen Neuanfang ohne Personenkult ist damit vertan.Von Mischa Ehrhardt",
+   "u": "https://www.deutschlandfunk.de/kommentar-nvidia-chef-rueckkehr-vertane-chance-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-11-24T11:10:00+00:00"
   }
  ]
 }

@@ -1,7 +1,63 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-02T06:55:51+00:00",
+ "updated": "2026-12-03T11:37:53+00:00",
  "items": [
+  {
+   "t": "Nach Einsatz von Tränengas: Zyklusstörungen und Fehlgeburten",
+   "s": "Nach den Protesten in Frankreich berichten Tausende Menschen von Zyklusstörungen. Ein Kollektiv fordert Untersuchungen – und ein Verbot von Tränengas.",
+   "u": "https://taz.de/Proteste-in-Frankreich/!6235645/",
+   "q": "taz",
+   "d": "2026-12-03T10:50:00+00:00"
+  },
+  {
+   "t": "Russische Luftangriffe auf Charkiw: Menschliche Körperteile überall",
+   "s": "Bei einem Raketenangriff auf den Busbahnhof in der ostukrainischen Großstadt Charkiw sterben mindestens sechs Menschen, über ein Dutzend werden verletzt.",
+   "u": "https://taz.de/Russische-Luftangriffe-auf-Charkiw/!6235617/",
+   "q": "taz",
+   "d": "2026-12-03T09:25:00+00:00"
+  },
+  {
+   "t": "+++ Nachrichten im Ukrainekrieg +++: Bundesregierung bestellt russischen Botschafter ein",
+   "s": "Drohneneinschlag in der Nähe der Deutschen Botschaft in Kyjiw hat diplomatische Folgen. Greenpeace hat die Schattenflotte kartiert.",
+   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6235619/",
+   "q": "taz",
+   "d": "2026-12-03T06:59:00+00:00"
+  },
+  {
+   "t": "Verbot von KI für Nacktbilder: Jetzt sind die Männer dran",
+   "s": "Die EU nimmt KI-Systeme in die Pflicht, Deutschland will Täter bestrafen. Doch männliches Anspruchsdenken lässt sich nicht allein per Gesetz abschaffen.",
+   "u": "https://taz.de/Verbot-von-KI-fuer-Nacktbilder/!6235141/",
+   "q": "taz",
+   "d": "2026-12-02T18:57:00+00:00"
+  },
+  {
+   "t": "Treffen der Nato-Außenminister: Rubio warnt vor Ausweitung des Ukrainekriegs",
+   "s": "Russische Raketen und Drohnen über ukrainischem Gebiet abschießen, bevor sie Nato-Gebiet erreichen? Das Militärbündnis ist sich darüber uneins.",
+   "u": "https://taz.de/Treffen-der-Nato-Aussenminister/!6235207/",
+   "q": "taz",
+   "d": "2026-12-02T17:25:00+00:00"
+  },
+  {
+   "t": "Absturz von russischer Drohne: Deutsche Botschaft in Kyjiw beschädigt",
+   "s": "Die Explosion lässt Scheiben zerbersten, vor der Oper brennen Autos. Während Retter gegen die Flammen kämpfen, droht bereits der nächste Angriff.",
+   "u": "https://taz.de/Absturz-von-russischer-Drohne/!6235271/",
+   "q": "taz",
+   "d": "2026-12-02T16:36:00+00:00"
+  },
+  {
+   "t": "Gehackte Behördendaten: Immer mehr junge Menschen in Russland nehmen sich das Leben",
+   "s": "Seit Beginn des Angriffskriegs sind in Russland die Todeszahlen durch Alkohol- und Drogenkonsum explodiert. In der Ukraine stirbt alle fünf Minuten ein russischer Soldat.",
+   "u": "https://taz.de/Immer-mehr-junge-Menschen-in-Russland-nehmen-sich-das-Leben/!6234800/",
+   "q": "taz",
+   "d": "2026-12-02T13:25:00+00:00"
+  },
+  {
+   "t": "+++ Nachrichten im Ukrainekrieg +++: USA warnen vor Übergreifen des Krieges auf Nato-Staaten",
+   "s": "Beim Nato-Treffen warnt US-Außenminister vor nahezu unvorstellbaren Gefahren. Polen will bessere Raketenabwehr. Russland kritisiert Bundeswehr in Litauen.",
+   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6235078/",
+   "q": "taz",
+   "d": "2026-12-02T10:41:00+00:00"
+  },
   {
    "t": "Estland schließt die Grenze zu Russland: Reiner Selbstschutz",
    "s": "Russland bedroht die baltischen Länder, Estland schließt seine Grenze zum Aggressor. Für die Menschen in der Grenzregion hat das unangenehme Folgen.",
@@ -113,62 +169,6 @@
    "u": "https://taz.de/Sarkozy-Berufung-gescheitert/!6234536/",
    "q": "taz",
    "d": "2026-11-30T16:27:00+00:00"
-  },
-  {
-   "t": "Unser Fenster nach Aserbaidschan: Repression, Korruption und die Hoffnung auf eine neue Generation",
-   "s": "Wie steht es um die Menschenrechte in Aserbaidschan? Der Aktivist Nijat Imranli spricht im Podcast „Freie Rede“ über Verfolgung, Exil und Korruption.",
-   "u": "https://taz.de/Unser-Fenster-nach-Aserbaidschan/!6234280/",
-   "q": "taz",
-   "d": "2026-11-30T10:49:00+00:00"
-  },
-  {
-   "t": "Wahlen in Spanien: Der Protest wählt seine Gegner",
-   "s": "Die Mietenproteste in Spanien lösten Neuwahlen aus. Nun profitiert ausgerechnet die Rechte von der Unzufriedenheit über Wohnungsnot und steigende Kosten.",
-   "u": "https://taz.de/Unzufriedenheit-wegen-hohe-Mieten-Warum-profitieren-in-Spanien-ausgerechnet-Rechte-davon/!6234466/",
-   "q": "taz",
-   "d": "2026-11-30T10:29:00+00:00"
-  },
-  {
-   "t": "Wahlergebnis in Spanien: Die Rechtswende ist da",
-   "s": "Erstmals seit 1978 sitzen in Spaniens Regierung bald wieder Rechtsextreme. Mit historisch hoher Wahlbeteiligung gewinnen PP und Vox die Mehrheit.",
-   "u": "https://taz.de/Wahlergebnis-in-Spanien/!6234444/",
-   "q": "taz",
-   "d": "2026-11-30T05:42:00+00:00"
-  },
-  {
-   "t": "Baltische Staaten: Der Weg von Russlands „Blutgetreide“",
-   "s": "Russland exportiert immer mehr Getreide über den Transitweg der baltischen Staaten. Die wollen diesen Handel jetzt allerdings strenger kontrollieren.",
-   "u": "https://taz.de/Baltische-Staaten/!6233996/",
-   "q": "taz",
-   "d": "2026-11-29T19:04:00+00:00"
-  },
-  {
-   "t": "Referendum mit Abstand gewonnen: Schweizer Waffen, weltweite Geschäfte",
-   "s": "Die Schweiz stimmt für eine Lockerung des strengen Waffen-Exportregimes. Profitieren könnte der deutsche Konzern Rheinmetall – die Ukraine hingegen weniger.",
-   "u": "https://taz.de/Referendum-mit-Abstand-gewonnen/!6234278/",
-   "q": "taz",
-   "d": "2026-11-29T17:09:00+00:00"
-  },
-  {
-   "t": "Referendum in der Schweiz: Schweiz stimmt für Böllerverbot",
-   "s": "Mit klarer Mehrheit hat sich in der Schweiz eine Initiative zum Verbot lärmenden privaten Feuerwerks durchgesetzt. Bestimmte Ausnahmen sind möglich.",
-   "u": "https://taz.de/Referendum-in-der-Schweiz/!6234086/",
-   "q": "taz",
-   "d": "2026-11-29T15:41:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Ukrainekrieg +++: Russland und Ukraine setzen gegenseitige Luftangriffe fort",
-   "s": "Bei russischen Luftangriffen gibt es erneut Tote und Verletzte. Moskau meldet die Abwehr von Hunderten Drohnen. Selenskyj verschärft Medienzensur über Schäden.",
-   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6234094/",
-   "q": "taz",
-   "d": "2026-11-29T10:24:00+00:00"
-  },
-  {
-   "t": "Wahltag in Spanien: Umfragen sagen Rechtsruck voraus",
-   "s": "Der linke Regierungschef Pedro Sánchez ist mit seiner Minderheitsregierung erstaunlich weit gekommen. Doch laut Umfragen droht ihm bei der Wahl ein Absturz.",
-   "u": "https://taz.de/Wahltag-in-Spanien/!6234058/",
-   "q": "taz",
-   "d": "2026-11-29T07:37:00+00:00"
   }
  ]
 }

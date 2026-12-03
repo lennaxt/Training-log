@@ -1,7 +1,112 @@
 {
  "name": "Umwelt",
- "updated": "2026-12-02T06:55:50+00:00",
+ "updated": "2026-12-03T11:37:53+00:00",
  "items": [
+  {
+   "t": "Schlachthöfe und Paketbranche: Wie deutsches Recht die Ausbeutung von Ausländern ermöglicht",
+   "s": "Wer zum Arbeiten herkommt, muss Deutschland meist verlassen, wenn er gekündigt wird. So können Betriebe ihre Mitarbeiter erpressen, zeigt eine Studie.",
+   "u": "https://taz.de/Schlachthoefe-und-Paketbranche/!6234931/",
+   "q": "taz",
+   "d": "2026-12-03T08:36:00+00:00"
+  },
+  {
+   "t": "Aufrüstung im Orbit: Bundesregierung zielt auf den Weltraum",
+   "s": "Laut einem Medienbericht will die Bundesregierung 6,7 Milliarden Euro für Waffen im All ausgeben. Damit sollen feindliche Satelliten attackiert werden.",
+   "u": "https://taz.de/Aufruestung-im-Orbit/!6235620/",
+   "q": "taz",
+   "d": "2026-12-03T07:09:00+00:00"
+  },
+  {
+   "t": "Debatte um Bezahlbarkeit: Angst vor dem unbezahlbaren Leben",
+   "s": "„Affordability“ – Bezahlbarkeit ist der neue politische Kampfbegriff auch der Jüngeren. Ist das ein zukunftsträchtiges Schlagwort oder nur ein Hype?",
+   "u": "https://taz.de/Affordability-ist-der-neue-politische-Kampfbegriff--Schlagwort-mit-Zukunft-oder-nur-Hype/!6227901/",
+   "q": "taz",
+   "d": "2026-12-03T06:00:00+00:00"
+  },
+  {
+   "t": "Ostbeauftragte Kaiser zu Sachsen-Anhalt: „Das Schlimmste wäre, zu resignieren“",
+   "s": "Würde in Sachsen-Anhalt die AfD regieren, könne man „nicht weitermachen wie bisher“, sagt Elisabeth Kaiser, Ostbeauftragte der Bundesregierung.",
+   "u": "https://taz.de/Ostbeauftragte-zu-Sachsen-Anhalt-Das-Schlimmste-waere-zu-resignieren/!6235039/",
+   "q": "taz",
+   "d": "2026-12-02T18:57:00+00:00"
+  },
+  {
+   "t": "Wegen Änderung der Parteisatzung: Landgericht macht Grünen-Spitze eine harte Ansage",
+   "s": "Der Grünen-Vorstand ließ die Parteisatzung per Basisabstimmung ändern. Ein Gericht hat das für unwirksam erklärt – mit Folgen für den Parteitag am Wochenende.",
+   "u": "https://taz.de/Wegen-Aenderung-der-Parteisatzung/!6235604/",
+   "q": "taz",
+   "d": "2026-12-02T17:48:00+00:00"
+  },
+  {
+   "t": "Innenministerkonferenz in Hamburg: Länder wollen obdachlose EU-Bürger abschieben",
+   "s": "Die Länder wollen hart gegen Menschen vorgehen, die auf der Straße leben. Doch selbst einer zuständigen Ministerin scheint das nicht zu behagen.",
+   "u": "https://taz.de/Innenministerkonferenz-in-Hamburg/!6235074/",
+   "q": "taz",
+   "d": "2026-12-02T16:56:00+00:00"
+  },
+  {
+   "t": "Ministerpräsident in Sachsen-Anhalt: Eine Kandidatur mit Risiko",
+   "s": "Bei der Wahl des Ministerpräsidenten soll jemand gegen AfD-Mann Siegmund kandidieren. Nur wer? SPD und Grüne erklären, warum die Suche so schwer fällt.",
+   "u": "https://taz.de/Ministerpraesident-in-Sachsen-Anhalt/!6234863/",
+   "q": "taz",
+   "d": "2026-12-02T16:44:00+00:00"
+  },
+  {
+   "t": "Freiwilliges Gesellschaftsjahr: Die Gen Z packt doch mit an",
+   "s": "Ein Pilotprojekt will Freiwilligendienste für junge Menschen attraktiver machen. Ohne Pflicht, dafür mit mehr Geld und Beratung. Offenbar klappt das.",
+   "u": "https://taz.de/Freiwilliges-Gesellschaftsjahr/!6235188/",
+   "q": "taz",
+   "d": "2026-12-02T16:30:00+00:00"
+  },
+  {
+   "t": "SPD in Sachsen-Anhalt: Ein Bus voller Helden",
+   "s": "SPD-Bundestagsabgeordnete fahren mit Sonderbussen nach Magdeburg, um dort gegen die AfD zu protestieren. Ein schlechterer Einfall ist kaum vorstellbar.",
+   "u": "https://taz.de/SPD-in-Sachsen-Anhalt/!6235165/",
+   "q": "taz",
+   "d": "2026-12-02T16:10:00+00:00"
+  },
+  {
+   "t": "Neue Ausreiseregelung für Obdachlose: Hamburg wirbt für Herzlosigkeit",
+   "s": "Bei der Innenministerkonferenz bringt Hamburg einen Antrag ein, durch den osteuropäische Obdachlose leichter abgeschoben werden sollen.",
+   "u": "https://taz.de/Neue-Ausreiseregelung-fuer-Obdachlose/!6235125/",
+   "q": "taz",
+   "d": "2026-12-02T15:54:00+00:00"
+  },
+  {
+   "t": "Kieler Landesregierung legt Budget vor: Haushalten, als gäb’s kein Morgen",
+   "s": "Die schwarz-grüne Koalition räumt Sondertöpfe bis weit in die Zukunft leer und verkauft Vermögen. Unterm Strich bleiben trotzdem 800 Millionen Miese.",
+   "u": "https://taz.de/Kieler-Landesregierung-legt-Budget-vor/!6234706/",
+   "q": "taz",
+   "d": "2026-12-02T15:51:00+00:00"
+  },
+  {
+   "t": "Rüstungsexporte an Israel: Deutschland liefert weiter Waffen",
+   "s": "Im vergangenen Quartal lieferte Deutschland Rüstungsgüter im Wert von über 100 Millionen Euro an Israel. Das zeigt die Antwort auf eine Anfrage der Linken.",
+   "u": "https://taz.de/Ruestungsexporte-an-Israel/!6235079/",
+   "q": "taz",
+   "d": "2026-12-02T13:04:00+00:00"
+  },
+  {
+   "t": "Festnahme wegen Terrorverdacht: Mann soll Messerangriff mit Liveübertragung geplant haben",
+   "s": "Ein Mann soll geplant haben, einen Angriff im Netz zu übertragen. Laut Bundesanwaltschaft war er online bei rechtsextremen Foren und der sadistischen COM-Szene aktiv.",
+   "u": "https://taz.de/Festnahme-wegen-Terrorverdacht/!6235107/",
+   "q": "taz",
+   "d": "2026-12-02T12:45:00+00:00"
+  },
+  {
+   "t": "Ende des Fonds Sexueller Missbrauch: „Sie wurden einfach überhört“",
+   "s": "Der Bund stellt 2027 kein Geld bereit für den „Fonds Sexueller Missbrauch“. Lena Jensen ist selbst Betroffene und weiß, wie schwer es ist, nach Hilfe zu fragen.",
+   "u": "https://taz.de/Ende-des-Fonds-Sexueller-Missbrauch/!6232841/",
+   "q": "taz",
+   "d": "2026-12-02T09:42:00+00:00"
+  },
+  {
+   "t": "Studien zum Renteneintritt: Früher in Rente, aber länger in Arbeit",
+   "s": "Hunderttausende arbeiten laut einer Studie auch nach vorzeitigem Eintritt in die Rente weiter. Ausschlaggebend dafür ist das Arbeitsumfeld, zeigt eine weitere Studie.",
+   "u": "https://taz.de/Studien-zum-Renteneintritt/!6235053/",
+   "q": "taz",
+   "d": "2026-12-02T09:10:00+00:00"
+  },
   {
    "t": "Bundesländerkonferenz ab Mittwochabend: In­nen­mi­nis­te­r*in­nen beraten Schutz vor Russland",
    "s": "Neben hybriden Bedrohungen soll es in Hamburg auch um Migration gehen. Die Mi­nis­te­r*in­nen diskutieren zudem harte Regeln für deutsche Geheimdienstler.",
@@ -18,7 +123,7 @@
   },
   {
    "t": "Rentenstreit der Bundesregierung: Einigt euch!",
-   "s": "Will Schwarz-Rot der AfD etwas entgegensetzen, muss sie jetzt in den entscheidenden Fragen Kompromisse finden. Die Rente könnte der Anfang sein.",
+   "s": "Will Schwarz-Rot der AfD etwas entgegensetzen, muss es jetzt in den entscheidenden Fragen Kompromisse finden. Die Rente könnte der Anfang sein.",
    "u": "https://taz.de/Rentenstreit-der-Bundesregierung/!6229928/",
    "q": "taz",
    "d": "2026-12-01T17:47:00+00:00"
@@ -64,111 +169,6 @@
    "u": "https://taz.de/Vor-der-Ministerpraesidenten-Wahl-in-Magdeburg-Auf-der-Suche-nach-etwas-Hoffnung/!6234500/",
    "q": "taz",
    "d": "2026-12-01T06:06:00+00:00"
-  },
-  {
-   "t": "Mouhamed Dramés Brüder müssen gehen: Abschiebung mit netten Worten",
-   "s": "2022 tötete die Polizei ihren Bruder, nun sollen Sidy und Lassana Dramé das Land verlassen. Eine Beileidsbekundung im Abschiebebrief macht das nicht weniger unmenschlich.",
-   "u": "https://taz.de/Mouhamed-Drames-Brueder-muessen-gehen/!6234488/",
-   "q": "taz",
-   "d": "2026-11-30T18:54:00+00:00"
-  },
-  {
-   "t": "Der Rentenstreit erklärt: Diskussionen einer Regierung im Unruhestand",
-   "s": "Arbeitsminister Schweitzer preschte mit einem Reformvorschlag für die Rente vor. Die Union ist nicht erfreut. Das sind die aktuellen Streitpunkte:",
-   "u": "https://taz.de/Der-Rentenstreit-erklaert/!6234565/",
-   "q": "taz",
-   "d": "2026-11-30T18:54:00+00:00"
-  },
-  {
-   "t": "Zusammenarbeit mit Rechtsextremisten: FDP rüttelt an der Brandmauer zur AfD",
-   "s": "Offiziell durfte die FDP bisher nicht zusammen mit der extremen Rechten abstimmen. Jetzt hat sich der Parteivorstand von der Brandmauer verabschiedet.",
-   "u": "https://taz.de/FDP-ruettelt-an-der-Brandmauer-zur-AfD/!6234485/",
-   "q": "taz",
-   "d": "2026-11-30T16:35:00+00:00"
-  },
-  {
-   "t": "BGH-Urteil: Bund muss für Schäden aus Covid-Impfungen haften",
-   "s": "Für entstandene Impfschäden müssen nicht die Länder, sondern der Bund haften. Das entschied der Bundesgerichtshof am Montag in einem Urteil.",
-   "u": "https://taz.de/BGH-Urteil/!6234632/",
-   "q": "taz",
-   "d": "2026-11-30T15:56:00+00:00"
-  },
-  {
-   "t": "Vor der Innenministerkonferenz: Eine AfD-Regierung? Offiziell kein Thema",
-   "s": "In einer Woche könnte die AfD in Sachsen-Anhalt regieren. Auf der Innenministerkonferenz steht das indes nicht auf der Tagesordnung.",
-   "u": "https://taz.de/Vor-der-Innenministerkonferenz/!6234601/",
-   "q": "taz",
-   "d": "2026-11-30T15:51:00+00:00"
-  },
-  {
-   "t": "Schwarz-roter Rentenstreit: Regierung sucht „mit Hochdruck“ Kompromiss zur Rentenreform",
-   "s": "Die CDU kritisiert weiter den Rentenreform-Enwurf von Alexander Schweitzer, die SPD verteidigt ihren Minister. Die Regierung betont, eine Einigung zu wollen.",
-   "u": "https://taz.de/Regierung-sucht-mit-Hochdruck-den-Kompromiss-zur-Rentenreform/!6234618/",
-   "q": "taz",
-   "d": "2026-11-30T15:08:00+00:00"
-  },
-  {
-   "t": "US-Kampfjets made in Germany: Rheinmetall fertigt erstes Bauteil für Tarnkappen-Flugzeug",
-   "s": "Für das Radar ist die US-amerikanische F35 nahezu unsichtbar. Sie gilt als modernstes Kampfflugzeug der Welt. Nun mischt eine deutsche Firma als Zulieferer mit.",
-   "u": "https://taz.de/Rheinmetall-fertigt-erstes-Bauteil-fuer-Tarnkappen-Flugzeug/!6234602/",
-   "q": "taz",
-   "d": "2026-11-30T14:33:00+00:00"
-  },
-  {
-   "t": "SPD, Grüne und Linke: Bundestagsfraktionen demonstrieren in Magdeburg gegen AfD",
-   "s": "Nächste Woche könnte der Landtag von Sachsen-Anhalt eine AfD-Regierung ins Amt bringen. Aus Berlin kündigen sich jetzt Gegendemonstranten an.",
-   "u": "https://taz.de/SPD-Gruene-und-Linke/!6234447/",
-   "q": "taz",
-   "d": "2026-11-30T10:39:00+00:00"
-  },
-  {
-   "t": "Gedenken: Die Retterinnen der Kinder",
-   "s": "Eine Mutter und ihre Tochter erhalten Medaillen als „Gerechte unter den Völkern“. In einem besonderen Kinderheim haben sie jüdische Kinder gerettet.",
-   "u": "https://taz.de/Gedenken/!6234045/",
-   "q": "taz",
-   "d": "2026-11-30T06:21:00+00:00"
-  },
-  {
-   "t": "Landtag von Sachsen-Anhalt: Die Linke will für Neuwahl stimmen",
-   "s": "Bevor Ulrich Siegmund Ministerpräsident wird, will die Linke lieber Neuwahlen. Bisher hat daran nur eine weitere Partei Interesse geäußert: die AfD.",
-   "u": "https://taz.de/Landtag-von-Sachsen-Anhalt/!6234095/",
-   "q": "taz",
-   "d": "2026-11-29T19:03:00+00:00"
-  },
-  {
-   "t": "AfD-Kongress im Bundestag: Rechter Kongress gegen die Zivilgesellschaft",
-   "s": "Im Bundestag kamen AfD-Parteimitglieder, rechte Medien und US-Klimaleugner zusammen. Die AfD nutzt KI, um gegen unliebsame NGOs vorzugehen.",
-   "u": "https://taz.de/AfD-Kongress-im-Bundestag/!6234248/",
-   "q": "taz",
-   "d": "2026-11-29T17:10:00+00:00"
-  },
-  {
-   "t": "Millionen Menschen ohne Wahlrecht: Wer hier lebt, muss hier wählen können",
-   "s": "Wählen darf in Deutschland nur die deutsche Bevölkerung. Warum der Pass nicht länger über politische Teilhabe entscheiden darf.",
-   "u": "https://taz.de/Millionen-Menschen-ohne-Wahlrecht-in-Deutschland-Wer-hier-lebt-muss-hier-waehlen-koennen/!6231374/",
-   "q": "taz",
-   "d": "2026-11-29T15:40:00+00:00"
-  },
-  {
-   "t": "Rentenreform und Kürzungen: Die Rente war noch nie gerecht, leider",
-   "s": "Bundesarbeitsminister Alexander Schweitzer hat einen Gesetzentwurf zur Rente vorgelegt. Wichtige Gerechtigkeitsfragen bleiben dort unbeantwortet.",
-   "u": "https://taz.de/Rentenreform-und-Kuerzungen/!6234059/",
-   "q": "taz",
-   "d": "2026-11-29T14:53:00+00:00"
-  },
-  {
-   "t": "BSW und AfD in Sachsen-Anhalt: Schwänzt der BSW-Landeschef die Ministerpräsidentenwahl?",
-   "s": "AfD-Politiker Ulrich Siegmund will sich am 8. Dezember als Ministerpräsident zur Wahl stellen. Ob das BSW überhaupt vollzählig erscheint, ist unklar.",
-   "u": "https://taz.de/BSW-und-AfD-in-Sachsen-Anhalt/!6234253/",
-   "q": "taz",
-   "d": "2026-11-29T14:09:00+00:00"
-  },
-  {
-   "t": "Gender Pay Gap: Feministin wider Willen",
-   "s": "Wegen ungleicher Bezahlung zieht eine ehemalige Bürgermeisterin bis vor das Bundesverwaltungsgericht. Was das über den Gender Pay Gap erzählt.",
-   "u": "https://taz.de/Gender-Pay-Gap/!6227836/",
-   "q": "taz",
-   "d": "2026-11-29T11:03:00+00:00"
   }
  ]
 }

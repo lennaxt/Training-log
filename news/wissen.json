@@ -1,7 +1,21 @@
 {
  "name": "Wissen",
- "updated": "2026-12-02T06:55:49+00:00",
+ "updated": "2026-12-03T11:37:52+00:00",
  "items": [
+  {
+   "t": "Weltwetterorganisation: Stärkster und wohl auch längster El Niño",
+   "s": "Der aktuelle El Niño ist der stärkste und wohl auch längste, der je gemessen wurde. Die UN gehen davon aus, dass das Klimaphänomen noch bis Mai andauert. Die Folgen: mehr extreme Hitze und Regenfälle.",
+   "u": "https://www.tagesschau.de/wissen/klima/wmo-el-nino-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-03T11:20:25+00:00"
+  },
+  {
+   "t": "Lösung der Riemannschen Vermutung: Bedroht KI die Mathematik?",
+   "s": "KI-Agenten lösen mittlerweile schwierigste mathematische Probleme und stellen damit die Mathematikwelt vor eine grundsätzliche Frage: Werden Mathematikerinnen und Mathematiker bald überflüssig? Von Pascal Kiss.",
+   "u": "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-02T07:45:44+00:00"
+  },
   {
    "t": "In Deutschland haben sich 2025 mehr Menschen mit HIV neu infiziert",
    "s": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
@@ -101,13 +115,6 @@
    "d": "2026-11-23T07:46:12+00:00"
   },
   {
-   "t": "Sonde \"BepiColombo\" erreicht Merkur-Umlaufbahn",
-   "s": "Zehn Milliarden Kilometer hat \"BepiColombo\" zurückgelegt und ist endlich am Ziel angekommen: dem Merkur. Jetzt beginnt die eigentliche Arbeit der 1,7 Milliarden Euro teuren europäisch-japanischen Weltraummission.",
-   "u": "https://www.tagesschau.de/wissen/weltraum/merkur-sonde-esa-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-22T07:53:29+00:00"
-  },
-  {
    "t": "Warum die Jugend der Gen Z im Dauerkrisenmodus steckt",
    "s": "Von Kriegen bis Klimawandel - Jugendliche sehen sich stärker als frühere Generationen durch einen Mix aus Dauerkrisen bedroht. Von der Politik fühlen sie sich im Stich gelassen und fürchten um ihre Zukunft. Von Sven Kästner.",
    "u": "https://www.tagesschau.de/wissen/forschung/jugendliche-in-der-dauerkrise-100.html",
@@ -120,13 +127,6 @@
    "u": "https://www.tagesschau.de/wissen/forschung/zukunftspreis-110.html",
    "q": "Tagesschau",
    "d": "2026-11-18T19:44:46+00:00"
-  },
-  {
-   "t": "Studie: Diese Themen machen Kindern und Jugendlichen Angst",
-   "s": "Kriege, Wirtschaftskrisen, Wohnungsnot: Viele Jugendliche sorgen sich um ihre Zukunft. Das zeigt die neue COPSY-Studie. Ob Kinder dauerhaft psychisch belastet sind, hängt aber von etwas anderem ab. Von Melanie Stinn.",
-   "u": "https://www.tagesschau.de/wissen/copsy-studie-2026-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-18T15:06:36+00:00"
   },
   {
    "t": "Wie eine Zuckersteuer der Gesundheit helfen kann",

@@ -1,7 +1,21 @@
 {
  "name": "Sport",
- "updated": "2026-12-02T06:55:53+00:00",
+ "updated": "2026-12-03T11:37:55+00:00",
  "items": [
+  {
+   "t": "Parlamente in Indien: Bis zu 50 Prozent mehr Abgeordnete",
+   "s": "Wahlkreisreform ruft starke Kritik aus der Opposition und Zivilgesellschaft hervor. Sie befürchten eine Verschiebung der Machtverhältnisse.",
+   "u": "https://taz.de/Parlamente-in-Indien/!6235151/",
+   "q": "taz",
+   "d": "2026-12-02T18:55:00+00:00"
+  },
+  {
+   "t": "Deutsches Ex-Kolonalgebiet im Südpazifik: Keine Unabhängigkeit für Bougainville",
+   "s": "Papua-Neuguineas Parlament stimmt gegen die Unabhängigkeit des rohstoffreichen Bougainville. Dessen Bevölkerung hatte sich klar dafür ausgesprochen.",
+   "u": "https://taz.de/Deutsches-Ex-Kolonalgebiet-im-Suedpazifik/!6232818/",
+   "q": "taz",
+   "d": "2026-12-02T13:29:00+00:00"
+  },
   {
    "t": "Diplomatie von Autokraten: Warum Kim Jong Un mit Pomp in China empfangen wird",
    "s": "Beim ersten Staatsbesuch eines nordkoreanischen Machthabers in China seit 1982 folgt Kim Jong Uns diplomatischer Aufstieg einem bewährten Muster.",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Klimaschutz-auf-Kosten-der-Umwelt/!6224695/",
    "q": "taz",
    "d": "2026-11-21T15:00:00+00:00"
-  },
-  {
-   "t": "Sonne, Mond und Sterne: Gemeinsam im Weltraum",
-   "s": "Warum die Partnerschaft zwischen der indischen Weltraumraumorganisation ISRO und der europäischen ESA für die Erforschung des Weltraums wichtig ist.",
-   "u": "https://taz.de/Sonne-Mond-und-Sterne/!6224715/",
-   "q": "taz",
-   "d": "2026-11-21T08:00:00+00:00"
-  },
-  {
-   "t": "Memoiren von Sonia Gandhi: Bilanz aus sechs politischen Jahrzehnten",
-   "s": "Jahrzehntelang prägte Sonia Gandhi die Politik Indiens. Mit ihren Memoiren sorgt die frühere Vorsitzende der Kongresspartei für neuen Zwist mit der Regierungspartei BJP.",
-   "u": "https://taz.de/Memoiren-von-Sonia-Gandhi/!6231760/",
-   "q": "taz",
-   "d": "2026-11-20T18:55:00+00:00"
   }
  ]
 }
