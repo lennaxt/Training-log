@@ -1,10 +1,38 @@
 {
  "name": "Umwelt",
- "updated": "2026-12-04T08:44:09+00:00",
+ "updated": "2026-12-04T17:59:45+00:00",
  "items": [
   {
-   "t": "Chaos in Sachsen-Anhalt: CDU will SPD-Frau nicht",
-   "s": "Dienstag will AfD-Politiker Ulrich Siegmund Ministerpräsident von Sachsen-Anhalt werden. Nun ist eine weitere Gegenkandidatin bekanntgeworden.",
+   "t": "Regierungsbildung in Sachsen-Anhalt: Keiner will’s gewesen sein",
+   "s": "Die demokratischen Parteien in Sachsen-Anhalt wollen den ersten AfD-Regierungschef seit 1945 noch irgendwie verhindern. Oder zumindest nicht schuld an ihm sein.",
+   "u": "https://taz.de/Regierungsbildung-in-Sachsen-Anhalt/!6231932/",
+   "q": "taz",
+   "d": "2026-12-04T17:40:00+00:00"
+  },
+  {
+   "t": "Größter Binnenhafen Europas: Tariflohn nicht in Sicht",
+   "s": "Der Duisburger Hafen gehört dem Land NRW und der Stadt. Faire Gehälter will der Hafenchef trotzdem nicht zahlen – und sorgt für Streit bei der SPD.",
+   "u": "https://taz.de/Groesster-Binnenhafen-Europas/!6233676/",
+   "q": "taz",
+   "d": "2026-12-04T14:15:00+00:00"
+  },
+  {
+   "t": "Zukunft der Hochschulförderung: Schwergewichtige Beschlüsse",
+   "s": "In einer Woche könnte die AfD in Sachsen-Anhalt regieren. Indes versucht die gemeinsame Wissenschaftskonferenz, die Hochschulfinanzierung zu sichern.",
+   "u": "https://taz.de/Zukunft-der-Hochschulfoerderung/!6235747/",
+   "q": "taz",
+   "d": "2026-12-04T12:32:00+00:00"
+  },
+  {
+   "t": "Vor dem Bundesparteitag der Grünen: Sollten die Grünen sich auflösen?",
+   "s": "Ob die Grünen nach links rücken oder im Zentrum bleiben, ist irrelevant. Wer keine unfreie Gesellschaft will, muss jetzt europäische Antworten finden.",
+   "u": "https://taz.de/Wieso-ich-finde-dass-die-Gruenen-sich-aufloesen-sollten/!6231844/",
+   "q": "taz",
+   "d": "2026-12-04T10:48:00+00:00"
+  },
+  {
+   "t": "Sachsen-Anhalt: SPD-Frau will AfD verhindern",
+   "s": "Am Dienstag will Ulrich Siegmund Regierungschef von Sachsen-Anhalt werden. Nun schicken SPD und Grüne eine eigene Kandidatin gegen den Rechtsextremen ins Rennen.",
    "u": "https://taz.de/Chaos-in-Sachsen-Anhalt/!6236100/",
    "q": "taz",
    "d": "2026-12-04T08:09:00+00:00"
@@ -141,34 +169,6 @@
    "u": "https://taz.de/Freiwilliges-Gesellschaftsjahr/!6235188/",
    "q": "taz",
    "d": "2026-12-02T16:30:00+00:00"
-  },
-  {
-   "t": "SPD in Sachsen-Anhalt: Ein Bus voller Helden",
-   "s": "SPD-Bundestagsabgeordnete fahren mit Sonderbussen nach Magdeburg, um dort gegen die AfD zu protestieren. Ein schlechterer Einfall ist kaum vorstellbar.",
-   "u": "https://taz.de/SPD-in-Sachsen-Anhalt/!6235165/",
-   "q": "taz",
-   "d": "2026-12-02T16:10:00+00:00"
-  },
-  {
-   "t": "Neue Ausreiseregelung für Obdachlose: Hamburg wirbt für Herzlosigkeit",
-   "s": "Bei der Innenministerkonferenz bringt Hamburg einen Antrag ein, durch den osteuropäische Obdachlose leichter abgeschoben werden sollen.",
-   "u": "https://taz.de/Neue-Ausreiseregelung-fuer-Obdachlose/!6235125/",
-   "q": "taz",
-   "d": "2026-12-02T15:54:00+00:00"
-  },
-  {
-   "t": "Kieler Landesregierung legt Budget vor: Haushalten, als gäb’s kein Morgen",
-   "s": "Die schwarz-grüne Koalition räumt Sondertöpfe bis weit in die Zukunft leer und verkauft Vermögen. Unterm Strich bleiben trotzdem 800 Millionen Miese.",
-   "u": "https://taz.de/Kieler-Landesregierung-legt-Budget-vor/!6234706/",
-   "q": "taz",
-   "d": "2026-12-02T15:51:00+00:00"
-  },
-  {
-   "t": "Rüstungsexporte an Israel: Deutschland liefert weiter Waffen",
-   "s": "Im vergangenen Quartal lieferte Deutschland Rüstungsgüter im Wert von über 100 Millionen Euro an Israel. Das zeigt die Antwort auf eine Anfrage der Linken.",
-   "u": "https://taz.de/Ruestungsexporte-an-Israel/!6235079/",
-   "q": "taz",
-   "d": "2026-12-02T13:04:00+00:00"
   }
  ]
 }

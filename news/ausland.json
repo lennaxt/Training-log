@@ -1,13 +1,55 @@
 {
  "name": "Ausland",
- "updated": "2026-12-04T08:44:05+00:00",
+ "updated": "2026-12-04T17:59:43+00:00",
  "items": [
   {
-   "t": "Mindestens 62 Tote bei Ausschreitungen in indonesischer Provinz Papua",
-   "s": "Zwischen Separatisten der Provinz Papua und der indonesischen Regierung gibt es immer wieder Gewalt. Bei jüngsten Protesten kamen mindestens 62 Menschen ums Leben. Auslöser war ein Gerücht.",
-   "u": "https://www.tagesschau.de/ausland/asien/papua-ausschreitungen-tote-100.html",
+   "t": "In Norwegen sorgt die Besetzung des Nobelpreiskommitees für Streit",
+   "s": "Kommende Woche wird in Oslo der Friedensnobelpreis verliehen. Diesmal kam im Vorfeld Streit auf. Der Vorwurf: Das Nobelpreiskomitee sei politisch beeinflusst. Sogar US-Präsident Trump hat sich in die Debatte eingeschaltet. Von Annette Leiterer.",
+   "u": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-04T08:22:30+00:00"
+   "d": "2026-12-04T17:30:13+00:00"
+  },
+  {
+   "t": "General Breuer: \"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
+   "s": "Die aktuellen massiven Angriffe Russlands auf die Ukraine seien hochgefährlich, sagt der künftige oberste europäische NATO-Militär, General Breuer. Die NATO müsse schneller werden - damit sie von den aktuellen Ereignissen nicht überholt wird. Von S. Stuchlik.",
+   "u": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T16:07:03+00:00"
+  },
+  {
+   "t": "China schließt Golfplätze: Maßnahme zur Korruptionsbekämpfung?",
+   "s": "Behörden in China haben angeordnet, mehrere Golfplätzen zu schließen. Sie gelten als konspirative Treffpunkte. Beobachter vermuten, dass ihre Schließung Teil einer Säuberungswelle in der kommunistischen Partei ist. Von C. Kober.",
+   "u": "https://www.tagesschau.de/ausland/asien/china-golfplaetze-geschlossen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T15:44:18+00:00"
+  },
+  {
+   "t": "Jericho im Westjordanland: Wenn die Siedler kommen",
+   "s": "Anfang November übernahmen israelische Siedler Häuser und Land am Rand von Jericho. Seitdem herrscht in der Stadt im Westjordanland die Unsicherheit - die dort lebenden Palästinenser berichten von massiven Schikanen. Von J.-C. Kitzler.",
+   "u": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T15:42:33+00:00"
+  },
+  {
+   "t": "EU bezeichnet angebliches Gesprächsprotokoll als russische Propaganda",
+   "s": "Bis 2029 Krieg in der Ukraine - darauf sollen sich einem angeblichen Geprächsprotokoll zufolge London und Paris verständigt haben. Beide Länder weisen es als Fälschung zurück, die EU warnt vor russischer Propaganda.",
+   "u": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T15:18:40+00:00"
+  },
+  {
+   "t": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
+   "s": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz.",
+   "u": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T14:27:31+00:00"
+  },
+  {
+   "t": "EU zahlt Ukraine weitere Hilfsgelder",
+   "s": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T14:07:24+00:00"
   },
   {
    "t": "Nach zwei Jahren Exil: Oppositionspolitiker González in Venezuela",
@@ -15,13 +57,6 @@
    "u": "https://www.tagesschau.de/ausland/amerika/rueckkehr-gonzales-venezuela-100.html",
    "q": "Tagesschau",
    "d": "2026-12-04T07:49:50+00:00"
-  },
-  {
-   "t": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
-   "s": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz.",
-   "u": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T07:01:05+00:00"
   },
   {
    "t": "Serbiens Ex-Präsident Vucic ruft zu Wahlboykott auf",
@@ -134,41 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html",
    "q": "Tagesschau",
    "d": "2026-12-03T05:35:43+00:00"
-  },
-  {
-   "t": "US-Richter billigt 35-Millionen-Dollar-Vergleich mit Epstein-Opfern",
-   "s": "Eine Sammelklage gegen zwei Mitarbeiter des verurteilten Sexualstraftäters Epstein endet mit einem 35 Millionen Dollar schweren Vergleich: Sein früherer Anwalt und sein Buchhalter sollen den jahrelangen Missbrauch verschleiert haben.",
-   "u": "https://www.tagesschau.de/ausland/amerika/epstein-opfer-104.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T04:01:56+00:00"
-  },
-  {
-   "t": "Israelischer Historiker Moshe Zimmermann ist tot",
-   "s": "Moshe Zimmermann hatte sich der deutschen Geschichte verschrieben, studierte und lehrte sie. Als Sohn jüdischer Flüchtlinge blickte er dabei vor allem auf das Leben der Juden in Deutschland. Nun ist der Historiker mit 82 Jahren gestorben.",
-   "u": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T03:13:58+00:00"
-  },
-  {
-   "t": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
-   "s": "Russland hat die Ukraine mit einer weiteren schweren Angriffswelle überzogen. In Kiew wurden mindestens acht Menschen getötet, eine Drohne schlug nahe der deutschen Botschaft ein. Auch in anderen Landesteilen kamen Menschen ums Leben.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
-   "q": "Tagesschau",
-   "d": "2026-12-02T21:28:40+00:00"
-  },
-  {
-   "t": "Eiseskälte in Bulgarien - und Tausende ohne Heizung und Warmwasser",
-   "s": "Rund 22.500 Haushalte stehen derzeit allein in Sofia ohne Heizung und Warmwasser da - inmitten eisiger Temperaturen und Schneechaos. Bulgariens Strom- und Fernwärmenetz ist marode und müsste dringend saniert werden. Von Silke Hahne",
-   "u": "https://www.tagesschau.de/ausland/europa/bulgarien-krise-strom-fernwaerme-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-02T17:09:04+00:00"
-  },
-  {
-   "t": "Sturmtief mit Starkregen setzt Flüchtlingscamps im Gazastreifen unter Wasser",
-   "s": "Heftige Unwetter verschärfen die Not der Menschen im Gazastreifen. Zelte wurden überflutet und bereits beschädigte Gebäude drohen komplett einzustürzen. Für die kommenden Tage ist weiterer Regen angekündigt.",
-   "u": "https://www.tagesschau.de/ausland/asien/gaza-unwetter-ueberflutungen-fluechtlingslager-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-02T16:24:08+00:00"
   }
  ]
 }

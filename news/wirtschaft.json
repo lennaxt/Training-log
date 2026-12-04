@@ -1,13 +1,76 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-04T08:44:07+00:00",
+ "updated": "2026-12-04T17:59:44+00:00",
  "items": [
   {
-   "t": "Marktbericht: Anleger warten auf US-Jobdaten",
-   "s": "Vor dem monatlichen US-Arbeitsmarktbericht dürften sich die Anleger zurückhalten. Er hat große Bedeutung für die Geldpolitik der US-Notenbank. Ist der Jobmarkt zu stark, könnte das den Aktienmarkt belasten.",
+   "t": "Marktbericht: Anleger wagen sich wieder vor",
+   "s": "Der DAX hat zum Wochenschluss der KI-Unsicherheit an der Wall Street getrotzt. Der Leitindex beendete eine erfolgreiche Börsenwoche und nähert sich wieder der Marke von 26.000 Punkten an.",
    "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-04T06:29:50+00:00"
+   "d": "2026-12-04T17:18:11+00:00"
+  },
+  {
+   "t": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
+   "s": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter auch die Kapitäne.",
+   "u": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T16:07:03+00:00"
+  },
+  {
+   "t": "Droht dem Bitcoin jetzt der Crash?",
+   "s": "Der Bitcoin bleibt auch nach dem jüngsten heftigen Kursrutsch unter Druck. Risiken bei der Datenverschlüsselung sorgen für viel Verunsicherung. Sind Kryptowährungen insgesamt bedroht? Die wichtigsten Fragen und Antworten.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T14:57:25+00:00"
+  },
+  {
+   "t": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
+   "s": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz.",
+   "u": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T14:27:31+00:00"
+  },
+  {
+   "t": "OECD warnt vor KI-Risiken für Weltwirtschaft",
+   "s": "Künstlichen Intelligenz berge erhebliche Risiken und könne \"realen Schaden\" anrichten, warnt die Industrieländer-Organisation OECD - auch wenn sie gleichzeitig zu Wirtschaftswachstum führe.",
+   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/oecd-konjunkturprognose-ki-gefahr-weltwirtschaft-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T13:46:29+00:00"
+  },
+  {
+   "t": "Marktbericht: Anthropic steigt in den Nasdaq 100 auf",
+   "s": "Mit Anthropic steigt nach SpaceX ein weiterer Tech-Riese in den US-Auswahlindex Nasdaq 100 auf. OpenAI ist auf dem Sprung, musste aber zuletzt Rückschläge hinnehmen.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-anthropic-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T13:26:01+00:00"
+  },
+  {
+   "t": "Koalition einigt sich auf Änderungen an Pflegereform",
+   "s": "Die Pflegeversicherung ist in der Krise - und die Regierung sucht nach Lösungen. Nach Protesten gegen erste Sparpläne haben die Fraktionen nachgebessert: Die Verhinderungspflege bleibt, wird aber begrenzt. Für den Pflegegrad 1 gibt es Aufschub.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T12:45:29+00:00"
+  },
+  {
+   "t": "Nord-Süd-\"Stromautobahn\" Ultranet geht in Betrieb",
+   "s": "Der Ausbau der Stromnetze kommt voran: Die 340 Kilometer lange Ultranet-Leitung ist symbolisch in Betrieb genommen worden. Sie soll Strom von NRW nach Baden-Württemberg transportieren - und später Windenergie von der Küste.",
+   "u": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T11:34:42+00:00"
+  },
+  {
+   "t": "Facharzttermin in sieben Tagen - was ist geplant?",
+   "s": "Gesundheitsminister Linnemann plant eine gesetzliche Garantie für einen dringenden Facharzttermin binnen sieben Tagen. Wie soll das Ganze funktionieren, welche Rolle käme den Hausärzten zu - und ab wann könnte die Regelung greifen? Ein Überblick.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/facharzttermine-garantie-plaene-linnemann-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T10:53:33+00:00"
+  },
+  {
+   "t": "Update Wirtschaft vom 04.12.2026",
+   "s": "Update Wirtschaft vom 04.12.2026",
+   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1694992.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T09:27:52+00:00"
   },
   {
    "t": "Kampf gegen Russlands Schattenflotte: Warum die Ölpreise 2027 sinken könnten",
@@ -29,13 +92,6 @@
    "u": "https://www.tagesschau.de/video/video-1694764.html",
    "q": "Tagesschau",
    "d": "2026-12-03T19:04:11+00:00"
-  },
-  {
-   "t": "Marktbericht: DAX-Erholung gerät ins Stocken",
-   "s": "Mit Blick auf den Kursrutsch beim Bitcoin und weiter steigende Zinsen haben sich die Anlegerinnen und Anleger heute zurückgehalten. Der DAX hat seine Erholung unterbrochen und kaum verändert geschlossen.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T17:19:18+00:00"
   },
   {
    "t": "Zahl der Milliardäre laut Großbank UBS weltweit auf Rekordhoch",
@@ -94,13 +150,6 @@
    "d": "2026-12-03T09:47:12+00:00"
   },
   {
-   "t": "Update Wirtschaft vom 03.12.2026",
-   "s": "Update Wirtschaft vom 03.12.2026",
-   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1694340.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T09:37:25+00:00"
-  },
-  {
    "t": "Was Anleger von Warren Buffett lernen können",
    "s": "Warren Buffett prägte Generationen von Anlegern. Mit der Idee des \"Value Investing\" baute er Berkshire Hathaway zur Rendite-Maschine auf - und zeigte, dass Kapitalismus und Menschlichkeit zusammenpassen. Von Constantin Röse.",
    "u": "https://www.tagesschau.de/wirtschaft/warren-buffet-anleger-lernen-100.html",
@@ -120,55 +169,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/verbraucher/dhl-pakete-rekord-100.html",
    "q": "Tagesschau",
    "d": "2026-12-02T14:30:26+00:00"
-  },
-  {
-   "t": "Wie Deutschlands Schulden andere Eurostaaten belasten",
-   "s": "Die Bundesregierung setzt auf neue Schulden, um die Wirtschaft anzukurbeln. Diese Strategie könnte nicht nur Deutschland, sondern auch die übrigen Staaten im Währungsraum teuer zu stehen kommen. Von Angela Göpfert.",
-   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/staatsschulden-deutschland-europa-zinsen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-02T12:13:03+00:00"
-  },
-  {
-   "t": "Haushalte haben 2025 mehr Heizenergie verbraucht",
-   "s": "Der kältere Winter hat die Heizkosten und den Energieverbrauch im vergangenen Jahr steigen lassen. Für viele Menschen in Deutschland ist das Heizen ein finanzielles Problem.",
-   "u": "https://www.tagesschau.de/wirtschaft/energie/heizen-heizkosten-waermemonitor-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-02T09:10:28+00:00"
-  },
-  {
-   "t": "US-Investor Buffett ist tot: Bodenständig - und sehr, sehr reich",
-   "s": "Sein Spitzname \"Orakel von Omaha\" zeugte von seinem legendären Ruf: Warren Buffett ist mit 96 Jahren gestorben. Der US-Investor und -Wohltäter war reich wie sonst fast niemand - und lebte doch bescheiden. Von N. Barth.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-02T06:46:37+00:00"
-  },
-  {
-   "t": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang",
-   "s": "Fast zwölf Stunden haben Abgeordnete im US-Kongress den Nvidia-Chef Huang befragt. Mit ernüchterndem Ergebnis: Bei entscheidenden Punkten habe Huang oft darauf verwiesen, sich nicht erinnern zu können.",
-   "u": "https://www.tagesschau.de/ausland/amerika/huang-anhoerung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-02T06:32:51+00:00"
-  },
-  {
-   "t": "Reaktionen auf Ford-Produktionsstopp in Köln: \"Die Entscheidung von Ford ist bitter\"",
-   "s": "Dass Ford die Produktion am Standort Köln einstellen will, sorgt in der Politik für Bestürzung. NRW-Wirtschaftsministerin Neubaur appellierte an die Verantwortung des Unternehmens - und sicherte den Beschäftigten Hilfe zu.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/ford-aus-reaktionen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-01T20:21:54+00:00"
-  },
-  {
-   "t": "Was der Produktionsstopp bei Ford für Köln und die Region bedeutet",
-   "s": "In Köln endet ein Stück Industriegeschichte: Ab 2028 will Ford dort keine Autos mehr produzieren. Etwa 2.300 Stellen fallen weg. Ein Schlag für die Belegschaft - und ein Problem für die ganze Stadt. Von Katharina Spreier und Jens Gleisberg.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-01T18:26:56+00:00"
-  },
-  {
-   "t": "Fast jeder dritte Personaler stellt keine Berufseinsteiger ein",
-   "s": "Die Jobsuche wird gerade für junge Menschen immer schwerer, denn Personaler verzichten bei Neueinstellungen vor allem auf Berufseinsteiger. Dabei spielt nicht nur KI eine wichtige Rolle.",
-   "u": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-01T12:00:43+00:00"
   }
  ]
 }

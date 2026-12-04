@@ -1,7 +1,14 @@
 {
  "name": "Kultur",
- "updated": "2026-12-04T08:44:10+00:00",
+ "updated": "2026-12-04T17:59:46+00:00",
  "items": [
+  {
+   "t": "Grüner Wasserstoff aus Chile: Windige Spekulation in Patagonien",
+   "s": "Chile versprach Europa günstigen grünen Wasserstoff aus Patagonien. Doch trotz genehmigter Projekte gibt es bisher keinen einzigen Abnehmer.",
+   "u": "https://taz.de/Gruener-Wasserstoff-aus-Chile/!6233280/",
+   "q": "taz",
+   "d": "2026-12-04T11:00:00+00:00"
+  },
   {
    "t": "Nach zwei Jahren Exil: Oppositionspolitiker González zurück in Venezuela",
    "s": "Erst kehrte Corina Machado nach Venezuela zurück. Jetzt ist auch der frühere Präsidentschaftskandidat González aus dem Exil heimgekehrt.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Friedensgericht-in-Kolumbien/!6232541/",
    "q": "taz",
    "d": "2026-11-24T08:11:00+00:00"
-  },
-  {
-   "t": "Streit um Staatshaushalt in Brasilien: Lula beim Wort genommen",
-   "s": "Studierende demonstrieren gegen die von der Regierung Lula geplante Haushaltsanpassung. Er hatte versprochen, stärker auf das Volk hören zu wollen.",
-   "u": "https://taz.de/Streit-um-Staatshaushalt-in-Brasilien/!6232287/",
-   "q": "taz",
-   "d": "2026-11-22T19:32:00+00:00"
   }
  ]
 }
