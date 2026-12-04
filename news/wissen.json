@@ -1,7 +1,21 @@
 {
  "name": "Wissen",
- "updated": "2026-12-03T11:37:52+00:00",
+ "updated": "2026-12-04T08:44:08+00:00",
  "items": [
+  {
+   "t": "Facharzt-Termine & IGel-Leistungen",
+   "s": "Wer besonders dringend einen Facharzt-Termin braucht, soll in Zukunft höchstens 7 Tage warten. Der Medizinische Dienst des Bundes übt Kritik an sogenannten IGel-Leistungen: individuelle Gesundheitsleistungen, für die Patienten selber zahlen müssen.",
+   "u": "https://www.tagesschau.de/video/video-1694796.html",
+   "q": "Tagesschau",
+   "d": "2026-12-03T20:20:52+00:00"
+  },
+  {
+   "t": "Bundesgericht: Nachweis über Masernimpfung für Schulkinder verpflichtend",
+   "s": "Die Masernschutzpflicht für Schulkinder ist rechtens. Das hat das Bundesverwaltungsgericht entschieden. Wenn ein Kind aus medizinischen Gründen nicht geimpft werden kann, müssen Eltern ein ausreichendes Attest vorlegen.",
+   "u": "https://www.tagesschau.de/wissen/gesundheit/masern-impfnachweis-pflicht-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-03T17:14:48+00:00"
+  },
   {
    "t": "Weltwetterorganisation: Stärkster und wohl auch längster El Niño",
    "s": "Der aktuelle El Niño ist der stärkste und wohl auch längste, der je gemessen wurde. Die UN gehen davon aus, dass das Klimaphänomen noch bis Mai andauert. Die Folgen: mehr extreme Hitze und Regenfälle.",
@@ -87,13 +101,6 @@
    "d": "2026-11-23T16:41:34+00:00"
   },
   {
-   "t": "KI-Pioniere streiten über die Risiken",
-   "s": "Wie groß sind die Gefahren Künstlicher Intelligenz? Eine neue ARD-Dokumentation zeigt, wie gegensätzlich die Positionen von KI-Experten sind - auch bei Wissenschaftlern, die der Technologie den Weg bereitet haben. Von Philipp Grüll.",
-   "u": "https://www.tagesschau.de/wissen/ki-letzte-erfindung-der-menschheit-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-23T14:42:41+00:00"
-  },
-  {
    "t": "Weltklimakonferenz ohne Abschlusserklärung",
    "s": "Die Klimakonferenz COP31 ist ohne gemeinsame Abschlusserklärung zu Ende gegangen. In dem Entwurf wurde auf Druck von Öl-Förderländern wie Saudi-Araben und Russland ein Ausstieg aus Kohle, Öl und Gas nicht einmal erwähnt.",
    "u": "https://www.tagesschau.de/video/video-1688464.html",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/wissen/gesundheit/who-antibiotika-resistenzen-100.html",
    "q": "Tagesschau",
    "d": "2026-11-16T11:21:05+00:00"
-  },
-  {
-   "t": "Illegale Drogen in Vapes - \"Baller-Liquids\" gefährden Jugendliche",
-   "s": "Sie fallen nicht auf und sind einfach zu bekommen: sogenannte Baller-Liquids - starke Drogen für die E-Zigarette. Die Flüssigkeiten werden gezielt an Teenager verkauft. Doch ihr schneller Rausch kann lebensbedrohlich sein. Von Jenny Witt.",
-   "u": "https://www.tagesschau.de/wissen/gesundheit/vapes-baller-liquids-drogen-jugendliche-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-15T04:11:26+00:00"
   }
  ]
 }

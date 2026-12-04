@@ -1,20 +1,90 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-03T11:37:51+00:00",
+ "updated": "2026-12-04T08:44:07+00:00",
  "items": [
+  {
+   "t": "Marktbericht: Anleger warten auf US-Jobdaten",
+   "s": "Vor dem monatlichen US-Arbeitsmarktbericht dürften sich die Anleger zurückhalten. Er hat große Bedeutung für die Geldpolitik der US-Notenbank. Ist der Jobmarkt zu stark, könnte das den Aktienmarkt belasten.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T06:29:50+00:00"
+  },
+  {
+   "t": "Kampf gegen Russlands Schattenflotte: Warum die Ölpreise 2027 sinken könnten",
+   "s": "Der Westen will den Druck auf Russlands Schattenflotte erhöhen. Die Entwicklung am weltweiten Ölmarkt könnte dabei helfen. Ein Überangebot würde Moskaus Öleinnahmen schmälern - und Benzin, Diesel und Heizöl günstiger machen. Von Angela Göpfert.",
+   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/oelpreis-prognose-2027-russland-schattenflotte-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T05:23:01+00:00"
+  },
+  {
+   "t": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
+   "s": "Es klingt wie ein James-Bond-Film: Geld, Macht und eine Affäre mit einer Spionin. Vor dem US-Senat räumte Nvidia-Chef Huang ein, dass seine Chips illegal nach China gelangten. Und wie stark war der Druck des Weißen Hauses für seine Rückkehr?",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-03T20:10:25+00:00"
+  },
+  {
+   "t": "Wirtschaft vor acht vom 03.12.2026",
+   "s": "Wirtschaft vor acht vom 03.12.2026",
+   "u": "https://www.tagesschau.de/video/video-1694764.html",
+   "q": "Tagesschau",
+   "d": "2026-12-03T19:04:11+00:00"
+  },
+  {
+   "t": "Marktbericht: DAX-Erholung gerät ins Stocken",
+   "s": "Mit Blick auf den Kursrutsch beim Bitcoin und weiter steigende Zinsen haben sich die Anlegerinnen und Anleger heute zurückgehalten. Der DAX hat seine Erholung unterbrochen und kaum verändert geschlossen.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html",
+   "q": "Tagesschau",
+   "d": "2026-12-03T17:19:18+00:00"
+  },
+  {
+   "t": "Zahl der Milliardäre laut Großbank UBS weltweit auf Rekordhoch",
+   "s": "Die Superreichen werden immer reicher - und es gibt immer mehr von ihnen. Das hat die Schweizer Großbank UBS in einer Studie errechnet. Demnach leben weltweit mehr als 3.000 Milliardäre, knapp 200 von ihnen in Deutschland.",
+   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-03T16:41:49+00:00"
+  },
+  {
+   "t": "UniCredit will Misstrauensvotum gegen ganzen Commerzbank-Vorstand",
+   "s": "Die UniCredit erhöht vor der außerordentlichen Hauptversammlung der Commerzbank den Druck auf deren Vorstände. Die italienische Großbank will die Aktionäre über einen Vertrauensentzug abstimmen lassen.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-hauptversammlung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-03T16:04:18+00:00"
+  },
+  {
+   "t": "Medizinischer Dienst kritisiert fragwürdiges Geschäft mit IGeL-Leistungen",
+   "s": "Das Geschäft mit Selbstzahlerleistungen in Arztpraxen boomt. Gesetzlich Versicherte geben jährlich Milliarden Euro für IGeL-Leistungen aus. Doch viele sind mehr als fragwürdig, so der Medizinische Dienst. Von Andre Kartschall.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/umstrittene-igel-leistungen-gesundheit-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-03T15:53:13+00:00"
+  },
+  {
+   "t": "Greenpeace: Verheerendes Umweltzeugnis für KI-Rechenzentren",
+   "s": "Immer mehr KI-Rechenzentren werden gebaut - häufig auf Kosten der Umwelt. Greenpeace hat untersucht, wie 33 Projekte in Deutschland nach ökologischen und sozialen Kriterien abschneiden. Das Ergebnis: bemerkenswert schlecht.",
+   "u": "https://www.tagesschau.de/wirtschaft/greenpeace-kritik-rechenzentren-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-03T15:09:54+00:00"
+  },
+  {
+   "t": "Im November mehr reine E-Autos als Hybride verkauft",
+   "s": "Deutschlands Autofahrer steigen zunehmend auf Elektro um: Im November wurden mehr Autos ausschließlich mit E-Antrieb als Hybridfahrzeuge neu zugelassen. Benziner und Diesel verlieren weiter an Bedeutung.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-03T13:35:26+00:00"
+  },
+  {
+   "t": "EU droht Meta mit Milliardenstrafe wegen betrügerischer Werbeanzeigen",
+   "s": "Falsche Shops auf Facebook, Fake-Profile von Promis auf Instagram: Häufig fallen Nutzer auf solche Werbeanzeigen rein. Die EU wirft dem Mutterkonzern Meta vor, zu wenig dagegen zu unternehmen - und droht mit einer Milliardenstrafe.",
+   "u": "https://www.tagesschau.de/wirtschaft/digitales/eu-strafandrohung-meta-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-03T12:33:16+00:00"
+  },
   {
    "t": "Strompreis steigt auf Rekordhoch",
    "s": "Die Strompreise an der Börse erreichen heute einen Rekordwert für das laufende Jahr. Gerade Verbraucher mit dynamischen Tarifen sollten deshalb auf ihren Verbrauch achten.",
    "u": "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html",
    "q": "Tagesschau",
    "d": "2026-12-03T11:05:25+00:00"
-  },
-  {
-   "t": "Marktbericht: US-Geldpolitik steht im Fokus der Anleger",
-   "s": "Der DAX rückt weiter vor - trotz schwacher US-Technologietitel. Vor dem US-Arbeitsmarktbericht am Freitag könnten die Anleger aber eher zurückhaltend bleiben.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T09:48:37+00:00"
   },
   {
    "t": "Nvidia-Chefjurist bringt Konzernchef Huang unter Druck",
@@ -29,13 +99,6 @@
    "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1694340.html",
    "q": "Tagesschau",
    "d": "2026-12-03T09:37:25+00:00"
-  },
-  {
-   "t": "Wirtschaft vor acht vom 02.12.2026",
-   "s": "Wirtschaft vor acht vom 02.12.2026",
-   "u": "https://www.tagesschau.de/video/video-1694128.html",
-   "q": "Tagesschau",
-   "d": "2026-12-02T18:55:29+00:00"
   },
   {
    "t": "Was Anleger von Warren Buffett lernen können",
@@ -106,69 +169,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.html",
    "q": "Tagesschau",
    "d": "2026-12-01T12:00:43+00:00"
-  },
-  {
-   "t": "US-Autohersteller Ford beendet 2028 Autoproduktion in Köln",
-   "s": "Der US-Autobauer Ford stellt seine Fahrzeugproduktion 2028 in Köln ein. Etwa 2.300 Jobs sind betroffen. Ford begründet den Schritt mit anhaltenden Verlusten. Damit endet die rund 100-jährige Produktion von Ford-Fahrzeugen in Deutschland.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-01T11:35:39+00:00"
-  },
-  {
-   "t": "Lufthansa und Flugbegleitergewerkschaft UFO erzielen Tarifeinigung",
-   "s": "Mehrfach hatten Flugbegleiter gestreikt - nun konnten sie sich mit der Lufthansa einigen: Die Gewerkschaft UFO verkündete ein Ende des Tarifkonflikts. Das Kabinenpersonal soll mehr Lohn und mehr Schutz bekommen.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-tarifeinigung-102.html",
-   "q": "Tagesschau",
-   "d": "2026-12-01T11:27:15+00:00"
-  },
-  {
-   "t": "Schokolade, Kekse und Nüsse vor Nikolaustag günstiger",
-   "s": "Schokolade, Obst, Nüsse: Pünktlich zu Beginn der Weihnachtszeit sind die Preise für Süßwaren gesunken. Käufer müssen allerdings genau hinschauen, denn es gibt deutliche Unterschiede.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-suessigkeiten-preise-schokolade-kekse-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-01T09:21:26+00:00"
-  },
-  {
-   "t": "Travel Tuesday: Was hinter dem Rabatt-Tag der Reisebranche steckt",
-   "s": "Nach Black Friday und Cyber Monday soll der Travel Tuesday Menschen zur frühzeitigen Urlaubsbuchung bewegen. Reiseveranstalter und Buchungsportale locken mit Sonderangeboten. Was steckt dahinter? Von Michelle Goddemeier.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/travel-tuesday-rabatte-urlaubsreisen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-01T09:10:38+00:00"
-  },
-  {
-   "t": "Warum sich KI nur schwer kontrollieren lässt",
-   "s": "Die Fortschritte bei Künstlicher Intelligenz sind rasant. Das wirft Fragen nach Kontrolle und Regulierung auf. Die Branche setzt dabei vor allem auf Selbstregulierung. Wie effektiv ist das? Von L.-M. Hiltscher.",
-   "u": "https://www.tagesschau.de/wirtschaft/digitales/ki-regulierung-grenzen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-01T07:04:17+00:00"
-  },
-  {
-   "t": "Nebenkostenabrechnung, Bahnfahren, Weihnachten – Das ändert sich im Dezember!",
-   "s": "Für viele gilt: Die Nebenkostenabrechnung für 2025 muss bis zum 31. Dezember zugestellt sein. Damit Weihnachtspost pünktlich ankommt, sollten Fristen beachtet werden. Bei der DB gilt ab 13. Dezember ein neuer Fahrplan.",
-   "u": "https://www.mdr.de/ratgeber/neu-ab/vermieter-geschenke-heizung,aenderungen-dezember-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-30T13:04:51+00:00"
-  },
-  {
-   "t": "Hype um Anthropic und Co: Platzt die KI-Blase?",
-   "s": "Gewaltige Kosten, riskante Finanzierung, Billig-Konkurrenz aus China: Wie stabil ist der Boom US-amerikanischer KI-Firmen? Ökonomen sind sich uneins.",
-   "u": "https://www.deutschlandfunk.de/ki-blase-anthropic-openai-aktien-risiko-wirtschaft-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-11-26T15:09:00+00:00"
-  },
-  {
-   "t": "Lehrstellen bleiben frei – und trotzdem finden Jugendliche keinen Platz",
-   "s": "Zehntausende Ausbildungsplätze bleiben unbesetzt, während ebenso viele junge Menschen keine Stelle finden. Warum kommen Betriebe und Bewerber nicht zusammen?",
-   "u": "https://www.deutschlandfunk.de/lehrstellen-frei-jugendliche-finden-keinen-ausbildungsplatz-mismatch-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-11-24T12:50:00+00:00"
-  },
-  {
-   "t": "Rückkehr von Nvidia-Chef – Vertane Chance für einen Neuanfang",
-   "s": "Die Rückkehr von Jensen Huang an die Spitze des Chipherstellers Nvidia zeigt, dass der Verhaltenskodex zwar für die Beschäftigten, nicht aber für den Mann an der Spitze gilt. Die Chance für einen Neuanfang ohne Personenkult ist damit vertan.Von Mischa Ehrhardt",
-   "u": "https://www.deutschlandfunk.de/kommentar-nvidia-chef-rueckkehr-vertane-chance-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-11-24T11:10:00+00:00"
   }
  ]
 }

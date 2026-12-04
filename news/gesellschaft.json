@@ -1,9 +1,16 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-03T11:37:53+00:00",
+ "updated": "2026-12-04T08:44:09+00:00",
  "items": [
   {
-   "t": "Nach Einsatz von Tränengas: Zyklusstörungen und Fehlgeburten",
+   "t": "Russischer Großangriff auf Kyjiw: Brennende Autos, blutüberströmte Menschen",
+   "s": "In der ukrainischen Hauptstadt sind durch jüngste russische Angriffe mindestens 19 Menschen ums Leben gekommen. Auch die deutsche Botschaft wurde beschädigt.",
+   "u": "https://taz.de/Russischer-Grossangriff-auf-Kyjiw/!6235687/",
+   "q": "taz",
+   "d": "2026-12-03T15:04:00+00:00"
+  },
+  {
+   "t": "Tränengas-Einsatz in Frankreich: Zyklusstörungen und Fehlgeburten",
    "s": "Nach den Protesten in Frankreich berichten Tausende Menschen von Zyklusstörungen. Ein Kollektiv fordert Untersuchungen – und ein Verbot von Tränengas.",
    "u": "https://taz.de/Proteste-in-Frankreich/!6235645/",
    "q": "taz",
@@ -17,8 +24,8 @@
    "d": "2026-12-03T09:25:00+00:00"
   },
   {
-   "t": "+++ Nachrichten im Ukrainekrieg +++: Bundesregierung bestellt russischen Botschafter ein",
-   "s": "Drohneneinschlag in der Nähe der Deutschen Botschaft in Kyjiw hat diplomatische Folgen. Greenpeace hat die Schattenflotte kartiert.",
+   "t": "+++ Nachrichten im Ukrainekrieg +++: Pistorius ermahnt Putin auf Russisch",
+   "s": "Nach dem Drohneneinschlag bei der Deutschen Botschaft in Kyjiw hat die Bundesregierung den russischen Botschafter einbestellt. Greenpeace hat die Schattenflotte kartiert.",
    "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6235619/",
    "q": "taz",
    "d": "2026-12-03T06:59:00+00:00"
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Spanien-nach-Wahlergebnis/!6234532/",
    "q": "taz",
    "d": "2026-11-30T16:41:00+00:00"
-  },
-  {
-   "t": "Sarkozy-Berufung gescheitert: No merci",
-   "s": "Nicolas Sarkozy ist auch vom Berufungsgericht zu fünf Jahren Haft verurteilt worden. Ob er wirklich zurück ins Gefängnis muss, entscheidet sich noch.",
-   "u": "https://taz.de/Sarkozy-Berufung-gescheitert/!6234536/",
-   "q": "taz",
-   "d": "2026-11-30T16:27:00+00:00"
   }
  ]
 }
