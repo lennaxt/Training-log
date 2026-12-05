@@ -1,7 +1,21 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-05T11:59:01+00:00",
+ "updated": "2026-12-05T22:19:01+00:00",
  "items": [
+  {
+   "t": "+++ Nachrichten im Ukrainekrieg +++: Kreml bezeichnet Gespräche mit den Europäern als „sinnlos“",
+   "s": "Die Einschätzung Moskaus bezieht sich auf ein im Netz kursierendes Dokument zweifelhafter Herkunft. Die EU fragt sich: Sind die jüngsten russischen Angriffe als Kriegsverbrechen zu werten?",
+   "u": "https://taz.de/-Nachrichten-im-Ukrainekrieg-/!6236414/",
+   "q": "taz",
+   "d": "2026-12-05T14:35:00+00:00"
+  },
+  {
+   "t": "Rechter Wahlerfolg in Spanien: Der Machismo ist zurück",
+   "s": "Der spanische Regierungschef Pedro Sánchez unterliegt den Rechten. Damit verliert Europa seine letzte linke Ikone. Die Folgen sind gravierend.",
+   "u": "https://taz.de/Spaniens-Regierungschef-abgewaehlt/!6231899/",
+   "q": "taz",
+   "d": "2026-12-05T13:50:00+00:00"
+  },
   {
    "t": "Advent im Ukrainekrieg: „Das Fest kann uns niemand nehmen“",
    "s": "Inmitten russischer Angriffe und Stromausfälle wird in Kyjiw der größte Weihnachtsbaum des Landes aufgestellt. Er wird von innen leuchten, für Licht und Hoffnung.",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Gelenkte-Justiz-in-der-Tuerkei/!6234793/",
    "q": "taz",
    "d": "2026-12-01T13:41:00+00:00"
-  },
-  {
-   "t": "Palästina-Protest in London: „Süßigkeiten unterstützen den Genozid“",
-   "s": "In London gab es organisierte Störaktionen in Geschäften, denen Verbindungen zu Israel vorgeworfen werden. Das beunruhigt die jüdische Gemeinschaft.",
-   "u": "https://taz.de/Palaestina-Protest-in-London/!6234790/",
-   "q": "taz",
-   "d": "2026-12-01T13:18:00+00:00"
-  },
-  {
-   "t": "Estnisch-russische Grenze: Trauer, Enttäuschung und Tränen",
-   "s": "Der Grenzübergang der estnischen Stadt Narva nach Russland ist geschlossen – offiziell aus Gründen der nationalen Sicherheit. Ausnahmen für Familien sind nicht vorgesehen.",
-   "u": "https://taz.de/Estnisch-russische-Grenze/!6234749/",
-   "q": "taz",
-   "d": "2026-12-01T13:14:00+00:00"
   }
  ]
 }

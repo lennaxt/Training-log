@@ -1,7 +1,14 @@
 {
  "name": "Sport",
- "updated": "2026-12-05T11:59:03+00:00",
+ "updated": "2026-12-05T22:19:03+00:00",
  "items": [
+  {
+   "t": "Terroranschlag auf Mine in Pakistan: Mehrere Tote, Ausländer als Geiseln genommen",
+   "s": "Auf dem Gelände eines Bergbauprojekts im pakistanischen Belutschistan sind mindestens fünf Menschen getötet worden. Eine separatistische Organisation hat sich zu der Tat bekannt.",
+   "u": "https://taz.de/Terroranschlag-auf-Mine-in-Pakistan/!6236415/",
+   "q": "taz",
+   "d": "2026-12-05T14:39:00+00:00"
+  },
   {
    "t": "Parlamente in Indien: Bis zu 50 Prozent mehr Abgeordnete",
    "s": "Wahlkreisreform ruft starke Kritik aus der Opposition und Zivilgesellschaft hervor. Sie befürchten eine Verschiebung der Machtverhältnisse.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Zertifizierung-fuer-Export-nach-Europa/!6224693/",
    "q": "taz",
    "d": "2026-11-22T11:00:00+00:00"
-  },
-  {
-   "t": "Klimaschutz auf Kosten der Umwelt: Ökologisches Dilemma an der Bucht von Bengalen",
-   "s": "Grüner Wasserstoff und Ammoniak aus Indien sollen Europas Industrie klimafreundlicher machen. Doch die geplante Anlage macht lokalen Fischern Sorgen.",
-   "u": "https://taz.de/Klimaschutz-auf-Kosten-der-Umwelt/!6224695/",
-   "q": "taz",
-   "d": "2026-11-21T15:00:00+00:00"
   }
  ]
 }

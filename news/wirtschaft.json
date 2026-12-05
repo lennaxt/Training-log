@@ -1,7 +1,21 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-05T11:58:58+00:00",
+ "updated": "2026-12-05T22:18:59+00:00",
  "items": [
+  {
+   "t": "Mercedes-Benz will alle deutschen Werke erhalten",
+   "s": "Seit Wochen gibt es Streit bei Mercedes-Benz: Das Unternehmen will sparen, die Arbeitnehmer sind besorgt. Auch Werksschließungen standen zuletzt im Raum. Die sind nun vom Tisch. Beide Seiten einigten sich auf einen Kompromiss. Wie sieht er aus?",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-05T17:24:38+00:00"
+  },
+  {
+   "t": "Hintergrund: Irrtümer beim Stromsparen - und wie es richtig geht",
+   "s": "In der kalten Jahreszeit steigt der Stromverbrauch. Wer Geld sparen will, sollte den Energieverbrauch seiner Haushaltsgeräte reduzieren. Verbraucherschützer sagen: Das ist oft ziemlich einfach. Von Philipp Wundersee.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/stromsparen-heizen-tipps-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-05T15:10:56+00:00"
+  },
   {
    "t": "Die tragbare Mine",
    "s": "Altbatterien gelten als \"Urban Mine\": eine wertvolle Rohstoffquelle. In ihnen stecken wertvolle Metalle, die sich recyceln lassen. Eine neue Studie zeigt jedoch, dass dieses Potenzial bislang nur unzureichend genutzt wird.Von Jonas Kyora",
@@ -155,20 +169,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjurist-us-kongress-100.html",
    "q": "Tagesschau",
    "d": "2026-12-03T09:47:12+00:00"
-  },
-  {
-   "t": "Was Anleger von Warren Buffett lernen können",
-   "s": "Warren Buffett prägte Generationen von Anlegern. Mit der Idee des \"Value Investing\" baute er Berkshire Hathaway zur Rendite-Maschine auf - und zeigte, dass Kapitalismus und Menschlichkeit zusammenpassen. Von Constantin Röse.",
-   "u": "https://www.tagesschau.de/wirtschaft/warren-buffet-anleger-lernen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-02T18:06:32+00:00"
-  },
-  {
-   "t": "Ford, Opel, VW: Was Regionen bleibt, wenn das Werk schließt",
-   "s": "Ford beendet nach fast 100 Jahren die Produktion in Köln. Was wird aus einer Region, wenn der Autobauer die Bänder stoppt? Antworten lassen sich am ehemalige Opel-Standort Bochum und in der \"VW-Stadt\" Zwickau finden.",
-   "u": "https://www.deutschlandfunk.de/ford-koeln-autoindustrie-werksschliessung-vw-zwickau-opel-bochum-strukturwandel-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-02T17:39:00+00:00"
   }
  ]
 }

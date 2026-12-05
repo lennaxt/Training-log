@@ -1,7 +1,21 @@
 {
  "name": "Kultur",
- "updated": "2026-12-05T11:59:02+00:00",
+ "updated": "2026-12-05T22:19:02+00:00",
  "items": [
+  {
+   "t": "Rechenzentren in Mexiko: Wer profitiert wirklich?",
+   "s": "Rechenzentren versprechen Milliardeninvestitionen und technologischen Fortschritt. Doch der Ausbau der Branche belastet Wasser- und Energieressourcen.",
+   "u": "https://taz.de/Rechenzentren-in-Mexiko/!6233286/",
+   "q": "taz",
+   "d": "2026-12-05T17:00:00+00:00"
+  },
+  {
+   "t": "+++ USA unter Trump +++: Ehemaliger Sicherheitsberater Bolton zu Haft verurteilt",
+   "s": "Ein ICE-Mitarbeiter hat einen Mann in Texas mit einer Schusswaffe lebensgefährlich verletzt. Der US-Präsident hat die Jazz-Legende Billie Holiday rehabilitiert.",
+   "u": "https://taz.de/-USA-unter-Trump-/!6236410/",
+   "q": "taz",
+   "d": "2026-12-05T11:50:00+00:00"
+  },
   {
    "t": "Geplante Hinrichtung von Nidal Hasan: Supreme Court lehnt Aussetzung der Exekution ab",
    "s": "Das Oberste US-Gericht will dem verurteilten Attentäter keine Zeit für einen Berufungsantrag geben. Seine Tötung durch ein Erschießungskommando soll wie geplant am Samstag stattfinden.",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Der-Auslands-Podcast-der-taz/!6233446/",
    "q": "taz",
    "d": "2026-11-26T17:13:00+00:00"
-  },
-  {
-   "t": "Hoffnungsträger in Brasilien: Der Whatsapp-Politiker André Luis Gaspar Janones",
-   "s": "Ein Anwalt aus einfachen Verhältnissen rettete mit seiner Social-Media-Kampagne Lulas Wahl. André Luis Gaspar Janones könnte Brasiliens nächster Präsident werden.",
-   "u": "https://taz.de/Hoffnungstraeger-in-Brasilien/!6233641/",
-   "q": "taz",
-   "d": "2026-11-26T14:50:00+00:00"
-  },
-  {
-   "t": "Gesundheitswesen in den USA: Todesfälle durch Masern in den USA steigen",
-   "s": "Die Masern breiten sich in den USA immer weiter aus. Die Zahl der Infektionen hat sich im Vergleich zum Vorjahr mehr als verdoppelt, die der Todesfälle verdreifacht.",
-   "u": "https://taz.de/Gesundheitswesen-in-den-USA/!6233452/",
-   "q": "taz",
-   "d": "2026-11-26T08:35:00+00:00"
   }
  ]
 }
