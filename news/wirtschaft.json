@@ -1,7 +1,14 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-04T17:59:44+00:00",
+ "updated": "2026-12-05T02:54:51+00:00",
  "items": [
+  {
+   "t": "Wirtschaft vor acht vom 04.12.2026",
+   "s": "Wirtschaft vor acht vom 04.12.2026",
+   "u": "https://www.tagesschau.de/video/video-1695394.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T19:00:43+00:00"
+  },
   {
    "t": "Marktbericht: Anleger wagen sich wieder vor",
    "s": "Der DAX hat zum Wochenschluss der KI-Unsicherheit an der Wall Street getrotzt. Der Leitindex beendete eine erfolgreiche Börsenwoche und nähert sich wieder der Marke von 26.000 Punkten an.",
@@ -85,13 +92,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
    "q": "Tagesschau",
    "d": "2026-12-03T20:10:25+00:00"
-  },
-  {
-   "t": "Wirtschaft vor acht vom 03.12.2026",
-   "s": "Wirtschaft vor acht vom 03.12.2026",
-   "u": "https://www.tagesschau.de/video/video-1694764.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T19:04:11+00:00"
   },
   {
    "t": "Zahl der Milliardäre laut Großbank UBS weltweit auf Rekordhoch",

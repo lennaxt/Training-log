@@ -1,20 +1,55 @@
 {
  "name": "Ausland",
- "updated": "2026-12-04T17:59:43+00:00",
+ "updated": "2026-12-05T02:54:50+00:00",
  "items": [
+  {
+   "t": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
+   "s": "Laut US-Präsident Trump ist vor der Küste der Straße von Hormus ein amerikanischer F-16-Kampfjet abgestürzt. Ob es sich um eine gezielte Attacke Irans, einen Defekt oder ein Versehen handelt, ist bisher unklar.",
+   "u": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-05T02:31:52+00:00"
+  },
+  {
+   "t": "Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab",
+   "s": "Ein Kleinflugzeug hat über Kubas Hauptstadt Havanna Flugblätter abgeworfen. Die regierungskritischen Botschaften umfassten die Forderung nach freien Wahlen und Meinungsfreiheit. Medienberichten zufolge steckt ein Kanadier hinter der Aktion.",
+   "u": "https://www.tagesschau.de/ausland/amerika/kuba-flugblaetter-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-05T02:03:03+00:00"
+  },
+  {
+   "t": "Zweifel an Russlands Informationen nach Vorfall in Atomforschungsanlage",
+   "s": "Russland versichert: Der Vorfall im Atom-Institut Sarow stelle absolut keine Gefahr dar. Überprüfen lässt sich das alles nicht. Ein russischer Forscher und Aktivist hält Misstrauen für angebracht - in mehrfacher Hinsicht. Von B. Blaschke.",
+   "u": "https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T23:04:32+00:00"
+  },
+  {
+   "t": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
+   "s": "Die Todesstrafe gegen den Ford-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Nun soll er am Samstag von US-Soldaten erschossen werden.",
+   "u": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T20:51:52+00:00"
+  },
+  {
+   "t": "USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft",
+   "s": "John Bolton war bis 2019 Sicherheitsberater von US-Präsident Trump, dann zerstritt er sich mit dem US-Präsidenten. Nun wurde der 78-Jährige zu sechs Monaten Haft verurteilt, weil er geheime Dokumente weitergegeben hatte.",
+   "u": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T19:52:44+00:00"
+  },
+  {
+   "t": "Nordmazedonien: Eine Stadt wird von den Kühen befreit",
+   "s": "Kriva Planka hatte über Jahre ein tierisches Problem: Hunderte herrenlose Kühe streiften durch die nordmazedonische Stadt - zum Leidwesen der Einwohner. Jetzt werden sie in einer großen Aktion eingefangen. Von Oliver Soos.",
+   "u": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-04T18:51:08+00:00"
+  },
   {
    "t": "In Norwegen sorgt die Besetzung des Nobelpreiskommitees für Streit",
    "s": "Kommende Woche wird in Oslo der Friedensnobelpreis verliehen. Diesmal kam im Vorfeld Streit auf. Der Vorwurf: Das Nobelpreiskomitee sei politisch beeinflusst. Sogar US-Präsident Trump hat sich in die Debatte eingeschaltet. Von Annette Leiterer.",
    "u": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
    "q": "Tagesschau",
    "d": "2026-12-04T17:30:13+00:00"
-  },
-  {
-   "t": "General Breuer: \"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
-   "s": "Die aktuellen massiven Angriffe Russlands auf die Ukraine seien hochgefährlich, sagt der künftige oberste europäische NATO-Militär, General Breuer. Die NATO müsse schneller werden - damit sie von den aktuellen Ereignissen nicht überholt wird. Von S. Stuchlik.",
-   "u": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T16:07:03+00:00"
   },
   {
    "t": "China schließt Golfplätze: Maßnahme zur Korruptionsbekämpfung?",
@@ -29,13 +64,6 @@
    "u": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
    "q": "Tagesschau",
    "d": "2026-12-04T15:42:33+00:00"
-  },
-  {
-   "t": "EU bezeichnet angebliches Gesprächsprotokoll als russische Propaganda",
-   "s": "Bis 2029 Krieg in der Ukraine - darauf sollen sich einem angeblichen Geprächsprotokoll zufolge London und Paris verständigt haben. Beide Länder weisen es als Fälschung zurück, die EU warnt vor russischer Propaganda.",
-   "u": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T15:18:40+00:00"
   },
   {
    "t": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
@@ -141,34 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html",
    "q": "Tagesschau",
    "d": "2026-12-03T07:46:07+00:00"
-  },
-  {
-   "t": "Berlin will mehr Syrer abschieben - Damaskus tritt auf die Bremse",
-   "s": "Die Bundesregierung will möglichst bald Straftäter und Gefährder nach Syrien abschieben - doch die syrische Regierung knüpft das an Bedingungen: Zuerst müsse sich die Lage im Land verbessern. Von Isabel Schayani.",
-   "u": "https://www.tagesschau.de/ausland/asien/syrien-abschiebungen-104.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T06:30:39+00:00"
-  },
-  {
-   "t": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten",
-   "s": "Wer mit dem Auto in andere EU-Staaten reist, muss bislang den Fahrzeugschein in Papierform dabei haben. Das soll sich künftig ändern. Damit soll auch der Betrug mit Gebrauchtwagen schwerer werden.",
-   "u": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T06:26:18+00:00"
-  },
-  {
-   "t": "Ägyptens Verkehrsunfälle werden zum Politikum",
-   "s": "Mehr als 30 Tote, viele Verletzte: Ein fürchterlicher Verkehrsunfall wühlt Ägypten weiterhin auf. Zur Trauer kommt Wut. Der Ärger zeigt sich selbst im Parlament und richtet sich gegen einen Minister - und den Premier. Von M. Behrendt.",
-   "u": "https://www.tagesschau.de/ausland/afrika/aegypten-verkehrssicherheit-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T05:49:26+00:00"
-  },
-  {
-   "t": "US-Berufungsgericht erlaubt Militärhinrichtung von Attentäter Hasan",
-   "s": "Der zum Tode verurteilte Attentäter Hasan darf nun doch vom US-Militär hingerichtet werden. Ein Berufungsgericht hob die Entscheidung einer unteren Instanz auf. Hasans Anwälte wollen jetzt den Supreme Court einschalten.",
-   "u": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T05:35:43+00:00"
   }
  ]
 }

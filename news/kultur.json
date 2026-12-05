@@ -1,7 +1,14 @@
 {
  "name": "Kultur",
- "updated": "2026-12-04T17:59:46+00:00",
+ "updated": "2026-12-05T02:54:55+00:00",
  "items": [
+  {
+   "t": "Kampf gegen Masern: Wie man die Herde am Leben hält",
+   "s": "Die USA sind nicht mehr „masernfrei“. Ganz im Gegenteil. Dale Weiser arbeitet dagegen Tag für Tag an – und gegen ihren eigenen Gesundheitsminister.",
+   "u": "https://taz.de/Kampf-gegen-Masern/!6234816/",
+   "q": "taz",
+   "d": "2026-12-04T17:42:00+00:00"
+  },
   {
    "t": "Grüner Wasserstoff aus Chile: Windige Spekulation in Patagonien",
    "s": "Chile versprach Europa günstigen grünen Wasserstoff aus Patagonien. Doch trotz genehmigter Projekte gibt es bisher keinen einzigen Abnehmer.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Trump-und-Nvidia/!6232946/",
    "q": "taz",
    "d": "2026-11-24T16:16:00+00:00"
-  },
-  {
-   "t": "Friedensgericht in Kolumbien: Von Tätern und Vergebung",
-   "s": "Kolumbianische Soldaten ermordeten Tausende Zivilist*innen. Einer der Täter trifft Jahre später auf den Sohn einer Frau, die er erschossen hat.",
-   "u": "https://taz.de/Friedensgericht-in-Kolumbien/!6232541/",
-   "q": "taz",
-   "d": "2026-11-24T08:11:00+00:00"
   }
  ]
 }
