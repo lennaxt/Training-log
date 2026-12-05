@@ -1,7 +1,14 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-05T02:54:51+00:00",
+ "updated": "2026-12-05T11:58:58+00:00",
  "items": [
+  {
+   "t": "Die tragbare Mine",
+   "s": "Altbatterien gelten als \"Urban Mine\": eine wertvolle Rohstoffquelle. In ihnen stecken wertvolle Metalle, die sich recyceln lassen. Eine neue Studie zeigt jedoch, dass dieses Potenzial bislang nur unzureichend genutzt wird.Von Jonas Kyora",
+   "u": "https://www.deutschlandfunk.de/altbatterien-recycling-urban-mining-kreislaufwirtschaft-un-studie-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-05T08:42:00+00:00"
+  },
   {
    "t": "Wirtschaft vor acht vom 04.12.2026",
    "s": "Wirtschaft vor acht vom 04.12.2026",
@@ -162,13 +169,6 @@
    "u": "https://www.deutschlandfunk.de/ford-koeln-autoindustrie-werksschliessung-vw-zwickau-opel-bochum-strukturwandel-100.html",
    "q": "Deutschlandfunk",
    "d": "2026-12-02T17:39:00+00:00"
-  },
-  {
-   "t": "Paket-Boom: DHL sortiert so viele Pakete am Tag wie noch nie",
-   "s": "Nach den Rabattaktionen im Handel ist die Zahl der Pakete pro Tag auf einen neuen Höchststand gestiegen. Das Unternehmen DHL hat von Dienstag auf Mittwoch nach eigenen Angaben so viele Pakete sortiert wie noch nie.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/dhl-pakete-rekord-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-02T14:30:26+00:00"
   }
  ]
 }

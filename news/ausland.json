@@ -1,13 +1,48 @@
 {
  "name": "Ausland",
- "updated": "2026-12-05T02:54:50+00:00",
+ "updated": "2026-12-05T11:58:56+00:00",
  "items": [
   {
+   "t": "Warum Polen in der NATO immer selbstbewusster auftritt",
+   "s": "Polen drängt auf mehr Einfluss in der NATO - die Rolle des \"Musterschülers\" reicht dem Land nicht mehr. Das hat vor allem mit Russland zu tun. Polen will ein robusteres Auftreten - zur Not auch ohne die Allianz. Von Ina Ruck.",
+   "u": "https://www.tagesschau.de/ausland/europa/polen-verteidigung-ukraine-nato-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-05T10:54:57+00:00"
+  },
+  {
+   "t": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
+   "s": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Todesopfer in der vergangenen Woche. Doch Russland feuerte Freitagabend und in der Nacht wieder Raketen und Drohnen auf Kiew. Mindestens zwei Menschen starben, zahlreiche wurden verletzt.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
+   "q": "Tagesschau",
+   "d": "2026-12-05T08:39:58+00:00"
+  },
+  {
    "t": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
-   "s": "Laut US-Präsident Trump ist vor der Küste der Straße von Hormus ein amerikanischer F-16-Kampfjet abgestürzt. Ob es sich um eine gezielte Attacke Irans, einen Defekt oder ein Versehen handelt, ist bisher unklar.",
+   "s": "Laut US-Präsident Trump ist vor der Küste der Straße von Hormus ein amerikanischer F-16-Kampfjet abgestürzt. Die Ursache ist noch nicht bestätigt. Doch Medienberichte deuten auf einen Abschuss durch Irans Streitkräfte hin.",
    "u": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-05T02:31:52+00:00"
+   "d": "2026-12-05T07:44:20+00:00"
+  },
+  {
+   "t": "Huthi-Miliz verschärft Krise im Jemen durch Belagerungen",
+   "s": "Seit Jahren versucht die Huthi-Miliz im Jemen, die Stadt Taiz zu erobern. Seit Oktober hat sich die Lage verschärft - es kommen kaum noch Hilfsgüter hinein. Und eine weitere Stadt stellt sich auf verschärfte Angriffe ein. Von M. Behrendt",
+   "u": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-05T07:40:00+00:00"
+  },
+  {
+   "t": "138-mal \"Kann mich nicht erinnern\" von Nvidia-Chef",
+   "s": "Der US-Chipkonzern Nvidia und sein Chef Jensen Huang kommen nicht zur Ruhe: Einen Tag nach der Anhörung im Senat sorgt ein Protokoll zu einem Auftritt von Huang vor dem Repräsentantenhaus für Aufsehen.",
+   "u": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-05T07:28:20+00:00"
+  },
+  {
+   "t": "UN-Botschafter Waltz wird Trumps neuer Pressesprecher",
+   "s": "Nach dem Abgang von Katie Zacharia war der Sprecherposten im Weißen Haus wochenlang unbesetzt, jetzt gibt es einen Nachfolger: Mike Waltz diente Präsident Trump schon in verschiedenen Funktionen - nicht immer pannenfrei.",
+   "u": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-05T07:12:53+00:00"
   },
   {
    "t": "Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab",
@@ -17,15 +52,8 @@
    "d": "2026-12-05T02:03:03+00:00"
   },
   {
-   "t": "Zweifel an Russlands Informationen nach Vorfall in Atomforschungsanlage",
-   "s": "Russland versichert: Der Vorfall im Atom-Institut Sarow stelle absolut keine Gefahr dar. Überprüfen lässt sich das alles nicht. Ein russischer Forscher und Aktivist hält Misstrauen für angebracht - in mehrfacher Hinsicht. Von B. Blaschke.",
-   "u": "https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T23:04:32+00:00"
-  },
-  {
    "t": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
-   "s": "Die Todesstrafe gegen den Ford-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Nun soll er am Samstag von US-Soldaten erschossen werden.",
+   "s": "Die Todesstrafe gegen den Fort-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Er soll heute von US-Soldaten erschossen werden.",
    "u": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
    "q": "Tagesschau",
    "d": "2026-12-04T20:51:52+00:00"
@@ -39,13 +67,13 @@
   },
   {
    "t": "Nordmazedonien: Eine Stadt wird von den Kühen befreit",
-   "s": "Kriva Planka hatte über Jahre ein tierisches Problem: Hunderte herrenlose Kühe streiften durch die nordmazedonische Stadt - zum Leidwesen der Einwohner. Jetzt werden sie in einer großen Aktion eingefangen. Von Oliver Soos.",
+   "s": "Kriva Palanka hatte über Jahre ein tierisches Problem: Hunderte herrenlose Kühe streiften durch die nordmazedonische Stadt - zum Leidwesen der Einwohner. Jetzt werden sie in einer großen Aktion eingefangen. Von Oliver Soos.",
    "u": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
    "q": "Tagesschau",
    "d": "2026-12-04T18:51:08+00:00"
   },
   {
-   "t": "In Norwegen sorgt die Besetzung des Nobelpreiskommitees für Streit",
+   "t": "In Norwegen sorgt die Besetzung des Nobelpreiskomitees für Streit",
    "s": "Kommende Woche wird in Oslo der Friedensnobelpreis verliehen. Diesmal kam im Vorfeld Streit auf. Der Vorwurf: Das Nobelpreiskomitee sei politisch beeinflusst. Sogar US-Präsident Trump hat sich in die Debatte eingeschaltet. Von Annette Leiterer.",
    "u": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
    "q": "Tagesschau",
@@ -141,34 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
    "q": "Tagesschau",
    "d": "2026-12-03T11:08:42+00:00"
-  },
-  {
-   "t": "Ukrainische Medien warnen in offenem Brief vor staatlichem Druck",
-   "s": "Die \"Ukrainska Prawda\", eines der wichtigsten Online-Medien der Ukraine, berichtet vom Druck staatlicher Organe auf ihre Mitarbeitenden. In einem offenen Brief wenden sich zahlreiche NGOs an die Regierung. Von F. Kellermann.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-druck-medien-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T09:44:20+00:00"
-  },
-  {
-   "t": "US-Kongress treibt Epstein-Aufarbeitung mit Gesetz voran",
-   "s": "Ein neues Gesetz soll die Aufarbeitung der Epstein-Akten beschleunigen. Nachdem nun auch der Kongress zugestimmt hat, fehlt nur noch die Unterschrift von US-Präsident Trump. Doch ob er unterzeichnet, bleibt unklar.",
-   "u": "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T09:11:48+00:00"
-  },
-  {
-   "t": "Die OSZE führt nur noch ein Schattendasein",
-   "s": "Die Außenminister der OSZE-Staaten treffen sich heute in der Schweiz, um über den Krieg gegen die Ukraine zu beraten. Es dürfte aber auch um die Zukunft der OSZE selbst gehen, denn der Einfluss der Organisation schwindet. Von Silke Hahne.",
-   "u": "https://www.tagesschau.de/ausland/europa/osze-treffen-ukraine-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T08:24:43+00:00"
-  },
-  {
-   "t": "Zahl der Todesopfer nach jüngsten Angriffen auf Ukraine gestiegen",
-   "s": "Nach den jüngsten landesweiten russischen Angriffen steigt die Zahl der Todesopfer und Verletzten in der Ukraine. Neben der deutschen Botschaft in Kiew wurde auch die Nationaloper des Landes schwer beschädigt.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T07:46:07+00:00"
   }
  ]
 }

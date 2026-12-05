@@ -1,7 +1,98 @@
 {
  "name": "Inland",
- "updated": "2026-12-05T02:54:49+00:00",
+ "updated": "2026-12-05T11:58:55+00:00",
  "items": [
+  {
+   "t": "+++ USA unter Trump +++: Ehemaliger Sicherheitsberater Bolton zu Haft verurteilt",
+   "s": "Ein ICE-Mitarbeiter hat einen Mann in Texas mit einer Schusswaffe lebensgefährlich verletzt. Der US-Präsident hat die Jazz-Legende Billie Holiday rehabilitiert.",
+   "u": "https://taz.de/-USA-unter-Trump-/!6236410/",
+   "q": "taz",
+   "d": "2026-12-05T11:50:00+00:00"
+  },
+  {
+   "t": "Advent im Ukrainekrieg: „Das Fest kann uns niemand nehmen“",
+   "s": "Inmitten russischer Angriffe und Stromausfälle wird in Kyjiw der größte Weihnachtsbaum des Landes aufgestellt. Er wird von innen leuchten, für Licht und Hoffnung.",
+   "u": "https://taz.de/Advent-im-Ukrainekrieg/!6234044/",
+   "q": "taz",
+   "d": "2026-12-05T10:46:00+00:00"
+  },
+  {
+   "t": "Großspender verlassen BSW: „Dieser Rechtskurs entspricht nicht unserer Linie“",
+   "s": "Mehr als acht Millionen Euro ließen Lotte Salingré und Thomas Stanger dem BSW zukommen. Auch wegen dessen Haltung zur AfD stellen die Un­ter­neh­me­r:in­nen ihre Unterstützung ein.",
+   "u": "https://taz.de/Grossspender-verlassen-BSW/!6236409/",
+   "q": "taz",
+   "d": "2026-12-05T10:43:00+00:00"
+  },
+  {
+   "t": "Strafgerichtshof: Ein Weltgericht mit weltweiter Wirkung?",
+   "s": "Der Internationale Strafgerichtshof ahndet Verstöße gegen das Völkerrecht. Er wird nicht von allen Ländern anerkannt, darunter Russland, China und die USA. Was kann er erreichen ohne die großen Player und warum sanktionieren die USA den IStGH?",
+   "u": "https://www.deutschlandfunk.de/internationaler-strafgerichtshof-icc-istgh-sanktionen-usa-voelkerrecht-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-05T10:16:00+00:00"
+  },
+  {
+   "t": "Klingbeil erhöht bei der Einkommensteuerreform den Druck",
+   "s": "Kurz vor der parlamentarischen Winterpause droht der Zeitplan bei der Einkommensteuerreform zu scheitern. Jetzt appelliert Finanzminister Klingbeil an die Union, den Widerstand aufzugeben.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/klingbeil-einkommensteuerreform-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-05T09:57:56+00:00"
+  },
+  {
+   "t": "Geplante Hinrichtung von Nidal Hasan: Supreme Court lehnt Aussetzung der Exekution ab",
+   "s": "Das Oberste US-Gericht will dem verurteilten Attentäter keine Zeit für einen Berufungsantrag geben. Seine Tötung durch ein Erschießungskommando soll wie geplant am Samstag stattfinden.",
+   "u": "https://taz.de/Geplante-Hinrichtung-von-Nidal-Hasan/!6236404/",
+   "q": "taz",
+   "d": "2026-12-05T09:55:00+00:00"
+  },
+  {
+   "t": "Großspender treten nach Annäherung an AfD aus dem BSW aus",
+   "s": "Mehr als acht Millionen Euro haben Lotte Salingré und Thomas Stanger dem BSW gespendet. Nun verlassen sie die Partei. Im Interview mit dem ARD-Magazin Panorama kritisiert das Ehepaar die Annäherung an die AfD.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-05T09:44:55+00:00"
+  },
+  {
+   "t": "Krieg in der Ukraine: Die Einschläge kommen näher",
+   "s": "Die Folgen des Ukrainekriegs treffen immer mehr die Verbündeten Kyjiws. Forderungen nach schärferen Maßnahmen gegenüber Russland werden laut.",
+   "u": "https://taz.de/Krieg-in-der-Ukraine/!6236109/",
+   "q": "taz",
+   "d": "2026-12-05T09:01:00+00:00"
+  },
+  {
+   "t": "Tagebuch aus der Ukraine: Wir sind wütender geworden",
+   "s": "Wegen des russischen Krieges fehlen in der Ukraine Strom und Wasser. Wie die Menschen sich angepasst haben und warum sich trotzdem nichts normal anfühlt.",
+   "u": "https://taz.de/Tagebuch-aus-der-Ukraine/!6234677/",
+   "q": "taz",
+   "d": "2026-12-05T09:01:00+00:00"
+  },
+  {
+   "t": "Pressesprecher im Weißen Haus: Mike Waltz wird Trumps neues Sprachrohr",
+   "s": "Nach Katie Zacharias Abgang war der Posten monatelang vakant. Jetzt soll ihn ein Mann kriegen, dem als Nationaler Sicherheitsberater einst ein peinlicher Fehler unterlief.",
+   "u": "https://taz.de/Pressesprecher-im-Weissen-Haus/!6236402/",
+   "q": "taz",
+   "d": "2026-12-05T08:49:00+00:00"
+  },
+  {
+   "t": "Wenn Ehrenamtler immer mehr Aufgaben schultern",
+   "s": "Fahrten zum Arzt, einkaufen, Rasenmähen - im Westerwald vermittelt der Verein \"Wäller helfen\" Unterstützung im Alltag. Immer mehr Anfragen kommen nicht von Privatleuten, sondern von Behörden. Bei den Ehrenamtlern sorgt das für Frust. Von M. Eiden und H. Schäfer.",
+   "u": "https://www.tagesschau.de/inland/gesellschaft/ehrenamt-nachbarschaftshilfe-rheinland-pfalz-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-05T08:47:55+00:00"
+  },
+  {
+   "t": "Wie die AfD gegen NGOs vorgeht",
+   "s": "Mit KI, bundesweiten Rechercheteams und Hinweisen an Finanzämter will die AfD gegen zivilgesellschaftliche Organisationen vorgehen. Unterstützung holt sich die Partei aus den USA. Von Ottilie Wied.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/afd-ngos-strategie-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-05T08:18:44+00:00"
+  },
+  {
+   "t": "Bundesparteitag: Grüne wählen Parteivorsitz neu",
+   "s": "Die Grünen setzen ihren Bundesparteitag fort, heute steht die Wahl des Vorstands auf dem Programm. Die Vorsitzenden Brantner und Banaszak kandidieren erneut. Eine Bestätigung gilt als sicher.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-05T05:31:23+00:00"
+  },
   {
    "t": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben",
    "s": "\"Ein bisschen Frieden\", \"Griechischer Wein\" oder \"Dschingis Kahn\" - kaum jemand hat den deutschen Schlager so geprägt wie Ralph Siegel. Nun ist der Komponist und Musikproduzent mit 81 Jahren gestorben.",
@@ -46,7 +137,7 @@
   },
   {
    "t": "O du fröhliche Opposition",
-   "s": "Nach der Einigung auf den Bundeshaushalt ringt die Regierung um die Rentenreform. Auch in der Energiepolitik wächst der Druck auf Union und SPD. In Sachsen-Anhalt droht der CDU eine Zerreißprobe. Finden beide Parteien noch tragfähige Kompromisse?Sittler, Friederike; Finthammer. Volker; Capellan. Frank; Hamberger, Kathe…",
+   "s": "Nach der Einigung auf den Bundeshaushalt ringt die Regierung um die Rentenreform. Auch in der Energiepolitik wächst der Druck auf Union und SPD. In Sachsen-Anhalt droht der CDU eine Zerreißprobe. Finden beide Parteien noch tragfähige Kompromisse?Sittler, Friederike; Finthammer, Volker; Capellan, Frank; Hamberger, Kathe…",
    "u": "https://www.deutschlandfunk.de/o-du-froehliche-opposition-102.html",
    "q": "Deutschlandfunk",
    "d": "2026-12-04T16:00:00+00:00"
@@ -78,97 +169,6 @@
    "u": "https://taz.de/Groesster-Binnenhafen-Europas/!6233676/",
    "q": "taz",
    "d": "2026-12-04T14:15:00+00:00"
-  },
-  {
-   "t": "Grimm-Benne in Sachsen-Anhalt: \"AfD-Ministerpräsident ist verhinderbar\"",
-   "s": "Ihr Ziel: eine AfD-Regierung stoppen. Petra Grimm-Benne will Ministerpräsidentin in Sachsen-Anhalt werden. Die gemeinsame Kandidatin von SPD und Grünen wirbt eindringlich um die demokratische Mitte - doch BSW und Teile der CDU bleiben skeptisch.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-grimm-benne-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T13:55:14+00:00"
-  },
-  {
-   "t": "Koalition einigt sich auf Änderungen an Pflegereform",
-   "s": "Die Pflegeversicherung ist in der Krise - und die Regierung sucht nach Lösungen. Nach Protesten gegen erste Sparpläne haben die Fraktionen nachgebessert: Die Verhinderungspflege bleibt, wird aber begrenzt. Für den Pflegegrad 1 gibt es Aufschub.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T12:45:29+00:00"
-  },
-  {
-   "t": "Zukunft der Hochschulförderung: Schwergewichtige Beschlüsse",
-   "s": "In einer Woche könnte die AfD in Sachsen-Anhalt regieren. Indes versucht die gemeinsame Wissenschaftskonferenz, die Hochschulfinanzierung zu sichern.",
-   "u": "https://taz.de/Zukunft-der-Hochschulfoerderung/!6235747/",
-   "q": "taz",
-   "d": "2026-12-04T12:32:00+00:00"
-  },
-  {
-   "t": "Schattenflotte – Marineexperte fordert konsequentes deutsches Handeln",
-   "s": "Deutschland hält sich bei der russischen Schattenflotte zurück. Anders agieren Frankreich und Großbritannien. Sie stoppen Tanker. Berlin müsse Verantwortung übernehmen, fordert Marineexperte Moritz Brake. Er erklärt wie.Heinlein, Stefan",
-   "u": "https://www.deutschlandfunk.de/schattenflotte-interview-moritz-brake-ex-marineoffizier-beraterfirma-nexmaris-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-04T11:14:28+00:00"
-  },
-  {
-   "t": "Beginn des Parteitags: Die Grünen wollen raus aus der Nische",
-   "s": "Nach schwierigen Jahren läuft es wieder besser für die Grünen. Die Partei zeigt sich offen für Koalitionen - auch mit der Union. Nur muss die Spitze um Brantner und Banaszak erstmal einen Satzungsstreit in den Griff bekommen. Von Ruth Kirchner.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-banaszak-brantner-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T10:55:15+00:00"
-  },
-  {
-   "t": "Facharzttermin in sieben Tagen - was ist geplant?",
-   "s": "Gesundheitsminister Linnemann plant eine gesetzliche Garantie für einen dringenden Facharzttermin binnen sieben Tagen. Wie soll das Ganze funktionieren, welche Rolle käme den Hausärzten zu - und ab wann könnte die Regelung greifen? Ein Überblick.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/facharzttermine-garantie-plaene-linnemann-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T10:53:33+00:00"
-  },
-  {
-   "t": "Vor dem Bundesparteitag der Grünen: Sollten die Grünen sich auflösen?",
-   "s": "Ob die Grünen nach links rücken oder im Zentrum bleiben, ist irrelevant. Wer keine unfreie Gesellschaft will, muss jetzt europäische Antworten finden.",
-   "u": "https://taz.de/Wieso-ich-finde-dass-die-Gruenen-sich-aufloesen-sollten/!6231844/",
-   "q": "taz",
-   "d": "2026-12-04T10:48:00+00:00"
-  },
-  {
-   "t": "Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin",
-   "s": "Kommende Woche entscheidet sich, wer Sachsen-Anhalt künftig regiert. Laut ARD-Hauptstadtstudio wollen SPD und Grüne Sozialministerin Grimm-Benne als Ministerpräsidentin. Beim BSW und Teilen der CDU stößt der Vorschlag auf Ablehnung.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T10:44:07+00:00"
-  },
-  {
-   "t": "Deutschland schickt weitere Flugabwehrraketen in die Ukraine",
-   "s": "25 Tote, viele Verletzte - und ein Einschlag nahe der deutschen Botschaft in Kiew: Nach massiven russischen Angriffen stellt Deutschland weitere Iris-T-Raketen bereit. Präsident Selenskyj kritisiert ausbleibende Waffenlieferungen - auch aus den USA.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/iris-t-lieferung-ukraine-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T10:30:26+00:00"
-  },
-  {
-   "t": "„Außerplanmäßige Lage“: Fünf Tote bei Unfall in russischem Atom-Institut",
-   "s": "In Sarow wird an Nukleartechnik und Atombomben geforscht. Bundesregierung: Schwerer Zwischenfall, aber „keine Gefahr für Bevölkerung in Deutschland“.",
-   "u": "https://taz.de/Ausserplanmaessige-Lage/!6236126/",
-   "q": "taz",
-   "d": "2026-12-04T10:22:00+00:00"
-  },
-  {
-   "t": "Anhörung von Nvidia-Chef im US-Senat: Huang gibt zu, dass Chips nach China geschmuggelt wurden",
-   "s": "Nvidia-Chef Huang muss sich vor dem US-Senat verantworten. Erstmals räumt er ein, dass seine Chips illegal nach China gelangt sind.",
-   "u": "https://taz.de/Anhoerung-von-Nvidia-Chef-im-US-Senat/!6236101/",
-   "q": "taz",
-   "d": "2026-12-04T09:59:00+00:00"
-  },
-  {
-   "t": "Krieg in der Ukraine: Die Einschläge kommen näher",
-   "s": "Die Folgen des Ukrainekriegs treffen immer mehr die Verbündeten Kyjiws. Forderungen nach schärferen Maßnahmen gegenüber Russland werden laut.",
-   "u": "https://taz.de/Krieg-in-der-Ukraine/!6236109/",
-   "q": "taz",
-   "d": "2026-12-04T09:54:00+00:00"
-  },
-  {
-   "t": "Tagebuch aus der Ukraine: Wir sind wütender geworden",
-   "s": "Wegen des russischen Krieges fehlen in der Ukraine Strom und Wasser. Wie die Menschen sich angepasst haben und warum sich trotzdem nichts normal anfühlt.",
-   "u": "https://taz.de/Tagebuch-aus-der-Ukraine/!6234677/",
-   "q": "taz",
-   "d": "2026-12-04T09:20:00+00:00"
   }
  ]
 }

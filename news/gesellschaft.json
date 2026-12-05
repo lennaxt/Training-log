@@ -1,7 +1,28 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-05T02:54:54+00:00",
+ "updated": "2026-12-05T11:59:01+00:00",
  "items": [
+  {
+   "t": "Advent im Ukrainekrieg: „Das Fest kann uns niemand nehmen“",
+   "s": "Inmitten russischer Angriffe und Stromausfälle wird in Kyjiw der größte Weihnachtsbaum des Landes aufgestellt. Er wird von innen leuchten, für Licht und Hoffnung.",
+   "u": "https://taz.de/Advent-im-Ukrainekrieg/!6234044/",
+   "q": "taz",
+   "d": "2026-12-05T10:46:00+00:00"
+  },
+  {
+   "t": "Krieg in der Ukraine: Die Einschläge kommen näher",
+   "s": "Die Folgen des Ukrainekriegs treffen immer mehr die Verbündeten Kyjiws. Forderungen nach schärferen Maßnahmen gegenüber Russland werden laut.",
+   "u": "https://taz.de/Krieg-in-der-Ukraine/!6236109/",
+   "q": "taz",
+   "d": "2026-12-05T09:01:00+00:00"
+  },
+  {
+   "t": "Tagebuch aus der Ukraine: Wir sind wütender geworden",
+   "s": "Wegen des russischen Krieges fehlen in der Ukraine Strom und Wasser. Wie die Menschen sich angepasst haben und warum sich trotzdem nichts normal anfühlt.",
+   "u": "https://taz.de/Tagebuch-aus-der-Ukraine/!6234677/",
+   "q": "taz",
+   "d": "2026-12-05T09:01:00+00:00"
+  },
   {
    "t": "Abtreibungsverbot in Polen: Die Frauen wollen ihr Recht zurück",
    "s": "Nach dem Veto des Präsidenten gegen die Liberalisierung des Abtreibungsrechts gibt sich Polens Regierung nicht geschlagen.",
@@ -29,20 +50,6 @@
    "u": "https://taz.de/Ausserplanmaessige-Lage/!6236126/",
    "q": "taz",
    "d": "2026-12-04T10:22:00+00:00"
-  },
-  {
-   "t": "Krieg in der Ukraine: Die Einschläge kommen näher",
-   "s": "Die Folgen des Ukrainekriegs treffen immer mehr die Verbündeten Kyjiws. Forderungen nach schärferen Maßnahmen gegenüber Russland werden laut.",
-   "u": "https://taz.de/Krieg-in-der-Ukraine/!6236109/",
-   "q": "taz",
-   "d": "2026-12-04T09:54:00+00:00"
-  },
-  {
-   "t": "Tagebuch aus der Ukraine: Wir sind wütender geworden",
-   "s": "Wegen des russischen Krieges fehlen in der Ukraine Strom und Wasser. Wie die Menschen sich angepasst haben und warum sich trotzdem nichts normal anfühlt.",
-   "u": "https://taz.de/Tagebuch-aus-der-Ukraine/!6234677/",
-   "q": "taz",
-   "d": "2026-12-04T09:20:00+00:00"
   },
   {
    "t": "Russischer Großangriff auf Kyjiw: Brennende Autos, blutüberströmte Menschen",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Estnisch-russische-Grenze/!6234749/",
    "q": "taz",
    "d": "2026-12-01T13:14:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Ukrainekrieg +++: Großer russischer Luftangriff auf Ukraine",
-   "s": "Stunden vor dem erwarteten Angriff kam in Kyjiw der Verkehr zwischen Ost- und Westufer des Dnipro vollständig zum Erliegen. Dann schlugen russische Raketen ein.",
-   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6234839/",
-   "q": "taz",
-   "d": "2026-12-01T11:53:00+00:00"
   }
  ]
 }

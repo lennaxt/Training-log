@@ -1,7 +1,21 @@
 {
  "name": "Kultur",
- "updated": "2026-12-05T02:54:55+00:00",
+ "updated": "2026-12-05T11:59:02+00:00",
  "items": [
+  {
+   "t": "Geplante Hinrichtung von Nidal Hasan: Supreme Court lehnt Aussetzung der Exekution ab",
+   "s": "Das Oberste US-Gericht will dem verurteilten Attentäter keine Zeit für einen Berufungsantrag geben. Seine Tötung durch ein Erschießungskommando soll wie geplant am Samstag stattfinden.",
+   "u": "https://taz.de/Geplante-Hinrichtung-von-Nidal-Hasan/!6236404/",
+   "q": "taz",
+   "d": "2026-12-05T09:55:00+00:00"
+  },
+  {
+   "t": "Pressesprecher im Weißen Haus: Mike Waltz wird Trumps neues Sprachrohr",
+   "s": "Nach Katie Zacharias Abgang war der Posten monatelang vakant. Jetzt soll ihn ein Mann kriegen, dem als Nationaler Sicherheitsberater einst ein peinlicher Fehler unterlief.",
+   "u": "https://taz.de/Pressesprecher-im-Weissen-Haus/!6236402/",
+   "q": "taz",
+   "d": "2026-12-05T08:49:00+00:00"
+  },
   {
    "t": "Kampf gegen Masern: Wie man die Herde am Leben hält",
    "s": "Die USA sind nicht mehr „masernfrei“. Ganz im Gegenteil. Dale Weiser arbeitet dagegen Tag für Tag an – und gegen ihren eigenen Gesundheitsminister.",
@@ -50,6 +64,13 @@
    "u": "https://taz.de/Aufarbeitung-des-Epstein-Falls/!6235623/",
    "q": "taz",
    "d": "2026-12-03T07:36:00+00:00"
+  },
+  {
+   "t": "Illegales Gold aus Venezuela: Europas schmutziges Goldgeschäft",
+   "s": "Illegales Gold aus Venezuela gelangt trotz europäischer Kontrollen in den legalen Handelskreislauf. Wie kriminelle Netzwerke Schlupflöcher nutzen.",
+   "u": "https://taz.de/Illegales-Gold-aus-Venezuela-im-legalen-Handelskreislauf-Wie-kriminelle-Netzwerke-Schlupfloecher-nutzen/!6233282/",
+   "q": "taz",
+   "d": "2026-12-02T18:54:00+00:00"
   },
   {
    "t": "Justiz in den USA: Trump-Regierung feuert Richterin wegen Selfie mit Joan Baez",
@@ -148,27 +169,6 @@
    "u": "https://taz.de/Gesundheitswesen-in-den-USA/!6233452/",
    "q": "taz",
    "d": "2026-11-26T08:35:00+00:00"
-  },
-  {
-   "t": "Trump, Nvidia und Jensen Huang: Selbst für ein B-Movie primitiv",
-   "s": "Was sich dieser Tage in den USA abspielt, ist komplett absurd. Solchen Stoff würden auch die Regisseure von Low-Budget-Produktionen kaum haben wollen.",
-   "u": "https://taz.de/Trump-Nvidia-und-Jensen-Huang/!6232721/",
-   "q": "taz",
-   "d": "2026-11-24T19:01:00+00:00"
-  },
-  {
-   "t": "Nach der Rückkehr des Nvidia-Chefs: Steilvorlage für die US-Demokraten",
-   "s": "Jensen Huang Rückkehr an die Spitze des US-Chipherstellers Nvidia stößt auf harsche Kritik. Die Rolle von US-Präsident Trump steht dabei im Zentrum.",
-   "u": "https://taz.de/Nach-der-Rueckkehr-des-Nvidia-Chefs/!6232700/",
-   "q": "taz",
-   "d": "2026-11-24T17:05:00+00:00"
-  },
-  {
-   "t": "Trump und Nvidia: Hat die Rückkehr Huangs den US-Präsidenten reicher gemacht?",
-   "s": "Huang kehrt als CEO von Nvidia zurück. Der auf die Meldung folgende Kursanstieg am Montag könnte Trump einen Millionengewinn beschert haben.",
-   "u": "https://taz.de/Trump-und-Nvidia/!6232946/",
-   "q": "taz",
-   "d": "2026-11-24T16:16:00+00:00"
   }
  ]
 }
