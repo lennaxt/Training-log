@@ -1,7 +1,21 @@
 {
  "name": "Sport",
- "updated": "2026-12-06T11:56:27+00:00",
+ "updated": "2026-12-06T22:22:50+00:00",
  "items": [
+  {
+   "t": "Syrien 2 Jahre nach dem Sturz von Assad: Syrien bleibt ein Risiko",
+   "s": "Bittere Armut, nur zögerliche Investitionen aus dem Ausland und Kämpfe mit Minderheiten im Land: Von Stabilität ist Syrien noch weit entfernt.",
+   "u": "https://taz.de/Syrien-2-Jahre-nach-dem-Sturz-von-Assad/!6236494/",
+   "q": "taz",
+   "d": "2026-12-06T15:51:00+00:00"
+  },
+  {
+   "t": "Terror in Pakistan: Geiselnahme in Goldminenprojekt endet tödlich",
+   "s": "In der strategisch gelegenen Provinz Belutschistan überfallen Separatisten ein großes Bergbauprojekt. Bei ihrer Befreiung sterben Kidnapper und Geiseln.",
+   "u": "https://taz.de/Terror-in-Pakistan/!6236473/",
+   "q": "taz",
+   "d": "2026-12-06T11:52:00+00:00"
+  },
   {
    "t": "Terroranschlag auf Mine in Pakistan: Mehrere Tote, Ausländer als Geiseln genommen",
    "s": "Auf dem Gelände eines Bergbauprojekts im pakistanischen Belutschistan sind mindestens fünf Menschen getötet worden. Eine separatistische Organisation hat sich zu der Tat bekannt.",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Verlorene-Marktanteile-zurueckgewinnen/!6224694/",
    "q": "taz",
    "d": "2026-11-23T15:00:00+00:00"
-  },
-  {
-   "t": "Sprachenvielfalt und Übersetzungen: „In Indien fehlt die Infrastruktur zum Deutschlernen“",
-   "s": "Literaturübersetzungen bieten Einblicke in andere Kulturen und bereichern unser Verständnis, sagt die frühere Deutschprofessorin Sunanda Mahajan.",
-   "u": "https://taz.de/Sprachenvielfalt-und-Uebersetzungen/!6224697/",
-   "q": "taz",
-   "d": "2026-11-23T06:00:00+00:00"
-  },
-  {
-   "t": "Zertifizierung für Export nach Europa: Wer zahlt für EU-Vorschriften?",
-   "s": "Indische Lederhersteller wollen, dass sich ihre europäischen Abnehmer an den Kosten für die Einhaltung von EU-Vorschriften beteiligen.",
-   "u": "https://taz.de/Zertifizierung-fuer-Export-nach-Europa/!6224693/",
-   "q": "taz",
-   "d": "2026-11-22T11:00:00+00:00"
   }
  ]
 }

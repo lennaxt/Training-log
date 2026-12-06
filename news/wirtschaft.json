@@ -1,7 +1,21 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-06T11:56:23+00:00",
+ "updated": "2026-12-06T22:22:44+00:00",
  "items": [
+  {
+   "t": "Wo die Energiewende gerade in Fahrt kommt",
+   "s": "In Norddeutschland wird Wasserstoff aus Windstrom erzeugt, in ehemaligen Gaskavernen wird er eingelagert, und auf dem Gelände früherer Atomkraftwerke entstehen Stromspeicher. Ist Deutschland auf dem Weg in ein neues Energiezeitalter? Von L.-M. Hiltscher.",
+   "u": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-06T13:51:20+00:00"
+  },
+  {
+   "t": "Was ist uns die Natur wert?",
+   "s": "Ohne Bestäubung, sauberes Wasser und fruchtbare Böden ginge vielen Unternehmen das Geschäft aus. Trotzdem tauchen diese Leistungen der Natur in keiner Bilanz auf. Sollten sie einen Preis bekommen?",
+   "u": "https://www.deutschlandfunk.de/natur-umweltschutz-biodiversitaet-zertifikate-wirtschaft-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-06T13:42:00+00:00"
+  },
   {
    "t": "Warum Erbschaften frühzeitig geregelt werden sollten",
    "s": "Nur ein Drittel der Deutschen hat für den eigenen Tod vorgesorgt und ein Testament gemacht. Dabei lohnt es sich immer, Erbschaften schon im Vorfeld zu regeln - auch dann, wenn nur wenig Geld vererbt wird. Von L.-M. Hiltscher.",
@@ -155,20 +169,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/greenpeace-kritik-rechenzentren-100.html",
    "q": "Tagesschau",
    "d": "2026-12-03T15:09:54+00:00"
-  },
-  {
-   "t": "Im November mehr reine E-Autos als Hybride verkauft",
-   "s": "Deutschlands Autofahrer steigen zunehmend auf Elektro um: Im November wurden mehr Autos ausschließlich mit E-Antrieb als Hybridfahrzeuge neu zugelassen. Benziner und Diesel verlieren weiter an Bedeutung.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T13:35:26+00:00"
-  },
-  {
-   "t": "EU droht Meta mit Milliardenstrafe wegen betrügerischer Werbeanzeigen",
-   "s": "Falsche Shops auf Facebook, Fake-Profile von Promis auf Instagram: Häufig fallen Nutzer auf solche Werbeanzeigen rein. Die EU wirft dem Mutterkonzern Meta vor, zu wenig dagegen zu unternehmen - und droht mit einer Milliardenstrafe.",
-   "u": "https://www.tagesschau.de/wirtschaft/digitales/eu-strafandrohung-meta-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T12:33:16+00:00"
   }
  ]
 }

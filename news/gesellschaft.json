@@ -1,7 +1,21 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-06T11:56:25+00:00",
+ "updated": "2026-12-06T22:22:47+00:00",
  "items": [
+  {
+   "t": "Krieg im Donbass: Die Ukraine verzeichnet bemerkenswerte Erfolge an der Front",
+   "s": "Der russische Vormasch im Donbass scheint gebremst zu sein. Erstmals kommen die zuletzt nur als „Drohnenopfer“ gesehenen Panzer wieder zum Einsatz.",
+   "u": "https://taz.de/Krieg-im-Donbass/!6236484/",
+   "q": "taz",
+   "d": "2026-12-06T15:54:00+00:00"
+  },
+  {
+   "t": "Nuklearpolitik in Russland: Zwischenfall in Atomforschungszentrum wirft Fragen auf",
+   "s": "Laut den Behörden hat sich das Unglück im russischen Sarow bei experimentellen Arbeiten mit konventionellem Sprengstoff ereignet. Der Kreml bleibt wortkarg.",
+   "u": "https://taz.de/Nuklearpolitik-in-Russland/!6236486/",
+   "q": "taz",
+   "d": "2026-12-06T14:16:00+00:00"
+  },
   {
    "t": "Rechtsextreme aus den Niederlanden: Führerkult mit Käfigkämpfen und Pfadfinderhütten",
    "s": "Die niederländische Partei Forum voor Democratie taucht in einer TV-Recherche über ein Neonazi-Netzwerk auf. Jetzt inszeniert sie sich als Opfer.",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Pistorius-zu-Besuch-in-Litauen/!6234857/",
    "q": "taz",
    "d": "2026-12-01T18:56:00+00:00"
-  },
-  {
-   "t": "Abtreibungsrecht in Polen: Schlag mit der Veto-Keule",
-   "s": "Präsident Karol Nawrocki blockiert ein Gesetz zur Liberalisierung des Schwangerschaftsabbruchs. Jetzt ist wieder das Verfassungsgericht am Zug.",
-   "u": "https://taz.de/Abtreibungsrecht-in-Polen/!6234936/",
-   "q": "taz",
-   "d": "2026-12-01T16:55:00+00:00"
-  },
-  {
-   "t": "Linksbündnis in Frankreich: Grüne setzen auf die Karte Mélenchon",
-   "s": "Die Grünen verzichten auf ihre Kandidatin bei den kommenden Präsidentschaftswahlen und gehen eine Partnerschaft mit La France insoumise ein.",
-   "u": "https://taz.de/Linksbuendnis-in-Frankreich/!6234854/",
-   "q": "taz",
-   "d": "2026-12-01T16:45:00+00:00"
   }
  ]
 }

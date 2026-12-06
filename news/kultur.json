@@ -1,7 +1,21 @@
 {
  "name": "Kultur",
- "updated": "2026-12-06T11:56:26+00:00",
+ "updated": "2026-12-06T22:22:48+00:00",
  "items": [
+  {
+   "t": "Billie Holiday posthum begnadigt: Sie ist sowieso größer als Trump",
+   "s": "Jazz-Legende Billie Holiday wurde wegen Heroin-Besitzes verurteilt. Zu Lebzeiten konnte sie sich nicht rehabilitieren – jetzt hat U-Präsident Trump es getan.",
+   "u": "https://taz.de/Billie-Holiday-posthum-begnadigt/!6236507/",
+   "q": "taz",
+   "d": "2026-12-06T17:26:00+00:00"
+  },
+  {
+   "t": "Migration zwischen Südamerika & Europa: Wenn Deutsche Tinku tanzen",
+   "s": "Die Migration zwischen Bolivien und Europa bleibt oft unbeachtet. Eine persönliche Spurensuche.",
+   "u": "https://taz.de/Migration-zwischen-Suedamerika--Europa/!6233283/",
+   "q": "taz",
+   "d": "2026-12-06T17:00:00+00:00"
+  },
   {
    "t": "Erinnerungskultur in Guatemala: Gegen das Vergessen",
    "s": "Die Casa de la Memoria in Guatemala-Stadt bewahrt die Geschichte des Bürgerkriegs. Und sie warnt vor Diskrimierung der indigenen Bevölkerung.",
@@ -67,7 +81,7 @@
   },
   {
    "t": "Rote Brigaden: Festnahmen nach spektakulärer Flucht in Buenos Aires",
-   "s": "Leonardo Bertulazzi, Ex-Mitglieder der Roten Brigaden, war im November dem Hausarrest entkommen. Nun ist unter anderem seine deutsche Ehefrau verhaftet worden.",
+   "s": "Leonardo Bertulazzi, Ex-Mitglied der Roten Brigaden, war im November dem Hausarrest entkommen. Nun ist unter anderem seine deutsche Ehefrau verhaftet worden.",
    "u": "https://taz.de/Rote-Brigaden/!6235693/",
    "q": "taz",
    "d": "2026-12-04T07:13:00+00:00"
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Iran-soll-Musks-Starlink-im-Krieg-gegen-USA-genutzt-haben/!6234260/",
    "q": "taz",
    "d": "2026-11-29T14:59:00+00:00"
-  },
-  {
-   "t": "Waldbrände in Brasilien: Rauchschwaden über Manaus",
-   "s": "Unzählige Waldbrände lodern erneut in Brasiliens Amazonien. Teilweise scheinen sie auf Brandstiftung zurückzugehen.",
-   "u": "https://taz.de/Waldbraende-in-Brasilien/!6234053/",
-   "q": "taz",
-   "d": "2026-11-29T12:36:00+00:00"
-  },
-  {
-   "t": "Gas-Pipeline in Alaska: Auf wankendem Grund",
-   "s": "Donald Trump will eine 1.300 Kilometer lange Pipeline quer durch Alaska bauen. Doch der Boden, auf dem sie stehen soll, taut.",
-   "u": "https://taz.de/Gas-Pipeline-in-Alaska/!6227863/",
-   "q": "taz",
-   "d": "2026-11-28T09:45:00+00:00"
   }
  ]
 }
