@@ -1,7 +1,21 @@
 {
  "name": "Kultur",
- "updated": "2026-12-05T22:19:02+00:00",
+ "updated": "2026-12-06T11:56:26+00:00",
  "items": [
+  {
+   "t": "Erinnerungskultur in Guatemala: Gegen das Vergessen",
+   "s": "Die Casa de la Memoria in Guatemala-Stadt bewahrt die Geschichte des Bürgerkriegs. Und sie warnt vor Diskrimierung der indigenen Bevölkerung.",
+   "u": "https://taz.de/Erinnerungskultur-in-Guatemala/!6233284/",
+   "q": "taz",
+   "d": "2026-12-06T08:00:00+00:00"
+  },
+  {
+   "t": "Erste US-Militärhinrichtung seit Langem: Erschießungskommando richtet Ford-Hood-Attentäter hin",
+   "s": "Der letzte Versuch, die Exekution zu stoppen, scheiterte kurz vor seinem Tod. Dann erschossen Soldaten den Mann, der in Fort Hood ein Massaker verübt hatte.",
+   "u": "https://taz.de/Erste-US-Militaerhinrichtung-seit-langem/!6236422/",
+   "q": "taz",
+   "d": "2026-12-06T07:58:00+00:00"
+  },
   {
    "t": "Rechenzentren in Mexiko: Wer profitiert wirklich?",
    "s": "Rechenzentren versprechen Milliardeninvestitionen und technologischen Fortschritt. Doch der Ausbau der Branche belastet Wasser- und Energieressourcen.",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Gas-Pipeline-in-Alaska/!6227863/",
    "q": "taz",
    "d": "2026-11-28T09:45:00+00:00"
-  },
-  {
-   "t": "Ärger um Francesca Albanese: Costa Rica verweigert UN-Sonderberichterstatterin Einreise",
-   "s": "Sie sollte die Ehrendoktorwürde einer Uni erhalten, wurde aber aus „Gründen der nationalen Sicherheit“ nicht ins Land gelassen. Das UN-Kommissariat zeigt sich „tief besorgt“.",
-   "u": "https://taz.de/Aerger-um-Francesca-Albanese/!6234022/",
-   "q": "taz",
-   "d": "2026-11-28T09:25:00+00:00"
-  },
-  {
-   "t": "Der Auslands-Podcast der taz: 10 Jahre Friedensabkommen in Kolumbien – ist Aussöhnung möglich?",
-   "s": "Wo steht das historische Friedensabkommen in einem polarisierten Kolumbien? Unsere Korrespondentin berichtet über ihre Recherche zu Tätern und Opfern.",
-   "u": "https://taz.de/Der-Auslands-Podcast-der-taz/!6233446/",
-   "q": "taz",
-   "d": "2026-11-26T17:13:00+00:00"
   }
  ]
 }

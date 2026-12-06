@@ -1,7 +1,21 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-05T22:18:59+00:00",
+ "updated": "2026-12-06T11:56:23+00:00",
  "items": [
+  {
+   "t": "Warum Erbschaften frühzeitig geregelt werden sollten",
+   "s": "Nur ein Drittel der Deutschen hat für den eigenen Tod vorgesorgt und ein Testament gemacht. Dabei lohnt es sich immer, Erbschaften schon im Vorfeld zu regeln - auch dann, wenn nur wenig Geld vererbt wird. Von L.-M. Hiltscher.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/erbschaft-testament-freibetraege-steuern-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-06T07:17:02+00:00"
+  },
+  {
+   "t": "Wie China den Bau von Rechenzentren vorantreibt",
+   "s": "China will die USA an der Weltspitze ablösen, gerade bei Zukunftstechnologien und der Künstlichen Intelligenz. Darum boomt der Bau von Rechenzentren - vor allem in der Inneren Mongolei. Von Marie von Mallinckrodt.",
+   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-06T03:03:55+00:00"
+  },
   {
    "t": "Mercedes-Benz will alle deutschen Werke erhalten",
    "s": "Seit Wochen gibt es Streit bei Mercedes-Benz: Das Unternehmen will sparen, die Arbeitnehmer sind besorgt. Auch Werksschließungen standen zuletzt im Raum. Die sind nun vom Tisch. Beide Seiten einigten sich auf einen Kompromiss. Wie sieht er aus?",
@@ -155,20 +169,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/digitales/eu-strafandrohung-meta-100.html",
    "q": "Tagesschau",
    "d": "2026-12-03T12:33:16+00:00"
-  },
-  {
-   "t": "Strompreis steigt auf Rekordhoch",
-   "s": "Die Strompreise an der Börse erreichen heute einen Rekordwert für das laufende Jahr. Gerade Verbraucher mit dynamischen Tarifen sollten deshalb auf ihren Verbrauch achten.",
-   "u": "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T11:05:25+00:00"
-  },
-  {
-   "t": "Nvidia-Chefjurist bringt Konzernchef Huang unter Druck",
-   "s": "Nvidia-Chef Jensen Huang bekommt kurz vor seiner öffentlichen Anhörung vor dem US-Senat Gegenwind aus den eigenen Reihen. Chefjustiziar Tim Teter widersprach offenbar in einer Befragung vor dem Repräsentantenhaus Aussagen Huangs.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjurist-us-kongress-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T09:47:12+00:00"
   }
  ]
 }
