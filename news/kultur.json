@@ -1,7 +1,14 @@
 {
  "name": "Kultur",
- "updated": "2026-12-06T22:22:48+00:00",
+ "updated": "2026-12-07T13:29:12+00:00",
  "items": [
+  {
+   "t": "Klimagerechtigkeit in Brasilien: Grüner Handel, alte Ungleichheiten?",
+   "s": "Brasilianische Aktivistinnen fordern, dass das Mercosur-EU-Abkommen den Klimaschutz mit dem Kampf gegen Rassismus verbindet.",
+   "u": "https://taz.de/Klimagerechtigkeit-in-Brasilien/!6233289/",
+   "q": "taz",
+   "d": "2026-12-07T06:00:00+00:00"
+  },
   {
    "t": "Billie Holiday posthum begnadigt: Sie ist sowieso größer als Trump",
    "s": "Jazz-Legende Billie Holiday wurde wegen Heroin-Besitzes verurteilt. Zu Lebzeiten konnte sie sich nicht rehabilitieren – jetzt hat U-Präsident Trump es getan.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/SpaceX-weist-Bericht-ueber-Nutzung-von-Starlink-durch-den-Iran-zurueck/!6234449/",
    "q": "taz",
    "d": "2026-11-30T08:22:00+00:00"
-  },
-  {
-   "t": "Enthüllung über Starlink: Iran soll Musks Starlink im Krieg gegen USA genutzt haben",
-   "s": "Elon Musk sei „außer sich“ gewesen, als er von der Nutzung seines Dienstes erfuhr, heißt es in einem US-Medienbericht. Offiziell ist Starlink in Iran verboten.",
-   "u": "https://taz.de/Iran-soll-Musks-Starlink-im-Krieg-gegen-USA-genutzt-haben/!6234260/",
-   "q": "taz",
-   "d": "2026-11-29T14:59:00+00:00"
   }
  ]
 }

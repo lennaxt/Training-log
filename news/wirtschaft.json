@@ -1,7 +1,70 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-06T22:22:44+00:00",
+ "updated": "2026-12-07T13:29:08+00:00",
  "items": [
+  {
+   "t": "Tanken war noch nie so teuer wie in diesem Jahr",
+   "s": "Schon jetzt steht fest: Dieses Jahr ist das teuerste Tankjahr seit Beginn der Aufzeichnungen. Auch der Tankrabatt, der zu Beginn des neuen Jahres endet, konnte daran nur wenig ändern.",
+   "u": "https://www.tagesschau.de/wirtschaft/energie/spritpreis-rekord-2026-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-07T13:16:12+00:00"
+  },
+  {
+   "t": "Tesla und SpaceX beenden Fusionsgespräche",
+   "s": "Die angedachte Mega-Fusion von Tesla und SpaceX ist vorerst vom Tisch. Man habe sich unter anderem über Bewertungsfragen nicht einigen können. Das Scheitern belastet vor allem die Tesla-Aktien.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-07T13:11:08+00:00"
+  },
+  {
+   "t": "Niedriglohnsektor in Deutschland schrumpft",
+   "s": "Jeder achte Job in Deutschland wird noch immer mit einem sogenannten Niedriglohn bezahlt. Frauen sind davon häufiger betroffen als Männer. Trotzdem wird der Abstand zwischen Gering- und den Besserverdienenden kleiner.",
+   "u": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/niedriglohnsektor-deutschland-gehalt-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-07T10:09:40+00:00"
+  },
+  {
+   "t": "Ab heute sind FlixTrain-Tickets bei der Deutschen Bahn buchbar",
+   "s": "Ab heute können Bahnreisende auch auf Plattformen der Deutschen Bahn Tickets von FlixTrain kaufen. Außerdem lassen sich Verbindungen beider Anbieter künftig miteinander kombinieren.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/flixtrain-deutsche-bahn-tickets-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-07T09:57:42+00:00"
+  },
+  {
+   "t": "Marktbericht: Nvidia-Sorgen belasten den DAX",
+   "s": "Auch in der neuen Handelswoche steht die Technologiebranche im Fokus: Die Sorgen rund um die Nvidia-Bilanz drücken auf die Stimmung - und die schwachen Industrieaufträge belasten den DAX ebenfalls.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-07T09:39:45+00:00"
+  },
+  {
+   "t": "Update Wirtschaft vom 07.12.2026",
+   "s": "Update Wirtschaft vom 07.12.2026",
+   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1696534.html",
+   "q": "Tagesschau",
+   "d": "2026-12-07T09:34:02+00:00"
+  },
+  {
+   "t": "Maschinenbau-Bilanz 2026: Wo \"Made in Germany\" noch spitze ist",
+   "s": "Die Maschinenbaubranche schaut auf ein schlechtes Jahr und hofft auf Besserung 2027. Einige Firmen können den Krisen aber trotzen. Zu Besuch bei einem \"Hidden Champion\" in Rheinland-Pfalz. Von Axel John.",
+   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/maschinenbau-jahresbilanz-2026-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-07T09:00:09+00:00"
+  },
+  {
+   "t": "Cyberangriff: LG stoppt weltweite Batterieproduktion",
+   "s": "Ein Cyberangriff legt den Batteriehersteller LG Energy Solution lahm. Die Produktion wurde weltweit gestoppt, die wirtschaftlichen Folgen sind aktuell nicht absehbar. Das setzt auch die Aktie unter Druck.",
+   "u": "https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-07T08:08:11+00:00"
+  },
+  {
+   "t": "Warum Unternehmen aus Tarifverträgen aussteigen",
+   "s": "Steigende Kosten und Konkurrenz aus dem Ausland setzen Unternehmen unter Druck. Immer mehr steigen aus der Tarifbindung aus. Für Beschäftigte wächst die Unsicherheit. Von J. Gräfe und S. Marcinkowski.",
+   "u": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/tarifbindung-ausstieg-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-07T05:27:48+00:00"
+  },
   {
    "t": "Wo die Energiewende gerade in Fahrt kommt",
    "s": "In Norddeutschland wird Wasserstoff aus Windstrom erzeugt, in ehemaligen Gaskavernen wird er eingelagert, und auf dem Gelände früherer Atomkraftwerke entstehen Stromspeicher. Ist Deutschland auf dem Weg in ein neues Energiezeitalter? Von L.-M. Hiltscher.",
@@ -31,13 +94,6 @@
    "d": "2026-12-06T03:03:55+00:00"
   },
   {
-   "t": "Mercedes-Benz will alle deutschen Werke erhalten",
-   "s": "Seit Wochen gibt es Streit bei Mercedes-Benz: Das Unternehmen will sparen, die Arbeitnehmer sind besorgt. Auch Werksschließungen standen zuletzt im Raum. Die sind nun vom Tisch. Beide Seiten einigten sich auf einen Kompromiss. Wie sieht er aus?",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-05T17:24:38+00:00"
-  },
-  {
    "t": "Hintergrund: Irrtümer beim Stromsparen - und wie es richtig geht",
    "s": "In der kalten Jahreszeit steigt der Stromverbrauch. Wer Geld sparen will, sollte den Energieverbrauch seiner Haushaltsgeräte reduzieren. Verbraucherschützer sagen: Das ist oft ziemlich einfach. Von Philipp Wundersee.",
    "u": "https://www.tagesschau.de/wirtschaft/verbraucher/stromsparen-heizen-tipps-100.html",
@@ -59,32 +115,11 @@
    "d": "2026-12-04T19:00:43+00:00"
   },
   {
-   "t": "Marktbericht: Anleger wagen sich wieder vor",
-   "s": "Der DAX hat zum Wochenschluss der KI-Unsicherheit an der Wall Street getrotzt. Der Leitindex beendete eine erfolgreiche Börsenwoche und nähert sich wieder der Marke von 26.000 Punkten an.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T17:18:11+00:00"
-  },
-  {
-   "t": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
-   "s": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter auch die Kapitäne.",
-   "u": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T16:07:03+00:00"
-  },
-  {
    "t": "Droht dem Bitcoin jetzt der Crash?",
    "s": "Der Bitcoin bleibt auch nach dem jüngsten heftigen Kursrutsch unter Druck. Risiken bei der Datenverschlüsselung sorgen für viel Verunsicherung. Sind Kryptowährungen insgesamt bedroht? Die wichtigsten Fragen und Antworten.",
    "u": "https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html",
    "q": "Tagesschau",
    "d": "2026-12-04T14:57:25+00:00"
-  },
-  {
-   "t": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
-   "s": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz.",
-   "u": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T14:27:31+00:00"
   },
   {
    "t": "OECD warnt vor KI-Risiken für Weltwirtschaft",
@@ -101,74 +136,39 @@
    "d": "2026-12-04T13:26:01+00:00"
   },
   {
-   "t": "Koalition einigt sich auf Änderungen an Pflegereform",
-   "s": "Die Pflegeversicherung ist in der Krise - und die Regierung sucht nach Lösungen. Nach Protesten gegen erste Sparpläne haben die Fraktionen nachgebessert: Die Verhinderungspflege bleibt, wird aber begrenzt. Für den Pflegegrad 1 gibt es Aufschub.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T12:45:29+00:00"
+   "t": "Ford, Opel, VW: Was Regionen bleibt, wenn das Werk schließt",
+   "s": "Ford beendet nach fast 100 Jahren die Produktion in Köln. Was wird aus einer Region, wenn der Autobauer die Bänder stoppt? Antworten lassen sich am ehemalige Opel-Standort Bochum und in der \"VW-Stadt\" Zwickau finden.",
+   "u": "https://www.deutschlandfunk.de/ford-koeln-autoindustrie-werksschliessung-vw-zwickau-opel-bochum-strukturwandel-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-02T17:39:00+00:00"
   },
   {
-   "t": "Nord-Süd-\"Stromautobahn\" Ultranet geht in Betrieb",
-   "s": "Der Ausbau der Stromnetze kommt voran: Die 340 Kilometer lange Ultranet-Leitung ist symbolisch in Betrieb genommen worden. Sie soll Strom von NRW nach Baden-Württemberg transportieren - und später Windenergie von der Küste.",
-   "u": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html",
+   "t": "Warum sich KI nur schwer kontrollieren lässt",
+   "s": "Die Fortschritte bei Künstlicher Intelligenz sind rasant. Das wirft Fragen nach Kontrolle und Regulierung auf. Die Branche setzt dabei vor allem auf Selbstregulierung. Wie effektiv ist das? Von L.-M. Hiltscher.",
+   "u": "https://www.tagesschau.de/wirtschaft/digitales/ki-regulierung-grenzen-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-04T11:34:42+00:00"
+   "d": "2026-12-01T07:04:17+00:00"
   },
   {
-   "t": "Facharzttermin in sieben Tagen - was ist geplant?",
-   "s": "Gesundheitsminister Linnemann plant eine gesetzliche Garantie für einen dringenden Facharzttermin binnen sieben Tagen. Wie soll das Ganze funktionieren, welche Rolle käme den Hausärzten zu - und ab wann könnte die Regelung greifen? Ein Überblick.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/facharzttermine-garantie-plaene-linnemann-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T10:53:33+00:00"
+   "t": "Hype um Anthropic und Co: Platzt die KI-Blase?",
+   "s": "Gewaltige Kosten, riskante Finanzierung, Billig-Konkurrenz aus China: Wie stabil ist der Boom US-amerikanischer KI-Firmen? Ökonomen sind sich uneins.",
+   "u": "https://www.deutschlandfunk.de/ki-blase-anthropic-openai-aktien-risiko-wirtschaft-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-11-26T15:09:00+00:00"
   },
   {
-   "t": "Update Wirtschaft vom 04.12.2026",
-   "s": "Update Wirtschaft vom 04.12.2026",
-   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1694992.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T09:27:52+00:00"
+   "t": "Lehrstellen bleiben frei – und trotzdem finden Jugendliche keinen Platz",
+   "s": "Zehntausende Ausbildungsplätze bleiben unbesetzt, während ebenso viele junge Menschen keine Stelle finden. Warum kommen Betriebe und Bewerber nicht zusammen?",
+   "u": "https://www.deutschlandfunk.de/lehrstellen-frei-jugendliche-finden-keinen-ausbildungsplatz-mismatch-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-11-24T12:50:00+00:00"
   },
   {
-   "t": "Kampf gegen Russlands Schattenflotte: Warum die Ölpreise 2027 sinken könnten",
-   "s": "Der Westen will den Druck auf Russlands Schattenflotte erhöhen. Die Entwicklung am weltweiten Ölmarkt könnte dabei helfen. Ein Überangebot würde Moskaus Öleinnahmen schmälern - und Benzin, Diesel und Heizöl günstiger machen. Von Angela Göpfert.",
-   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/oelpreis-prognose-2027-russland-schattenflotte-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T05:23:01+00:00"
-  },
-  {
-   "t": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
-   "s": "Es klingt wie ein James-Bond-Film: Geld, Macht und eine Affäre mit einer Spionin. Vor dem US-Senat räumte Nvidia-Chef Huang ein, dass seine Chips illegal nach China gelangten. Und wie stark war der Druck des Weißen Hauses für seine Rückkehr?",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T20:10:25+00:00"
-  },
-  {
-   "t": "Zahl der Milliardäre laut Großbank UBS weltweit auf Rekordhoch",
-   "s": "Die Superreichen werden immer reicher - und es gibt immer mehr von ihnen. Das hat die Schweizer Großbank UBS in einer Studie errechnet. Demnach leben weltweit mehr als 3.000 Milliardäre, knapp 200 von ihnen in Deutschland.",
-   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T16:41:49+00:00"
-  },
-  {
-   "t": "UniCredit will Misstrauensvotum gegen ganzen Commerzbank-Vorstand",
-   "s": "Die UniCredit erhöht vor der außerordentlichen Hauptversammlung der Commerzbank den Druck auf deren Vorstände. Die italienische Großbank will die Aktionäre über einen Vertrauensentzug abstimmen lassen.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-hauptversammlung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T16:04:18+00:00"
-  },
-  {
-   "t": "Medizinischer Dienst kritisiert fragwürdiges Geschäft mit IGeL-Leistungen",
-   "s": "Das Geschäft mit Selbstzahlerleistungen in Arztpraxen boomt. Gesetzlich Versicherte geben jährlich Milliarden Euro für IGeL-Leistungen aus. Doch viele sind mehr als fragwürdig, so der Medizinische Dienst. Von Andre Kartschall.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/umstrittene-igel-leistungen-gesundheit-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T15:53:13+00:00"
-  },
-  {
-   "t": "Greenpeace: Verheerendes Umweltzeugnis für KI-Rechenzentren",
-   "s": "Immer mehr KI-Rechenzentren werden gebaut - häufig auf Kosten der Umwelt. Greenpeace hat untersucht, wie 33 Projekte in Deutschland nach ökologischen und sozialen Kriterien abschneiden. Das Ergebnis: bemerkenswert schlecht.",
-   "u": "https://www.tagesschau.de/wirtschaft/greenpeace-kritik-rechenzentren-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-03T15:09:54+00:00"
+   "t": "Rückkehr von Nvidia-Chef – Vertane Chance für einen Neuanfang",
+   "s": "Die Rückkehr von Jensen Huang an die Spitze des Chipherstellers Nvidia zeigt, dass der Verhaltenskodex zwar für die Beschäftigten, nicht aber für den Mann an der Spitze gilt. Die Chance für einen Neuanfang ohne Personenkult ist damit vertan.Von Mischa Ehrhardt",
+   "u": "https://www.deutschlandfunk.de/kommentar-nvidia-chef-rueckkehr-vertane-chance-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-11-24T11:10:00+00:00"
   }
  ]
 }

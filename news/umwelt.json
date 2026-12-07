@@ -1,7 +1,35 @@
 {
  "name": "Umwelt",
- "updated": "2026-12-06T22:22:46+00:00",
+ "updated": "2026-12-07T13:29:10+00:00",
  "items": [
+  {
+   "t": "Ministerpräsidentenwahl Sachsen-Anhalt: Nie wieder war gestern. Der Ernstfall ist jetzt.",
+   "s": "Den demokratischen Parteien ist es misslungen, vor der Siegmund-Wahl an einem Strang zu ziehen. Jetzt hängt alles vom Gewissen der Abgeordneten ab.",
+   "u": "https://taz.de/Ministerpraesidentenwahl-Sachsen-Anhalt/!6236563/",
+   "q": "taz",
+   "d": "2026-12-07T11:16:00+00:00"
+  },
+  {
+   "t": "Neues BND-Gesetz: BND weitet Unterstützung der Ukraine aus",
+   "s": "Laut WDR-Recherche will der Bundesnachrichtendienst die erweiterten Befugnisse nutzen, in der Ukraine tätig werden und militärische Ziele in Russland ausmachen.",
+   "u": "https://taz.de/BND-weitet-Unterstuetzung-der-Ukraine-aus/!6236736/",
+   "q": "taz",
+   "d": "2026-12-07T11:15:00+00:00"
+  },
+  {
+   "t": "Vor der Wahl in Sachsen-Anhalt: Auch CDU-Kandidatin tritt gegen Siegmund an",
+   "s": "Der AfD-Politiker Siegmund will am Dienstag Ministerpräsident von Sachsen-Anhalt werden. Nun stellt auch die CDU eine Kandidatin auf.",
+   "u": "https://taz.de/Auch-CDU-Kandidatin-tritt-gegen-Siegmund-an/!6236643/",
+   "q": "taz",
+   "d": "2026-12-07T07:11:00+00:00"
+  },
+  {
+   "t": "Pflegereform: Kürzen, aber leise",
+   "s": "Das Pflege-Spargesetz wurde in einigen Kritikpunkten noch geändert. Die Kürzungen bleiben, sie sind nur nicht mehr so sichtbar.",
+   "u": "https://taz.de/Pflegereform/!6236454/",
+   "q": "taz",
+   "d": "2026-12-07T06:16:00+00:00"
+  },
   {
    "t": "Angst vor dem Pflegespargesetz: Der Run auf die Pflegekasse",
    "s": "Die Zahl der Anträge auf Höherstufung in der Pflegeversicherung steigt. Viele fürchten, dass sie unter dem neuen Gesetz schlechter dastehen.",
@@ -24,7 +52,7 @@
    "d": "2026-12-06T17:25:00+00:00"
   },
   {
-   "t": "Afd in Sachsen-Anhalt: Schutz vor politischer Justiz",
+   "t": "AfD in Sachsen-Anhalt: Schutz vor politischer Justiz",
    "s": "Die Grünen befürchten, dass unter einer AfD-Landesregierung Straftaten aus dem Parteiumfeld nicht mehr verfolgt würden. Deshalb soll der Generalbundesanwalt mehr Rechte erhalten.",
    "u": "https://taz.de/Afd-in-Sachsen-Anhalt/!6236495/",
    "q": "taz",
@@ -109,7 +137,7 @@
   },
   {
    "t": "Regierungsbildung in Sachsen-Anhalt: Keiner will’s gewesen sein",
-   "s": "Die demokratischen Parteien in Sachsen-Anhalt wollen den ersten AfD-Regierungschef seit 1945 noch irgendwie verhindern. Oder zumindest nicht schuld an ihm sein.",
+   "s": "Die demokratischen Parteien in Sachsen-Anhalt wollen den ersten AfD-Regierungschef noch irgendwie verhindern. Oder zumindest nicht schuld an ihm sein.",
    "u": "https://taz.de/Regierungsbildung-in-Sachsen-Anhalt/!6231932/",
    "q": "taz",
    "d": "2026-12-04T17:40:00+00:00"
@@ -141,34 +169,6 @@
    "u": "https://taz.de/Chaos-in-Sachsen-Anhalt/!6236100/",
    "q": "taz",
    "d": "2026-12-04T08:09:00+00:00"
-  },
-  {
-   "t": "Debatte um Rentenreform: Es geht nicht nur ums Geld",
-   "s": "Viele Menschen wollen früher in Rente gehen. Eine neue Studie zeigt, was passieren muss, damit Beschäftigte doch länger arbeiten können und wollen.",
-   "u": "https://taz.de/Debatte-um-Rentenreform/!6235233/",
-   "q": "taz",
-   "d": "2026-12-04T07:08:00+00:00"
-  },
-  {
-   "t": "Grünen-Chef Felix Banaszak: „Ich biedere mich nicht bei den Rechten an“",
-   "s": "Am Freitag beginnt der Bundesparteitag der Grünen. Der Parteivorsitzende Felix Banaszak über die Herausforderung, links und grün zu sein – und wie er zur Vermögensteuer steht.",
-   "u": "https://taz.de/Gruenen-Chef-Felix-Banaszak/!6235716/",
-   "q": "taz",
-   "d": "2026-12-03T19:01:00+00:00"
-  },
-  {
-   "t": "Gemeinsame Kandidatin gegen die AfD: SPD und Grüne schlagen Arbeitsministerin vor",
-   "s": "Die Arbeitsministerin Petra Grimm-Benne soll bei der Ministerpräsidentenwahl in Sachsen-Anhalt gegen den AfD-Kandidaten Siegmund antreten.",
-   "u": "https://taz.de/Gemeinsame-Kandidatin-gegen-die-AfD/!6235919/",
-   "q": "taz",
-   "d": "2026-12-03T16:54:00+00:00"
-  },
-  {
-   "t": "Vorgehen gegen russische Schattenflotte: Ahmetović will Bundestagsmandat prüfen",
-   "s": "Bundespolizei-Chef Romann soll ein härteres Vorgehen gegen russische Öltanker ausgebremst haben. Der SPD-Abgeordnete Ahmetović fordert Konsequenzen.",
-   "u": "https://taz.de/Vorgehen-gegen-russische-Schattenflotte/!6235724/",
-   "q": "taz",
-   "d": "2026-12-03T16:43:00+00:00"
   }
  ]
 }

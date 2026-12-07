@@ -1,7 +1,28 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-06T22:22:47+00:00",
+ "updated": "2026-12-07T13:29:11+00:00",
  "items": [
+  {
+   "t": "Neues BND-Gesetz: BND weitet Unterstützung der Ukraine aus",
+   "s": "Laut WDR-Recherche will der Bundesnachrichtendienst die erweiterten Befugnisse nutzen, in der Ukraine tätig werden und militärische Ziele in Russland ausmachen.",
+   "u": "https://taz.de/BND-weitet-Unterstuetzung-der-Ukraine-aus/!6236736/",
+   "q": "taz",
+   "d": "2026-12-07T11:15:00+00:00"
+  },
+  {
+   "t": "Parlamentswahl in Nordzypern: Erdoğan-Gegner liegen bei Wahl in Nordzypern vorn",
+   "s": "Die oppositionelle CTP, der auch Präsident Erhürman angehört, gewinnt die Parlaments- und Kommunalwahlen. Sie tritt für die Wiedervereinigung der Insel ein.",
+   "u": "https://taz.de/Parlamentswahl-in-Nordzypern/!6236645/",
+   "q": "taz",
+   "d": "2026-12-07T07:33:00+00:00"
+  },
+  {
+   "t": "Rüstungsindustrie wächst: Mehr Waffen, mehr KI, mehr Geld",
+   "s": "Das Stockholmer Friedensforschungsinstitut Sipri meldet ein neues Rekordjahr für die 100 größten Rüstungskonzerne. Aber nicht alles ist wie immer.",
+   "u": "https://taz.de/Ruestungsindustrie-waechst/!6236617/",
+   "q": "taz",
+   "d": "2026-12-07T06:05:00+00:00"
+  },
   {
    "t": "Krieg im Donbass: Die Ukraine verzeichnet bemerkenswerte Erfolge an der Front",
    "s": "Der russische Vormasch im Donbass scheint gebremst zu sein. Erstmals kommen die zuletzt nur als „Drohnenopfer“ gesehenen Panzer wieder zum Einsatz.",
@@ -43,13 +64,6 @@
    "u": "https://taz.de/Spaniens-Regierungschef-abgewaehlt/!6231899/",
    "q": "taz",
    "d": "2026-12-05T13:50:00+00:00"
-  },
-  {
-   "t": "Advent im Ukrainekrieg: „Das Fest kann uns niemand nehmen“",
-   "s": "Inmitten russischer Angriffe und Stromausfälle wird in Kyjiw der größte Weihnachtsbaum des Landes aufgestellt. Er wird von innen leuchten, für Licht und Hoffnung.",
-   "u": "https://taz.de/Advent-im-Ukrainekrieg/!6234044/",
-   "q": "taz",
-   "d": "2026-12-05T10:46:00+00:00"
   },
   {
    "t": "Krieg in der Ukraine: Die Einschläge kommen näher",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6235078/",
    "q": "taz",
    "d": "2026-12-02T10:41:00+00:00"
-  },
-  {
-   "t": "Estland schließt die Grenze zu Russland: Reiner Selbstschutz",
-   "s": "Russland bedroht die baltischen Länder, Estland schließt seine Grenze zum Aggressor. Für die Menschen in der Grenzregion hat das unangenehme Folgen.",
-   "u": "https://taz.de/Estland-schliesst-die-Grenze-zu-Russland/!6234803/",
-   "q": "taz",
-   "d": "2026-12-01T18:57:00+00:00"
-  },
-  {
-   "t": "Pistorius zu Besuch in Litauen: Testfeld mit Luxusausstattung",
-   "s": "Bald sollen rund 5.000 deutsche Sol­da­t*in­nen in Litauen stehen. Verteidigungsminister Pistorius lobt die Bedingungen – unweit der Grenze zu Belarus.",
-   "u": "https://taz.de/Pistorius-zu-Besuch-in-Litauen/!6234857/",
-   "q": "taz",
-   "d": "2026-12-01T18:56:00+00:00"
   }
  ]
 }
