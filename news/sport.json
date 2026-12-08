@@ -1,7 +1,14 @@
 {
  "name": "Sport",
- "updated": "2026-12-07T13:29:14+00:00",
+ "updated": "2026-12-08T04:23:56+00:00",
  "items": [
+  {
+   "t": "Chinas Aufrüstung: Schneller, billiger, massenhafter",
+   "s": "Xi Jinping möchte sein Militär an die Weltspitze führen. Die Luftfahrtmesse in Zhuhai zeigt, welch rasante Fortschritte die chinesische Armee macht.",
+   "u": "https://taz.de/Chinas-Aufruestung/!6236753/",
+   "q": "taz",
+   "d": "2026-12-07T15:14:00+00:00"
+  },
   {
    "t": "Syrien 2 Jahre nach Assad-Sturz: Selber machen und weiter warten",
    "s": "In Syrien mangelt es auch 2 Jahre nach dem Sturz des Assad-Regimes an allem: Strom, Wasser, bewohnbaren Häusern. Warum läuft der Wiederaufbau so zäh?",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Diplomatie-im-Himalaja/!6232453/",
    "q": "taz",
    "d": "2026-11-24T06:11:00+00:00"
-  },
-  {
-   "t": "Pressefreiheit in der Türkei: İsmail Arı schreibt gegen die Einschüchterung an",
-   "s": "Der türkische Investigativjournalist İsmail Arı schreibt über Vetternwirtschaft und Korruption. Nun kam er zum zweiten Mal aus dem Gefängnis frei.",
-   "u": "https://taz.de/Pressefreiheit-in-der-Tuerkei/!6232459/",
-   "q": "taz",
-   "d": "2026-11-23T16:51:00+00:00"
   }
  ]
 }

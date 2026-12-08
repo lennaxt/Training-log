@@ -1,7 +1,35 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-07T13:29:08+00:00",
+ "updated": "2026-12-08T04:23:53+00:00",
  "items": [
+  {
+   "t": "Erneut Hackerangriffe auf große Unternehmen",
+   "s": "Der Rückversicherer Munich Re ist zum Ziel von Hackerangriffen geworden. Auch der Schweizer Nahrungsmittelkonzern Nestlé ist möglicherweise Opfer einer Cyberattacke geworden und prüft Hinweise.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-08T00:48:33+00:00"
+  },
+  {
+   "t": "Wirtschaft vor acht vom 07.12.2026",
+   "s": "Wirtschaft vor acht vom 07.12.2026",
+   "u": "https://www.tagesschau.de/video/video-1696930.html",
+   "q": "Tagesschau",
+   "d": "2026-12-07T18:44:45+00:00"
+  },
+  {
+   "t": "Entscheidung bei Audi: Neckarsulm bleibt - es könnten aber viele Jobs wegfallen",
+   "s": "Das Audi-Werk in Neckarsulm soll bleiben, sofern die Kosten dort sinken. Die Pläne für ein neues Werk in den USA wurden vom Aufsichtsrat abgesegnet. Der Betriebsrat befürchtet, dass in Deutschland bis zu 12.500 weitere Jobs wegfallen.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html",
+   "q": "Tagesschau",
+   "d": "2026-12-07T18:09:17+00:00"
+  },
+  {
+   "t": "Marktbericht: DAX gerät aus dem Tritt",
+   "s": "Neue Sorgen um Nvidia hielten die Märkte zu Wochenbeginn auf Trab. Der DAX konnte sich nach vier Gewinntagen nicht mehr im Plus halten. Zunehmend rückt auch die Geldpolitik wieder in den Fokus.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-07T17:19:33+00:00"
+  },
   {
    "t": "Tanken war noch nie so teuer wie in diesem Jahr",
    "s": "Schon jetzt steht fest: Dieses Jahr ist das teuerste Tankjahr seit Beginn der Aufzeichnungen. Auch der Tankrabatt, der zu Beginn des neuen Jahres endet, konnte daran nur wenig ändern.",
@@ -31,13 +59,6 @@
    "d": "2026-12-07T09:57:42+00:00"
   },
   {
-   "t": "Marktbericht: Nvidia-Sorgen belasten den DAX",
-   "s": "Auch in der neuen Handelswoche steht die Technologiebranche im Fokus: Die Sorgen rund um die Nvidia-Bilanz drücken auf die Stimmung - und die schwachen Industrieaufträge belasten den DAX ebenfalls.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-07T09:39:45+00:00"
-  },
-  {
    "t": "Update Wirtschaft vom 07.12.2026",
    "s": "Update Wirtschaft vom 07.12.2026",
    "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1696534.html",
@@ -57,6 +78,13 @@
    "u": "https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html",
    "q": "Tagesschau",
    "d": "2026-12-07T08:08:11+00:00"
+  },
+  {
+   "t": "Gipfel in Montevideo: Mercosur-Staaten ringen um gemeinsamen Takt",
+   "s": "Staaten wie Argentinien und Uruguay setzen auf individuelle Handelsabkommen - Brasilien hingegen will gemeinsame Lösungen: Auf dem Mercosur-Gipfel zeigte sich ein Richtungsstreit innerhalb des Bündnisses. Von Kai Laufen.",
+   "u": "https://www.tagesschau.de/ausland/amerika/mercosur-gipfel-montevideo-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-07T07:46:13+00:00"
   },
   {
    "t": "Warum Unternehmen aus Tarifverträgen aussteigen",
@@ -108,13 +136,6 @@
    "d": "2026-12-05T08:42:00+00:00"
   },
   {
-   "t": "Wirtschaft vor acht vom 04.12.2026",
-   "s": "Wirtschaft vor acht vom 04.12.2026",
-   "u": "https://www.tagesschau.de/video/video-1695394.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T19:00:43+00:00"
-  },
-  {
    "t": "Droht dem Bitcoin jetzt der Crash?",
    "s": "Der Bitcoin bleibt auch nach dem jüngsten heftigen Kursrutsch unter Druck. Risiken bei der Datenverschlüsselung sorgen für viel Verunsicherung. Sind Kryptowährungen insgesamt bedroht? Die wichtigsten Fragen und Antworten.",
    "u": "https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html",
@@ -148,27 +169,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/digitales/ki-regulierung-grenzen-100.html",
    "q": "Tagesschau",
    "d": "2026-12-01T07:04:17+00:00"
-  },
-  {
-   "t": "Hype um Anthropic und Co: Platzt die KI-Blase?",
-   "s": "Gewaltige Kosten, riskante Finanzierung, Billig-Konkurrenz aus China: Wie stabil ist der Boom US-amerikanischer KI-Firmen? Ökonomen sind sich uneins.",
-   "u": "https://www.deutschlandfunk.de/ki-blase-anthropic-openai-aktien-risiko-wirtschaft-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-11-26T15:09:00+00:00"
-  },
-  {
-   "t": "Lehrstellen bleiben frei – und trotzdem finden Jugendliche keinen Platz",
-   "s": "Zehntausende Ausbildungsplätze bleiben unbesetzt, während ebenso viele junge Menschen keine Stelle finden. Warum kommen Betriebe und Bewerber nicht zusammen?",
-   "u": "https://www.deutschlandfunk.de/lehrstellen-frei-jugendliche-finden-keinen-ausbildungsplatz-mismatch-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-11-24T12:50:00+00:00"
-  },
-  {
-   "t": "Rückkehr von Nvidia-Chef – Vertane Chance für einen Neuanfang",
-   "s": "Die Rückkehr von Jensen Huang an die Spitze des Chipherstellers Nvidia zeigt, dass der Verhaltenskodex zwar für die Beschäftigten, nicht aber für den Mann an der Spitze gilt. Die Chance für einen Neuanfang ohne Personenkult ist damit vertan.Von Mischa Ehrhardt",
-   "u": "https://www.deutschlandfunk.de/kommentar-nvidia-chef-rueckkehr-vertane-chance-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-11-24T11:10:00+00:00"
   }
  ]
 }

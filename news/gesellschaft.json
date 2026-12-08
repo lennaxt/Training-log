@@ -1,7 +1,14 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-07T13:29:11+00:00",
+ "updated": "2026-12-08T04:23:55+00:00",
  "items": [
+  {
+   "t": "Parlamentswahl in Nordzypern: Gestärkte Europa-Fraktion",
+   "s": "Die Europa zugewandte Sila Usar Incirli von der oppositionellen CTP wird Ministerpräsidentin. Den türkischen Präsidenten Erdogan dürfte das ärgern.",
+   "u": "https://taz.de/Parlamentswahl-in-Nordzypern/!6236706/",
+   "q": "taz",
+   "d": "2026-12-07T18:46:00+00:00"
+  },
   {
    "t": "Neues BND-Gesetz: BND weitet Unterstützung der Ukraine aus",
    "s": "Laut WDR-Recherche will der Bundesnachrichtendienst die erweiterten Befugnisse nutzen, in der Ukraine tätig werden und militärische Ziele in Russland ausmachen.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Immer-mehr-junge-Menschen-in-Russland-nehmen-sich-das-Leben/!6234800/",
    "q": "taz",
    "d": "2026-12-02T13:25:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Ukrainekrieg +++: USA warnen vor Übergreifen des Krieges auf Nato-Staaten",
-   "s": "Beim Nato-Treffen warnt US-Außenminister vor nahezu unvorstellbaren Gefahren. Polen will bessere Raketenabwehr. Russland kritisiert Bundeswehr in Litauen.",
-   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6235078/",
-   "q": "taz",
-   "d": "2026-12-02T10:41:00+00:00"
   }
  ]
 }

@@ -1,7 +1,35 @@
 {
  "name": "Ausland",
- "updated": "2026-12-07T13:29:07+00:00",
+ "updated": "2026-12-08T04:23:52+00:00",
  "items": [
+  {
+   "t": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+   "s": "Ein Abzug von Truppen aus Europa sei möglich - ebenso die Streichung von Geldern für die Ukraine. Sollte bis Freitag Nacht keine Einigung gefunden werden, plant die Trump-Regierung offenbar drastische Maßnahmen.",
+   "u": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-08T03:36:10+00:00"
+  },
+  {
+   "t": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?",
+   "s": "2024 floh Bangladeschs autokratische Premierministerin Hasina nach Indien. Nun will sie bis Jahresende in ihre Heimat zurückkehren, was bereits zu Protesten führt. Setzt sie ihre Pläne um, obwohl sie zum Tode verurteilt wurde? Von F. Amler.",
+   "u": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-07T17:25:58+00:00"
+  },
+  {
+   "t": "Israel: Eisenkots wackeliges Regierungskonstrukt",
+   "s": "Er hat nach wie vor keine Mehrheit im israelischen Parlament, glaubt aber, dass er eine Vertrauensabstimmung übersteht: Ex-General Eisenkot will Premier Netanjahu mit einer Minderheitsregierung ablösen. Gelingt das Manöver? Von Meret Reh.",
+   "u": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html",
+   "q": "Tagesschau",
+   "d": "2026-12-07T14:12:47+00:00"
+  },
+  {
+   "t": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen lahm",
+   "s": "Rotterdam ist der wichtigste Hafen in Europa - große Teile davon mussten abgesperrt werden. Grund ist ein Brand in einer Wasserstoff-Pipeline. Schiffe waren kaum betroffen, Lkw und Züge konnten aber keine Waren abtransportieren.",
+   "u": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-07T13:57:08+00:00"
+  },
   {
    "t": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
    "s": "Der Faisalijah-Wolkenkratzer - ein Wahrzeichen der saudi-arabischen Hauptstadt Riad - ist von einer Drohne der Huthi-Miliz getroffen worden. Auch ein Kraftwerk auf einer Insel wurde getroffen. Saudi-Arabien reagierte mit Luftangriffen.",
@@ -141,34 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/amerika/sturm-bilanz-kalifornien-100.html",
    "q": "Tagesschau",
    "d": "2026-12-06T09:56:44+00:00"
-  },
-  {
-   "t": "Wahl in Nordzypern: Kommt Bewegung in die Zypernfrage?",
-   "s": "Im von der Türkei gestützten Nordzypern könnte es bei der Wahl heute einen Machtwechsel geben. Auch wenn es kein Thema im Wahlkampf war: Die Opposition will eine Vereinigung mit der Republik Zypern. Kommt Bewegung in die Zypernfrage? Von B. Weber.",
-   "u": "https://www.tagesschau.de/ausland/europa/nordzypern-wahl-104.html",
-   "q": "Tagesschau",
-   "d": "2026-12-06T07:11:31+00:00"
-  },
-  {
-   "t": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
-   "s": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
-   "u": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-06T03:58:54+00:00"
-  },
-  {
-   "t": "Acht Minenarbeiter getötet: Pakistanische Armee beendet Geiselnahme",
-   "s": "In Pakistan hat die Armee eine Geiselnahme an einer Gold- und Kupfermine beendet. Acht Arbeiter sind getötet worden. Die Regierung wirft dem Nachbarn Indien vor, hinter dem Überfall zu stecken.",
-   "u": "https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-06T03:04:03+00:00"
-  },
-  {
-   "t": "Todesstrafe: Warum der Fall Hasan so kontrovers diskutiert wird",
-   "s": "In den USA werden regelmäßig Todesurteile vollstreckt. Doch die Hinrichtung von Nidal Hasan hat besonders viel Aufmerksamkeit bekommen. Woran liegt das? Und wie steht die amerikanische Gesellschaft generell zur Todesstrafe?",
-   "u": "https://www.tagesschau.de/ausland/amerika/usa-hasan-hinrichtung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-05T21:11:37+00:00"
   }
  ]
 }
