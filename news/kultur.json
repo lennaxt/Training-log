@@ -1,7 +1,35 @@
 {
  "name": "Kultur",
- "updated": "2026-12-08T04:23:55+00:00",
+ "updated": "2026-12-08T21:23:04+00:00",
  "items": [
+  {
+   "t": "New Yorker Knast Rikers Island: Was tun mit der Hölle auf Erden?",
+   "s": "Seit Jahrzehnten beißen sich New Yorker Bürgermeister die Zähne an Rikers Island aus. Zohran Mamdani hat ambitionierte Pläne, um die Gefängnisinsel zu schließen.",
+   "u": "https://taz.de/New-Yorker-Knast-Rikers-Island/!6236455/",
+   "q": "taz",
+   "d": "2026-12-08T18:34:00+00:00"
+  },
+  {
+   "t": "Haushaltsstreit in den USA: Washington vor Regierungsstillstand",
+   "s": "US-Präsident Donald Trump droht den Demokraten mit dem Stopp der Ukraine-Hilfen und Truppenabzügen aus Europa und Asien. Ohne Einigung droht ein Shutdown.",
+   "u": "https://taz.de/Haushaltsstreit-in-den-USA/!6237011/",
+   "q": "taz",
+   "d": "2026-12-08T17:21:00+00:00"
+  },
+  {
+   "t": "US-Kongress im Haushaltskrach: Trump droht mit Truppenabzug aus Europa",
+   "s": "Im Streit um den US-Haushalt droht wieder ein Shutdown. Trump stellt die Unterstützung für die Ukraine infrage, die Demokraten wollen den Irankrieg stoppen.",
+   "u": "https://taz.de/Trump-droht-mit-Truppenabzug-aus-Europa/!6236942/",
+   "q": "taz",
+   "d": "2026-12-08T10:15:00+00:00"
+  },
+  {
+   "t": "Gewalt in Kolumbien: Friedensprozess ins Stocken geraten",
+   "s": "Internationale Unterstützung sicherte das Friedensabkommen mit der FARC. Doch sind Programme wie die Minenräumung unterfinanziert.",
+   "u": "https://taz.de/Gewalt-in-Kolumbien/!6233287/",
+   "q": "taz",
+   "d": "2026-12-08T06:00:00+00:00"
+  },
   {
    "t": "Klimagerechtigkeit in Brasilien: Grüner Handel, alte Ungleichheiten?",
    "s": "Brasilianische Aktivistinnen fordern, dass das Mercosur-EU-Abkommen den Klimaschutz mit dem Kampf gegen Rassismus verbindet.",
@@ -141,34 +169,6 @@
    "u": "https://taz.de/Vereinte-Nationen/!6235041/",
    "q": "taz",
    "d": "2026-12-02T07:45:00+00:00"
-  },
-  {
-   "t": "US-Demokraten halten an Schumer fest: Drastischer Wandel vertagt",
-   "s": "Die Demokraten wollen Trump künftig mehr entgegensetzen. Doch mit Chuck Schumer wählen sie einen Mann, dem viele genau das nicht zutrauen.",
-   "u": "https://taz.de/US-Demokraten-halten-an-Schumer-fest/!6235029/",
-   "q": "taz",
-   "d": "2026-12-01T18:55:00+00:00"
-  },
-  {
-   "t": "Sprecher der US-Demokraten gewählt: Chuck Schumer wird künftiger Mehrheitsführer im Senat",
-   "s": "Die US-Demokraten haben Chuck Schumer zu ihrem Fraktionsvorsitzenden im Senat gewählt. Er soll den Weg für die Zeit nach Donald Trump ebnen.",
-   "u": "https://taz.de/Sprecher-der-US-Demokraten-gewaehlt/!6235009/",
-   "q": "taz",
-   "d": "2026-12-01T16:48:00+00:00"
-  },
-  {
-   "t": "Todesstrafe in den USA: Gericht setzt Hinrichtung des Fort-Hood-Attentäters aus",
-   "s": "Die geplante Erschießung eines zum Tode verurteilten Attentäters schlug große Wellen. Erst wollte die US-Regierung sie sogar per Livestream übertragen.",
-   "u": "https://taz.de/Gericht-setzt-geplante-Hinrichtung-des-Fort-Hood-Attentaeters-aus/!6234733/",
-   "q": "taz",
-   "d": "2026-12-01T07:09:00+00:00"
-  },
-  {
-   "t": "Medienbericht dementiert: SpaceX weist Bericht über Nutzung von Starlink durch den Iran zurück",
-   "s": "Die „Washington Post“ hatte berichtet, dass Iran das Satellitensystem für Angriffe gegen US-Militär genutzt hat. SpaceX und Pentagon widersprechen deutlich.",
-   "u": "https://taz.de/SpaceX-weist-Bericht-ueber-Nutzung-von-Starlink-durch-den-Iran-zurueck/!6234449/",
-   "q": "taz",
-   "d": "2026-11-30T08:22:00+00:00"
   }
  ]
 }

@@ -1,7 +1,28 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-08T04:23:55+00:00",
+ "updated": "2026-12-08T21:23:03+00:00",
  "items": [
+  {
+   "t": "Bildungsproteste in Frankreich: Die Träume der Jugend Frankreichs",
+   "s": "An der Uni Paris Nanterre halten Studierende seit Oktober ein Gebäude besetzt. Mit eigenem Lehrprogramm: Von Yoga bis zum Umgang mit Polizeigewalt.",
+   "u": "https://taz.de/Bildungsproteste-in-Frankreich/!6236808/",
+   "q": "taz",
+   "d": "2026-12-08T18:32:00+00:00"
+  },
+  {
+   "t": "1.749 Tage Krieg in der Ukraine: Ritterliche Hilfe aus Deutschland",
+   "s": "Mittelalterliche Schwertkämpfer gibt nicht nur in der Ukraine. Aber hier kämpfen viele von ihnen nun in der Armee. Deutsche Schwertkämpfer unterstützen sie.",
+   "u": "https://taz.de/1749-Tage-Krieg-in-der-Ukraine/!6234271/",
+   "q": "taz",
+   "d": "2026-12-08T16:39:00+00:00"
+  },
+  {
+   "t": "Kinderschutz in Großbritannien: Scharfes Social-Media-Verbot soll 2027 in Kraft treten",
+   "s": "Großbritannien plant die strengsten Maßnahmen gegen den Konsum sozialer Medien durch Kinder in der westlichen Welt. Unternehmen drohen hohe Bußgelder.",
+   "u": "https://taz.de/Kinderschutz-in-Grossbritannien/!6237014/",
+   "q": "taz",
+   "d": "2026-12-08T15:36:00+00:00"
+  },
   {
    "t": "Parlamentswahl in Nordzypern: Gestärkte Europa-Fraktion",
    "s": "Die Europa zugewandte Sila Usar Incirli von der oppositionellen CTP wird Ministerpräsidentin. Den türkischen Präsidenten Erdogan dürfte das ärgern.",
@@ -148,27 +169,6 @@
    "u": "https://taz.de/Verbot-von-KI-fuer-Nacktbilder/!6235141/",
    "q": "taz",
    "d": "2026-12-02T18:57:00+00:00"
-  },
-  {
-   "t": "Treffen der Nato-Außenminister: Rubio warnt vor Ausweitung des Ukrainekriegs",
-   "s": "Russische Raketen und Drohnen über ukrainischem Gebiet abschießen, bevor sie Nato-Gebiet erreichen? Das Militärbündnis ist sich darüber uneins.",
-   "u": "https://taz.de/Treffen-der-Nato-Aussenminister/!6235207/",
-   "q": "taz",
-   "d": "2026-12-02T17:25:00+00:00"
-  },
-  {
-   "t": "Absturz von russischer Drohne: Deutsche Botschaft in Kyjiw beschädigt",
-   "s": "Die Explosion lässt Scheiben zerbersten, vor der Oper brennen Autos. Während Retter gegen die Flammen kämpfen, droht bereits der nächste Angriff.",
-   "u": "https://taz.de/Absturz-von-russischer-Drohne/!6235271/",
-   "q": "taz",
-   "d": "2026-12-02T16:36:00+00:00"
-  },
-  {
-   "t": "Gehackte Behördendaten: Immer mehr junge Menschen in Russland nehmen sich das Leben",
-   "s": "Seit Beginn des Angriffskriegs sind in Russland die Todeszahlen durch Alkohol- und Drogenkonsum explodiert. In der Ukraine stirbt alle fünf Minuten ein russischer Soldat.",
-   "u": "https://taz.de/Immer-mehr-junge-Menschen-in-Russland-nehmen-sich-das-Leben/!6234800/",
-   "q": "taz",
-   "d": "2026-12-02T13:25:00+00:00"
   }
  ]
 }
