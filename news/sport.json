@@ -1,7 +1,14 @@
 {
  "name": "Sport",
- "updated": "2026-12-08T21:23:04+00:00",
+ "updated": "2026-12-09T16:46:43+00:00",
  "items": [
+  {
+   "t": "Social-Media-Verbot für unter 16-Jährige: Australiens Jugendliche scrollen weiter",
+   "s": "Am Jahrestag des Social-Media-Verbots für Kinder und Jugendliche in Australien ist die Bilanz ernüchternd: Der Medienkonsum hat sich kaum verändert.",
+   "u": "https://taz.de/Social-Media-Verbot-fuer-unter-16-Jaehrige/!6237262/",
+   "q": "taz",
+   "d": "2026-12-09T13:02:00+00:00"
+  },
   {
    "t": "Chinas Aufrüstung: Schneller, billiger, massenhafter",
    "s": "Xi Jinping möchte sein Militär an die Weltspitze führen. Die Luftfahrtmesse in Zhuhai zeigt, welch rasante Fortschritte die chinesische Armee macht.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Alarm-in-Suedkorea/!6232670/",
    "q": "taz",
    "d": "2026-11-24T08:10:00+00:00"
-  },
-  {
-   "t": "Diplomatie im Himalaja: Nepals Balanceakt zwischen Indien und China",
-   "s": "Premier Balendra Shah erhält bei seinem ersten bilateralen Staatsbesuch in Indien große Hilfszusagen. Doch Kathmandu sucht auch die Nähe zu Peking.",
-   "u": "https://taz.de/Diplomatie-im-Himalaja/!6232453/",
-   "q": "taz",
-   "d": "2026-11-24T06:11:00+00:00"
   }
  ]
 }

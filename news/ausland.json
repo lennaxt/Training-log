@@ -1,10 +1,80 @@
 {
  "name": "Ausland",
- "updated": "2026-12-08T21:23:00+00:00",
+ "updated": "2026-12-09T16:46:39+00:00",
  "items": [
   {
+   "t": "Israel: Eisenkot schließt Koalitionsvereinbarung mit Ultraorthodoxen",
+   "s": "Israels Oppositionsführer Eisenkot hat sich mit den Ultraorthodoxen auf eine Regierungsbeteiligung geeinigt. Am Donnerstag soll das Parlament über die Koalition abstimmen. Doch Eisenkots Mehrheit ist dünn - und auch im eigenen Lager gibt es Zweifel.",
+   "u": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-09T15:59:01+00:00"
+  },
+  {
+   "t": "Teile von umstrittener Justizreform von israelischem Parlament gekippt",
+   "s": "Drei Jahre ist es her, dass Israels Premier Netanjahu mit seinen Plänen für eine Justizreform monatelange Proteste auslöste. Jetzt hat das neu zusammengesetzte Parlament wesentliche Teile zurückgenommen.",
+   "u": "https://www.tagesschau.de/ausland/asien/israel-parlament-kippt-justizreform-teilweise-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-09T14:45:04+00:00"
+  },
+  {
+   "t": "Hisbollah legt Verkehr in Beirut lahm",
+   "s": "Brennende Barrikaden, geschlossene Schulen und blockierte Hauptstraßen: Im Streit um von der Regierung beschlagnahmten Sprengstoff haben Hisbollah-Anhänger weite Teile Beiruts lahmgelegt. Soldaten räumten die Straßen nach rund vier Stunden.",
+   "u": "https://www.tagesschau.de/ausland/libanon-hisbollah-verkehr-beirut-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-09T13:54:49+00:00"
+  },
+  {
+   "t": "Weltgesundheitsorganisation: Malaria breitet sich immer stärker aus",
+   "s": "Die WHO meldet einen starken Anstieg der Malaria-Fälle, besonders in Äthiopien und Nigeria. Trotz Fortschritten bleibt Malaria eine Haupttodesursache im globalen Süden. Es fehlt an Medikamenten und Präventionsmaßnahmen.",
+   "u": "https://www.tagesschau.de/ausland/europa/who-weltmalariareport-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-09T12:53:37+00:00"
+  },
+  {
+   "t": "Reporter ohne Grenzen: Weltweit deutlich weniger Journalisten getötet",
+   "s": "Die Zahl der getöteten Journalisten ist weltweit stark zurückgegangen. Laut Reporter ohne Grenzen liegt das vor allem daran, dass im Gazastreifen weniger Medienschaffende starben. Insbesondere Lateinamerika bleibt für Reporter hochgefährlich.",
+   "u": "https://www.tagesschau.de/ausland/amerika/pressefreiheit-weltweit-weniger-journalisten-getoetet-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-09T12:25:56+00:00"
+  },
+  {
+   "t": "Prinzessin Dianas \"Rachekleid\" wird versteigert",
+   "s": "Prinzessin Dianas \"Rachekleid\" ist eines der berühmtesten Kleider des 20. Jahrhunderts. Sie trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand. Jetzt kommt es bei Sotheby’s unter den Hammer. Von Giselle Ucar.",
+   "u": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-09T09:34:04+00:00"
+  },
+  {
+   "t": "EU-Parlament: Zur Halbzeit eine gemischte Bilanz",
+   "s": "Die Hälfte der Wahlperiode liegt hinter dem EU-Parlament. Geprägt wird sie von der konservativen EVP. Die betont ihren Einfluss, muss sich aber auch den Vorwurf der Annäherung an Rechtsaußen machen lassen. Von J.-M. Magro.",
+   "u": "https://www.tagesschau.de/ausland/europa/eu-parlament-halbzeit-legislatur-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-09T07:51:41+00:00"
+  },
+  {
+   "t": "Pakistan: Leben mit Wasserknappheit in Karatschi",
+   "s": "Wassermangel gehört zum Alltag in Pakistans Metropole Karatschi. Klimawandel, Überbevölkerung und marode Leitungen sind eine verheerende Kombination. Und auch der Nachbar Indien spielt eine Rolle. Von M. Spieker und L. Bodewein.",
+   "u": "https://www.tagesschau.de/ausland/pakistan-wassermangel-karatschi-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-09T05:51:00+00:00"
+  },
+  {
+   "t": "Israel im Umbruch: Netanjahu droht Machtverlust",
+   "s": "In Israel versucht Eisenkot, eine Minderheitsregierung zu bilden. Doch noch bevor das Parlament über sein Kabinett abstimmt, verschärft sich der politische Kampf. Am Donnerstag könnte es zur Vertrauensabstimmung kommen. Von B. Meier.",
+   "u": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-machtverlust-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-09T04:02:54+00:00"
+  },
+  {
+   "t": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen",
+   "s": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche.",
+   "u": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-09T03:38:24+00:00"
+  },
+  {
    "t": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
-   "s": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue AfD-Landesregierung zugleich daran, wieviel Geld das Bundesland aus dem EU-Haushalt bekommt. Von K. Schmid.",
+   "s": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue AfD-Landesregierung zugleich daran, wie viel Geld das Bundesland aus dem EU-Haushalt bekommt. Von K. Schmid.",
    "u": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
    "q": "Tagesschau",
    "d": "2026-12-08T18:42:12+00:00"
@@ -15,13 +85,6 @@
    "u": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html",
    "q": "Tagesschau",
    "d": "2026-12-08T13:26:32+00:00"
-  },
-  {
-   "t": "Ein Jahr Regierung Babis: Der rechtspopulistische Umbau Tschechiens",
-   "s": "Ukraine-Hilfen gestrichen, Medien und Kulturschaffende unter Druck gesetzt: Seit knapp einem Jahr regiert in Tschechien wieder der Rechtspopulist Babis. Kritiker werfen seiner Koalition vor, ein illiberales System aufzubauen. Von Marianne Allweiss.",
-   "u": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-08T10:18:52+00:00"
   },
   {
    "t": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
@@ -106,69 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/amerika/mercosur-gipfel-montevideo-100.html",
    "q": "Tagesschau",
    "d": "2026-12-07T07:46:13+00:00"
-  },
-  {
-   "t": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
-   "s": "Außenminister Wadephul ist erneut auf heikler Mission in China. Das deutsche Verhältnis zur Volksrepublik ist immer wieder von Spannungen geprägt. Der Deutsche will Peking zu mehr Einsatz für Diplomatie bewegen.",
-   "u": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-07T06:42:11+00:00"
-  },
-  {
-   "t": "Arkansas: Tornado verwüstet US-Kleinstadt",
-   "s": "Zerstörte Häuser und zahlreiche Verletzte: Durch die US-Kleinstadt Siloam Springs im US-Bundesstaat Arkansas ist ein starker Tornado gezogen. In wenigen Sekunden sorgte der Sturm für massive Schäden.",
-   "u": "https://www.tagesschau.de/ausland/amerika/tornado-arkansas-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-07T06:11:24+00:00"
-  },
-  {
-   "t": "Jordanien will Helfer besser schützen - hochrangige Konferenz",
-   "s": "In Konflikten versorgen Rotes Kreuz oder Roter Halbmond die Verletzten. Doch immer wieder werden Helfer selbst zum Ziel. Um den Angriffen etwas entgegenzusetzen, richtet Jordanien nun eine Konferenz aus. Von M. Behrendt.",
-   "u": "https://www.tagesschau.de/ausland/asien/jordanien-konferenz-voelkerrecht-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-07T04:01:45+00:00"
-  },
-  {
-   "t": "Augenzeuge zu Pearl Harbor: \"Der Himmel war voller Flugzeuge\"",
-   "s": "Der Angriff auf Pearl Harbor war ein Wendepunkt im Zweiten Weltkrieg. Heute - 85 Jahre danach - erinnern Schiffswracks in Hawaii an den japanischen Angriff. Gudrun Engel hat mit einem Augenzeugen gesprochen.",
-   "u": "https://www.tagesschau.de/ausland/amerika/pearl-harbor-gedenken-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-07T02:05:29+00:00"
-  },
-  {
-   "t": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
-   "s": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet.",
-   "u": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-07T00:03:43+00:00"
-  },
-  {
-   "t": "SIPRI-Bericht zur Rüstungsindustrie: Die Welt rüstet weiter auf",
-   "s": "Das Stockholmer Friedensforschungsinstitut SIPRI hat die Umsätze der größten Rüstungskonzerne im Jahr 2025 ausgewertet - und meldet einen neuen Rekordwert. Dabei steigt auch ein russisches Unternehmen im Ranking auf. Von Jana Sinram.",
-   "u": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-06T23:03:13+00:00"
-  },
-  {
-   "t": "Eisenkot meldet Regierungsbildung in Israel",
-   "s": "Israel könnte vor einem Machtwechsel stehen: Ex-Militärchef Eisenkot teilte kurz vor Ablauf einer Frist mit, er habe erfolgreich eine Koalition geschmiedet. Um die Regierung Netanjahu abzulösen, muss er ein Vertrauensvotum im Parlament gewinnen.",
-   "u": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-06T20:10:48+00:00"
-  },
-  {
-   "t": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
-   "s": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
-   "u": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-06T19:40:24+00:00"
-  },
-  {
-   "t": "Mindestens 80 Tote bei Angriffen in Nigeria - Opfer überwiegend Christen",
-   "s": "Nigeria wird immer wieder von Gewalt erschüttert. Bei jüngsten Angriffen wurden 80 Menschen getötet. Die Hintergründe sind noch nicht geklärt - allerdings verschärft der Klimawandel Streitigkeiten um Landflächen.",
-   "u": "https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-06T18:46:04+00:00"
   }
  ]
 }

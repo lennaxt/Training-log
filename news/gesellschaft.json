@@ -1,7 +1,21 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-08T21:23:03+00:00",
+ "updated": "2026-12-09T16:46:42+00:00",
  "items": [
+  {
+   "t": "Alte georgische Handelsroute: Straße des Kreml",
+   "s": "Seit Jahrhunderten ist die Georgische Heerstraße eine wichtige Handelsader für die Kaukasusländer. Russland versucht, den wirtschaftlichen Druck auf seine Nachbarn zu erhöhen.",
+   "u": "https://taz.de/Alte-georgische-Handelsroute/!6237220/",
+   "q": "taz",
+   "d": "2026-12-09T15:36:00+00:00"
+  },
+  {
+   "t": "Zwangsrekrutierungen in Russland: Er wollte Milch und Brot, stattdessen kam er an die Front",
+   "s": "Weil der Bedarf an neuen Rekruten riesig ist, werden alte und kranke Menschen zwangsrekrutiert. Ihre Familien hören nichts von ihnen, bis die Todesnachricht kommt.",
+   "u": "https://taz.de/Zwangsrekrutierungen-in-Russland/!6237222/",
+   "q": "taz",
+   "d": "2026-12-09T14:51:00+00:00"
+  },
   {
    "t": "Bildungsproteste in Frankreich: Die Träume der Jugend Frankreichs",
    "s": "An der Uni Paris Nanterre halten Studierende seit Oktober ein Gebäude besetzt. Mit eigenem Lehrprogramm: Von Yoga bis zum Umgang mit Polizeigewalt.",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Russische-Luftangriffe-auf-Charkiw/!6235617/",
    "q": "taz",
    "d": "2026-12-03T09:25:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Ukrainekrieg +++: Pistorius ermahnt Putin auf Russisch",
-   "s": "Nach dem Drohneneinschlag bei der Deutschen Botschaft in Kyjiw hat die Bundesregierung den russischen Botschafter einbestellt. Greenpeace hat die Schattenflotte kartiert.",
-   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6235619/",
-   "q": "taz",
-   "d": "2026-12-03T06:59:00+00:00"
-  },
-  {
-   "t": "Verbot von KI für Nacktbilder: Jetzt sind die Männer dran",
-   "s": "Die EU nimmt KI-Systeme in die Pflicht, Deutschland will Täter bestrafen. Doch männliches Anspruchsdenken lässt sich nicht allein per Gesetz abschaffen.",
-   "u": "https://taz.de/Verbot-von-KI-fuer-Nacktbilder/!6235141/",
-   "q": "taz",
-   "d": "2026-12-02T18:57:00+00:00"
   }
  ]
 }
