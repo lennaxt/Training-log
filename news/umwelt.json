@@ -1,7 +1,84 @@
 {
  "name": "Umwelt",
- "updated": "2026-12-09T16:46:41+00:00",
+ "updated": "2026-12-10T09:40:18+00:00",
  "items": [
+  {
+   "t": "+++ Nachrichten zu Sachsen-Anhalt +++: Siegmund: AfD-Verbotsdebatte sei „maximale Hilflosigkeit“",
+   "s": "Vor seiner ersten Ministerpräsidentenkonferenz fordert Ulrich Siegmund eine drastische Kürzung der EU-Zahlungen und kritisiert die AfD-Verbotsdebatte.",
+   "u": "https://taz.de/-Nachrichten-zu-Sachsen-Anhalt-/!6237536/",
+   "q": "taz",
+   "d": "2026-12-10T07:39:00+00:00"
+  },
+  {
+   "t": "Erste AfD-Landesregierung in Magdeburg: Unfreundliche Übernahme",
+   "s": "Die AfD übernimmt die Ministerien in Sachsen-Anhalt. Unter den Mitarbeitenden herrscht viel Verunsicherung und Entsetzen, aber auch Widerstandsgeist.",
+   "u": "https://taz.de/Erste-AfD-Landesregierung-in-Magdeburg/!6237296/",
+   "q": "taz",
+   "d": "2026-12-10T06:22:00+00:00"
+  },
+  {
+   "t": "Prüfung eines AfD-Verbotsantrags: Drei große Hürden bis zum AfD-Verbot",
+   "s": "Durch eine Initiative von zehn Bundesländern kommt neue Bewegung in die AfD-Verbotsdebatte. Ein Verbot wollen sie aber noch nicht gleich beantragen.",
+   "u": "https://taz.de/Pruefung-eines-AfD-Verbotsantrags/!6237531/",
+   "q": "taz",
+   "d": "2026-12-10T06:20:00+00:00"
+  },
+  {
+   "t": "Neuregelung der Organspende: Wer nicht spenden will, muss künftig widersprechen",
+   "s": "Wer nicht zu Lebzeiten widerspricht, der ist künftig potenzieller Organspender. Das hat der Bundestag beschlossen. Das Gesetz wird ab 2030 wirksam.",
+   "u": "https://taz.de/Neuregelung-der-Organspende/!6237529/",
+   "q": "taz",
+   "d": "2026-12-10T06:16:00+00:00"
+  },
+  {
+   "t": "Künftige SPD-Spitze: Manuela Schwesig kandidiert nun doch für SPD-Parteivorsitz",
+   "s": "Die Ministerpräsidentin von Mecklenburg-Vorpommern will nun doch Parteivorsitzende werden. Das verkündete sie zeitgemäß in einem Instagram-Video.",
+   "u": "https://taz.de/Neue-SPD-Spitze/!6237526/",
+   "q": "taz",
+   "d": "2026-12-09T19:02:00+00:00"
+  },
+  {
+   "t": "Erste AfD-Landesregierung: „Der Bildungsminister wird schnell an seine Grenzen kommen“",
+   "s": "Gerade im Schulbereich hat die AfD in Sachsen-Anhalt weitgehende Gestaltungsmacht. Was hat sie vor – und was davon kann sie tatsächlich umsetzen?",
+   "u": "https://taz.de/Erste-AfD-Landesregierung/!6237427/",
+   "q": "taz",
+   "d": "2026-12-09T18:38:00+00:00"
+  },
+  {
+   "t": "Befragung des Kanzlers: Schäm dich, Faschist, Steigbügelhalter",
+   "s": "Einen Tag nach der Wahl des ersten AfD-Ministerpräsidenten beschimpfen Abgeordnete im Bundestag CDU-Kanzler Merz. Der weist die Verantwortung der CDU zurück.",
+   "u": "https://taz.de/Befragung-des-Kanzlers/!6237265/",
+   "q": "taz",
+   "d": "2026-12-09T18:37:00+00:00"
+  },
+  {
+   "t": "Landtag Sachsen-Anhalt: The Day Afder",
+   "s": "Wer hat Ulrich Siegmund zum Ministerpräsidenten gewählt? Während die Fraktionen darüber streiten, deutet sich an, wie es nun im Landtag weitergeht.",
+   "u": "https://taz.de/Landtag-Sachsen-Anhalt/!6237336/",
+   "q": "taz",
+   "d": "2026-12-09T18:03:00+00:00"
+  },
+  {
+   "t": "Obdachlosigkeit in Hamburg: Christdemokraten entdecken Nächstenliebe",
+   "s": "Die Hamburger CDU schlägt vor, Obdachlose intensiver zu betreuen. Sie sollen dauerhaft in Wohnungen gebracht werden – oder abgeschoben.",
+   "u": "https://taz.de/Obdachlosigkeit-in-Hamburg/!6237254/",
+   "q": "taz",
+   "d": "2026-12-09T17:13:00+00:00"
+  },
+  {
+   "t": "Aktionskünstler über Landtag-Feueralarm: „Solche Aktionen sind so wichtig wie Brot und Wasser“",
+   "s": "Die Wahl des ersten AfD-Ministerpräsidenten wurde immer wieder gestört. Warum das legitim und keine Symbolpolitik ist, erklärt Aktionskünstler Philipp Ruch.",
+   "u": "https://taz.de/Aktionskuenstler-ueber-Landtag-Feueralarm/!6237362/",
+   "q": "taz",
+   "d": "2026-12-09T17:05:00+00:00"
+  },
+  {
+   "t": "Regierungsbildung in Sachsen-Anhalt: Ein ehrgeiziges gekränktes Chamäleon",
+   "s": "Der frühere Thüringer CDU-Star Mike Mohring wird Staatssekretär in der neuen Magdeburger AfD-Regierung. Offenbar plagte ihn seine Bedeutungslosigkeit.",
+   "u": "https://taz.de/Regierungsbildung-in-Sachsen-Anhalt/!6237297/",
+   "q": "taz",
+   "d": "2026-12-09T16:44:00+00:00"
+  },
   {
    "t": "Reaktionen auf Wahl in Sachsen-Anhalt: Große Sorge bei jüdischen Menschen und NS-Gedenkstätten",
    "s": "Jüdische Gemeinden und Institutionen zeigen sich entsetzt nach der Wahl der AfD-Regierung in Magdeburg. NS-Gedenkstätten fürchten Geschichtsrevisionismus.",
@@ -92,83 +169,6 @@
    "u": "https://taz.de/Wahl-in-Sachsen-Anhalt/!6237052/",
    "q": "taz",
    "d": "2026-12-08T18:34:00+00:00"
-  },
-  {
-   "t": "AfD-Regierung in Sachsen-Anhalt steht: Nie wieder? Schon wieder!",
-   "s": "Ulrich Siegmund ist der erste rechtsextreme Ministerpräsident der Nachkriegszeit. Er verdankt seine Wahl dem Verrat aus den demokratischen Parteien.",
-   "u": "https://taz.de/AfD-Regierung-in-Sachsen-Anhalt-steht/!6236978/",
-   "q": "taz",
-   "d": "2026-12-08T18:20:00+00:00"
-  },
-  {
-   "t": "Ministerpräsidentenwahl Sachsen-Anhalt: Tränen, Trauer … und wie weiter?",
-   "s": "Von Antifas bis zur SPD, sie alle haben in Magdeburg gegen die Wahl des ersten rechtsextremen Ministerpräsidenten seit 1945 protestiert – ohne Erfolg. Und jetzt?",
-   "u": "https://taz.de/Ministerpraesidentenwahl-Sachsen-Anhalt/!6234590/",
-   "q": "taz",
-   "d": "2026-12-08T18:06:00+00:00"
-  },
-  {
-   "t": "Sachsen-Anhalt: Wie die Welt auf die Wahl in Sachsen-Anhalt blickt",
-   "s": "Die internationalen Reaktionen auf die Wahl von Ulrich Siegmund zum Ministerpräsidenten sind heftig – sie reichen von Jubel bis Bestürzung",
-   "u": "https://taz.de/Sachsen-Anhalt/!6237012/",
-   "q": "taz",
-   "d": "2026-12-08T17:12:00+00:00"
-  },
-  {
-   "t": "Initiative für AfD-Verbot: Zehn Bundesländer wollen AfD-Verbotsverfahren prüfen",
-   "s": "Hamburg startet eine Initiative für die Prüfung eines AfD-Verbots. Ob daraus aber ein Antrag beim Bundesverfassungsgericht folgt, ist offen.",
-   "u": "https://taz.de/Initiative-fuer-AfD-Verbot/!6237097/",
-   "q": "taz",
-   "d": "2026-12-08T16:26:00+00:00"
-  },
-  {
-   "t": "Wahl in Sachsen-Anhalt: Bekennt euch!",
-   "s": "Es waren wohl CDU-Abgeordnete, die den Rechtsextremen zur Macht verholfen haben. Und der Kanzler schweigt dazu. Nun muss die CDU zeigen, wo sie steht.",
-   "u": "https://taz.de/Wahl-in-Sachsen-Anhalt/!6237158/",
-   "q": "taz",
-   "d": "2026-12-08T16:23:00+00:00"
-  },
-  {
-   "t": "Reform der Alterssicherung: Rente geht erneut über Los",
-   "s": "Der Kompromiss hielt nur eine Woche. Widerstand in der Union zwingt die Koalition, die Reform der gesetzlichen Rente ins nächste Jahr zu verschieben.",
-   "u": "https://taz.de/Reform-der-Alterssicherung/!6236981/",
-   "q": "taz",
-   "d": "2026-12-08T16:22:00+00:00"
-  },
-  {
-   "t": "CDU reagiert nicht auf Skandalwahl: Merz will mit Sachsen-Anhalt nichts zu tun haben",
-   "s": "Erstmals nach 1945 wird ein Rechtsextremer zum Ministerpräsidenten gewählt. Und der Bundeskanzler? Meldet sich mit einem Video, das nach KI riecht.",
-   "u": "https://taz.de/CDU-reagiert-nicht-auf-Skandalwahl/!6236979/",
-   "q": "taz",
-   "d": "2026-12-08T16:11:00+00:00"
-  },
-  {
-   "t": "Beschwerde gegen AfD-Lehrer: Schule schwänzen für die AfD",
-   "s": "Ein Lehrer aus Celle soll am AfD-Grundsatzprogramm mitgeschrieben haben, obwohl er krankgemeldet war. Es ist nicht das erste Mal, dass er auffällt.",
-   "u": "https://taz.de/Beschwerde-gegen-AfD-Lehrer/!6236669/",
-   "q": "taz",
-   "d": "2026-12-08T15:51:00+00:00"
-  },
-  {
-   "t": "Ministerpräsident in Sachsen-Anhalt: Der Sündenfall",
-   "s": "Sachsen-Anhalt hat seinen ersten AfD-Ministerpräsidenten. Fünf Abgeordnete anderer Fraktionen stimmten für die Scharfmacher mit radikaler Agenda.",
-   "u": "https://taz.de/Ministerpraesident-in-Sachsen-Anhalt/!6236957/",
-   "q": "taz",
-   "d": "2026-12-08T12:38:00+00:00"
-  },
-  {
-   "t": "Integrationsbarometer: Arbeit verbindet, Schule trennt",
-   "s": "Integration wird weiterhin überwiegend positiv gesehen. Doch das Klima hat sich eingetrübt, vor allem in den Schulen.",
-   "u": "https://taz.de/Integrationsbarometer/!6236990/",
-   "q": "taz",
-   "d": "2026-12-08T11:40:00+00:00"
-  },
-  {
-   "t": "Debatte über Kolonial-Gedenken: Erinnerung braucht keine Hauptstadt",
-   "s": "Kulturstaatsminister Weimer hat Pläne, wie des Kolonialismus zu gedenken ist. Am Feintuning dürfen dann Kuratoren aus einst annektierten Ländern mitwirken.",
-   "u": "https://taz.de/Debatte-ueber-Kolonial-Gedenken/!6234738/",
-   "q": "taz",
-   "d": "2026-12-08T11:28:00+00:00"
   }
  ]
 }
