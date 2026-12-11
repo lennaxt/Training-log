@@ -1,13 +1,90 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-10T09:40:17+00:00",
+ "updated": "2026-12-11T07:37:08+00:00",
  "items": [
   {
-   "t": "Marktbericht: Anleger verarbeiten den Zinsentscheid der Fed",
-   "s": "Der DAX fällt nach dem Zinsentscheid der US-Notenbank zurück. Jetzt richten die Anleger den Blick bereits auf die EZB in der kommenden Woche. Sie dürfte die Zinsen ebenfalls erhöhen.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html",
+   "t": "Marktbericht: US-Techbranche dürfte DAX tief ins Minus drücken",
+   "s": "In den USA bleibt die Inflation hoch, ein Nvidia-Partner stoppt den Bau eines Rechenzentrums: Die Wall Street geriet ins Straucheln. Das dürfte den DAX heute ebenfalls tief in die Verlustzone ziehen.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-10T09:03:58+00:00"
+   "d": "2026-12-11T06:33:19+00:00"
+  },
+  {
+   "t": "Produzieren unter Beschuss: Wirtschaft in der Ukraine",
+   "s": "Luftangriffe, Ausfall von Zulieferern, zerstörte Transportwege: Unternehmen in der Ukraine mussten sich mit ganz neuen Strategien an die Produktion unter Beschuss einstellen. Dazu zählt auch engere Kooperation untereinander. Von Florian Kellermann.",
+   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ukraine-unternehmen-aufrechterhaltung-produktion-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-11T04:15:57+00:00"
+  },
+  {
+   "t": "Pflegereform im Bundestag: Wer künftig mehr zahlen soll",
+   "s": "Der Bundestag stimmt heute über das Pflegeneuordnungsgesetz ab. Es soll ab 2027 die Beiträge der Pflegeversicherung stabilisieren und das erwartete Milliardendefizit ausgleichen. Was bedeutet das für Betroffene?",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-11T04:15:21+00:00"
+  },
+  {
+   "t": "Wirtschaft vor acht vom 10.12.2026",
+   "s": "Wirtschaft vor acht vom 10.12.2026",
+   "u": "https://www.tagesschau.de/video/video-1699178.html",
+   "q": "Tagesschau",
+   "d": "2026-12-10T18:43:47+00:00"
+  },
+  {
+   "t": "\"Zukunftspaket\": Mercedes-Beschäftigte stimmen Lohnverzicht zu",
+   "s": "Die Mercedes-Beschäftigten haben dem \"Zukunftspaket\" zugestimmt. Auch der Aufsichtsrat gab sein \"Go\". Damit verabschiedet sich der Autobauer zumindest befristet von der 35-Stunden-Woche. Alle deutschen Werke sollen erhalten werden.",
+   "u": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/mercedes-gewerkschaft-tarifeinigung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-10T18:33:30+00:00"
+  },
+  {
+   "t": "Anklage fordert 13 Jahre für Ex-Manager Braun im Wirecard-Prozess",
+   "s": "Im Wirecard-Prozess fordert die Staatsanwaltschaft eine Haftstrafe von 13 Jahren für den früheren Vorstandschef Braun. Die beiden Mitangeklagten sollen ebenfalls für mehrere Jahre hinter Gitter.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html",
+   "q": "Tagesschau",
+   "d": "2026-12-10T16:29:28+00:00"
+  },
+  {
+   "t": "Bundestag beschließt neue Regeln für Wind- und Solarstrom",
+   "s": "Nach monatelangen Verhandlungen innerhalb der Koalition hat der Bundestag nun kurz vor Jahresende noch die EEG-Reform und das Netzpaket verabschiedet. Wirtschaftsministerin Reiche musste dabei einige Zugeständnisse machen.",
+   "u": "https://www.tagesschau.de/wirtschaft/energie/bundestag-beschliesst-reform-oekostromfoerderung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-10T16:09:05+00:00"
+  },
+  {
+   "t": "Wasser in Molkereien - Hoher Verbrauch, wenig Transparenz",
+   "s": "Die bayerische Milchindustrie will nicht preisgeben, wie viel Wasser sie nutzt. Recherchen des BR und der SZ zeigen: Viele Betriebe entnehmen im Jahr etwa so viel Grundwasser, wie eine Kleinstadt verbraucht.",
+   "u": "https://www.tagesschau.de/investigativ/br-recherche/molkereien-wasserverbrauch-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-10T15:00:11+00:00"
+  },
+  {
+   "t": "Wasserstoff aus der Erde: Neue Hoffnung für die Energiewende?",
+   "s": "Wasserstoff klimafreundlich herzustellen ist teuer und energieaufwendig. Im Erdinneren könnten sich gewaltige Mengen natürlichen Wasserstoffs befinden. Wie lässt er sich fördern und was könnte er zur Energiewende beitragen?",
+   "u": "https://www.deutschlandfunk.de/natuerlicher-wasserstoff-energiewende-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-10T13:53:00+00:00"
+  },
+  {
+   "t": "Kriminelles Vermögen einziehen - warum ist es so schwer?",
+   "s": "Kriminelle Clans sind trickreich bei der Geldwäsche. Der Staat scheitert oft am Nachweis, dass Vermögen aus Straftaten stammt. Das Land Berlin will die Beweislast umdrehen, der Bund setzt auf ein neues Zollgesetz. Was hilft? Von S. Kleine.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/finanzkriminalitaet-vermoegen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-10T12:17:54+00:00"
+  },
+  {
+   "t": "Bauern leiden unter geringen Preisen und hohen Kosten",
+   "s": "Harte Arbeit, bei der immer weniger rumkommt: Die deutschen Landwirte haben im vergangenen Wirtschaftsjahr deutlich weniger verdient. Dafür gibt es vor allem zwei zentrale Gründe.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/bauern-landwirtschaft-gewinneinbruch-krise-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-10T11:58:59+00:00"
+  },
+  {
+   "t": "Verbraucherpreise: Teure Eier, günstige Butter",
+   "s": "Der staatliche Tankrabatt und sinkende Ölpreise haben die Inflation im November gedämpft. Viele Lebensmittel verteuerten sich hingegen, vor allem Eier. Anders bei Butter. Sie wurde günstiger.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-endgueltig-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-10T09:49:09+00:00"
   },
   {
    "t": "Update Wirtschaft vom 10.12.2026",
@@ -22,13 +99,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html",
    "q": "Tagesschau",
    "d": "2026-12-10T06:36:19+00:00"
-  },
-  {
-   "t": "Wasser in Molkereien - Hoher Verbrauch, wenig Transparenz",
-   "s": "Die bayerische Milchindustrie will nicht preisgeben, wie viel Wasser sie nutzt. Recherchen des BR und der SZ zeigen: Viele Betriebe entnehmen im Jahr etwa so viel Grundwasser, wie eine Kleinstadt verbraucht.",
-   "u": "https://www.tagesschau.de/investigativ/br-recherche/molkereien-wasserverbrauch-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T05:00:59+00:00"
   },
   {
    "t": "Ergänzung zum Bargeld: Digitaler Euro soll 2029 kommen",
@@ -52,20 +122,6 @@
    "d": "2026-12-09T20:41:45+00:00"
   },
   {
-   "t": "Wirtschaft vor acht vom 09.12.2026",
-   "s": "Wirtschaft vor acht vom 09.12.2026",
-   "u": "https://www.tagesschau.de/video/video-1698578.html",
-   "q": "Tagesschau",
-   "d": "2026-12-09T18:56:33+00:00"
-  },
-  {
-   "t": "Marktbericht: DAX auf Klettertour",
-   "s": "Der DAX hat sich zur Wochenmitte robust gezeigt und zugelegt. Dies trotz der Aussicht auf eine weitere Zinserhöhung in den USA sowie einer weiteren Gewinnwarnung von Volkswagen.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-09T17:06:50+00:00"
-  },
-  {
    "t": "Patriarch des Motorsägenherstellers: Unternehmer Hans Peter Stihl ist tot",
    "s": "Mit Motorsägen wurde sein Name weltweit bekannt: Jetzt ist der Unternehmer Hans Peter Stihl im Alter von 94 Jahren gestorben. Er machte aus dem Familienunternehmen Stihl einen Weltmarktführer - und konnte nie ganz loslassen.",
    "u": "https://www.tagesschau.de/wirtschaft/unternehmen/unternehmer-hans-peter-stihl-tot-100.html",
@@ -80,39 +136,11 @@
    "d": "2026-12-09T14:59:16+00:00"
   },
   {
-   "t": "Gericht erlaubt Versandapotheke von dm",
-   "s": "Die Drogeriemarktkette dm darf die Online-Apotheke dm-med weiter betreiben. Das hat das Landgericht Karlsruhe entschieden und damit eine Klage der Wettbewerbszentrale in erster Instanz abgewiesen.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/dm-online-apotheke-urteil-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-09T14:20:31+00:00"
-  },
-  {
-   "t": "12-Uhr-Regel an Tankstellen wird abgeschafft",
-   "s": "Vom neuen Jahr an dürfen Tankstellen die Preise wieder den ganzen Tag über anheben - die 12-Uhr-Regel wird abgeschafft. Das freut vor allem Verbraucherschützer, und auch die Politik sieht die Abschaffung überwiegend positiv. Von J. Pentz.",
-   "u": "https://www.tagesschau.de/inland/spritpreise-tankstellen-preiserhoehungen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-09T14:10:14+00:00"
-  },
-  {
-   "t": "DIW erwartet weniger Wachstum für Deutschland",
-   "s": "Das Deutsche Institut für Wirtschaftsforschung hat seine Wachstumsprognosen für die deutsche Wirtschaft für die kommenden Jahre gesenkt. Gründe dafür sind hohe Energiepreise und Zinsen. Die aktuelle Erholung werde vom Staat getragen.",
-   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/diw-prognose-steigende-inflation-wachstum-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-09T12:36:58+00:00"
-  },
-  {
    "t": "Schwacher Konsum belastet TUI-Ergebnis",
    "s": "Hohe Inflation in vielen Urlaubsländern und geopolitische Spannungen haben das Geschäft des TUI-Konzerns verhagelt. Der Betriebsgewinn sank deutlich. Dennoch zeigt sich der Touristiker optimistisch.",
    "u": "https://www.tagesschau.de/wirtschaft/unternehmen/reisen-tourismus-tui-konsum-100.html",
    "q": "Tagesschau",
    "d": "2026-12-09T11:37:09+00:00"
-  },
-  {
-   "t": "Wirtschaftsministerin Reiche plant Pachtpreisdeckel bei Windkraft",
-   "s": "Für den Boden, auf dem Windkraftanlagen stehen, zahlen ihre Betreiber Pacht - und damit auch die Stromkunden. Doch die Pachtpreise steigen immer weiter. Nun will die Bundesregierung gegensteuern, erhält aber Gegenwind. Von J. Sonnenholzner.",
-   "u": "https://www.tagesschau.de/wirtschaft/energie/pachtpreisdeckel-windkraft-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-09T10:30:24+00:00"
   },
   {
    "t": "Airlines fliegen wegen Iran-Krieg 73 Millionen Kilometer Umweg",
@@ -141,34 +169,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/verbraucher/erbschaft-testament-freibetraege-steuern-100.html",
    "q": "Tagesschau",
    "d": "2026-12-06T07:17:02+00:00"
-  },
-  {
-   "t": "Wie China den Bau von Rechenzentren vorantreibt",
-   "s": "China will die USA an der Weltspitze ablösen, gerade bei Zukunftstechnologien und der Künstlichen Intelligenz. Darum boomt der Bau von Rechenzentren - vor allem in der Inneren Mongolei. Von Marie von Mallinckrodt.",
-   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-06T03:03:55+00:00"
-  },
-  {
-   "t": "Hintergrund: Irrtümer beim Stromsparen - und wie es richtig geht",
-   "s": "In der kalten Jahreszeit steigt der Stromverbrauch. Wer Geld sparen will, sollte den Energieverbrauch seiner Haushaltsgeräte reduzieren. Verbraucherschützer sagen: Das ist oft ziemlich einfach. Von Philipp Wundersee.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/stromsparen-heizen-tipps-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-05T15:10:56+00:00"
-  },
-  {
-   "t": "Die tragbare Mine",
-   "s": "Altbatterien gelten als \"Urban Mine\": eine wertvolle Rohstoffquelle. In ihnen stecken wertvolle Metalle, die sich recyceln lassen. Eine neue Studie zeigt jedoch, dass dieses Potenzial bislang nur unzureichend genutzt wird.Von Jonas Kyora",
-   "u": "https://www.deutschlandfunk.de/altbatterien-recycling-urban-mining-kreislaufwirtschaft-un-studie-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-05T08:42:00+00:00"
-  },
-  {
-   "t": "Droht dem Bitcoin jetzt der Crash?",
-   "s": "Der Bitcoin bleibt auch nach dem jüngsten heftigen Kursrutsch unter Druck. Risiken bei der Datenverschlüsselung sorgen für viel Verunsicherung. Sind Kryptowährungen insgesamt bedroht? Die wichtigsten Fragen und Antworten.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-04T14:57:25+00:00"
   }
  ]
 }

@@ -1,10 +1,129 @@
 {
  "name": "Umwelt",
- "updated": "2026-12-10T09:40:18+00:00",
+ "updated": "2026-12-11T07:37:09+00:00",
  "items": [
   {
-   "t": "+++ Nachrichten zu Sachsen-Anhalt +++: Siegmund: AfD-Verbotsdebatte sei „maximale Hilflosigkeit“",
-   "s": "Vor seiner ersten Ministerpräsidentenkonferenz fordert Ulrich Siegmund eine drastische Kürzung der EU-Zahlungen und kritisiert die AfD-Verbotsdebatte.",
+   "t": "Umweltkatastrophe in Brasilien: „Wir verlangen Entschädigung und Gerechtigkeit“",
+   "s": "Über 270 Menschen starben, als 2019 der Damm eines brasilianischen Erzbergwerks brach. Zertifiziert hatte diesen der TÜV SÜD. Die Opfer klagen nun in München.",
+   "u": "https://taz.de/Umweltkatastrophe-in-Brasilien/!6237740/",
+   "q": "taz",
+   "d": "2026-12-11T07:16:00+00:00"
+  },
+  {
+   "t": "Beratung bei häuslicher Gewalt: „Auch der Mann muss Verantwortung übernehmen“",
+   "s": "Um Gewalt in Beziehungen aufzubrechen, müssen Täter ihr Verhalten aufarbeiten und Frauen eine Anlaufstelle haben. Sagt die Sozialarbeiterin Ev von Schönhueb.",
+   "u": "https://taz.de/Beratung-bei-haeuslicher-Gewalt/!6236961/",
+   "q": "taz",
+   "d": "2026-12-11T06:49:00+00:00"
+  },
+  {
+   "t": "„Gen Z regelt“ unterwandert?: Comeback der K-Gruppen",
+   "s": "Am 13.12. will GenZ regelt wieder protestieren – gegen AfD und Polizei. Doch die Energie der jungen Bewegung scheint verpufft. Woran das liegen könnte.",
+   "u": "https://taz.de/Gen-Z-regelt-unterwandert/!6234484/",
+   "q": "taz",
+   "d": "2026-12-11T06:30:00+00:00"
+  },
+  {
+   "t": "Reform der Pflegeversicherung: Bundestag stimmt über ersten Teil der Pflegereform ab",
+   "s": "Mehr Pflegebedürftige, zu wenig Personal und Milliardendefizite. Am Freitag will der Bundestag die Pflege reformieren. Worum es dabei geht.",
+   "u": "https://taz.de/Reform-der-Pflegeversicherung/!6237748/",
+   "q": "taz",
+   "d": "2026-12-11T06:06:00+00:00"
+  },
+  {
+   "t": "Erste AfD-Landesregierung: Zeit für Selbstkritik linker Parteien",
+   "s": "Die Wahl des AfD-Ministerpräsidenten in Sachsen-Anhalt sollte linke Parteien endlich zum Handeln bringen. Warum konnte man sich nicht anders einigen?",
+   "u": "https://taz.de/Erste-AfD-Landesregierung/!6237628/",
+   "q": "taz",
+   "d": "2026-12-11T06:01:00+00:00"
+  },
+  {
+   "t": "Ministerpräsidentenkonferenz in Berlin: Das erste Mal mit einem Rechtsextremen",
+   "s": "Die Re­gie­rungs­che­f*in­nen der Länder tagen erstmals mit Ulrich Siegmund. Länger als nötig setzen sie sich mit dem AfD-Mann aber nicht zusammen.",
+   "u": "https://taz.de/Ministerpraesidentenkonferenz-in-Berlin/!6237605/",
+   "q": "taz",
+   "d": "2026-12-10T18:48:00+00:00"
+  },
+  {
+   "t": "Beamtin vor Gericht: Darf eine Polizistin zivilen Ungehorsam verteidigen?",
+   "s": "Die Beamtin Chiara Malz unterstützte die Letzte Generation, dafür kassierte sie ein Disziplinarverfahren. Vor Gericht bekam sie nun teilweise recht.",
+   "u": "https://taz.de/Beamtin-vor-Gericht/!6237640/",
+   "q": "taz",
+   "d": "2026-12-10T18:45:00+00:00"
+  },
+  {
+   "t": "Organspende: Zeit, etwas zurückzugeben",
+   "s": "Der Bundestag hat die Widerspruchslösung beschlossen. Höchste Zeit, denn bei Organen nimmt Deutschland seit Jahren mehr, als es gibt.",
+   "u": "https://taz.de/Organspende/!6237621/",
+   "q": "taz",
+   "d": "2026-12-10T18:44:00+00:00"
+  },
+  {
+   "t": "Südschleswigscher Wählerverband: „Wir Minderheiten sind jetzt besonders gefragt“",
+   "s": "Stefan Seidler vom SSW fordert eine Zusammenarbeit der demokratischen Parteien. Nur so lasse sich verloren gegangenes Vertrauen in die Politik zurückgewinnen.",
+   "u": "https://taz.de/Suedschleswigscher-Waehlerverband/!6237698/",
+   "q": "taz",
+   "d": "2026-12-10T18:43:00+00:00"
+  },
+  {
+   "t": "Erwartungen an Manuela Schwesig: Messias mit sozialdemokratischem Antlitz",
+   "s": "Die Freude über die Kandidatur von Schwesig zur Parteivorsitzenden der SPD ist riesig. Nur wer soll die Doppelspitze mit ihr übernehmen?",
+   "u": "https://taz.de/Erwartungen-an-Manuela-Schwesig/!6237606/",
+   "q": "taz",
+   "d": "2026-12-10T16:42:00+00:00"
+  },
+  {
+   "t": "Femizid in Hamburg: Rote Schuhe und viel Wut",
+   "s": "In Hamburg-Lokstedt starb Anfang November eine 70-jährige Frau. Ak­ti­vis­t:in­nen vermuten einen Femizid.",
+   "u": "https://taz.de/Femizid-in-Hamburg/!6236966/",
+   "q": "taz",
+   "d": "2026-12-10T16:09:00+00:00"
+  },
+  {
+   "t": "Nach der Siegmund-Wahl in Sachsen-Anhalt: Kröber bleibt",
+   "s": "Nicht weggehen aus Sachsen-Anhalt, aber sich Mut machen und die Menschen von der AfD zurückholen: Martin Kröber, SPD-Abgeordneter aus Magdeburg, will kämpfen.",
+   "u": "https://taz.de/Nach-der-Siegmund-Wahl-in-Sachsen-Anhalt/!6237626/",
+   "q": "taz",
+   "d": "2026-12-10T15:41:00+00:00"
+  },
+  {
+   "t": "Jüdische Stimmen nach Siegmund-Wahl: Widersetzen, widersprechen, solidarisch sein",
+   "s": "Die Wahl des ersten AfD-Ministerpräsidenten ist für die jüdische Community bestürzend. Kampflos aufgeben will sie nicht: Nun brauche es Mut zum Widerstand.",
+   "u": "https://taz.de/Juedische-Stimmen-nach-Siegmund-Wahl/!6237575/",
+   "q": "taz",
+   "d": "2026-12-10T15:24:00+00:00"
+  },
+  {
+   "t": "Neues Transplantationsgesetz: Aussichten auf mehr Organspenden",
+   "s": "Der Bundestag stimmte am Mittwoch über die Widerspruchslösung ab. Ab 2030 soll gelten: Wer nicht aktiv widerspricht, wird Organspender*in.",
+   "u": "https://taz.de/Neues-Transplantationsgesetz/!6237317/",
+   "q": "taz",
+   "d": "2026-12-10T15:05:00+00:00"
+  },
+  {
+   "t": "Ministerpräsident Boris Rhein: Der hessische Hardliner",
+   "s": "Hessens Ministerpräsident Boris Rhein (CDU) wurde schon als Nachfolger von Friedrich Merz gehandelt. Nun stellt er das neue Buch von Ulf Poschardt vor. Wer ist der Mann?",
+   "u": "https://taz.de/Ministerpraesident-Boris-Rhein/!6237363/",
+   "q": "taz",
+   "d": "2026-12-10T13:36:00+00:00"
+  },
+  {
+   "t": "Kandidatur für SPD-Vorsitz: Endlich kommt Stimmung in die Bude",
+   "s": "Manuela Schwesigs Kandidatur ist eine gute Nachricht für die SPD. Sie bringt das Maß an Professionalität mit, das den Kanzler fürchten lassen muss.",
+   "u": "https://taz.de/Kandidatur-fuer-SPD-Vorsitz/!6237555/",
+   "q": "taz",
+   "d": "2026-12-10T11:47:00+00:00"
+  },
+  {
+   "t": "Debatte um ein AfD-Verbot: „Unsere Generation ist kleinmütig“",
+   "s": "Der Historiker Martin Sabrow warnt davor, die AfD zu verbieten. Und betont, dass die Weimarer Republik nicht an mangelnder Wehrhaftigkeit scheiterte.",
+   "u": "https://taz.de/Debatte-um-ein-AfD-Verbot/!6191004/",
+   "q": "taz",
+   "d": "2026-12-10T10:37:00+00:00"
+  },
+  {
+   "t": "+++ Nachrichten zu Sachsen-Anhalt +++: „Keine Normalität“ mit Siegmund",
+   "s": "Die Länderchefs schließen eine politische Zusammenarbeit mit Siegmund aus. Im Umgang mit dem AfD-Ministerpräsidenten wollen sie professionell bleiben.",
    "u": "https://taz.de/-Nachrichten-zu-Sachsen-Anhalt-/!6237536/",
    "q": "taz",
    "d": "2026-12-10T07:39:00+00:00"
@@ -38,137 +157,18 @@
    "d": "2026-12-09T19:02:00+00:00"
   },
   {
+   "t": "Antifaschismus nach Sachsen-Anhalt: Es braucht mehr als einen Feueralarm",
+   "s": "Gegen rechtsextreme Ministerpräsidenten reichen Lichterketten und Straßenblockaden nicht aus. Eine soziale Alternative ist nötig.",
+   "u": "https://taz.de/Antifaschismus-nach-Sachsen-Anhalt/!6237290/",
+   "q": "taz",
+   "d": "2026-12-09T18:39:00+00:00"
+  },
+  {
    "t": "Erste AfD-Landesregierung: „Der Bildungsminister wird schnell an seine Grenzen kommen“",
    "s": "Gerade im Schulbereich hat die AfD in Sachsen-Anhalt weitgehende Gestaltungsmacht. Was hat sie vor – und was davon kann sie tatsächlich umsetzen?",
    "u": "https://taz.de/Erste-AfD-Landesregierung/!6237427/",
    "q": "taz",
    "d": "2026-12-09T18:38:00+00:00"
-  },
-  {
-   "t": "Befragung des Kanzlers: Schäm dich, Faschist, Steigbügelhalter",
-   "s": "Einen Tag nach der Wahl des ersten AfD-Ministerpräsidenten beschimpfen Abgeordnete im Bundestag CDU-Kanzler Merz. Der weist die Verantwortung der CDU zurück.",
-   "u": "https://taz.de/Befragung-des-Kanzlers/!6237265/",
-   "q": "taz",
-   "d": "2026-12-09T18:37:00+00:00"
-  },
-  {
-   "t": "Landtag Sachsen-Anhalt: The Day Afder",
-   "s": "Wer hat Ulrich Siegmund zum Ministerpräsidenten gewählt? Während die Fraktionen darüber streiten, deutet sich an, wie es nun im Landtag weitergeht.",
-   "u": "https://taz.de/Landtag-Sachsen-Anhalt/!6237336/",
-   "q": "taz",
-   "d": "2026-12-09T18:03:00+00:00"
-  },
-  {
-   "t": "Obdachlosigkeit in Hamburg: Christdemokraten entdecken Nächstenliebe",
-   "s": "Die Hamburger CDU schlägt vor, Obdachlose intensiver zu betreuen. Sie sollen dauerhaft in Wohnungen gebracht werden – oder abgeschoben.",
-   "u": "https://taz.de/Obdachlosigkeit-in-Hamburg/!6237254/",
-   "q": "taz",
-   "d": "2026-12-09T17:13:00+00:00"
-  },
-  {
-   "t": "Aktionskünstler über Landtag-Feueralarm: „Solche Aktionen sind so wichtig wie Brot und Wasser“",
-   "s": "Die Wahl des ersten AfD-Ministerpräsidenten wurde immer wieder gestört. Warum das legitim und keine Symbolpolitik ist, erklärt Aktionskünstler Philipp Ruch.",
-   "u": "https://taz.de/Aktionskuenstler-ueber-Landtag-Feueralarm/!6237362/",
-   "q": "taz",
-   "d": "2026-12-09T17:05:00+00:00"
-  },
-  {
-   "t": "Regierungsbildung in Sachsen-Anhalt: Ein ehrgeiziges gekränktes Chamäleon",
-   "s": "Der frühere Thüringer CDU-Star Mike Mohring wird Staatssekretär in der neuen Magdeburger AfD-Regierung. Offenbar plagte ihn seine Bedeutungslosigkeit.",
-   "u": "https://taz.de/Regierungsbildung-in-Sachsen-Anhalt/!6237297/",
-   "q": "taz",
-   "d": "2026-12-09T16:44:00+00:00"
-  },
-  {
-   "t": "Reaktionen auf Wahl in Sachsen-Anhalt: Große Sorge bei jüdischen Menschen und NS-Gedenkstätten",
-   "s": "Jüdische Gemeinden und Institutionen zeigen sich entsetzt nach der Wahl der AfD-Regierung in Magdeburg. NS-Gedenkstätten fürchten Geschichtsrevisionismus.",
-   "u": "https://taz.de/Reaktionen-auf-Wahl-in-Sachsen-Anhalt/!6237488/",
-   "q": "taz",
-   "d": "2026-12-09T16:28:00+00:00"
-  },
-  {
-   "t": "Falschbehauptung des Bundeskanzlers: Merz verbreitet Falschbehauptung über Bremer Linkspartei",
-   "s": "Bundeskanzler Merz behauptet im ZDF, die Bremer CDU stehe wegen der Linkspartei unter Polizeischutz. Das stimmt nicht.",
-   "u": "https://taz.de/Falschbehauptung-des-Bundeskanzlers/!6237266/",
-   "q": "taz",
-   "d": "2026-12-09T16:24:00+00:00"
-  },
-  {
-   "t": "Bundestag-Grüne für AfD-Verbotsverfahren: Neuer Anlauf, alte Widerstände",
-   "s": "Einige Landesregierungen legten vor, nun machen auch die Grünen im Bundestag einen neuen Vorstoß für ein AfD‑Verbot. Doch die Union bremst.",
-   "u": "https://taz.de/Bundestag-Gruene-fuer-AfD-Verbotsverfahren/!6237342/",
-   "q": "taz",
-   "d": "2026-12-09T16:22:00+00:00"
-  },
-  {
-   "t": "Die Union und die Skandalwahl: Erschütterung reicht nicht",
-   "s": "Über Jahre hat sich die Union von rechts weiter nach rechts treiben lassen. Den Erfolg der AfD hat sie mit zu verantworten.",
-   "u": "https://taz.de/Die-Union-und-die-Skandalwahl/!6237286/",
-   "q": "taz",
-   "d": "2026-12-09T15:29:00+00:00"
-  },
-  {
-   "t": "Durchsage einer Schulleiterin: „Wir müssen uns schützen gegen die, die die Demokratie zerstören“",
-   "s": "Eine Schulleiterin in Bayern reagiert mit einer Durchsage an alle auf die Wahl des AfD-Ministerpräsidenten in Sachsen-Anhalt. Die taz dokumentiert.",
-   "u": "https://taz.de/Durchsage-einer-Schulleiterin/!6237384/",
-   "q": "taz",
-   "d": "2026-12-09T15:28:00+00:00"
-  },
-  {
-   "t": "Unbeliebter Wehrdienst: Immer mehr Kriegsdienstverweigerer in Deutschland",
-   "s": "Mit dem neuen Wehrdienstgesetz ist die Musterung junger Männer wieder verpflichtend. Mit Folgen: Die Zahl der Kriegsdienstverweigerer geht steil nach oben.",
-   "u": "https://taz.de/Immer-mehr-Kriegsdienstverweigerer-in-Deutschland/!6237414/",
-   "q": "taz",
-   "d": "2026-12-09T15:10:00+00:00"
-  },
-  {
-   "t": "Aktivist über Brechmittelfolter-Opfer: „Viele haben schwere körperliche Folgen davongetragen“",
-   "s": "Vor 25 Jahren starb Achidi John nach der Zwangsvergabe von Brechmitteln in Obhut der Hamburger Polizei. Zum offiziellen Gedenken ist die Stadt nicht bereit.",
-   "u": "https://taz.de/Aktivist-ueber-Opfer-der-Brechmittelfolte/!6236776/",
-   "q": "taz",
-   "d": "2026-12-09T14:34:00+00:00"
-  },
-  {
-   "t": "Migrantische Verbände in Sachsen-Anhalt: „Wir rechnen jetzt damit, angegriffen zu werden“",
-   "s": "Was bedeutet die AfD-Regierung für bedrohte Menschen? Eter Hachmann vom Verband ostdeutscher Migrantenorganisationen warnt vor mehr Diskriminierung.",
-   "u": "https://taz.de/Migrantische-Verbaende-in-Sachsen-Anhalt/!6237248/",
-   "q": "taz",
-   "d": "2026-12-09T11:46:00+00:00"
-  },
-  {
-   "t": "Von „Berliner Zeitung“ zu Siegmund: Wie Arsch auf Eimer",
-   "s": "Die Chefin des Politikressorts der „Berliner Zeitung“ wechselt: Sie wird Regierungssprecherin in AfD-Siegmunds Sachsen-Anhalt. Das passt.",
-   "u": "https://taz.de/Von-der-Berliner-Zeitung-in-die-Politik/!6237229/",
-   "q": "taz",
-   "d": "2026-12-09T11:38:00+00:00"
-  },
-  {
-   "t": "AfD-Ministerpräsident in Sachsen-Anhalt: Solidarität ist ein Akt für die Freiheit",
-   "s": "Die Amadeu Antonio Stiftung kämpft vor Ort gegen Rechtsextremismus. Sie ruft dazu auf, jetzt erst recht dagegenzuhalten und sich zusammenzuschließen.",
-   "u": "https://taz.de/AfD-Ministerpraesident-in-Sachsen-Anhalt/!6236987/",
-   "q": "taz",
-   "d": "2026-12-09T08:17:00+00:00"
-  },
-  {
-   "t": "Nach Wahl in Sachsen-Anhalt: Umweltbündnis besorgt über Wahl Siegmunds",
-   "s": "Ein Bündnis der führenden deutschen Umwelt-NGOs versammelte sich am Dienstag auf dem Magdeburger Domplatz.",
-   "u": "https://taz.de/Nach-Wahl-in-Sachsen-Anhalt/!6237227/",
-   "q": "taz",
-   "d": "2026-12-09T08:15:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten zu Sachsen-Anhalt +++: Merz weist Kritik an CDU-Abstimmungsverhalten zurück",
-   "s": "Im Bundestag verwahrt sich der Kanzler gegen den Vorwurf, CDU-Abgeordnete hätten AfD-Mann Siegmund gewählt: Für diese „infame Behauptung“ gebe es keinen Beleg.",
-   "u": "https://taz.de/-Nachrichten-zur-Sachsen-Anhalt-/!6237225/",
-   "q": "taz",
-   "d": "2026-12-09T07:33:00+00:00"
-  },
-  {
-   "t": "Wahl in Sachsen-Anhalt: Das Gruselkabinett",
-   "s": "In Sachsen-Anhalt regiert nun die AfD. Unter den Ministern: ein Ex-Landeschef der CDU, ein Ex-Bürgerrechtler, einst aktive Neonazis. Keine einzige Frau.",
-   "u": "https://taz.de/Wahl-in-Sachsen-Anhalt/!6237052/",
-   "q": "taz",
-   "d": "2026-12-08T18:34:00+00:00"
   }
  ]
 }

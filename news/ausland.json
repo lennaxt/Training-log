@@ -1,10 +1,66 @@
 {
  "name": "Ausland",
- "updated": "2026-12-10T09:40:16+00:00",
+ "updated": "2026-12-11T07:37:07+00:00",
  "items": [
   {
+   "t": "Südbrücke in Kiew bei russischem Raketenangriff getroffen",
+   "s": "Erneut hat Russland vor allem die Infrastruktur in mehreren ukrainischen Regionen ins Visier genommen. In Kiew wurde die Südbrücke getroffen. Finnland verhängte vorübergehend Beschränkungen für den Luftraum.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-11T06:08:38+00:00"
+  },
+  {
+   "t": "Neue Regierung Eisenkot: Israel zwischen \"Heilung\" und Kampfansage",
+   "s": "Der Machtwechsel in Israel ist historisch - und beginnt mit Tumulten im Parlament. Premier Eisenkot verspricht einen politischen Neuanfang, während Netanjahu sich mit der Oppositionsrolle nicht abfinden will. Von Bettina Meier.",
+   "u": "https://www.tagesschau.de/ausland/asien/israel-premierminister-eisenkot-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-11T04:15:44+00:00"
+  },
+  {
+   "t": "Israel: Eisenkot löst Netanjahu als Regierungschef ab",
+   "s": "Gadi Eisenkot hat die Vertrauensabstimmung im israelischen Parlament mit 58 zu 50 Stimmen gewonnen. Der frühere Generalstabschef löst damit Benjamin Netanjahu als Premierminister ab.",
+   "u": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-11T00:12:56+00:00"
+  },
+  {
+   "t": "Von der Leyen will 2029 als EU-Kommissionspräsidentin aufhören",
+   "s": "EU-Kommissionspräsidentin Ursula von der Leyen will nach eigener Aussage mehr Zeit mit ihren Kindern und Enkeln verbringen. Für eine dritte Amtszeit stehe sie nicht zur Verfügung, sagt sie jetzt. Also wäre 2029 Schluss.",
+   "u": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-10T20:43:01+00:00"
+  },
+  {
+   "t": "UN-Konferenz: Mehr sauberes Wasser - auch dank KI?",
+   "s": "Zugang zu sauberem Wasser - viele Staaten sind von diesem Ziel noch weit entfernt. Auf der UN-Konferenz in Abu Dhabi drängte Generalsekretär Guterres auf schnellere Fortschritte. Ein Debattenthema dabei: Hilft oder schadet KI hier? Von M. Behrendt.",
+   "u": "https://www.tagesschau.de/ausland/asien/un-wasserkonferenz-106.html",
+   "q": "Tagesschau",
+   "d": "2026-12-10T16:11:10+00:00"
+  },
+  {
+   "t": "EU-Einigung: Militärtransporte haben im Krisenfall Vorfahrt",
+   "s": "Die EU hat sich auf ein Notfallsystem für Militärtransporte geeinigt. Im Krisenfall sollen Züge mit Panzern Vorrang haben - Personenzüge müssten in dem Fall warten. Deutschland spielt dabei eine Schlüsselrolle.",
+   "u": "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-10T11:34:44+00:00"
+  },
+  {
+   "t": "Australien: Social-Media-Verbot hat kaum etwas verändert",
+   "s": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
+   "u": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
+   "q": "Tagesschau",
+   "d": "2026-12-10T10:54:24+00:00"
+  },
+  {
+   "t": "Offenbar Attentatsversuch auf Kolumbiens Präsident",
+   "s": "In Kolumbien ist bei einem Besuch des Präsidenten eine Drohne explodiert, eine Frau soll dabei getötet worden sein. Präsident de la Espriella spricht von einem versuchten Attentat auf ihn. Verantwortlich seien ehemalige FARC-Rebellen.",
+   "u": "https://www.tagesschau.de/ausland/amerika/kolumbien-drohnenangriff-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-10T10:44:22+00:00"
+  },
+  {
    "t": "Kinostart vor 25 Jahren: Hobbingen begeistert Touristen noch immer",
-   "s": "2001 kam der erste Teil der \"Herr der Ringe\"-Triologie in die Kinos, die spektakulären Landschaften Neuseelands dienten als Kulisse. Die Filmsets sind Touristenattraktionen geworden - und ein Wirtschaftsfaktor. Von J. Johnston",
+   "s": "2001 kam der erste Teil der \"Herr der Ringe\"-Trilogie in die Kinos, die spektakulären Landschaften Neuseelands dienten als Kulisse. Die Filmsets sind Touristenattraktionen geworden - und ein Wirtschaftsfaktor. Von J. Johnston",
    "u": "https://www.tagesschau.de/ausland/ozeanien/herr-der-ringe-neuseeland-100.html",
    "q": "Tagesschau",
    "d": "2026-12-10T09:17:39+00:00"
@@ -31,13 +87,6 @@
    "d": "2026-12-09T17:51:57+00:00"
   },
   {
-   "t": "Israel: Eisenkot schließt Koalitionsvereinbarung mit Ultraorthodoxen",
-   "s": "Israels Oppositionsführer Eisenkot hat sich mit den Ultraorthodoxen auf eine Regierungsbeteiligung geeinigt. Am Donnerstag soll das Parlament über die Koalition abstimmen. Doch Eisenkots Mehrheit ist dünn - und auch im eigenen Lager gibt es Zweifel.",
-   "u": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-09T15:59:01+00:00"
-  },
-  {
    "t": "Teile von umstrittener Justizreform von israelischem Parlament gekippt",
    "s": "Drei Jahre ist es her, dass Israels Premier Netanjahu mit seinen Plänen für eine Justizreform monatelange Proteste auslöste. Jetzt hat das neu zusammengesetzte Parlament wesentliche Teile zurückgenommen.",
    "u": "https://www.tagesschau.de/ausland/asien/israel-parlament-kippt-justizreform-teilweise-100.html",
@@ -47,7 +96,7 @@
   {
    "t": "Hisbollah legt Verkehr in Beirut lahm",
    "s": "Brennende Barrikaden, geschlossene Schulen und blockierte Hauptstraßen: Im Streit um von der Regierung beschlagnahmten Sprengstoff haben Hisbollah-Anhänger weite Teile Beiruts lahmgelegt. Soldaten räumten die Straßen nach rund vier Stunden.",
-   "u": "https://www.tagesschau.de/ausland/libanon-hisbollah-verkehr-beirut-100.html",
+   "u": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-verkehr-beirut-100.html",
    "q": "Tagesschau",
    "d": "2026-12-09T13:54:49+00:00"
   },
@@ -120,55 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
    "q": "Tagesschau",
    "d": "2026-12-08T07:17:33+00:00"
-  },
-  {
-   "t": "Albaniens schwieriger Kampf gegen die Mafia",
-   "s": "In Albanien kommt es zu einem großen Prozess gegen die Kokain-Mafia - ein Erfolg für die Sonderstaatsanwaltschaft. Doch der Kampf gegen die Mafia ist schwierig. Sie ist gut in Gesellschaft und Politik vernetzt. Von O. Soos.",
-   "u": "https://www.tagesschau.de/ausland/europa/albanien-mafia-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-08T06:53:42+00:00"
-  },
-  {
-   "t": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
-   "s": "In den USA verhandeln Republikaner und Demokraten über einen neuen Haushalt. Sollte bis Freitag keine Einigung gefunden werden, könnten US-Truppen aus Europa abgezogen werden, droht Präsident Trump.",
-   "u": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-08T06:03:14+00:00"
-  },
-  {
-   "t": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?",
-   "s": "2024 floh Bangladeschs autokratische Premierministerin Hasina nach Indien. Nun will sie bis Jahresende in ihre Heimat zurückkehren, was bereits zu Protesten führt. Setzt sie ihre Pläne um, obwohl sie zum Tode verurteilt wurde? Von F. Amler.",
-   "u": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-07T17:25:58+00:00"
-  },
-  {
-   "t": "Israel: Eisenkots wackeliges Regierungskonstrukt",
-   "s": "Er hat nach wie vor keine Mehrheit im israelischen Parlament, glaubt aber, dass er eine Vertrauensabstimmung übersteht: Ex-General Eisenkot will Premier Netanjahu mit einer Minderheitsregierung ablösen. Gelingt das Manöver? Von Meret Reh.",
-   "u": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html",
-   "q": "Tagesschau",
-   "d": "2026-12-07T14:12:47+00:00"
-  },
-  {
-   "t": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen lahm",
-   "s": "Rotterdam ist der wichtigste Hafen in Europa - große Teile davon mussten abgesperrt werden. Grund ist ein Brand in einer Wasserstoff-Pipeline. Schiffe waren kaum betroffen, Lkw und Züge konnten aber keine Waren abtransportieren.",
-   "u": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-07T13:57:08+00:00"
-  },
-  {
-   "t": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
-   "s": "Der Faisalijah-Wolkenkratzer - ein Wahrzeichen der saudi-arabischen Hauptstadt Riad - ist von einer Drohne der Huthi-Miliz getroffen worden. Auch ein Kraftwerk auf einer Insel wurde getroffen. Saudi-Arabien reagierte mit Luftangriffen.",
-   "u": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-07T13:22:55+00:00"
-  },
-  {
-   "t": "Guterres-Nachfolge: Warum die Favoritin Nusseibeh so umstritten ist",
-   "s": "Noch nie dauerte die Suche nach einem UN-Generalsekretär so lange: Zehn Probeabstimmungen gab es schon, ohne Ergebnis. Diese Woche könnte der Durchbruch kommen - doch die Favoritin aus den Emiraten ist umstritten. Von G. Ucar.",
-   "u": "https://www.tagesschau.de/ausland/un-nusseibeh-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-07T12:21:18+00:00"
   }
  ]
 }

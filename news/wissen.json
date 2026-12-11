@@ -1,7 +1,28 @@
 {
  "name": "Wissen",
- "updated": "2026-12-10T09:40:18+00:00",
+ "updated": "2026-12-11T07:37:08+00:00",
  "items": [
+  {
+   "t": "Nobelpreise in Stockholm und Oslo verliehen - auch Deutsche geehrt",
+   "s": "In Stockholm und Oslo sind die diesjährigen Nobelpreise verliehen worden. Zu den Geehrten zählten auch zwei deutsche Forscher. Die Friedensnobelpreisträgerin Pillay äußerte bei der Verleihung Kritik an Israel und den USA.",
+   "u": "https://www.tagesschau.de/wissen/forschung/nobelpreise-in-stockholm-und-oslo-verliehen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-10T18:26:09+00:00"
+  },
+  {
+   "t": "Medizin-Nobelpreis geht auch an zwei deutsche Wissenschaftler",
+   "s": "Medizin-Nobelpreis geht auch an zwei deutsche Wissenschaftler",
+   "u": "https://www.tagesschau.de/video/video-1699056.html",
+   "q": "Tagesschau",
+   "d": "2026-12-10T16:36:33+00:00"
+  },
+  {
+   "t": "Mission im Weltall: Merkur-Sonde BepiColombo erfolgreich getrennt",
+   "s": "Acht Jahre ist die Weltraumsonde BepiColombo bereits unterwegs. Jetzt gelang ein besonders kritisches Manöver der Mission: Die Sonde trennte sich in zwei Teilsonden auf. Sie sollen nun den Merkur näher erforschen. Von Nina Kunze.",
+   "u": "https://www.tagesschau.de/wissen/weltraum/weltraumsonde-bepicolombo-getrennt-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-10T12:56:00+00:00"
+  },
   {
    "t": "November laut EU-Klimadienst global erstmals über Zwei-Grad-Marke",
    "s": "In Deutschland war der November kalt, global gesehen war das völlig anders: Die Durchschnittstemperatur lag um 2,05 Grad über dem Referenzwert aus vorindustrieller Zeit. Laut EU-Klimadienst ein \"Vorgeschmack\" auf das künftige Klima.",
@@ -52,13 +73,6 @@
    "d": "2026-11-26T19:15:35+00:00"
   },
   {
-   "t": "Asteroiden-Abwehr - einfach schießen und hoffen reicht nicht",
-   "s": "Was tun, wenn ein Asteroid auf die Erde zusteuert? Die Sonde \"Hera\" untersucht einen Asteroiden, an dem so ein Abwehrversuch getestet wurde. Noch fehlen viele Informationen, klar ist aber: Einfach wird das nicht. Von David Beck.",
-   "u": "https://www.tagesschau.de/wissen/sonde-hera-asteroid-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-25T17:30:09+00:00"
-  },
-  {
    "t": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
    "s": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
    "u": "https://www.tagesschau.de/video/video-1689712.html",
@@ -71,13 +85,6 @@
    "u": "https://www.tagesschau.de/video/video-1688764.html",
    "q": "Tagesschau",
    "d": "2026-11-23T20:34:00+00:00"
-  },
-  {
-   "t": "Wie der Klimawandel den Winterschlaf der Tiere verändert",
-   "s": "Ungewöhnlich warme Winter, trockene Sommer - das hat auch Folgen für den Winterschlaf der Tiere. Igel, Siebenschläfer und Fledermäuse entwickeln dabei ganz unterschiedliche Strategien. Von Stefanie Peyk.",
-   "u": "https://www.tagesschau.de/wissen/winterschlaf-klimawandel-tiere-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-23T19:07:13+00:00"
   },
   {
    "t": "Olivia Henke, Stiftung Allianz für Entwicklung und Klima, zum Scheitern der Klimakonferenz",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/wissen/klima/klimakrisen-laender-risiken-100.html",
    "q": "Tagesschau",
    "d": "2026-11-17T05:01:07+00:00"
-  },
-  {
-   "t": "WHO warnt vor wachsenden Antibiotika-Resistenzen",
-   "s": "Die Experten der WHO warnen vor einem gefährlichen Trend: Immer mehr Medikamente verlieren aufgrund von Resistenzen ihre Wirkkraft. Zudem sieht die Weltgesundheitsorganisation Nachholbedarf beim Infektionsschutz.",
-   "u": "https://www.tagesschau.de/wissen/gesundheit/who-antibiotika-resistenzen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-16T11:21:05+00:00"
   }
  ]
 }
