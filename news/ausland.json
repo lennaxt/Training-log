@@ -1,20 +1,76 @@
 {
  "name": "Ausland",
- "updated": "2026-12-12T02:29:26+00:00",
+ "updated": "2026-12-12T18:15:54+00:00",
  "items": [
+  {
+   "t": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück",
+   "s": "Monatelang hat die Fünf-Parteien-Koalition von Premier De Wever über ein Sparpaket gestritten, nun gibt sie auf. König Philippe nahm den Rücktritt an. Ob es Neuwahlen gibt, ist offen.",
+   "u": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-12T15:33:55+00:00"
+  },
+  {
+   "t": "Serbien: Tote und mehr als 1.600 Verletzte bei Explosionen in Sprengstofffabrik",
+   "s": "Apokalyptische Bilder in Serbien: Bei Explosionen in einer Sprengstofffabrik nahe Belgrad hat es mehrere Todesopfer gegeben. Mehr als 1.600 Menschen wurden verletzt. Der Verteidigungsminister schließt Sabotage nicht aus.",
+   "u": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-12T13:50:16+00:00"
+  },
+  {
+   "t": "Blockade im Schwarzen Meer: Ukrainischen Landwirten droht die Pleite",
+   "s": "Wegen der russischen Angriffe auf Frachtschiffe kann die Ukraine kaum noch Getreide exportieren. Viele Landwirte drohen pleitezugehen. Die EU will helfen - doch alternative Handelswege sind teuer. Von Florian Kellermann.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-getreideexporte-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-12T13:05:49+00:00"
+  },
+  {
+   "t": "Spanien: Wer ist Vox-Chef Abascal?",
+   "s": "In Spanien könnte der Gründer der rechtsnationalen Partei Vox, Abascal, dem konservativen Wahlsieger Feijóo die Mehrheit sichern. Doch wer ist der Mann, der sich als Teil der internationalen Rechten begreift? Von Julia Macher.",
+   "u": "https://www.tagesschau.de/ausland/spanien-vox-abascal-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-12T11:16:37+00:00"
+  },
+  {
+   "t": "Britin Ethel Caterham: Ältester Mensch der Welt mit 117 Jahren gestorben",
+   "s": "Die Britin Ethel Caterham ist im Alter von 117 Jahren gestorben. Sie ist damit der älteste Mensch auf der Welt gewesen. Nach Angaben von LongeviQuest wurde Caterham genau 117 Jahre und 111 Tage alt.",
+   "u": "https://www.tagesschau.de/ausland/europa/aeltester-mensch-tot-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-12T10:47:04+00:00"
+  },
+  {
+   "t": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
+   "s": "Hacker haben in Australien Ministerien, eine Bank, die staatliche Post und diverse Firmen attackiert und wohl Millionen Datensätze erbeutet. Viele Menschen sind verunsichert. Wer steckt dahinter? Von Christoph Kober.",
+   "u": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-12T10:32:55+00:00"
+  },
+  {
+   "t": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
+   "s": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
+   "u": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-12T10:21:24+00:00"
+  },
+  {
+   "t": "Israel: Die USA setzen auf Eisenkot - selbst Trump lobt ihn",
+   "s": "US-Präsident Trump hatte im israelischen Wahlkampf noch Netanjahu unterstützt. Dessen Nachfolger Eisenkot hat Trump jetzt in die USA eingeladen. Wie gut verstehen sich die beiden? Von Anne Schneider.",
+   "u": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-12T07:30:06+00:00"
+  },
+  {
+   "t": "US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab",
+   "s": "In letzter Sekunde ein Haushaltsgesetz verabschiedet: Der von Republikanern geführte US-Senat hat einen drohenden Stillstand der Regierungsgeschäfte verhindert. Von Präsident Trump gibt es schon eine Reaktion.",
+   "u": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-12T03:46:39+00:00"
+  },
   {
    "t": "\"Gezielter Angriff auf Muslime\": Anschlag auf islamisches Zentrum in den USA",
    "s": "In Milwaukee im US-Bundesstaat Wisconsin hat ein Bewaffneter mit einer Hakenkreuzweste einen Menschen vor einer Moschee getötet. Eine weitere Person wurde verletzt. Die Polizei spricht von einem gezielten Angriff auf Muslime.",
    "u": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html",
    "q": "Tagesschau",
    "d": "2026-12-12T02:24:01+00:00"
-  },
-  {
-   "t": "Niederlande planen vorerst keine neuen AKW an deutscher Grenze",
-   "s": "Die Niederlande planen zwei neue Atomkraftwerke im Süden des Landes. Der Ministerrat entschied sich für einen Standort unweit der Grenze zu Belgien. Eemshaven ist damit zumindest vorerst nicht mehr als AKW-Standort im Rennen.",
-   "u": "https://www.tagesschau.de/ausland/europa/niederlande-akw-deutschland-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-12T01:54:01+00:00"
   },
   {
    "t": "Putin stimmt laut Trump zwei Feuerpausen zu",
@@ -29,13 +85,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html",
    "q": "Tagesschau",
    "d": "2026-12-11T18:47:14+00:00"
-  },
-  {
-   "t": "Regierungswechsel in Israel: Ein anderer Ton, aber noch keine Wende",
-   "s": "Gadi Eisenkot hat Benjamin Netanjahu in Israel als Premierminister abgelöst. Der Ex-Generalstabschef verspricht Versöhnung, aber keinen kompletten Kurswechsel. Worauf können sich die Menschen einstellen? Von J. Segador.",
-   "u": "https://www.tagesschau.de/ausland/europa/israel-regierungsbildung-analyse-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T16:43:06+00:00"
   },
   {
    "t": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew",
@@ -120,55 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/amerika/kolumbien-drohnenangriff-100.html",
    "q": "Tagesschau",
    "d": "2026-12-10T10:44:22+00:00"
-  },
-  {
-   "t": "Kinostart vor 25 Jahren: Hobbingen begeistert Touristen noch immer",
-   "s": "2001 kam der erste Teil der \"Herr der Ringe\"-Trilogie in die Kinos, die spektakulären Landschaften Neuseelands dienten als Kulisse. Die Filmsets sind Touristenattraktionen geworden - und ein Wirtschaftsfaktor. Von J. Johnston",
-   "u": "https://www.tagesschau.de/ausland/ozeanien/herr-der-ringe-neuseeland-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T09:17:39+00:00"
-  },
-  {
-   "t": "Frankreich: Folklore unter Verdacht",
-   "s": "In Frankreich ist eine folkloristische Event-Reihe unter Verdacht geraten. Der \"Canon Français\" tourt seit fünf Jahren durch das Land und füllt riesige Hallen. Doch die Macher stehen im Verdacht, rechtsnationale Ziele zu verfolgen. Von J. Borutta.",
-   "u": "https://www.tagesschau.de/ausland/europa/frankreich-folklore-veranstaltung-debatte-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T06:06:29+00:00"
-  },
-  {
-   "t": "Abstimmung in der Knesset: Kommt es zum Machtwechsel in Israel?",
-   "s": "Premier Netanjahu könnte heute nach Jahren an der Macht in Israel abgelöst werden. Vor der Abstimmung konnte Oppositionschef Eisenkot seine Koalition erweitern. Doch eine Minderheitsregierung stünde vor schwierigen Kompromissen. Von B. Meier.",
-   "u": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T04:05:59+00:00"
-  },
-  {
-   "t": "Kleid von Prinzessin Diana für 7,2 Millionen Dollar versteigert",
-   "s": "Prinzessin Dianas \"Rachekleid\" ist eines der berühmtesten Kleider des 20. Jahrhunderts. Sie trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand. Jetzt wurde es beim Auktionshaus Sotheby's für einen Rekordpreis versteigert. Von Giselle Ucar.",
-   "u": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-09T17:51:57+00:00"
-  },
-  {
-   "t": "Teile von umstrittener Justizreform von israelischem Parlament gekippt",
-   "s": "Drei Jahre ist es her, dass Israels Premier Netanjahu mit seinen Plänen für eine Justizreform monatelange Proteste auslöste. Jetzt hat das neu zusammengesetzte Parlament wesentliche Teile zurückgenommen.",
-   "u": "https://www.tagesschau.de/ausland/asien/israel-parlament-kippt-justizreform-teilweise-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-09T14:45:04+00:00"
-  },
-  {
-   "t": "Hisbollah legt Verkehr in Beirut lahm",
-   "s": "Brennende Barrikaden, geschlossene Schulen und blockierte Hauptstraßen: Im Streit um von der Regierung beschlagnahmten Sprengstoff haben Hisbollah-Anhänger weite Teile Beiruts lahmgelegt. Soldaten räumten die Straßen nach rund vier Stunden.",
-   "u": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-verkehr-beirut-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-09T13:54:49+00:00"
-  },
-  {
-   "t": "Reporter ohne Grenzen: Weltweit deutlich weniger Journalisten getötet",
-   "s": "Die Zahl der getöteten Journalisten ist weltweit stark zurückgegangen. Laut Reporter ohne Grenzen liegt das vor allem daran, dass im Gazastreifen weniger Medienschaffende starben. Insbesondere Lateinamerika bleibt für Reporter hochgefährlich.",
-   "u": "https://www.tagesschau.de/ausland/amerika/pressefreiheit-weltweit-weniger-journalisten-getoetet-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-09T12:25:56+00:00"
   }
  ]
 }

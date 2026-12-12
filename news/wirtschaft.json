@@ -1,7 +1,42 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-12T02:29:27+00:00",
+ "updated": "2026-12-12T18:15:56+00:00",
  "items": [
+  {
+   "t": "Wirkung der Stromsteuersenkung könnte verpuffen",
+   "s": "Die Stromsteuersenkung soll Verbraucher entlasten. Experten bezweifeln, dass das dauerhaft wirkt. Denn Versorgungssicherheit hat ihren Preis. Was ist mit kostengünstigen Alternativen? Von Jörg Hommer.",
+   "u": "https://www.tagesschau.de/wirtschaft/energie/stromsteuersenkung-teuer-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-12T15:02:19+00:00"
+  },
+  {
+   "t": "Viele Zugfahrten zwischen Hamburg und Berlin weiter unpünktlich",
+   "s": "Trotz Generalsanierung der Bahnstrecke zwischen Hamburg und Berlin kommt es weiter zu vielen Verspätungen. Noch immer ist fast jeder zweite Zug zwischen Hanse- und Hauptstadt unpünktlich. Allerdings ist das schon eine Verbesserung.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/bahn-puenktlichkeit-hamburg-berlin-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-12T11:01:59+00:00"
+  },
+  {
+   "t": "Retouren werden zu \"Mystery Boxes\"",
+   "s": "Ein Smartphone, Parfum - oder Ramsch? Retouren-Automaten mit sogenannten Mystery Boxes versprechen Überraschungen zum kleinen Preis. Das Geschäft mit den geheimnisvollen Paketen boomt. Von Anke Heinhaus.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/retouren-mystery-boxes-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-12T07:06:26+00:00"
+  },
+  {
+   "t": "Was der digitale Euro bringen soll",
+   "s": "Die EU hat beschlossen, den digitalen Euro im Jahr 2029 einzuführen. Für die Umsetzung ist die EZB zuständig, die schon in den Startlöchern sitzt. Doch am Erfolg des Projektes gibt es auch Zweifel. Von Klaus-Rainer Jackisch.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-12T06:48:12+00:00"
+  },
+  {
+   "t": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
+   "s": "Bei mehreren Fluggesellschaften kam es offenbar zu Cyberangriffen. Hunderttausende Kunden sind betroffen. Wizz Air fordert seine Kunden dazu auf, Passwörter zu ändern. Bei Ryanair und Jet2 ist ein Zahlungsdienstleister betroffen.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-12T04:00:25+00:00"
+  },
   {
    "t": "Wirtschaft vor acht vom 11.12.1026",
    "s": "Wirtschaft vor acht vom 11.12.1026",
@@ -17,13 +52,6 @@
    "d": "2026-12-11T17:12:44+00:00"
   },
   {
-   "t": "Pflegereform im Bundestag: Wer künftig mehr zahlen soll",
-   "s": "Einige finanzielle Härten hatten Union und SPD noch abgemildert. Für Gutverdienende und Menschen ohne Kinder wird die Pflegeversicherung hingegen teurer. Und auch sonst soll sich einiges ändern. Was genau geplant ist.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T16:40:45+00:00"
-  },
-  {
    "t": "Statt Automontage: VW will Chips in Dresden entwickeln",
    "s": "Die letzten Autos rollten in der Gläsernen Manufaktur in Dresden bereits 2025 vom Band. Ab den 2030er Jahren will Volkswagen dort eigene Chips entwickeln.",
    "u": "https://www.tagesschau.de/wirtschaft/unternehmen/vw-dresden-halbleiter-100.html",
@@ -36,13 +64,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html",
    "q": "Tagesschau",
    "d": "2026-12-11T11:32:04+00:00"
-  },
-  {
-   "t": "Bundestag beschließt schwarz-rote Pflegereform",
-   "s": "Der Bundestag hat die Pflegereform der schwarz-roten Koalition beschlossen. Das Gesetz soll eine Milliardenlücke bei der Pflegeversicherung schließen, um den allgemeinen Pflegebeitrag stabil zu halten.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T11:27:09+00:00"
   },
   {
    "t": "Update Wirtschaft vom 11.12.2026",
@@ -73,13 +94,6 @@
    "d": "2026-12-10T18:37:29+00:00"
   },
   {
-   "t": "Anklage fordert 13 Jahre für Ex-Manager Braun im Wirecard-Prozess",
-   "s": "Im Wirecard-Prozess fordert die Staatsanwaltschaft eine Haftstrafe von 13 Jahren für den früheren Vorstandschef Braun. Die beiden Mitangeklagten sollen ebenfalls für mehrere Jahre hinter Gitter.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T16:29:28+00:00"
-  },
-  {
    "t": "Bundestag beschließt neue Regeln für Wind- und Solarstrom",
    "s": "Nach monatelangen Verhandlungen innerhalb der Koalition hat der Bundestag nun kurz vor Jahresende noch die EEG-Reform und das Netzpaket verabschiedet. Wirtschaftsministerin Reiche musste dabei einige Zugeständnisse machen.",
    "u": "https://www.tagesschau.de/wirtschaft/energie/bundestag-beschliesst-reform-oekostromfoerderung-100.html",
@@ -99,34 +113,6 @@
    "u": "https://www.deutschlandfunk.de/natuerlicher-wasserstoff-energiewende-100.html",
    "q": "Deutschlandfunk",
    "d": "2026-12-10T13:53:00+00:00"
-  },
-  {
-   "t": "Kriminelles Vermögen einziehen - warum ist es so schwer?",
-   "s": "Kriminelle Clans sind trickreich bei der Geldwäsche. Der Staat scheitert oft am Nachweis, dass Vermögen aus Straftaten stammt. Das Land Berlin will die Beweislast umdrehen, der Bund setzt auf ein neues Zollgesetz. Was hilft? Von S. Kleine.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/finanzkriminalitaet-vermoegen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T12:17:54+00:00"
-  },
-  {
-   "t": "Nach Leitzinserhöhung - Trump schimpft über US-Notenbank",
-   "s": "Kevin Warsh war der Wunschkandidat von US-Präsident Trump für die Notenbank. Doch anders als von Trump gewünscht, senkt der Fed-Chef den Leitzins nicht, sondern erhöht ihn. Trumps Reaktion: eine Schimpftirade. Von Martin Ganslmeier.",
-   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T06:36:19+00:00"
-  },
-  {
-   "t": "Kampf gegen Inflation: Fed hebt Leitzins an",
-   "s": "Ein Abschwächen der Teuerungsrate ist in den USA nicht in Sicht. Die US-Notenbank versucht gegenzusteuern - und hebt den Leitzins zum zweiten Mal in diesem Jahr an. US-Präsident Trump hatte dagegen zuvor erneut eine Zinssenkung gefordert.",
-   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-09T20:41:45+00:00"
-  },
-  {
-   "t": "Sachsen-Anhalt: Was die AfD-Regierung für die Wirtschaft bedeutet",
-   "s": "Weniger Migration, dafür mehr \"inländische Fachkräfte\": Die AfD will auch die Wirtschaft in Sachsen-Anhalt umkrempeln. Experten warnen vor schwerwiegenden Folgen für das ohnehin wirtschaftlich gebeutelte Bundesland. Von Alina Leimbach.",
-   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/afd-sachsen-anhalt-wirtschaft-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-09T14:59:16+00:00"
   },
   {
    "t": "Wo die Energiewende gerade in Fahrt kommt",
@@ -169,6 +155,20 @@
    "u": "https://www.deutschlandfunk.de/ki-blase-anthropic-openai-aktien-risiko-wirtschaft-100.html",
    "q": "Deutschlandfunk",
    "d": "2026-11-26T15:09:00+00:00"
+  },
+  {
+   "t": "Lehrstellen bleiben frei – und trotzdem finden Jugendliche keinen Platz",
+   "s": "Zehntausende Ausbildungsplätze bleiben unbesetzt, während ebenso viele junge Menschen keine Stelle finden. Warum kommen Betriebe und Bewerber nicht zusammen?",
+   "u": "https://www.deutschlandfunk.de/lehrstellen-frei-jugendliche-finden-keinen-ausbildungsplatz-mismatch-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-11-24T12:50:00+00:00"
+  },
+  {
+   "t": "Rückkehr von Nvidia-Chef – Vertane Chance für einen Neuanfang",
+   "s": "Die Rückkehr von Jensen Huang an die Spitze des Chipherstellers Nvidia zeigt, dass der Verhaltenskodex zwar für die Beschäftigten, nicht aber für den Mann an der Spitze gilt. Die Chance für einen Neuanfang ohne Personenkult ist damit vertan.Von Mischa Ehrhardt",
+   "u": "https://www.deutschlandfunk.de/kommentar-nvidia-chef-rueckkehr-vertane-chance-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-11-24T11:10:00+00:00"
   }
  ]
 }
