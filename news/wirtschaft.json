@@ -1,41 +1,76 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-11T07:37:08+00:00",
+ "updated": "2026-12-12T02:29:27+00:00",
  "items": [
   {
-   "t": "Marktbericht: US-Techbranche dürfte DAX tief ins Minus drücken",
-   "s": "In den USA bleibt die Inflation hoch, ein Nvidia-Partner stoppt den Bau eines Rechenzentrums: Die Wall Street geriet ins Straucheln. Das dürfte den DAX heute ebenfalls tief in die Verlustzone ziehen.",
+   "t": "Wirtschaft vor acht vom 11.12.1026",
+   "s": "Wirtschaft vor acht vom 11.12.1026",
+   "u": "https://www.tagesschau.de/video/video-1699784.html",
+   "q": "Tagesschau",
+   "d": "2026-12-11T18:58:46+00:00"
+  },
+  {
+   "t": "Marktbericht: Ist der KI-Boom zu Ende?",
+   "s": "Zinssorgen sowie Ängste um den Fortgang des KI-Booms in den USA schwappen derzeit geballt über den Atlantik. Dem konnte sich der DAX nicht entziehen. Er beendet die Woche mit Verlusten.",
    "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-11T06:33:19+00:00"
+   "d": "2026-12-11T17:12:44+00:00"
+  },
+  {
+   "t": "Pflegereform im Bundestag: Wer künftig mehr zahlen soll",
+   "s": "Einige finanzielle Härten hatten Union und SPD noch abgemildert. Für Gutverdienende und Menschen ohne Kinder wird die Pflegeversicherung hingegen teurer. Und auch sonst soll sich einiges ändern. Was genau geplant ist.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-11T16:40:45+00:00"
+  },
+  {
+   "t": "Statt Automontage: VW will Chips in Dresden entwickeln",
+   "s": "Die letzten Autos rollten in der Gläsernen Manufaktur in Dresden bereits 2025 vom Band. Ab den 2030er Jahren will Volkswagen dort eigene Chips entwickeln.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/vw-dresden-halbleiter-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-11T15:15:00+00:00"
+  },
+  {
+   "t": "Spritpreisdeckel kommt - was sich an der Tankstelle ändert",
+   "s": "Der Bundestag hat die Einführung eines Spritpreisdeckels beschlossen. Außerdem soll zum Jahreswechsel die 12-Uhr-Regel für Tankstellen abgeschafft werden. Was Verbraucherinnen und Verbraucher wissen müssen.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-11T11:32:04+00:00"
+  },
+  {
+   "t": "Bundestag beschließt schwarz-rote Pflegereform",
+   "s": "Der Bundestag hat die Pflegereform der schwarz-roten Koalition beschlossen. Das Gesetz soll eine Milliardenlücke bei der Pflegeversicherung schließen, um den allgemeinen Pflegebeitrag stabil zu halten.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-11T11:27:09+00:00"
+  },
+  {
+   "t": "Update Wirtschaft vom 11.12.2026",
+   "s": "Update Wirtschaft vom 11.12.2026",
+   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1699450.html",
+   "q": "Tagesschau",
+   "d": "2026-12-11T10:29:16+00:00"
+  },
+  {
+   "t": "China bleibt 25 Jahre nach WTO-Beitritt ein schwieriger Handelspartner",
+   "s": "Vor 25 Jahren trat China der Welthandelsorganisation WTO bei. Doch ausländische Unternehmen werden nach wie vor benachteiligt - und auch im internationalen Handel kämpft Peking mit harten Bandagen. Von Eva Lamby-Schmitt.",
+   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/china-25-jahre-welthandelsorganisation-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-11T09:49:47+00:00"
   },
   {
    "t": "Produzieren unter Beschuss: Wirtschaft in der Ukraine",
-   "s": "Luftangriffe, Ausfall von Zulieferern, zerstörte Transportwege: Unternehmen in der Ukraine mussten sich mit ganz neuen Strategien an die Produktion unter Beschuss einstellen. Dazu zählt auch engere Kooperation untereinander. Von Florian Kellermann.",
+   "s": "Luftangriffe, Ausfall von Zulieferern, zerstörte Logistik: Unternehmen in der Ukraine mussten sich angesichts der Kriegsbedingungen neu aufstellen. Dazu zählt auch eine engere Kooperation miteinander. Von Florian Kellermann.",
    "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ukraine-unternehmen-aufrechterhaltung-produktion-100.html",
    "q": "Tagesschau",
    "d": "2026-12-11T04:15:57+00:00"
   },
   {
-   "t": "Pflegereform im Bundestag: Wer künftig mehr zahlen soll",
-   "s": "Der Bundestag stimmt heute über das Pflegeneuordnungsgesetz ab. Es soll ab 2027 die Beiträge der Pflegeversicherung stabilisieren und das erwartete Milliardendefizit ausgleichen. Was bedeutet das für Betroffene?",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html",
+   "t": "Trump will Zollpause mit China verlängern - weitere Gespräche geplant",
+   "s": "Im Zollstreit zwischen den USA und China gilt derzeit noch eine Pause, doch die Frist dafür endet im Januar. US-Präsident Trump hat nun eine Verlängerung in Aussicht gestellt. Beim G20-Gipfel will er mit Präsident Xi über das Thema beraten.",
+   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-11T04:15:21+00:00"
-  },
-  {
-   "t": "Wirtschaft vor acht vom 10.12.2026",
-   "s": "Wirtschaft vor acht vom 10.12.2026",
-   "u": "https://www.tagesschau.de/video/video-1699178.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T18:43:47+00:00"
-  },
-  {
-   "t": "\"Zukunftspaket\": Mercedes-Beschäftigte stimmen Lohnverzicht zu",
-   "s": "Die Mercedes-Beschäftigten haben dem \"Zukunftspaket\" zugestimmt. Auch der Aufsichtsrat gab sein \"Go\". Damit verabschiedet sich der Autobauer zumindest befristet von der 35-Stunden-Woche. Alle deutschen Werke sollen erhalten werden.",
-   "u": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/mercedes-gewerkschaft-tarifeinigung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T18:33:30+00:00"
+   "d": "2026-12-10T18:37:29+00:00"
   },
   {
    "t": "Anklage fordert 13 Jahre für Ex-Manager Braun im Wirecard-Prozess",
@@ -52,11 +87,11 @@
    "d": "2026-12-10T16:09:05+00:00"
   },
   {
-   "t": "Wasser in Molkereien - Hoher Verbrauch, wenig Transparenz",
-   "s": "Die bayerische Milchindustrie will nicht preisgeben, wie viel Wasser sie nutzt. Recherchen des BR und der SZ zeigen: Viele Betriebe entnehmen im Jahr etwa so viel Grundwasser, wie eine Kleinstadt verbraucht.",
-   "u": "https://www.tagesschau.de/investigativ/br-recherche/molkereien-wasserverbrauch-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T15:00:11+00:00"
+   "t": "Frühstartrente: Altersvorsorge ab dem Kindesalter",
+   "s": "Die Frühstartrente kommt: Kindern ab sechs Jahren will der Staat monatlich zehn Euro für die Altersvorsorge zahlen. Die Förderung soll auch den Umgang mit Aktien vermitteln – und die Rente zukunftsfester machen.",
+   "u": "https://www.deutschlandfunk.de/fruehstartrente-altersvorsorge-2027-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-10T15:16:00+00:00"
   },
   {
    "t": "Wasserstoff aus der Erde: Neue Hoffnung für die Energiewende?",
@@ -73,46 +108,11 @@
    "d": "2026-12-10T12:17:54+00:00"
   },
   {
-   "t": "Bauern leiden unter geringen Preisen und hohen Kosten",
-   "s": "Harte Arbeit, bei der immer weniger rumkommt: Die deutschen Landwirte haben im vergangenen Wirtschaftsjahr deutlich weniger verdient. Dafür gibt es vor allem zwei zentrale Gründe.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/bauern-landwirtschaft-gewinneinbruch-krise-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T11:58:59+00:00"
-  },
-  {
-   "t": "Verbraucherpreise: Teure Eier, günstige Butter",
-   "s": "Der staatliche Tankrabatt und sinkende Ölpreise haben die Inflation im November gedämpft. Viele Lebensmittel verteuerten sich hingegen, vor allem Eier. Anders bei Butter. Sie wurde günstiger.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-endgueltig-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T09:49:09+00:00"
-  },
-  {
-   "t": "Update Wirtschaft vom 10.12.2026",
-   "s": "Update Wirtschaft vom 10.12.2026",
-   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1698792.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T08:50:48+00:00"
-  },
-  {
    "t": "Nach Leitzinserhöhung - Trump schimpft über US-Notenbank",
    "s": "Kevin Warsh war der Wunschkandidat von US-Präsident Trump für die Notenbank. Doch anders als von Trump gewünscht, senkt der Fed-Chef den Leitzins nicht, sondern erhöht ihn. Trumps Reaktion: eine Schimpftirade. Von Martin Ganslmeier.",
    "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html",
    "q": "Tagesschau",
    "d": "2026-12-10T06:36:19+00:00"
-  },
-  {
-   "t": "Ergänzung zum Bargeld: Digitaler Euro soll 2029 kommen",
-   "s": "Der digitale Euro rückt nach jahrelangen Vorbereitungen näher: EU-Parlament und Mitgliedstaaten haben sich nun auf einen Rechtsrahmen geeinigt. Damit soll Europa unabhängiger von US-Anbietern wie Visa oder PayPal werden.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T04:33:21+00:00"
-  },
-  {
-   "t": "Quartalsbericht: Nvidia befürchtet Strafen wegen Taiwan-Lieferungen",
-   "s": "Wenn Nvidia-Chef Huang heute vor US-Abgeordneten erscheint, dürfte es auch um einen Kunden in Taiwan gehen. Um wen es geht, ist noch unklar - doch der Chipkonzern hält hohe Strafen für möglich. Zudem streicht Nvidia seinem Chef die Vergütung.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T04:22:19+00:00"
   },
   {
    "t": "Kampf gegen Inflation: Fed hebt Leitzins an",
@@ -122,32 +122,11 @@
    "d": "2026-12-09T20:41:45+00:00"
   },
   {
-   "t": "Patriarch des Motorsägenherstellers: Unternehmer Hans Peter Stihl ist tot",
-   "s": "Mit Motorsägen wurde sein Name weltweit bekannt: Jetzt ist der Unternehmer Hans Peter Stihl im Alter von 94 Jahren gestorben. Er machte aus dem Familienunternehmen Stihl einen Weltmarktführer - und konnte nie ganz loslassen.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/unternehmer-hans-peter-stihl-tot-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-09T15:12:55+00:00"
-  },
-  {
    "t": "Sachsen-Anhalt: Was die AfD-Regierung für die Wirtschaft bedeutet",
    "s": "Weniger Migration, dafür mehr \"inländische Fachkräfte\": Die AfD will auch die Wirtschaft in Sachsen-Anhalt umkrempeln. Experten warnen vor schwerwiegenden Folgen für das ohnehin wirtschaftlich gebeutelte Bundesland. Von Alina Leimbach.",
    "u": "https://www.tagesschau.de/wirtschaft/konjunktur/afd-sachsen-anhalt-wirtschaft-100.html",
    "q": "Tagesschau",
    "d": "2026-12-09T14:59:16+00:00"
-  },
-  {
-   "t": "Schwacher Konsum belastet TUI-Ergebnis",
-   "s": "Hohe Inflation in vielen Urlaubsländern und geopolitische Spannungen haben das Geschäft des TUI-Konzerns verhagelt. Der Betriebsgewinn sank deutlich. Dennoch zeigt sich der Touristiker optimistisch.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/reisen-tourismus-tui-konsum-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-09T11:37:09+00:00"
-  },
-  {
-   "t": "Airlines fliegen wegen Iran-Krieg 73 Millionen Kilometer Umweg",
-   "s": "95 Flüge zum Mond und zurück - so viele Extra-Kilometer haben Fluggesellschaften laut einer Studie wegen des Iran-Kriegs zurücklegen müssen. Das hat auch Folgen für die Emissionen.",
-   "u": "https://www.tagesschau.de/wirtschaft/luftfahrt-umwege-irankrieg-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-09T09:41:41+00:00"
   },
   {
    "t": "Wo die Energiewende gerade in Fahrt kommt",
@@ -164,11 +143,32 @@
    "d": "2026-12-06T13:42:00+00:00"
   },
   {
-   "t": "Warum Erbschaften frühzeitig geregelt werden sollten",
-   "s": "Nur ein Drittel der Deutschen hat für den eigenen Tod vorgesorgt und ein Testament gemacht. Dabei lohnt es sich immer, Erbschaften schon im Vorfeld zu regeln - auch dann, wenn nur wenig Geld vererbt wird. Von L.-M. Hiltscher.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/erbschaft-testament-freibetraege-steuern-100.html",
+   "t": "Hintergrund: Irrtümer beim Stromsparen - und wie es richtig geht",
+   "s": "In der kalten Jahreszeit steigt der Stromverbrauch. Wer Geld sparen will, sollte den Energieverbrauch seiner Haushaltsgeräte reduzieren. Verbraucherschützer sagen: Das ist oft ziemlich einfach. Von Philipp Wundersee.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/stromsparen-heizen-tipps-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-06T07:17:02+00:00"
+   "d": "2026-12-05T15:10:56+00:00"
+  },
+  {
+   "t": "Die tragbare Mine",
+   "s": "Altbatterien gelten als \"Urban Mine\": eine wertvolle Rohstoffquelle. In ihnen stecken wertvolle Metalle, die sich recyceln lassen. Eine neue Studie zeigt jedoch, dass dieses Potenzial bislang nur unzureichend genutzt wird.Von Jonas Kyora",
+   "u": "https://www.deutschlandfunk.de/altbatterien-recycling-urban-mining-kreislaufwirtschaft-un-studie-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-05T08:42:00+00:00"
+  },
+  {
+   "t": "Ford, Opel, VW: Was Regionen bleibt, wenn das Werk schließt",
+   "s": "Ford beendet nach fast 100 Jahren die Produktion in Köln. Was wird aus einer Region, wenn der Autobauer die Bänder stoppt? Antworten lassen sich am ehemalige Opel-Standort Bochum und in der \"VW-Stadt\" Zwickau finden.",
+   "u": "https://www.deutschlandfunk.de/ford-koeln-autoindustrie-werksschliessung-vw-zwickau-opel-bochum-strukturwandel-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-02T17:39:00+00:00"
+  },
+  {
+   "t": "Hype um Anthropic und Co: Platzt die KI-Blase?",
+   "s": "Gewaltige Kosten, riskante Finanzierung, Billig-Konkurrenz aus China: Wie stabil ist der Boom US-amerikanischer KI-Firmen? Ökonomen sind sich uneins.",
+   "u": "https://www.deutschlandfunk.de/ki-blase-anthropic-openai-aktien-risiko-wirtschaft-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-11-26T15:09:00+00:00"
   }
  ]
 }

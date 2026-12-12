@@ -1,7 +1,21 @@
 {
  "name": "Kultur",
- "updated": "2026-12-11T07:37:11+00:00",
+ "updated": "2026-12-12T02:29:30+00:00",
  "items": [
+  {
+   "t": "Workshop der taz panterstiftung: Lateinamerika will mitgestalten",
+   "s": "Im Workshop „Euromérica“ der taz panterstiftung kommen Jour­na­lis­t:in­nen aus Lateinamerika zusammen und schreiben über die Beziehungen zu Europa.",
+   "u": "https://taz.de/Workshop-der-taz-panterstiftung/!6234992/",
+   "q": "taz",
+   "d": "2026-12-11T18:00:00+00:00"
+  },
+  {
+   "t": "Staatsumbau in Argentinien: Im Zeichen der Kettensäge",
+   "s": "Mit seiner Kettensägen-Metapher wurde Javier Milei zum Symbol eines radikalen politischen Umbaus. Wie der argentinische Präsident den Staat zurückdrängt.",
+   "u": "https://taz.de/Staatsumbau-in-Argentinien/!6233277/",
+   "q": "taz",
+   "d": "2026-12-11T12:00:00+00:00"
+  },
   {
    "t": "Umweltkatastrophe in Brasilien: „Wir verlangen Entschädigung und Gerechtigkeit“",
    "s": "Über 270 Menschen starben, als 2019 der Damm eines brasilianischen Erzbergwerks brach. Zertifiziert hatte diesen der TÜV SÜD. Die Opfer klagen nun in München.",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Pressesprecher-im-Weissen-Haus/!6236402/",
    "q": "taz",
    "d": "2026-12-05T08:49:00+00:00"
-  },
-  {
-   "t": "Kampf gegen Masern: Wie man die Herde am Leben hält",
-   "s": "Die USA sind nicht mehr „masernfrei“. Ganz im Gegenteil. Dale Weiser arbeitet dagegen Tag für Tag an – und gegen ihren eigenen Gesundheitsminister.",
-   "u": "https://taz.de/Kampf-gegen-Masern/!6234816/",
-   "q": "taz",
-   "d": "2026-12-04T17:42:00+00:00"
-  },
-  {
-   "t": "Grüner Wasserstoff aus Chile: Windige Spekulation in Patagonien",
-   "s": "Chile versprach Europa günstigen grünen Wasserstoff aus Patagonien. Doch trotz genehmigter Projekte gibt es bisher keinen einzigen Abnehmer.",
-   "u": "https://taz.de/Gruener-Wasserstoff-aus-Chile/!6233280/",
-   "q": "taz",
-   "d": "2026-12-04T11:00:00+00:00"
   }
  ]
 }

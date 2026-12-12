@@ -1,7 +1,42 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-11T07:37:10+00:00",
+ "updated": "2026-12-12T02:29:29+00:00",
  "items": [
+  {
+   "t": "Attentat in der Ukraine: Tödliche Autobombe in Kyjiw",
+   "s": "Vier Militärangehörige wurden am Freitag bei einer Explosion in der Innenstadt getötet. Die Ukraine macht Russland für die Tat verantwortlich.",
+   "u": "https://taz.de/Attentat-in-der-Ukraine/!6238007/",
+   "q": "taz",
+   "d": "2026-12-11T17:30:00+00:00"
+  },
+  {
+   "t": "Abschiebeknäste: 27.000 Unschuldige in deutschen Gefängnissen",
+   "s": "Mehr als 600.000 Menschen saßen europaweit von 2021 bis 2025 in Abschiebehaft, in Deutschland waren es 27.000. Darunter Tausende Minderjährige.",
+   "u": "https://taz.de/Unschuldig-im-Knast/!6237889/",
+   "q": "taz",
+   "d": "2026-12-11T09:27:00+00:00"
+  },
+  {
+   "t": "Neues Gesetz in Georgien: Aus für die Leihmutterschaft",
+   "s": "Georgien setzt ein deutliches Signal: Frauen dürfen dort künftig keine Babys mehr für Fremde mehr austragen. Wie es dazu gekommen ist.",
+   "u": "https://taz.de/Neues-Gesetz-in-Georgien/!6237896/",
+   "q": "taz",
+   "d": "2026-12-11T09:07:00+00:00"
+  },
+  {
+   "t": "Krieg der USA in Iran: Repräsentantenhaus stellt sich gegen Trump",
+   "s": "In den USA haben Abgeordnete eine Resolution verabschiedet, mit der sie das Ende des Kriegs in Iran fordern. Interessant ist, wer mitgestimmt hat.",
+   "u": "https://taz.de/Krieg-in-Iran/!6237897/",
+   "q": "taz",
+   "d": "2026-12-11T08:47:00+00:00"
+  },
+  {
+   "t": "EU-Kommissionschefin hört auf: Ursula von der Leyen will keine dritte Amtszeit",
+   "s": "Von der Leyen will nicht weiter EU-Kommissionspräsidentin sein, sondern mehr Zeit für ihre Familie. Nun beginnt das Rätselraten über ihre Nachfolge.",
+   "u": "https://taz.de/EU-Kommissionschefin/!6237885/",
+   "q": "taz",
+   "d": "2026-12-11T07:37:00+00:00"
+  },
   {
    "t": "Direkter Draht zu Wladimir Putin: Neues vom Märchenonkel",
    "s": "Bei der jährlichen „Bürgerfragestunde“ präsentiert der Kremlchef bekannte Weisheiten. Aber es gibt auch Neues: Moskau sei die neue Supermacht.",
@@ -134,41 +169,6 @@
    "u": "https://taz.de/Krieg-im-Donbass/!6236484/",
    "q": "taz",
    "d": "2026-12-06T15:54:00+00:00"
-  },
-  {
-   "t": "Nuklearpolitik in Russland: Zwischenfall in Atomforschungszentrum wirft Fragen auf",
-   "s": "Laut den Behörden hat sich das Unglück im russischen Sarow bei experimentellen Arbeiten mit konventionellem Sprengstoff ereignet. Der Kreml bleibt wortkarg.",
-   "u": "https://taz.de/Nuklearpolitik-in-Russland/!6236486/",
-   "q": "taz",
-   "d": "2026-12-06T14:16:00+00:00"
-  },
-  {
-   "t": "Rechtsextreme aus den Niederlanden: Führerkult mit Käfigkämpfen und Pfadfinderhütten",
-   "s": "Die niederländische Partei Forum voor Democratie taucht in einer TV-Recherche über ein Neonazi-Netzwerk auf. Jetzt inszeniert sie sich als Opfer.",
-   "u": "https://taz.de/Rechtsextreme-aus-den-Niederlanden/!6236360/",
-   "q": "taz",
-   "d": "2026-12-06T11:34:00+00:00"
-  },
-  {
-   "t": "Wahlergebnis in Spanien: Aus für Europas letzte linke Bastion",
-   "s": "Das Ende von Pedro Sánchez ist schwer zu fassen. Mit seiner Politik, die dem Land wirtschaftliches Wachstum brachte, ist es nicht zu erklären.",
-   "u": "https://taz.de/Wahlergebnis-in-Spanien/!6231869/",
-   "q": "taz",
-   "d": "2026-12-06T09:49:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Ukrainekrieg +++: Kreml bezeichnet Gespräche mit den Europäern als „sinnlos“",
-   "s": "Die Einschätzung Moskaus bezieht sich auf ein im Netz kursierendes Dokument zweifelhafter Herkunft. Die EU fragt sich: Sind die jüngsten russischen Angriffe als Kriegsverbrechen zu werten?",
-   "u": "https://taz.de/-Nachrichten-im-Ukrainekrieg-/!6236414/",
-   "q": "taz",
-   "d": "2026-12-05T14:35:00+00:00"
-  },
-  {
-   "t": "Rechter Wahlerfolg in Spanien: Der Machismo ist zurück",
-   "s": "Der spanische Regierungschef Pedro Sánchez unterliegt den Rechten. Damit verliert Europa seine letzte linke Ikone. Die Folgen sind gravierend.",
-   "u": "https://taz.de/Spaniens-Regierungschef-abgewaehlt/!6231899/",
-   "q": "taz",
-   "d": "2026-12-05T13:50:00+00:00"
   }
  ]
 }

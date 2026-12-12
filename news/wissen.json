@@ -1,7 +1,42 @@
 {
  "name": "Wissen",
- "updated": "2026-12-11T07:37:08+00:00",
+ "updated": "2026-12-12T02:29:27+00:00",
  "items": [
+  {
+   "t": "In Pakistans größter Stadt wird das Wasser knapp",
+   "s": "Der Klimawandel verschärft vielerorts den Wassermangel. In Pakistans größter Stadt Karatischi kommen viele Probleme zusammen und das Wasser wird knapp.",
+   "u": "https://www.tagesschau.de/video/video-1699824.html",
+   "q": "Tagesschau",
+   "d": "2026-12-11T20:29:35+00:00"
+  },
+  {
+   "t": "Pflegereform beschlossen · Was sich jetzt ändert",
+   "s": "Im Gesetz, das jetzt im Bundestag verabschiedet wurde, geht es darum, die Finanzen der Pflegeversicherung zu stabilisieren und weitere Beitragserhöhungen zu vermeiden. Es ist der erste Teil der Pflegereform.",
+   "u": "https://www.tagesschau.de/video/video-1699862.html",
+   "q": "Tagesschau",
+   "d": "2026-12-11T19:54:35+00:00"
+  },
+  {
+   "t": "El-Niño-Folgen sind schon jetzt verheerend - aber noch nicht das Ende",
+   "s": "Dürren, Brände, Preissteigerungen: Schon jetzt sind die El-Niño-Folgen verheerend. Dabei hat das Wetterphänomen seinen Höhepunkt noch gar nicht erreicht. Womit rechnen Forscher in den kommenden Monaten? Von J. Schreiber.",
+   "u": "https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-11T19:02:27+00:00"
+  },
+  {
+   "t": "Immer kürzere Wintersportsaison: Ausbau von Sommerangeboten",
+   "s": "Immer kürzere Wintersportsaison: Ausbau von Sommerangeboten",
+   "u": "https://www.tagesschau.de/video/video-1699630.html",
+   "q": "Tagesschau",
+   "d": "2026-12-11T16:25:37+00:00"
+  },
+  {
+   "t": "Wie stark El Niño jetzt schon wirkt - und was noch droht",
+   "s": "Asien und Ozeanien befinden sich mitten in der stärksten je gemessenen El-Niño-Saison. Südostasien leidet unter Dürre und Waldbränden, Australien steht eine heftige Hitzewelle bevor. Von J. Johnston.",
+   "u": "https://www.tagesschau.de/wissen/klima/el-nino-auswirkungen-asien-ozeanien-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-11T14:08:33+00:00"
+  },
   {
    "t": "Nobelpreise in Stockholm und Oslo verliehen - auch Deutsche geehrt",
    "s": "In Stockholm und Oslo sind die diesjährigen Nobelpreise verliehen worden. Zu den Geehrten zählten auch zwei deutsche Forscher. Die Friedensnobelpreisträgerin Pillay äußerte bei der Verleihung Kritik an Israel und den USA.",
@@ -52,13 +87,6 @@
    "d": "2026-12-03T11:20:25+00:00"
   },
   {
-   "t": "Lösung der Riemannschen Vermutung: Bedroht KI die Mathematik?",
-   "s": "KI-Agenten lösen mittlerweile schwierigste mathematische Probleme und stellen damit die Mathematikwelt vor eine grundsätzliche Frage: Werden Mathematikerinnen und Mathematiker bald überflüssig? Von Pascal Kiss.",
-   "u": "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-02T07:45:44+00:00"
-  },
-  {
    "t": "In Deutschland haben sich 2025 mehr Menschen mit HIV neu infiziert",
    "s": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
    "u": "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html",
@@ -66,32 +94,11 @@
    "d": "2026-12-01T12:39:43+00:00"
   },
   {
-   "t": "Deutsche Firmen forschen an Technik für Waffendepots im Weltraum",
-   "s": "Angesichts der globalen Bedrohungslage gewinnt der Weltraum beim Thema Verteidigung an Bedeutung. Eine neue Technologie aus Deutschland soll den schnellen Transport von Waffen aus dem Orbit auf die Erde ermöglichen. Von U. Gradwohl und L.Wager.",
-   "u": "https://www.tagesschau.de/wissen/waffendepots-orbit-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-26T19:15:35+00:00"
-  },
-  {
    "t": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
    "s": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
    "u": "https://www.tagesschau.de/video/video-1689712.html",
    "q": "Tagesschau",
    "d": "2026-11-25T14:05:33+00:00"
-  },
-  {
-   "t": "Wälder haben wichtigen Kühleffekt",
-   "s": "Wenn es im Sommer heiß wird, kühlen Wälder die Umgebung. Je höher die Temperaturen, desto stärker ist dieser Effekt. An heißen Tagen mit 29 Grad waren die Wälder im Schnitt 3,7 Grad kühler. Doch Deutschlands Wälder sind in Gefahr.",
-   "u": "https://www.tagesschau.de/video/video-1688764.html",
-   "q": "Tagesschau",
-   "d": "2026-11-23T20:34:00+00:00"
-  },
-  {
-   "t": "Olivia Henke, Stiftung Allianz für Entwicklung und Klima, zum Scheitern der Klimakonferenz",
-   "s": "Olivia Henke, Stiftung Allianz für Entwicklung und Klima, zum Scheitern der Klimakonferenz",
-   "u": "https://www.tagesschau.de/video/video-1688612.html",
-   "q": "Tagesschau",
-   "d": "2026-11-23T17:29:20+00:00"
   },
   {
    "t": "Olivia Henke, Stiftung Allianz für Entwicklung und Klima, zum Scheitern der Klimakonferenz",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/wissen/gesundheit/neuer-biomarker-im-urin-hilft-ko-tropfen-nachzuweisen-100.html",
    "q": "Tagesschau",
    "d": "2026-11-18T05:06:29+00:00"
-  },
-  {
-   "t": "Neuer Climate Risk Index: Wo schlägt die Klimakrise besonders zu?",
-   "s": "Dürren, Fluten, Stürme: Ein neuer Bericht zeigt, welche Länder am stärksten unter Extremwetter leiden - und mit welchen Folgen. Auch in Europa steigen die Risiken. Aber die verletzlichsten Regionen liegen woanders. Von Jakob Mayr.",
-   "u": "https://www.tagesschau.de/wissen/klima/klimakrisen-laender-risiken-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-17T05:01:07+00:00"
   }
  ]
 }
