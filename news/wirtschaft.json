@@ -1,7 +1,14 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-12T18:15:56+00:00",
+ "updated": "2026-12-13T09:06:44+00:00",
  "items": [
+  {
+   "t": "Was sich mit dem Fahrplanwechsel für Bahnreisende ändert",
+   "s": "Weniger umsteigen und mehr Verbindungen ins Ausland: Mit dem heutigen Fahrplanwechsel verspricht die Bahn einige Verbesserungen. Doch es stehen auch zahlreiche Bauarbeiten an - mit Sperrungen und Umleitungen.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/bahn-db-fahrplanwechsel-reisen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-13T05:06:43+00:00"
+  },
   {
    "t": "Wirkung der Stromsteuersenkung könnte verpuffen",
    "s": "Die Stromsteuersenkung soll Verbraucher entlasten. Experten bezweifeln, dass das dauerhaft wirkt. Denn Versorgungssicherheit hat ihren Preis. Was ist mit kostengünstigen Alternativen? Von Jörg Hommer.",
@@ -162,13 +169,6 @@
    "u": "https://www.deutschlandfunk.de/lehrstellen-frei-jugendliche-finden-keinen-ausbildungsplatz-mismatch-100.html",
    "q": "Deutschlandfunk",
    "d": "2026-11-24T12:50:00+00:00"
-  },
-  {
-   "t": "Rückkehr von Nvidia-Chef – Vertane Chance für einen Neuanfang",
-   "s": "Die Rückkehr von Jensen Huang an die Spitze des Chipherstellers Nvidia zeigt, dass der Verhaltenskodex zwar für die Beschäftigten, nicht aber für den Mann an der Spitze gilt. Die Chance für einen Neuanfang ohne Personenkult ist damit vertan.Von Mischa Ehrhardt",
-   "u": "https://www.deutschlandfunk.de/kommentar-nvidia-chef-rueckkehr-vertane-chance-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-11-24T11:10:00+00:00"
   }
  ]
 }

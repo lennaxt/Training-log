@@ -1,20 +1,62 @@
 {
  "name": "Inland",
- "updated": "2026-12-12T18:15:53+00:00",
+ "updated": "2026-12-13T09:06:40+00:00",
  "items": [
+  {
+   "t": "Explosion in Serbien: Dreitägige Staatstrauer begonnen",
+   "s": "Nach Explosionen in einer Sprengstofffabrik hat in Serbien eine dreitägige Staatstrauer begonnen. Sabotage wird von Sicherheitsbehörden nicht ausgeschlossen.",
+   "u": "https://taz.de/Explosion-in-Serbien/!6238085/",
+   "q": "taz",
+   "d": "2026-12-13T08:53:00+00:00"
+  },
+  {
+   "t": "+++ Nachrichten im Ukraine-Krieg +++: Videoschalte mit Putin bei G20",
+   "s": "Eigentlich wollte der US-Präsident Kremlchef Putin sogar vor Ort in Miami dabeihaben. Dieser sagte ab. Nun soll sich Putin wohl zumindest zuschalten.",
+   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6238073/",
+   "q": "taz",
+   "d": "2026-12-13T08:37:00+00:00"
+  },
+  {
+   "t": "Bundesbahngesetz: Der Auftrag zum Verlustgeschäft",
+   "s": "Das Bundesbahngesetz von 1951 legte den Grundstein für den Betrieb der Deutschen Bundesbahn. Mit ihm verpflichtete der Bund sein Bahnunternehmen zur öffentlichen Daseinsvorsorge – und stahl sich gleichzeitig aus der finanziellen Verantwortung.Baumann, Tim",
+   "u": "https://www.deutschlandfunk.de/13-12-1951-das-bundesbahngesetz-wird-erlassen-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-13T07:25:00+00:00"
+  },
+  {
+   "t": "Die Linke beschließt Anti-AfD-Plan nach Siegmund-Wahl",
+   "s": "Die AfD gewinnt an Einfluss, die Linke sucht nach einer Antwort. Mit einem Antifaschismus-Plan will die Parteispitze verlorenes Terrain zurückgewinnen - vor allem im ländlichen Raum. Dort will sie wieder zur Kümmererpartei werden. Von A. Budweg.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/linke-schwerdtner-pantisano-afd-siegmund-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-13T05:03:32+00:00"
+  },
+  {
+   "t": "Neue Parteispitze: SPD-Politiker werben für Jung als Co-Parteichef",
+   "s": "Manuela Schwesig ist bereits nominiert, nun sucht die SPD weitere Kandidaten für den Parteivorsitz. Mehrere Sozialdemokraten setzen sich für Städtetagspräsident Jung ein. Doch auch andere Namen werden genannt.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/spd-parteifuehrung-debatte-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-12T22:44:44+00:00"
+  },
+  {
+   "t": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
+   "s": "Trotz Regen und Kälte haben bundesweit Zehntausende gegen die AfD und für ein mögliches Verbotsverfahren demonstriert. In vielen der 40 Städte kamen deutlich mehr Menschen als erwartet. Die Proteste blieben meist friedlich.",
+   "u": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-12T20:35:34+00:00"
+  },
+  {
+   "t": "Völkerrechtlerin über Verschleppungen: „Es gilt, die Würde dieser Kinder wiederherzustellen“",
+   "s": "Kateryna Rashevska beschäftigt sich seit Jahren mit Fällen entführter ukrainischer Kinder. Um sie wieder einzugliedern, müsse man individuell auf ihre Bedürfnisse eingehen.",
+   "u": "https://taz.de/Voelkerrechtlerin-ueber-Verschleppungen/!6234432/",
+   "q": "taz",
+   "d": "2026-12-12T18:45:00+00:00"
+  },
   {
    "t": "Lars Klingbeil: Es wurde höchste Zeit",
    "s": "Der bisherige Parteivorsitzende macht den Weg frei, damit sich die SPD neu aufstellen kann. Nun muss auch die Union die richtigen Schlüsse daraus ziehen.",
    "u": "https://taz.de/Lars-Klingbeil/!6238067/",
    "q": "taz",
    "d": "2026-12-12T17:42:00+00:00"
-  },
-  {
-   "t": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
-   "s": "Trotz Regen und Kälte haben bundesweit Zehntausende für ein Prüfverfahren der AfD durch das Bundesverfassungsgericht demonstriert. In vielen der 40 Städte kamen deutlich mehr Menschen als erwartet. Die Proteste blieben bislang friedlich.",
-   "u": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-12T16:48:12+00:00"
   },
   {
    "t": "CDU-Mann Mike Mohring: Ein Parteiausschluss könnte Jahre dauern",
@@ -74,7 +116,7 @@
   },
   {
    "t": "SPD-Präsidium: Schwesig darf ihren Co-Chef selbst vorschlagen",
-   "s": "Die Chefsuche in der SPD geht weiter. Auch eine Sitzung des SPD-Präsidium brachte keine komplette Lösung. Allerdings wurde Manuela Schwesig nominiert und soll nun einen Vorschlag machen.",
+   "s": "Die Chefsuche in der SPD geht weiter. Auch eine Sitzung des SPD-Präsidiums brachte keine komplette Lösung. Allerdings wurde Manuela Schwesig nominiert und soll nun einen Vorschlag machen.",
    "u": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html",
    "q": "Tagesschau",
    "d": "2026-12-12T11:59:49+00:00"
@@ -127,48 +169,6 @@
    "u": "https://taz.de/Schwarz-rote-Koalition/!6234364/",
    "q": "taz",
    "d": "2026-12-12T08:24:00+00:00"
-  },
-  {
-   "t": "Haushaltspoltitk in den USA: Shutdown wenige Stunden vor Fristende abgewendet",
-   "s": "Das US-Parlament beschließt einen Übergangshaushalt. Damit ist der für Samstag drohende Stillstand aller Behörden und Ministerien voraussichtlich abgewendet.",
-   "u": "https://taz.de/Haushaltspoltitk-in-den-USA/!6238044/",
-   "q": "taz",
-   "d": "2026-12-12T08:15:00+00:00"
-  },
-  {
-   "t": "USA setzen Kubas Regierung unter Druck: Exil in der Türkei oder Militäroperation?",
-   "s": "Laut „New York Times“ hat die USA sechs kubanische Regierungsvertreter aufgefordert, in die Türkei zu gehen. Andernfalls drohe ein Einsatz wie in Venezuela.",
-   "u": "https://taz.de/USA-setzen-Kubas-Regierung-unter-Drukck/!6238046/",
-   "q": "taz",
-   "d": "2026-12-12T08:15:00+00:00"
-  },
-  {
-   "t": "Unglück in Serbien: Über 1.600 Verletzte nach Explosionen in einer Sprengstofffabrik",
-   "s": "In der Nacht zu Samstag gab es Explosionen in einer Waffenfabrik nahe Belgrad. Katastrophenschützer melden mindestens 11 Todesopfer. Sabotage ist nicht ausgeschlossen.",
-   "u": "https://taz.de/Unglueck-in-Serbien/!6238040/",
-   "q": "taz",
-   "d": "2026-12-12T08:11:00+00:00"
-  },
-  {
-   "t": "CSU-Europapolitiker Ferber: Warum die EU den digitalen Euro braucht",
-   "s": "Der digitale Euro soll ab 2029 verfügbar sein. Erl werde das Bargeld nicht verdrängen, versichert CSU-Europapolitiker Markus Ferber. Das neue Zahlungsmittel biete viele Vorteile: etwa beim Datenschutz und der Unabhängigkeit von US-Zahlungsdiensten.Müller, Dirk",
-   "u": "https://www.deutschlandfunk.de/interview-markus-ferber-csu-evp-mdep-zur-einfuehrung-des-digitalen-euro-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-12T07:12:16+00:00"
-  },
-  {
-   "t": "Verfassungsschutz und AfD: Wer kontrolliert in Sachsen-Anhalt wen?",
-   "s": "In Sachsen-Anhalt ist der Innenminister selbst Mitglied der dort gesichert rechtsextremen AfD. Was sind seine Befugnisse? Der Thüringer Verfassungsschutzchef Stephan Kramer erläutert mögliche Konflikte und auch Grenzen der Zusammenarbeit.Müller, Dirk",
-   "u": "https://www.deutschlandfunk.de/interview-stephan-kramer-verfassungsschutzpraesident-thueringen-zu-afd-einfluss-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-12T06:15:00+00:00"
-  },
-  {
-   "t": "Erste Pressekonferenz von AfD-Regierung: Die Blauen versprechen das Blaue vom Himmel",
-   "s": "Die AfD in Sachsen-Anhalt gibt sich bei ihrem Auftritt tatkräftig und entschlossen. Die Kündigung der Medienstaatsverträge wurde indes verschoben.",
-   "u": "https://taz.de/Erste-Pressekonferenz-von-AfD-Regierung/!6238038/",
-   "q": "taz",
-   "d": "2026-12-11T20:18:00+00:00"
   }
  ]
 }

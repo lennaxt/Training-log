@@ -1,20 +1,62 @@
 {
  "name": "Ausland",
- "updated": "2026-12-12T18:15:54+00:00",
+ "updated": "2026-12-13T09:06:42+00:00",
  "items": [
+  {
+   "t": "Spendenaktion: Bedürftige Polen freuen sich über ein \"edles Paket\"",
+   "s": "\"Szlachetna Paczka\", das \"edle Paket\" ist eine der größten Spendenaktionen Polens. Dabei werden Bedürftigen vor Weihnachten Pakete überreicht - und viele Polen machen mit. An diesem Wochenende werden die Geschenke übergeben. Von P. Milling.",
+   "u": "https://www.tagesschau.de/ausland/europa/polen-weihnachsaktion-spende-edles-paket-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-13T08:38:31+00:00"
+  },
+  {
+   "t": "Putin soll laut Trump virtuell am G20-Gipfel in Florida teilnehmen",
+   "s": "Zum G20-Gipfel in Florida in der kommenden Woche hat der US-Präsident auch Kremlchef Putin eingeladen. Der russische Präsident wird nicht persönlich dabei sein - wohl aber virtuell, wie Trump nun bekannt gab.",
+   "u": "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-13T08:28:25+00:00"
+  },
+  {
+   "t": "Venezuela: Warten auf die Öl-Dividende",
+   "s": "Im Zentrum von Venezuelas Ölindustrie hoffen die Menschen auf internationale Investitionen. Doch was von den Geschäften, die nun gemacht werden, bei ihnen ankommt, ist ungewiss - ebenso wie politische Veränderungen. Von M.-K. Boese.",
+   "u": "https://www.tagesschau.de/ausland/amerika/venezuela-lage-oelindustrie-wiederaufbau-demokratie-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-13T07:55:54+00:00"
+  },
+  {
+   "t": "Explosionen in serbischer Sprengstofffabrik: Staatstrauer und Spurensuche",
+   "s": "Elf Tote, fast 1.800 Verletzte, zerstörte Häuser und Autos: Die Explosionen in einer Sprengstofffabrik nahe Belgrad waren verheerend. Nun beginnen die Ermittlungen - und im Land gilt ab heute eine dreitägige Staatstrauer.",
+   "u": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-13T03:12:04+00:00"
+  },
+  {
+   "t": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
+   "s": "Der Machtwechsel in Israel polarisiert: Am Abend gingen in Tel Aviv Unterstützer und Gegner des neuen Premierministers Eisenkot auf die Straße. Die Kundgebungen schlugen in Gewalt um. Die Polizei nahm mehrere Menschen fest.",
+   "u": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-13T00:47:44+00:00"
+  },
+  {
+   "t": "Serbien: Tote und mehr als 1.700 Verletzte bei Explosionen in Sprengstofffabrik",
+   "s": "Apokalyptische Bilder in Serbien: Bei Explosionen in einer Sprengstofffabrik nahe Belgrad hat es mehrere Todesopfer gegeben. Mehr als 1.700 Menschen wurden verletzt. Der Verteidigungsminister schließt Sabotage nicht aus.",
+   "u": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-12T19:18:57+00:00"
+  },
+  {
+   "t": "Puigdemont will weiter für Unabhängigkeit Kataloniens kämpfen",
+   "s": "Als Regionalpräsident rief er 2017 die Unabhängigkeit Kataloniens aus, wurde dafür seines Amtes enthoben und floh nach Belgien. Jetzt ist Carles Puigdemont zurück in Spanien. Dort wurde er von Tausenden jubelnden Anhängern begrüßt. Von J. Macher.",
+   "u": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-12T18:36:06+00:00"
+  },
   {
    "t": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück",
    "s": "Monatelang hat die Fünf-Parteien-Koalition von Premier De Wever über ein Sparpaket gestritten, nun gibt sie auf. König Philippe nahm den Rücktritt an. Ob es Neuwahlen gibt, ist offen.",
    "u": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html",
    "q": "Tagesschau",
    "d": "2026-12-12T15:33:55+00:00"
-  },
-  {
-   "t": "Serbien: Tote und mehr als 1.600 Verletzte bei Explosionen in Sprengstofffabrik",
-   "s": "Apokalyptische Bilder in Serbien: Bei Explosionen in einer Sprengstofffabrik nahe Belgrad hat es mehrere Todesopfer gegeben. Mehr als 1.600 Menschen wurden verletzt. Der Verteidigungsminister schließt Sabotage nicht aus.",
-   "u": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-12T13:50:16+00:00"
   },
   {
    "t": "Blockade im Schwarzen Meer: Ukrainischen Landwirten droht die Pleite",
@@ -127,48 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/asien/malediven-zyklon-100.html",
    "q": "Tagesschau",
    "d": "2026-12-11T08:05:07+00:00"
-  },
-  {
-   "t": "Neue Regierung Eisenkot: Israel zwischen \"Heilung\" und Kampfansage",
-   "s": "Der Machtwechsel in Israel ist historisch - und beginnt mit Tumulten im Parlament. Premier Eisenkot verspricht einen politischen Neuanfang, während Netanjahu sich mit der Oppositionsrolle nicht abfinden will. Von Bettina Meier.",
-   "u": "https://www.tagesschau.de/ausland/asien/israel-premierminister-eisenkot-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T04:15:44+00:00"
-  },
-  {
-   "t": "Israel: Eisenkot löst Netanjahu als Regierungschef ab",
-   "s": "Gadi Eisenkot hat die Vertrauensabstimmung im israelischen Parlament mit 58 zu 50 Stimmen gewonnen. Der frühere Generalstabschef löst damit Benjamin Netanjahu als Premierminister ab.",
-   "u": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T00:12:56+00:00"
-  },
-  {
-   "t": "Von der Leyen will 2029 als EU-Kommissionspräsidentin aufhören",
-   "s": "EU-Kommissionspräsidentin von der Leyen will nach eigener Aussage mehr Zeit mit ihren Kindern und Enkeln verbringen. Für eine dritte Amtszeit stehe sie nicht zur Verfügung, sagte sie. Dann wäre 2029 Schluss.",
-   "u": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T20:43:01+00:00"
-  },
-  {
-   "t": "EU-Einigung: Militärtransporte haben im Krisenfall Vorfahrt",
-   "s": "Die EU hat sich auf ein Notfallsystem für Militärtransporte geeinigt. Im Krisenfall sollen Züge mit Panzern Vorrang haben - Personenzüge müssten in dem Fall warten. Deutschland spielt dabei eine Schlüsselrolle.",
-   "u": "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T11:34:44+00:00"
-  },
-  {
-   "t": "Australien: Social-Media-Verbot hat kaum etwas verändert",
-   "s": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
-   "u": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T10:54:24+00:00"
-  },
-  {
-   "t": "Offenbar Attentatsversuch auf Kolumbiens Präsident",
-   "s": "In Kolumbien ist bei einem Besuch des Präsidenten eine Drohne explodiert, eine Frau soll dabei getötet worden sein. Präsident de la Espriella spricht von einem versuchten Attentat auf ihn. Verantwortlich seien ehemalige FARC-Rebellen.",
-   "u": "https://www.tagesschau.de/ausland/amerika/kolumbien-drohnenangriff-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T10:44:22+00:00"
   }
  ]
 }

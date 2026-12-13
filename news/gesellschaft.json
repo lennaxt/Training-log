@@ -1,7 +1,28 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-12T18:15:59+00:00",
+ "updated": "2026-12-13T09:06:47+00:00",
  "items": [
+  {
+   "t": "Explosion in Serbien: Dreitägige Staatstrauer begonnen",
+   "s": "Nach Explosionen in einer Sprengstofffabrik hat in Serbien eine dreitägige Staatstrauer begonnen. Sabotage wird von Sicherheitsbehörden nicht ausgeschlossen.",
+   "u": "https://taz.de/Explosion-in-Serbien/!6238085/",
+   "q": "taz",
+   "d": "2026-12-13T08:53:00+00:00"
+  },
+  {
+   "t": "+++ Nachrichten im Ukraine-Krieg +++: Videoschalte mit Putin bei G20",
+   "s": "Eigentlich wollte der US-Präsident Kremlchef Putin sogar vor Ort in Miami dabeihaben. Dieser sagte ab. Nun soll sich Putin wohl zumindest zuschalten.",
+   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6238073/",
+   "q": "taz",
+   "d": "2026-12-13T08:37:00+00:00"
+  },
+  {
+   "t": "Völkerrechtlerin über Verschleppungen: „Es gilt, die Würde dieser Kinder wiederherzustellen“",
+   "s": "Kateryna Rashevska beschäftigt sich seit Jahren mit Fällen entführter ukrainischer Kinder. Um sie wieder einzugliedern, müsse man individuell auf ihre Bedürfnisse eingehen.",
+   "u": "https://taz.de/Voelkerrechtlerin-ueber-Verschleppungen/!6234432/",
+   "q": "taz",
+   "d": "2026-12-12T18:45:00+00:00"
+  },
   {
    "t": "Linke in Großbritannien: Zarah Sultana verlässt „Your Party“ im Streit",
    "s": "Die Ex-Labourpolitikerin und Mitgründerin tritt aus der linken „Your Party“ aus. Hintergrund ist anhaltender Zwist mit Jeremy Corbyn, bei dem es auch ums Geld ging.",
@@ -148,27 +169,6 @@
    "u": "https://taz.de/Alte-georgische-Handelsroute/!6237220/",
    "q": "taz",
    "d": "2026-12-09T15:36:00+00:00"
-  },
-  {
-   "t": "Zwangsrekrutierungen in Russland: Er wollte Milch und Brot, stattdessen kam er an die Front",
-   "s": "Weil der Bedarf an neuen Rekruten riesig ist, werden alte und kranke Menschen zwangsrekrutiert. Ihre Familien hören nichts von ihnen, bis die Todesnachricht kommt.",
-   "u": "https://taz.de/Zwangsrekrutierungen-in-Russland/!6237222/",
-   "q": "taz",
-   "d": "2026-12-09T14:51:00+00:00"
-  },
-  {
-   "t": "Bildungsproteste in Frankreich: Die Träume der Jugend Frankreichs",
-   "s": "An der Uni Paris Nanterre halten Studierende seit Oktober ein Gebäude besetzt. Mit eigenem Lehrprogramm: Von Yoga bis zum Umgang mit Polizeigewalt.",
-   "u": "https://taz.de/Bildungsproteste-in-Frankreich/!6236808/",
-   "q": "taz",
-   "d": "2026-12-08T18:32:00+00:00"
-  },
-  {
-   "t": "1.749 Tage Krieg in der Ukraine: Ritterliche Hilfe aus Deutschland",
-   "s": "Mittelalterliche Schwertkämpfer gibt nicht nur in der Ukraine. Aber hier kämpfen viele von ihnen nun in der Armee. Deutsche Schwertkämpfer unterstützen sie.",
-   "u": "https://taz.de/1749-Tage-Krieg-in-der-Ukraine/!6234271/",
-   "q": "taz",
-   "d": "2026-12-08T16:39:00+00:00"
   }
  ]
 }
