@@ -1,7 +1,28 @@
 {
  "name": "Sport",
- "updated": "2026-12-13T09:06:49+00:00",
+ "updated": "2026-12-14T00:55:26+00:00",
  "items": [
+  {
+   "t": "Polio-Bekämpfung in Afghanistan: Frauen müssen draußen bleiben",
+   "s": "Das Taliban-Regime verbannt Frauen aus der Durchführung der landesweiten Polio-Impfkapagne der WHO. Das belastet die neue Impfrunde ab Montag.",
+   "u": "https://taz.de/Polio-Bekaempfung-in-Afghanistan/!6238120/",
+   "q": "taz",
+   "d": "2026-12-13T18:32:00+00:00"
+  },
+  {
+   "t": "Pressefreiheit in Russland: Fast 6 Jahre Haft für den Journalisten Oleg Roldugin",
+   "s": "Der Investigativjournalist soll illegal personenbezogene Daten beschafft, gespeichert und genutzt haben. Er arbeitete für die „Nowaja Gazeta“.",
+   "u": "https://taz.de/Pressefreiheit-in-Russland/!6238199/",
+   "q": "taz",
+   "d": "2026-12-13T14:38:00+00:00"
+  },
+  {
+   "t": "Militärausgaben in Japan: Binnen fünf Jahren den Rüstungsetat verdoppeln",
+   "s": "Japan will seine Verteidigungsausgaben drastisch steigern. Premierministerin Sanae Takaichi reagiert damit vor dem G20-Gipfel auf Druck der USA.",
+   "u": "https://taz.de/Militaerausgaben-in-Japan/!6238122/",
+   "q": "taz",
+   "d": "2026-12-13T13:06:00+00:00"
+  },
   {
    "t": "Social-Media-Verbot für unter 16-Jährige: Australiens Jugendliche scrollen weiter",
    "s": "Am Jahrestag des Social-Media-Verbots für Kinder und Jugendliche in Australien ist die Bilanz ernüchternd: Der Medienkonsum hat sich kaum verändert.",
@@ -148,27 +169,6 @@
    "u": "https://taz.de/Xi-Jinpings-Saeuberungswelle/!6233057/",
    "q": "taz",
    "d": "2026-11-25T13:33:00+00:00"
-  },
-  {
-   "t": "Freihandelsabkommen EU-Indien: Die „Mutter aller Abkommen“ schweigt zu Menschenrechten",
-   "s": "Das Abkommen zeigt Indiens Weigerung, sich ernsthaft mit Menschenrechtsfragen auseinanderzusetzen, wie Europas Verzicht, seinen Einfluss zu nutzen.",
-   "u": "https://taz.de/Freihandelsabkommen-EU-Indien/!6224129/",
-   "q": "taz",
-   "d": "2026-11-25T06:00:00+00:00"
-  },
-  {
-   "t": "Mogelpackung aus Brüssel: Die EU lässt Indien für ihren Klimaschutz zahlen",
-   "s": "Das neue CO₂-Grenzausgleichssystem der EU zur Förderung des Klimaschutzes wälzt Kosten für die Einhaltung von Grenzwerten auf Indiens Lieferanten ab.",
-   "u": "https://taz.de/Mogelpackung-aus-Bruessel/!6224651/",
-   "q": "taz",
-   "d": "2026-11-24T15:00:00+00:00"
-  },
-  {
-   "t": "Alarm in Südkorea: Russische Militärflugzeuge am Rand des Luftraums",
-   "s": "Erst dachte Südkorea, dass die Flugzeuge kurz vor dem nationalen Luftraum nordkoreanisch seien. Kurz darauf wurden sie als russisch identifiziert.",
-   "u": "https://taz.de/Alarm-in-Suedkorea/!6232670/",
-   "q": "taz",
-   "d": "2026-11-24T08:10:00+00:00"
   }
  ]
 }

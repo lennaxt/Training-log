@@ -1,7 +1,70 @@
 {
  "name": "Ausland",
- "updated": "2026-12-13T09:06:42+00:00",
+ "updated": "2026-12-14T00:55:19+00:00",
  "items": [
+  {
+   "t": "EU-Außenministertreffen planen neues Sanktionspaket",
+   "s": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
+   "u": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-14T00:14:17+00:00"
+  },
+  {
+   "t": "Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen",
+   "s": "Schock und Trauer nach der Explosion in einer Sprengstofffabrik in Serbien. Inzwischen wurden die Sicherheitsvorkehrungen für militärische und industrielle Einrichtungen erhöht. Die Ursache für das Unglück ist aber weiterhin unklar.",
+   "u": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-13T18:45:19+00:00"
+  },
+  {
+   "t": "Papst will sieben neue Kardinäle ernennen",
+   "s": "Seit seiner Wahl hat Papst Leo XIV. noch keine neuen Kardinäle ernannt. Nun kündigt er seine erste Personalentscheidung an. Deutsche sind nicht unter den Auserwählten.",
+   "u": "https://www.tagesschau.de/ausland/europa/papst-kardinaele-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-13T15:14:51+00:00"
+  },
+  {
+   "t": "McAdenville: Eine ganze Stadt leuchtet für Weihnachten",
+   "s": "Der kleine Ort McAdenville in North Carolina wird jedes Jahr zur Adventszeit ein Weihnachtslichtermeer aus Kitsch und Klimbim. Hunderttausende kommen, wenn die Stadt sich verwandelt. Von Samuel Jackisch",
+   "u": "https://www.tagesschau.de/ausland/amerika/usa-weihnachten-christmas-town-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-13T14:50:43+00:00"
+  },
+  {
+   "t": "Israels Regierung plant Untersuchung des 7. Oktobers",
+   "s": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnung.",
+   "u": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-13T13:43:08+00:00"
+  },
+  {
+   "t": "G20-Gipfel: Viele Schwerpunkte - aber der Ukraine-Krieg fehlt offiziell",
+   "s": "Der Kanzler reist heute zum G20-Gipfel in Miami. Wachstum, Energiesicherheit und Deregulierung sind aus US-Sicht die Themen. Der Ukraine-Krieg fehlt zumindest auf der offiziellen Themenliste - noch? Von Tim Aßmann.",
+   "u": "https://www.tagesschau.de/ausland/amerika/g20-deutsche-erwartungen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-13T13:19:14+00:00"
+  },
+  {
+   "t": "Explosionen in serbischer Sprengstofffabrik: Staatstrauer und Spurensuche",
+   "s": "Mindestens 13 Tote, fast 1.800 Verletzte, zerstörte Häuser und Autos: Die Explosionen in einer Sprengstofffabrik nahe Belgrad waren verheerend. Nun beginnen die Ermittlungen - und im Land gilt ab heute eine dreitägige Staatstrauer.",
+   "u": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-13T10:50:07+00:00"
+  },
+  {
+   "t": "Frankreich: Wie Lisnard zum ernsthaften Le-Pen-Konkurrenten wurde",
+   "s": "Bis vor Kurzem galt der Präsidentschaftskandidat Lisnard als chancenlos. Jetzt ist der sich als ultraliberal inszenierende Bürgermeister von Cannes aber zum ernsthaften Konkurrenten für Le Pen geworden. Von Cai Rienäcker.",
+   "u": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaft-kandidat-lisnard-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-13T09:54:43+00:00"
+  },
+  {
+   "t": "Zahl der Dengue-Toten in Peru mehr als verdreifacht",
+   "s": "In Peru breitet sich das Dengue-Fieber stark aus. Ein Grund dafür ist auch das Klimaphänomen El Niño, das für große Hitze und starke Regenfälle sorgt - ideal für die Vermehrung der übertragenden Mücken.",
+   "u": "https://www.tagesschau.de/ausland/amerika/dengue-fieber-todesopfer-peru-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-13T09:39:46+00:00"
+  },
   {
    "t": "Spendenaktion: Bedürftige Polen freuen sich über ein \"edles Paket\"",
    "s": "\"Szlachetna Paczka\", das \"edle Paket\" ist eine der größten Spendenaktionen Polens. Dabei werden Bedürftigen vor Weihnachten Pakete überreicht - und viele Polen machen mit. An diesem Wochenende werden die Geschenke übergeben. Von P. Milling.",
@@ -22,13 +85,6 @@
    "u": "https://www.tagesschau.de/ausland/amerika/venezuela-lage-oelindustrie-wiederaufbau-demokratie-100.html",
    "q": "Tagesschau",
    "d": "2026-12-13T07:55:54+00:00"
-  },
-  {
-   "t": "Explosionen in serbischer Sprengstofffabrik: Staatstrauer und Spurensuche",
-   "s": "Elf Tote, fast 1.800 Verletzte, zerstörte Häuser und Autos: Die Explosionen in einer Sprengstofffabrik nahe Belgrad waren verheerend. Nun beginnen die Ermittlungen - und im Land gilt ab heute eine dreitägige Staatstrauer.",
-   "u": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-13T03:12:04+00:00"
   },
   {
    "t": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
@@ -113,62 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html",
    "q": "Tagesschau",
    "d": "2026-12-12T02:24:01+00:00"
-  },
-  {
-   "t": "Putin stimmt laut Trump zwei Feuerpausen zu",
-   "s": "US-Präsident Trump zufolge hat Kremlchef Putin zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Beide hätten ein \"sehr produktives\" Telefonat geführt. Auch Präsident Selenskyj stimmte dem Vorschlag zu.",
-   "u": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T21:31:20+00:00"
-  },
-  {
-   "t": "Russische Teams werden von Sportwettbewerben in EU verbannt",
-   "s": "Die neuen EU-Sanktionen gegen Russland treffen jetzt auch den Sport. Russische Mannschaften dürfen künftig nicht mehr bei Wettbewerben in der EU antreten. Für Einzelsportler soll es Ausnahmen geben.",
-   "u": "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T18:47:14+00:00"
-  },
-  {
-   "t": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew",
-   "s": "Bei russischen Angriffen auf Busse in der ukrainischen Stadt Saporischschja sind mindestens 25 Menschen getötet worden. Im Zentrum Kiews starben bei einer Autoexplosion vier Menschen, die Justiz geht von Terror aus.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T15:31:26+00:00"
-  },
-  {
-   "t": "Zigaretten-Freimenge aus EU-Ausland sinkt deutlich auf eine Stange",
-   "s": "Wer Zigaretten im EU-Ausland kauft, kann zurzeit bis zu 800 Stück nach Deutschland mitbringen. In Zukunft soll das nicht mehr möglich sein. Das haben die EU-Finanzminister beschlossen.",
-   "u": "https://www.tagesschau.de/ausland/europa/zigaretten-freimenge-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T15:29:35+00:00"
-  },
-  {
-   "t": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot",
-   "s": "Der neue Premierminister Gadi Eisenkot möchte die gespaltene israelische Gesellschaft wieder einen. In seinem Kabinett sind Politiker verschiedenster Ausrichtungen - ein Überblick über die wichtigsten Minister.",
-   "u": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T14:06:08+00:00"
-  },
-  {
-   "t": "Internationale Glückwünsche an Israels neuen Premier Eisenkot",
-   "s": "Der Regierungswechsel in Israel weckt vor allem bei EU-Staatschefs Hoffnungen auf einen neuen politischen Kurs und Annäherung. In Israel ruft der abgewählte Premier Netanjahu zum Protest gegen seinen Nachfolger auf.",
-   "u": "https://www.tagesschau.de/ausland/asien/israel-regierungswechsel-eisenkot-reaktionen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T14:05:42+00:00"
-  },
-  {
-   "t": "Südbrücke in Kiew bei russischem Raketenangriff getroffen",
-   "s": "Erneut hat Russland vor allem die Infrastruktur in mehreren ukrainischen Regionen ins Visier genommen. In Kiew wurde die Südbrücke getroffen. Mehrere Menschen wurden bei Angriffen getötet.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T11:48:15+00:00"
-  },
-  {
-   "t": "Wirbelsturm \"Kaani\" erreicht die Malediven",
-   "s": "Die Malediven im Indischen Ozean sind erstmals seit 150 Jahren von einem heftigen Wirbelsturm betroffen. Der Zyklon \"Kaani\" brachte starke Regenfälle und hohe Wellen. Über Schäden ist noch nichts bekannt.",
-   "u": "https://www.tagesschau.de/ausland/asien/malediven-zyklon-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T08:05:07+00:00"
   }
  ]
 }

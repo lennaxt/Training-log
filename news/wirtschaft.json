@@ -1,7 +1,21 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-13T09:06:44+00:00",
+ "updated": "2026-12-14T00:55:20+00:00",
  "items": [
+  {
+   "t": "Sammelklagen als Geschäftsmodell: Wenn Mandate zur Ware werden",
+   "s": "Sammelklagen versprechen Verbrauchern Recht ohne Kostenrisiko. Doch im Diesel-Skandal warten einige Kläger und Prozessfinanzierer noch immer auf ihr Geld. Experten sehen ein Modell mit Schwächen. Von E. Verheyen.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/sammelklagen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-13T13:08:20+00:00"
+  },
+  {
+   "t": "Heizen für viele Haushalte deutlich teurer als 2025",
+   "s": "Heizen ist in diesem Herbst deutlich teurer als vor einem Jahr: Besonders Haushalte mit Ölheizung müssen laut einer Verbraucheranalyse mehr bezahlen. Wärmepumpenbesitzer zahlen dagegen weniger.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/heizen-haushalte-teurer-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-13T10:36:14+00:00"
+  },
   {
    "t": "Was sich mit dem Fahrplanwechsel für Bahnreisende ändert",
    "s": "Weniger umsteigen und mehr Verbindungen ins Ausland: Mit dem heutigen Fahrplanwechsel verspricht die Bahn einige Verbesserungen. Doch es stehen auch zahlreiche Bauarbeiten an - mit Sperrungen und Umleitungen.",
@@ -155,20 +169,6 @@
    "u": "https://www.deutschlandfunk.de/ford-koeln-autoindustrie-werksschliessung-vw-zwickau-opel-bochum-strukturwandel-100.html",
    "q": "Deutschlandfunk",
    "d": "2026-12-02T17:39:00+00:00"
-  },
-  {
-   "t": "Hype um Anthropic und Co: Platzt die KI-Blase?",
-   "s": "Gewaltige Kosten, riskante Finanzierung, Billig-Konkurrenz aus China: Wie stabil ist der Boom US-amerikanischer KI-Firmen? Ökonomen sind sich uneins.",
-   "u": "https://www.deutschlandfunk.de/ki-blase-anthropic-openai-aktien-risiko-wirtschaft-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-11-26T15:09:00+00:00"
-  },
-  {
-   "t": "Lehrstellen bleiben frei – und trotzdem finden Jugendliche keinen Platz",
-   "s": "Zehntausende Ausbildungsplätze bleiben unbesetzt, während ebenso viele junge Menschen keine Stelle finden. Warum kommen Betriebe und Bewerber nicht zusammen?",
-   "u": "https://www.deutschlandfunk.de/lehrstellen-frei-jugendliche-finden-keinen-ausbildungsplatz-mismatch-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-11-24T12:50:00+00:00"
   }
  ]
 }

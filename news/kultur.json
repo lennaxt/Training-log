@@ -1,6 +1,6 @@
 {
  "name": "Kultur",
- "updated": "2026-12-13T09:06:48+00:00",
+ "updated": "2026-12-14T00:55:25+00:00",
  "items": [
   {
    "t": "Museum in Peru: Damit sich die Geschichte nicht wiederholt",
@@ -10,14 +10,21 @@
    "d": "2028-11-07T18:00:00+00:00"
   },
   {
+   "t": "Gipfel-Treffen in Miami: G20 oder G2? Auf jeden Fall America first",
+   "s": "Die Vertreter der G20 treffen sich in Miami, US-Präsident Trump will vor allem seine Beziehung zu Chinas Staatschef Xi pflegen. Auf dem Golfplatz.",
+   "u": "https://taz.de/Gipfel-Treffen-in-Miami/!6238094/",
+   "q": "taz",
+   "d": "2026-12-13T18:33:00+00:00"
+  },
+  {
    "t": "USA setzen Kubas Regierung unter Druck: Exil in der Türkei oder Militäroperation?",
-   "s": "Laut „New York Times“ hat die USA sechs kubanische Regierungsvertreter aufgefordert, in die Türkei zu gehen. Andernfalls drohe ein Einsatz wie in Venezuela.",
+   "s": "Laut „New York Times“ haben die USA sechs kubanische Regierungsvertreter aufgefordert, in die Türkei zu gehen. Andernfalls drohe ein Einsatz wie in Venezuela.",
    "u": "https://taz.de/USA-setzen-Kubas-Regierung-unter-Drukck/!6238046/",
    "q": "taz",
    "d": "2026-12-12T08:15:00+00:00"
   },
   {
-   "t": "Haushaltspoltitk in den USA: Shutdown wenige Stunden vor Fristende abgewendet",
+   "t": "Haushaltspolitik in den USA: Shutdown wenige Stunden vor Fristende abgewendet",
    "s": "Das US-Parlament beschließt einen Übergangshaushalt. Damit ist der für Samstag drohende Stillstand aller Behörden und Ministerien voraussichtlich abgewendet.",
    "u": "https://taz.de/Haushaltspoltitk-in-den-USA/!6238044/",
    "q": "taz",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Migration-zwischen-Suedamerika--Europa/!6233283/",
    "q": "taz",
    "d": "2026-12-06T17:00:00+00:00"
-  },
-  {
-   "t": "Erinnerungskultur in Guatemala: Gegen das Vergessen",
-   "s": "Die Casa de la Memoria in Guatemala-Stadt bewahrt die Geschichte des Bürgerkriegs. Und sie warnt vor Diskrimierung der indigenen Bevölkerung.",
-   "u": "https://taz.de/Erinnerungskultur-in-Guatemala/!6233284/",
-   "q": "taz",
-   "d": "2026-12-06T08:00:00+00:00"
   }
  ]
 }

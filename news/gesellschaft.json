@@ -1,7 +1,28 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-13T09:06:47+00:00",
+ "updated": "2026-12-14T00:55:23+00:00",
  "items": [
+  {
+   "t": "Vertagter EU-Gipfel: Nichts mit Warten aufs Christkind",
+   "s": "Trotz Sondertreffen und Verhandlungen im Hintergrund einigt sich die EU nicht auf ein mehrjähriges Budget. Der Termin für den Showdown ist geplatzt.",
+   "u": "https://taz.de/Vertagter-EU-Gipfel/!6238107/",
+   "q": "taz",
+   "d": "2026-12-13T15:04:00+00:00"
+  },
+  {
+   "t": "Nach Explosion in Serbien: Tote, Hunderte Verletzte und jede Menge Spekulationen",
+   "s": "Nach der tödlichen Explosion in einer serbischen Rüstungsfabrik nahe Belgrad wird nach der Ursache geforscht. Belege für Sabotage gibt es bislang nicht.",
+   "u": "https://taz.de/Nach-Explosion-in-Serbien/!6238093/",
+   "q": "taz",
+   "d": "2026-12-13T12:52:00+00:00"
+  },
+  {
+   "t": "Belgiens Premier de Wever tritt zurück: Politische Gräben und ein ratloser König",
+   "s": "Der belgische Premier De Wever konnte Sparpläne nicht umsetzen und der König lässt ihn zurücktreten. Neuwahlen will keiner, doch wie geht es weiter?",
+   "u": "https://taz.de/Belgiens-Premier-de-Wever-tritt-zurueck/!6238123/",
+   "q": "taz",
+   "d": "2026-12-13T12:42:00+00:00"
+  },
   {
    "t": "Explosion in Serbien: Dreitägige Staatstrauer begonnen",
    "s": "Nach Explosionen in einer Sprengstofffabrik hat in Serbien eine dreitägige Staatstrauer begonnen. Sabotage wird von Sicherheitsbehörden nicht ausgeschlossen.",
@@ -52,7 +73,7 @@
    "d": "2026-12-12T09:41:00+00:00"
   },
   {
-   "t": "+++ Nachrichten im Ukraine-Krieg +++: Hoffnung auf Feuerpause an den Festtagen",
+   "t": "+++ Nachrichten im Ukrainekrieg +++: Hoffnung auf Feuerpause an den Festtagen",
    "s": "Nach einem Telefonat von Trump und Putin zeichnet sich eine Feuerpause in der Ukraine für insgesamt 9 Tage ab. Angriffe gehen vorerst weiter.",
    "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6238042/",
    "q": "taz",
@@ -148,27 +169,6 @@
    "u": "https://taz.de/Rechte-in-Deutschland-und-Oesterreich/!6237300/",
    "q": "taz",
    "d": "2026-12-10T08:47:00+00:00"
-  },
-  {
-   "t": "Neues Zahlungsmittel ab 2029: Digitaler Euro soll kommen",
-   "s": "EU-Staaten und das Europaparlament haben sich auf den digitalen Euro geeinigt. Er soll Europa unabhängiger von US-Bezahldiensten wie PayPal machen.",
-   "u": "https://taz.de/Neues-Zahlungsmittel-ab-2029/!6237533/",
-   "q": "taz",
-   "d": "2026-12-10T07:20:00+00:00"
-  },
-  {
-   "t": "Opposition in Aserbaidschan: 17 und 15 Jahre Haft für Politiker in Aserbaidschan",
-   "s": "Zwei Vertreter der Volksfrontpartei werden verurteilt. Sie sollen an Vorbereitungen für den Sturz von Staatschef Alijew beteiligt gewesen sein.",
-   "u": "https://taz.de/Opposition-in-Aserbaidschan/!6237310/",
-   "q": "taz",
-   "d": "2026-12-09T16:54:00+00:00"
-  },
-  {
-   "t": "Alte georgische Handelsroute: Straße des Kreml",
-   "s": "Seit Jahrhunderten ist die Georgische Heerstraße eine wichtige Handelsader für die Kaukasusländer. Russland versucht, den wirtschaftlichen Druck auf seine Nachbarn zu erhöhen.",
-   "u": "https://taz.de/Alte-georgische-Handelsroute/!6237220/",
-   "q": "taz",
-   "d": "2026-12-09T15:36:00+00:00"
   }
  ]
 }
