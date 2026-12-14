@@ -1,7 +1,14 @@
 {
  "name": "Wissen",
- "updated": "2026-12-14T00:55:21+00:00",
+ "updated": "2026-12-14T19:18:24+00:00",
  "items": [
+  {
+   "t": "Insolvenz von Character.AI: Wenn KI-Chatverläufe verkauft werden",
+   "s": "Millionen Menschen haben KI-Figuren von Character.AI ihre Sorgen anvertraut. Nun ist der Anbieter insolvent und ein US-Gericht entscheidet über den Verkauf der Chatverläufe. Der Fall zeigt, wie wertvoll diese Daten sind. Von Pascal Kiss.",
+   "u": "https://www.tagesschau.de/wissen/technologie/ki-chats-versteigerung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-14T10:23:02+00:00"
+  },
   {
    "t": "Geminiden-Sternschnuppen erreichen ihren Höhepunkt",
    "s": "Ihre Entstehung war lange ein Rätsel: Der Sternschnuppenstrom der Geminiden steht kurz vor seinem Höhepunkt. Ihr Erscheinen am Nachthimmel verspricht ein Spektakel zu werden - doch das Wetter spielt wohl nicht mit. Von Uwe Gradwohl.",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/wissen/gesundheit/wie-eine-zuckersteuer-der-gesundheit-helfen-koennte-100.html",
    "q": "Tagesschau",
    "d": "2026-11-18T11:43:38+00:00"
-  },
-  {
-   "t": "Welche Fortschritte beim Klimaschutz erreicht wurden",
-   "s": "Weltweit kommt der Ausbau von Erneuerbaren Energien voran - viel stärker als vor Jahren noch erwartet. Das liegt unter anderem daran, dass Solarzellen viel günstiger produziert werden. Positive Beispiele sind Bulgarien und Pakistan. Von J. Kösters.",
-   "u": "https://www.tagesschau.de/wissen/klima/erneuerbare-energien-fortschritte-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-18T05:16:11+00:00"
   }
  ]
 }

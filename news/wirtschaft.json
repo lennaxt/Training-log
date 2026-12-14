@@ -1,7 +1,70 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-14T00:55:20+00:00",
+ "updated": "2026-12-14T19:18:24+00:00",
  "items": [
+  {
+   "t": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
+   "s": "Basstölpel statt Beethoven: Die Europäische Zentralbank hat die Motivserie bekannt gegeben, die bald die Euro-Banknoten zieren soll. Zuvor hatten fast zehn Millionen Menschen über die neuen Geldscheine abgestimmt.",
+   "u": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-14T19:15:41+00:00"
+  },
+  {
+   "t": "Bilderstrecke: Die neuen Euro-Geldscheine mit Vögeln im Überblick",
+   "s": "Im Wettbewerb um das Design der dritten Euro-Banknotenserie hat sich der Entwurf des deutschen Ateliers Goppel-Toperngpong zum Thema \"Flüsse und Vögel\" durchgesetzt. Die neuen Scheine im Überblick.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-14T19:15:41+00:00"
+  },
+  {
+   "t": "Wirtschaft vor acht vom 14.12.2026",
+   "s": "Wirtschaft vor acht vom 14.12.2026",
+   "u": "https://www.tagesschau.de/video/video-1701184.html",
+   "q": "Tagesschau",
+   "d": "2026-12-14T18:57:51+00:00"
+  },
+  {
+   "t": "Was sich im Mietrecht ändern soll - und was nicht",
+   "s": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Sowohl für Vermieter als auch für Mieter soll sich einiges ändern. Worauf sich die Expertengruppe geeinigt hat und wo keine Einigung gelang.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-14T18:04:20+00:00"
+  },
+  {
+   "t": "Marktbericht: DAX macht ein paar Punkte gut",
+   "s": "Der DAX ist leicht erholt in die neue Woche gestartet. Eine Weichenstellung ist das aber noch nicht. Die Märkte bleiben vor allem im Hinblick auf den KI-Boom nervös.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-ezb-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-14T17:16:19+00:00"
+  },
+  {
+   "t": "Ifo Institut senkt Wachstumsprognose für Deutschland",
+   "s": "Hohe Energiepreise, schwacher Konsum: Die deutsche Wirtschaft erholt sich, kommt aber nur langsam in Schwung. Das ifo Institut senkt seine Wachstumsprognosen für dieses und die kommenden Jahre leicht.",
+   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-14T11:17:30+00:00"
+  },
+  {
+   "t": "Störungen bei Meta-Diensten wie Facebook und WhatsApp offenbar behoben",
+   "s": "Nutzer von Meta-Diensten wie WhatsApp oder Facebook hatten am Morgen weltweit mit Störungen zu kämpfen. Mittlerweile scheinen die Funktionen wieder zu laufen. Auch beim Microsoft-Dienst Azure gab es Probleme.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/meta-stoerungen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-14T09:24:20+00:00"
+  },
+  {
+   "t": "Update Wirtschaft vom 14.12.2026",
+   "s": "Update Wirtschaft vom 14.12.2026",
+   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1700798.html",
+   "q": "Tagesschau",
+   "d": "2026-12-14T08:47:10+00:00"
+  },
+  {
+   "t": "2026 ist ein Rekordjahr für Fusionen und Übernahmen",
+   "s": "2026 ist ein Rekordjahr für Fusionen und Übernahmen. Bevorzugtes Ziel: deutsche Unternehmen. Steckt dahinter eine Chance, oder droht der Ausverkauf von deutschem Know-how? Von Bianca von der Au.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/fusionen-uebernahmen-jpmorgan-rekordjahr-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-14T05:28:52+00:00"
+  },
   {
    "t": "Sammelklagen als Geschäftsmodell: Wenn Mandate zur Ware werden",
    "s": "Sammelklagen versprechen Verbrauchern Recht ohne Kostenrisiko. Doch im Diesel-Skandal warten einige Kläger und Prozessfinanzierer noch immer auf ihr Geld. Experten sehen ein Modell mit Schwächen. Von E. Verheyen.",
@@ -31,13 +94,6 @@
    "d": "2026-12-12T15:02:19+00:00"
   },
   {
-   "t": "Viele Zugfahrten zwischen Hamburg und Berlin weiter unpünktlich",
-   "s": "Trotz Generalsanierung der Bahnstrecke zwischen Hamburg und Berlin kommt es weiter zu vielen Verspätungen. Noch immer ist fast jeder zweite Zug zwischen Hanse- und Hauptstadt unpünktlich. Allerdings ist das schon eine Verbesserung.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/bahn-puenktlichkeit-hamburg-berlin-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-12T11:01:59+00:00"
-  },
-  {
    "t": "Retouren werden zu \"Mystery Boxes\"",
    "s": "Ein Smartphone, Parfum - oder Ramsch? Retouren-Automaten mit sogenannten Mystery Boxes versprechen Überraschungen zum kleinen Preis. Das Geschäft mit den geheimnisvollen Paketen boomt. Von Anke Heinhaus.",
    "u": "https://www.tagesschau.de/wirtschaft/verbraucher/retouren-mystery-boxes-100.html",
@@ -52,67 +108,11 @@
    "d": "2026-12-12T06:48:12+00:00"
   },
   {
-   "t": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
-   "s": "Bei mehreren Fluggesellschaften kam es offenbar zu Cyberangriffen. Hunderttausende Kunden sind betroffen. Wizz Air fordert seine Kunden dazu auf, Passwörter zu ändern. Bei Ryanair und Jet2 ist ein Zahlungsdienstleister betroffen.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-12T04:00:25+00:00"
-  },
-  {
-   "t": "Wirtschaft vor acht vom 11.12.1026",
-   "s": "Wirtschaft vor acht vom 11.12.1026",
-   "u": "https://www.tagesschau.de/video/video-1699784.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T18:58:46+00:00"
-  },
-  {
-   "t": "Marktbericht: Ist der KI-Boom zu Ende?",
-   "s": "Zinssorgen sowie Ängste um den Fortgang des KI-Booms in den USA schwappen derzeit geballt über den Atlantik. Dem konnte sich der DAX nicht entziehen. Er beendet die Woche mit Verlusten.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T17:12:44+00:00"
-  },
-  {
-   "t": "Statt Automontage: VW will Chips in Dresden entwickeln",
-   "s": "Die letzten Autos rollten in der Gläsernen Manufaktur in Dresden bereits 2025 vom Band. Ab den 2030er Jahren will Volkswagen dort eigene Chips entwickeln.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/vw-dresden-halbleiter-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T15:15:00+00:00"
-  },
-  {
    "t": "Spritpreisdeckel kommt - was sich an der Tankstelle ändert",
    "s": "Der Bundestag hat die Einführung eines Spritpreisdeckels beschlossen. Außerdem soll zum Jahreswechsel die 12-Uhr-Regel für Tankstellen abgeschafft werden. Was Verbraucherinnen und Verbraucher wissen müssen.",
    "u": "https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html",
    "q": "Tagesschau",
    "d": "2026-12-11T11:32:04+00:00"
-  },
-  {
-   "t": "Update Wirtschaft vom 11.12.2026",
-   "s": "Update Wirtschaft vom 11.12.2026",
-   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1699450.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T10:29:16+00:00"
-  },
-  {
-   "t": "China bleibt 25 Jahre nach WTO-Beitritt ein schwieriger Handelspartner",
-   "s": "Vor 25 Jahren trat China der Welthandelsorganisation WTO bei. Doch ausländische Unternehmen werden nach wie vor benachteiligt - und auch im internationalen Handel kämpft Peking mit harten Bandagen. Von Eva Lamby-Schmitt.",
-   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/china-25-jahre-welthandelsorganisation-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T09:49:47+00:00"
-  },
-  {
-   "t": "Produzieren unter Beschuss: Wirtschaft in der Ukraine",
-   "s": "Luftangriffe, Ausfall von Zulieferern, zerstörte Logistik: Unternehmen in der Ukraine mussten sich angesichts der Kriegsbedingungen neu aufstellen. Dazu zählt auch eine engere Kooperation miteinander. Von Florian Kellermann.",
-   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ukraine-unternehmen-aufrechterhaltung-produktion-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T04:15:57+00:00"
-  },
-  {
-   "t": "Trump will Zollpause mit China verlängern - weitere Gespräche geplant",
-   "s": "Im Zollstreit zwischen den USA und China gilt derzeit noch eine Pause, doch die Frist dafür endet im Januar. US-Präsident Trump hat nun eine Verlängerung in Aussicht gestellt. Beim G20-Gipfel will er mit Präsident Xi über das Thema beraten.",
-   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T18:37:29+00:00"
   },
   {
    "t": "Bundestag beschließt neue Regeln für Wind- und Solarstrom",
