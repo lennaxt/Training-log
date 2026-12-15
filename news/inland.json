@@ -1,7 +1,133 @@
 {
  "name": "Inland",
- "updated": "2026-12-14T19:18:22+00:00",
+ "updated": "2026-12-15T15:26:04+00:00",
  "items": [
+  {
+   "t": "Regierungserklärung in Sachsen-Anhalt: \"Eindruck einer wohlgefälligen Inszenierung\"",
+   "s": "Was ist von der Regierungserklärung des AfD-Ministerpräsidenten Siegmund zu halten? Politikwissenschaftler Lembcke bilanziert auf tagesschau24, die Haushaltslage werde dramatisiert, um schnell eigene Ziele durchzusetzen.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-interview-lembcke-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-15T15:19:12+00:00"
+  },
+  {
+   "t": "Kommission zur Gesundheitsreform: Forderung nach Strafgebühr für eigenständige Facharztbesuche",
+   "s": "Die von der Regierung eingesetzte Kommission zur Stabilisierung der Krankenkassen empfiehlt harte Maßnahmen. Gesundheitsminister Linnemann zeigt sich offen.",
+   "u": "https://taz.de/Kommission-zur-Gesundheitsreform/!6238833/",
+   "q": "taz",
+   "d": "2026-12-15T14:33:00+00:00"
+  },
+  {
+   "t": "EU-Antirassismusrichtlinie verletzt: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt",
+   "s": "Der Vorwurf der Diskriminierung von Roma-Kindern in slowakischen Schulen besteht seit Jahren. Nun entschied das höchste EU-Gericht – mit welchen Folgen?",
+   "u": "https://taz.de/Slowakei-wegen-Diskriminierung-von-Roma-Kindern-verurteilt/!6238803/",
+   "q": "taz",
+   "d": "2026-12-15T14:03:00+00:00"
+  },
+  {
+   "t": "G20-Gipfel in Miami: Trump und Erdoğan kommen ins Geschäft",
+   "s": "Der US-Präsident gibt grünes Licht für den Verkauf des Kampfjets F-35 an die Türkei. Dafür muss sich diese von russischer Raketenabwehr trennen.",
+   "u": "https://taz.de/G20-Gipfel-in-Miami/!6238716/",
+   "q": "taz",
+   "d": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "t": "Städten und Gemeinden geht das Geld aus",
+   "s": "Viele Kommunen stecken tief in der Finanzkrise, auch weil Bund und Länder Leistungen beschließen, die Städte und Gemeinden bezahlen müssen. Für politische Gestaltung bleibt kaum Geld.",
+   "u": "https://www.deutschlandfunk.de/kommunen-finanznot-haushaltssperre-gemeinden-staedte-bund-laender-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-15T13:46:00+00:00"
+  },
+  {
+   "t": "76 Vorschläge zum Umbau des Gesundheitssystems - was Experten raten",
+   "s": "Mehr Prävention, Hausarztvorrang, Extra-Gebühren, Aus für Bonusprogramme und nächtlichen Alkoholverkauf - eine von der Bundesregierung eingesetzte Kommission hat 76 Vorschläge für den Umbau des Gesundheitssystems vorgelegt.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/expertenkommission-vorschlaege-reform-gesundheit-finanzierung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-15T13:41:01+00:00"
+  },
+  {
+   "t": "Kommentar zur Mietrechtskommission: Ein guter Kompromiss",
+   "s": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Allein, dass sich die Mieter, Vermieter und Fachleute in der Kommission einigen konnten, ist bei dem existenziellen Thema ein Erfolg. Der Kompromiss sollte nun nicht zerredet werden.Ein Kommentar von Gudula Geuther",
+   "u": "https://www.deutschlandfunk.de/kommentar-mietrechtskommission-mietpreisbremse-wucher-mieten-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-15T13:17:00+00:00"
+  },
+  {
+   "t": "Politologe zu G20-Gipfel: Merz muss klare Kante gegen Russland zeigen",
+   "s": "Auf dem G20-Gipfel hat Bundeskanzler Merz den russischen Außenminister angegriffen. Für den Politologen Klemens Fischer war das „eine Stufe zu viel“. Trotzdem war es für die Ukraine wichtig, dass über den Krieg geredet wurde.Engels, Silvia",
+   "u": "https://www.deutschlandfunk.de/das-g20-treffen-und-der-ukraine-krieg-interview-mit-klemens-fischer-uni-koeln-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-15T11:15:00+00:00"
+  },
+  {
+   "t": "Dobrindt will Vergesellschaftungen per Gesetz erschweren",
+   "s": "Bundesinnenminister Dobrindt will per Gesetz verhindern, dass Länderregierungen privates Wohneigentum vergesellschaften können. Dafür plant er, am Mittwoch das sogenannte Investitionsschutzgesetz ins Bundeskabinett einzubringen.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-gesetz-gegen-enteignung-von-wohnungen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-15T11:05:17+00:00"
+  },
+  {
+   "t": "Armenische Identität: Russisch als Fenster zur Welt",
+   "s": "Während sich Armenien politisch von Moskau entfernt, sprechen immer mehr Menschen die Sprache der alten Zentralmacht. Was bleibt von der eigenen Identität?",
+   "u": "https://taz.de/Russisch-ist-in-Armenien-weiterhin-mehr-als-eine-Fremdsprache-Was-macht-das-mit-dem-Land/!6237223/",
+   "q": "taz",
+   "d": "2026-12-15T11:00:00+00:00"
+  },
+  {
+   "t": "Außenbeauftragte Kallas besucht Israel: Brüssel hofft auf Neustart",
+   "s": "Unter Benjamin Netanjahu waren die Beziehungen zwischen Israel und der EU zunehmend abgekühlt. Welche Signale sendet die neue Regierung in Jerusalem?",
+   "u": "https://taz.de/EU-hofft-auf-Neustart-der-Beziehungen-zu-Israel/!6238685/",
+   "q": "taz",
+   "d": "2026-12-15T10:54:00+00:00"
+  },
+  {
+   "t": "Sachsen-Anhalt: Siegmund will Gendersprache verbieten und viel sparen",
+   "s": "Knappe Kassen, Lehrpläne, Migration, Gendersprache: Sachsen-Anhalts Ministerpräsident Siegmund von der AfD hat das Land auf erhebliche Veränderungen eingestimmt. Schwerpunkt seiner Regierungserklärung aber war die Haushaltslage.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-15T10:45:00+00:00"
+  },
+  {
+   "t": "BSW will Rundfunk umbauen: Niemand hat die Absicht, den ÖRR zu zerschlagen",
+   "s": "Nach der Kündigung der Medienstaatsverträge will das BSW einen Arbeitskreis einsetzen. Der „Rundfunk 2030“ soll in drei Jahren den MDR reformieren.",
+   "u": "https://taz.de/BSW-will-Rundfunk-umbauen/!6238613/",
+   "q": "taz",
+   "d": "2026-12-15T10:32:00+00:00"
+  },
+  {
+   "t": "Wie AfD-Chefin Weidel von Siegmunds Erfolg profitieren will",
+   "s": "Beim Erfolg von Ulrich Siegmund demonstriert AfD-Chefin Weidel Nähe - und markiert zugleich ihren Führungsanspruch in der Partei. Die Vorbereitungen für das Superwahljahr 2029 laufen bereits. Von Kilian Pfeffer.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-weidel-siegmund-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-15T09:48:05+00:00"
+  },
+  {
+   "t": "Brasiliens bekanntester Indigener tot: Ein Leben für den Regenwald",
+   "s": "Raoni Metuktire vom Volk der Kayapó setzte sich unermüdlich für Brasiliens Amazonaswälder und ihre Bewohner ein. Jetzt ist er mit 94 Jahren gestorben.",
+   "u": "https://taz.de/Brasiliens-bekanntester-Indigene-ist-tot/!6238619/",
+   "q": "taz",
+   "d": "2026-12-15T08:35:00+00:00"
+  },
+  {
+   "t": "Amnestie in Venezuela: Übergangspräsidentin Rodríguez begnadigt 1.200 Menschen",
+   "s": "1.200 Menschen werden per Dekret begnadigt, darunter ein Anwalt von Oppositionsführerin Machado. US-Außenminister Rubio begrüßt das als „wichtigen Schritt“.",
+   "u": "https://taz.de/Amnestie-in-Venezuela/!6238615/",
+   "q": "taz",
+   "d": "2026-12-15T07:26:00+00:00"
+  },
+  {
+   "t": "ESA-Treffen: Europa will im Weltraum unabhängiger werden",
+   "s": "Der frühere Astronaut Reinhold Ewald begrüßt die Pläne der ESA, sich im Weltraum unabhängiger von den USA zu machen. Dazu gehöre auch, eigene Astronauten von Europa aus ins All zu schicken. Zudem müssten die Satelliten abwehrbereiter sein.Heckmann, Dirk-Oliver",
+   "u": "https://www.deutschlandfunk.de/interview-mit-reinhold-ewald-ex-esa-astronaut-zu-zukunft-europaeische-raumfahrt-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-15T07:13:00+00:00"
+  },
+  {
+   "t": "Sachsen-Anhalt ohne öffentlich-rechtlichen Rundfunk?",
+   "s": "Die AfD in Sachsen-Anhalt will die Medienstaatsverträge kündigen. Warum der Rundfunkbeitrag vorerst weiter gezahlt werden müsste und Ministerpräsident Siegmund den öffentlich-rechtlichen Rundfunk noch braucht, erklärt Journalistin Vera Wolfskämpf.Heckmann, Dirk-Oliver",
+   "u": "https://www.deutschlandfunk.de/interview-vera-wolfskaempf-rnd-zu-medienstaatsvertraege-und-afd-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-15T05:50:00+00:00"
+  },
   {
    "t": "Verwaltung unter AfD-Regierung: „Wenn wir kündigen, setzt die AfD ihre Leute ein“",
    "s": "Die Staatskanzlei in Sachsen-Anhalt wird nun von der AfD geführt. Chris Klein arbeitet dort und sagt: Gerade jetzt braucht es De­mo­kra­t*in­nen in der Verwaltung.",
@@ -43,132 +169,6 @@
    "u": "https://taz.de/Israels-neue-Regierung/!6238382/",
    "q": "taz",
    "d": "2026-12-14T17:13:00+00:00"
-  },
-  {
-   "t": "BSW will Medienstaatsverträge-Antrag der AfD in Sachsen-Anhalt zustimmen",
-   "s": "Die AfD will die Medienstaatsverträge in Sachsen-Anhalt kündigen. Am Mittwoch soll über einen ersten Antrag abgestimmt werden. Nun hat sich auch das BSW festgelegt - die Abgeordneten wollen zustimmen.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/bsw-medienstaatsvertraege-104.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T16:36:55+00:00"
-  },
-  {
-   "t": "Schusswaffengebrauch im Dienst: Schuss auf 12-Jährige bleibt für Polizisten ohne Folgen",
-   "s": "Ein Bochumer Polizist verletzte im vergangenen Jahr ein gehörloses Mädchen schwer. Nun stellt die Staatsanwaltschaft die Ermittlungen ein.",
-   "u": "https://taz.de/Schusswaffengebrauch-im-Dienst/!6238388/",
-   "q": "taz",
-   "d": "2026-12-14T16:17:00+00:00"
-  },
-  {
-   "t": "AfD-Regierung in Sachsen-Anhalt: Siegmunds Haushaltssperre für CDU-Fraktionschef nur „Show“",
-   "s": "Die AfD-Regierung hat Ausnahmen für ihre Haushaltssperre angekündigt. Die Opposition warnt trotzdem, es sei ein Angriff auf die Zivilgesellschaft.",
-   "u": "https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6238453/",
-   "q": "taz",
-   "d": "2026-12-14T16:16:00+00:00"
-  },
-  {
-   "t": "G20 Gipfel - Treffen unter Palmen",
-   "s": "Donald Trump empfängt die G20 in seinem Golfresort. Doch wie viel Raum bleibt für internationale Zusammenarbeit, wenn Trump auf America First setzt und Europa um Einfluss ringt? Und: Wie Serbien mit den Folgen der verheerenden Explosion umgeht.Schmidt-Mattern, Barbara",
-   "u": "https://www.deutschlandfunk.de/g20-gipfel-treffen-serbien-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-14T16:00:00+00:00"
-  },
-  {
-   "t": "Gibt es Grenzen für die AfD-Kulturpolitik in Sachsen-Anhalt?",
-   "s": "Die AfD in Sachsen-Anhalt will Einfluss auf den Kulturbetrieb nehmen. So sollen staatliche Zuschüsse für \"antideutsche Kunst und Kultur\" gestrichen werden. Ist das rechtlich möglich? Und was wären die Konsequenzen? Von Max Bauer.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/afd-kulturpolitik-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T15:50:21+00:00"
-  },
-  {
-   "t": "Nach 5 Jahren in Haft: Vietnamesischer Dissident darf nach Deutschland",
-   "s": "Jahrelang saß Đặng Đình Bách in Vietnam unter lebensbedrohlichen Bedingungen im Gefängnis. Nun konnte der Umweltaktivist nach Deutschland ausreisen.",
-   "u": "https://taz.de/Nach-5-Jahren-in-Haft/!6238337/",
-   "q": "taz",
-   "d": "2026-12-14T15:47:00+00:00"
-  },
-  {
-   "t": "Israels Ex-Regierung in der Opposition: Die Schande",
-   "s": "Israels rechtes Lager arbeitet aktiv gegen eine staatliche Untersuchung des Hamas-Anschlags vom 7. Oktober. Die Öffentlichkeit hat ein Recht auf Antworten.",
-   "u": "https://taz.de/Israels-Ex-Regierung-in-der-Opposition/!6238429/",
-   "q": "taz",
-   "d": "2026-12-14T15:38:00+00:00"
-  },
-  {
-   "t": "Hybride Kriegsführung im Ostseeraum: Prorussische Saboteure im Grenzgebiet",
-   "s": "Die kremlfreundliche Gruppe „Schwarze Rus“ bedroht belarussische Oppositionelle und provoziert an den EU-Außengrenzen. Wer dahintersteckt, ist unklar.",
-   "u": "https://taz.de/Hybride-Kriegsfuehrung-im-Ostseeraum/!6238019/",
-   "q": "taz",
-   "d": "2026-12-14T15:32:00+00:00"
-  },
-  {
-   "t": "Öffentlicher Rundfunk in Sachsen-Anhalt: BSW will Kündigung der Medienstaatsverträge zustimmen",
-   "s": "Die AfD hat keine eigene Mehrheit im Landtag von Sachsen-Anhalt. Für eines ihrer wesentlichen Vorhaben gibt es jetzt aber Zustimmung vom BSW.",
-   "u": "https://taz.de/Sachsen-Anhalt-BSW-will-Kuendigung-der-Medienstaatsvertraege-zustimmen/!6238526/",
-   "q": "taz",
-   "d": "2026-12-14T15:27:00+00:00"
-  },
-  {
-   "t": "Neues Musterungszentrum in Schwerin: Die Vermessung der Wehrfähigkeit",
-   "s": "Linke und Friedensgesellschaft kritisieren die Eröffnung des ersten neuen Musterungszentrums in Schwerin. Die Zahl der Kriegsdienstverweigerer steigt.",
-   "u": "https://taz.de/Neues-Musterungszentrum-in-Schwerin/!6238387/",
-   "q": "taz",
-   "d": "2026-12-14T15:13:00+00:00"
-  },
-  {
-   "t": "China: Mindestens 62 Tote bei Erdbeben in Nordwestchina",
-   "s": "Bei Minustemperaturen suchen Rettungskräfte in China nach Überlebenden des Erdbebens. Die Regierung versucht, die Verantwortung für die Toten von sich fernzuhalten.",
-   "u": "https://taz.de/Erdbeben-in-China/!6238376/",
-   "q": "taz",
-   "d": "2026-12-14T14:13:00+00:00"
-  },
-  {
-   "t": "Streit um Wahlen in Kenia: Die Macht kommt aus den Computersystemen",
-   "s": "Wer liefert Kenias Wahlkommission die Technologie für die Wahlen 2027? Ein Rechtsstreit darüber kompromittiert die Wahlvorbereitung bereits jetzt.",
-   "u": "https://taz.de/Streit-um-Wahlen-in-Kenia/!6238385/",
-   "q": "taz",
-   "d": "2026-12-14T14:05:00+00:00"
-  },
-  {
-   "t": "Anschlag am Bondi Beach 2025: Australien gedenkt der Opfer des antisemitischen Anschlags",
-   "s": "In Australien wurde ein Jahr nach dem Terroranschlag vom Bondi Beach der Opfer gedacht. Mehrere Anschläge sollen seitdem vereitelt worden sein.",
-   "u": "https://taz.de/Anschlag-am-Bondi-Beach-2025/!6238461/",
-   "q": "taz",
-   "d": "2026-12-14T12:52:00+00:00"
-  },
-  {
-   "t": "Expertengruppe empfiehlt Neuregelung von Bußgeld bei Mietwucher",
-   "s": "Rund 30 Ideen für neue Regeln im Mietrecht hat eine Expertengruppe vorgestellt. Eine Empfehlung: Es soll einfacher werden, Bußgelder für überhöhte Mieten zu verhängen. Nachgeschärft werden soll bei Untervermietung und Eigenbedarf.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/mietrecht-experten-kommission-vorschlaege-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T12:13:38+00:00"
-  },
-  {
-   "t": "Nach Explosion in Serbien: Verschärfte Sicherheitsvorkehrungen für die Rüstungsbranche",
-   "s": "14 Menschen starben bei der Explosion der Sprengstofffabrik. Nun verschärft Serbien die Sicherheitsvorkehrungen innerhalb der Rüstungsindustrie.",
-   "u": "https://taz.de/Nach-Explosion-in-Serbien/!6238329/",
-   "q": "taz",
-   "d": "2026-12-14T09:18:00+00:00"
-  },
-  {
-   "t": "Bericht des Paritätischen zu Wohnarmut: „Ärmere sind vom Wohnungsmarkt faktisch ausgeschlossen“",
-   "s": "Einkommen minus Miete – was bleibt dann zum Leben übrig? Das hat der Paritätische untersucht. Das Ergebnis: Ein Fünftel der Menschen ist demnach arm.",
-   "u": "https://taz.de/Bericht-des-Paritaetischen-zu-Wohnarmut/!6238311/",
-   "q": "taz",
-   "d": "2026-12-14T08:43:00+00:00"
-  },
-  {
-   "t": "Ringen um SPD-Vorsitz: Arbeitnehmerflügel will Heil als Co-Parteichef",
-   "s": "Ex-Arbeitsminister Heil hat seinen Hut für den SPD-Vorsitz in den Ring geworfen. Bisher hatte er dafür wenig Unterstützung. Nun bekommt er einflussreiche Fürsprecher.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T08:29:12+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Nahostkrieg +++: Israel setzt Untersuchungskommission zum 7. Oktober ein",
-   "s": "Netanjahus Regierung hatte eine unabhängige Untersuchung stets abgelehnt. Nun ordnet die neue Führung eine Aufklärung des Hamas-Massakers an.",
-   "u": "https://taz.de/-Nachrichten-im-Nahost-Krieg-/!6238315/",
-   "q": "taz",
-   "d": "2026-12-14T08:19:00+00:00"
   }
  ]
 }
