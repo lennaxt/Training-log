@@ -1,7 +1,21 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-15T15:26:08+00:00",
+ "updated": "2026-12-16T09:30:10+00:00",
  "items": [
+  {
+   "t": "+++ Nachrichten im Ukraine-Krieg +++: Selenskyj bietet Rückzug bei Kriegsende an",
+   "s": "Ukraines Präsident bietet an abzutreten, wenn das zur Beendigung des Krieges beitrage. Lob von Merz. Spott von Trump. Raketen töten Menschen in Kyjiw.",
+   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6238938/",
+   "q": "taz",
+   "d": "2026-12-16T06:57:00+00:00"
+  },
+  {
+   "t": "Präsidentschaftswahl in Frankreich: Der rechtsliberale Überraschungskandidat",
+   "s": "Frankreichs Wahlkampf ist möglicherweise wieder offen: Der Bürgermeister vom Cannes, David Lisnard, macht Le Pen und Mélenchon jetzt Konkurrenz.",
+   "u": "https://taz.de/Praesidentschaftswahl-in-Frankreich/!6238684/",
+   "q": "taz",
+   "d": "2026-12-16T05:53:00+00:00"
+  },
   {
    "t": "EU-Antirassismusrichtlinie verletzt: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt",
    "s": "Der Vorwurf der Diskriminierung von Roma-Kindern in slowakischen Schulen besteht seit Jahren. Nun entschied das höchste EU-Gericht – mit welchen Folgen?",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Unschuldig-im-Knast/!6237889/",
    "q": "taz",
    "d": "2026-12-11T09:27:00+00:00"
-  },
-  {
-   "t": "Neues Gesetz in Georgien: Aus für die Leihmutterschaft",
-   "s": "Georgien setzt ein deutliches Signal: Frauen dürfen dort künftig keine Babys mehr für Fremde mehr austragen. Wie es dazu gekommen ist.",
-   "u": "https://taz.de/Neues-Gesetz-in-Georgien/!6237896/",
-   "q": "taz",
-   "d": "2026-12-11T09:07:00+00:00"
-  },
-  {
-   "t": "Krieg der USA in Iran: Repräsentantenhaus stellt sich gegen Trump",
-   "s": "In den USA haben Abgeordnete eine Resolution verabschiedet, mit der sie das Ende des Kriegs in Iran fordern. Interessant ist, wer mitgestimmt hat.",
-   "u": "https://taz.de/Krieg-in-Iran/!6237897/",
-   "q": "taz",
-   "d": "2026-12-11T08:47:00+00:00"
   }
  ]
 }

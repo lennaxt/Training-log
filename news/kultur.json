@@ -1,7 +1,28 @@
 {
  "name": "Kultur",
- "updated": "2026-12-15T15:26:09+00:00",
+ "updated": "2026-12-16T09:30:11+00:00",
  "items": [
+  {
+   "t": "Eskalation nach Abschiebe-Razzia: US-Grenzbeamter wegen tödlichen Schüssen angeklagt",
+   "s": "Ein Mitarbeiter der U.S. Border Patrol wird wegen Totschlags angeklagt. Er hatte bei einer Abschiebe-Razzia einen Krankenpfleger erschossen.",
+   "u": "https://taz.de/Eskalation-nach-Abschiebe-Razzia/!6238940/",
+   "q": "taz",
+   "d": "2026-12-16T07:20:00+00:00"
+  },
+  {
+   "t": "Abschluss des G20-Gipfels: Ein ganz schönes Desaster",
+   "s": "Der G20-Gipfel endet mit einem Nicht-Skandal und ohne Abschlusserklärung. Aber das Atmosphärische sei eh wichtiger, meinen Kanzler und Vizekanzler",
+   "u": "https://taz.de/Abschluss-des-G20-Gipfels/!6238937/",
+   "q": "taz",
+   "d": "2026-12-16T06:18:00+00:00"
+  },
+  {
+   "t": "G20-Gipfel in Miami: Trump-Show mit deutschem Party-Crasher",
+   "s": "Der US-Präsident hatte den G20-Gipfel ganz auf sich zugeschnitten. Doch dann vermasseln ihm die Europäer die Show und setzen die Ukraine auf die Agenda.",
+   "u": "https://taz.de/G20-Gipfel-in-Miami/!6238713/",
+   "q": "taz",
+   "d": "2026-12-15T17:01:00+00:00"
+  },
   {
    "t": "Brasiliens bekanntester Indigener tot: Ein Leben für den Regenwald",
    "s": "Raoni Metuktire vom Volk der Kayapó setzte sich unermüdlich für Brasiliens Amazonaswälder und ihre Bewohner ein. Jetzt ist er mit 94 Jahren gestorben.",
@@ -15,13 +36,6 @@
    "u": "https://taz.de/Amnestie-in-Venezuela/!6238615/",
    "q": "taz",
    "d": "2026-12-15T07:26:00+00:00"
-  },
-  {
-   "t": "G20-Gipfel in Miami: Golf, Geld und Macht",
-   "s": "Die Konferenz auf dem Privatgelände des US-Präsidenten ist eine einzige Trump-Show. Russlands Machthaber Putin wird zugeschaltet und sorgt für Kritik.",
-   "u": "https://taz.de/G20-Gipfel-in-Miami/!6238611/",
-   "q": "taz",
-   "d": "2026-12-15T05:41:00+00:00"
   },
   {
    "t": "Anti-Gewalt-Maßnahmen in Baltimore: Wie eine Stadt das Morden verlernt",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Haushaltsstreit-in-den-USA/!6237011/",
    "q": "taz",
    "d": "2026-12-08T17:21:00+00:00"
-  },
-  {
-   "t": "US-Kongress im Haushaltskrach: Trump droht mit Truppenabzug aus Europa",
-   "s": "Im Streit um den US-Haushalt droht wieder ein Shutdown. Trump stellt die Unterstützung für die Ukraine infrage, die Demokraten wollen den Irankrieg stoppen.",
-   "u": "https://taz.de/Trump-droht-mit-Truppenabzug-aus-Europa/!6236942/",
-   "q": "taz",
-   "d": "2026-12-08T10:15:00+00:00"
-  },
-  {
-   "t": "Gewalt in Kolumbien: Friedensprozess ins Stocken geraten",
-   "s": "Internationale Unterstützung sicherte das Friedensabkommen mit der FARC. Doch sind Programme wie die Minenräumung unterfinanziert.",
-   "u": "https://taz.de/Gewalt-in-Kolumbien/!6233287/",
-   "q": "taz",
-   "d": "2026-12-08T06:00:00+00:00"
   }
  ]
 }

@@ -1,20 +1,69 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-15T15:26:06+00:00",
+ "updated": "2026-12-16T09:30:07+00:00",
  "items": [
+  {
+   "t": "Update Wirtschaft vom 16.12.2026",
+   "s": "Update Wirtschaft vom 16.12.2026",
+   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1702112.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T09:16:27+00:00"
+  },
+  {
+   "t": "Nvidia-Chef Huang räumt Berichten zufolge weitere Affären ein",
+   "s": "Nvidia-Chef Jensen Huang soll laut Medienberichten vor dem US-Geheimdienst-Ausschuss weitere Affären eingeräumt haben. US-Präsident Trump sagte, die Situation habe der amerikanischen Wirtschaft geschadet.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-weitere-affaeren-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T08:25:27+00:00"
+  },
+  {
+   "t": "Sparen fürs Alter: Das bietet der ETF-Markt",
+   "s": "Wenig Risiko, niedrige Kosten: Anleger greifen gerne zu breit gestreuten Aktienfonds, sogenannten ETFs. Der Markt wandelt sich. Was hat er zu bieten, wenn es um das staatliche Altersvorsorgedepot geht? Von Sebastian Schreiber.",
+   "u": "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T07:31:18+00:00"
+  },
+  {
+   "t": "Marktbericht: DAX schwächer erwartet",
+   "s": "Die Marke von 25.000 Punkten im DAX könnte heute wackeln. Schwache Vorgaben von der Wall Street lassen zu Handelsbeginn Kursverluste erwarten. Neben den KI-Sorgen spielen auch Zinssorgen eine Rolle.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T06:37:45+00:00"
+  },
+  {
+   "t": "Wirtschaft vor acht vom 15.12.2026",
+   "s": "Wirtschaft vor acht vom 15.12.2026",
+   "u": "https://www.tagesschau.de/video/video-1701790.html",
+   "q": "Tagesschau",
+   "d": "2026-12-15T19:00:02+00:00"
+  },
+  {
+   "t": "Gas ersetzt Kohlekraft in Frankfurt - warum es deswegen Streit gibt",
+   "s": "Der Frankfurter Energieversorger Mainova eröffnet ein neues Gaskraftwerk und beendet dafür die Verbrennung von Kohle. Das senkt den CO2-Ausstoß deutlich. Trotzdem gibt es Streit. Von Arne Bartram.",
+   "u": "https://www.tagesschau.de/wirtschaft/energie/gas-statt-kohle-mainova-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-15T15:19:00+00:00"
+  },
+  {
+   "t": "Gas- und Rohöl-Preise sinken deutlich: Wird Heizen bald billiger?",
+   "s": "Der europäische Gaspreis ist erstmals seit mehr als zwei Monaten unter 70 Euro gefallen. Und auch Rohöl ist günstiger geworden. Was das für Verbraucher und ihre Heizkosten bedeutet.",
+   "u": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-15T15:18:13+00:00"
+  },
+  {
+   "t": "Städten und Gemeinden geht das Geld aus",
+   "s": "Viele Kommunen stecken tief in der Finanzkrise, auch weil Bund und Länder Leistungen beschließen, die Städte und Gemeinden bezahlen müssen. Für politische Gestaltung bleibt kaum Geld.",
+   "u": "https://www.deutschlandfunk.de/kommunen-steuern-finanzkrise-schulden-haushaltssperre-konnexitaetsprinzip-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-15T13:46:00+00:00"
+  },
   {
    "t": "Kommentar zur Mietrechtskommission: Ein guter Kompromiss",
    "s": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Allein, dass sich die Mieter, Vermieter und Fachleute in der Kommission einigen konnten, ist bei dem existenziellen Thema ein Erfolg. Der Kompromiss sollte nun nicht zerredet werden.Ein Kommentar von Gudula Geuther",
    "u": "https://www.deutschlandfunk.de/kommentar-mietrechtskommission-mietpreisbremse-wucher-mieten-100.html",
    "q": "Deutschlandfunk",
    "d": "2026-12-15T13:17:00+00:00"
-  },
-  {
-   "t": "Finanzstabilitätsrat: Der Kreditmarkt wird immer komplizierter",
-   "s": "Der neue Bericht des Finanzstabilitätsrats lässt aufhorchen. Immer mehr Kredite kommen von Nichtbanken. Das macht die Finanzwelt in Zeiten hoher Kapitalnachfrage noch komplexer. Von Detlev Landmesser.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-fsb-schattenbanken-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-15T13:14:03+00:00"
   },
   {
    "t": "EU gibt grünes Licht für Teslas Fahrassistenten frei",
@@ -29,13 +78,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html",
    "q": "Tagesschau",
    "d": "2026-12-15T10:19:02+00:00"
-  },
-  {
-   "t": "Update Wirtschaft vom 15.12.2026",
-   "s": "Update Wirtschaft vom 15.12.2026",
-   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1701384.html",
-   "q": "Tagesschau",
-   "d": "2026-12-15T09:20:20+00:00"
   },
   {
    "t": "\"Hidden Champions\" an der Börse - das Beispiel Symrise",
@@ -66,90 +108,6 @@
    "d": "2026-12-14T19:15:41+00:00"
   },
   {
-   "t": "Wirtschaft vor acht vom 14.12.2026",
-   "s": "Wirtschaft vor acht vom 14.12.2026",
-   "u": "https://www.tagesschau.de/video/video-1701184.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T18:57:51+00:00"
-  },
-  {
-   "t": "Was sich im Mietrecht ändern soll - und was nicht",
-   "s": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Sowohl für Vermieter als auch für Mieter soll sich einiges ändern. Worauf sich die Expertengruppe geeinigt hat und wo keine Einigung gelang.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-102.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T18:04:20+00:00"
-  },
-  {
-   "t": "Ifo Institut senkt Wachstumsprognose für Deutschland",
-   "s": "Hohe Energiepreise, schwacher Konsum: Die deutsche Wirtschaft erholt sich, kommt aber nur langsam in Schwung. Das ifo Institut senkt seine Wachstumsprognosen für dieses und die kommenden Jahre leicht.",
-   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T11:17:30+00:00"
-  },
-  {
-   "t": "2026 ist ein Rekordjahr für Fusionen und Übernahmen",
-   "s": "2026 ist ein Rekordjahr für Fusionen und Übernahmen. Bevorzugtes Ziel: deutsche Unternehmen. Steckt dahinter eine Chance, oder droht der Ausverkauf von deutschem Know-how? Von Bianca von der Au.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/fusionen-uebernahmen-jpmorgan-rekordjahr-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T05:28:52+00:00"
-  },
-  {
-   "t": "Sammelklagen als Geschäftsmodell: Wenn Mandate zur Ware werden",
-   "s": "Sammelklagen versprechen Verbrauchern Recht ohne Kostenrisiko. Doch im Diesel-Skandal warten einige Kläger und Prozessfinanzierer noch immer auf ihr Geld. Experten sehen ein Modell mit Schwächen. Von E. Verheyen.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/sammelklagen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-13T13:08:20+00:00"
-  },
-  {
-   "t": "Heizen für viele Haushalte deutlich teurer als 2025",
-   "s": "Heizen ist in diesem Herbst deutlich teurer als vor einem Jahr: Besonders Haushalte mit Ölheizung müssen laut einer Verbraucheranalyse mehr bezahlen. Wärmepumpenbesitzer zahlen dagegen weniger.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/heizen-haushalte-teurer-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-13T10:36:14+00:00"
-  },
-  {
-   "t": "Was sich mit dem Fahrplanwechsel für Bahnreisende ändert",
-   "s": "Weniger umsteigen und mehr Verbindungen ins Ausland: Mit dem heutigen Fahrplanwechsel verspricht die Bahn einige Verbesserungen. Doch es stehen auch zahlreiche Bauarbeiten an - mit Sperrungen und Umleitungen.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/bahn-db-fahrplanwechsel-reisen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-13T05:06:43+00:00"
-  },
-  {
-   "t": "Wirkung der Stromsteuersenkung könnte verpuffen",
-   "s": "Die Stromsteuersenkung soll Verbraucher entlasten. Experten bezweifeln, dass das dauerhaft wirkt. Denn Versorgungssicherheit hat ihren Preis. Was ist mit kostengünstigen Alternativen? Von Jörg Hommer.",
-   "u": "https://www.tagesschau.de/wirtschaft/energie/stromsteuersenkung-teuer-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-12T15:02:19+00:00"
-  },
-  {
-   "t": "Retouren werden zu \"Mystery Boxes\"",
-   "s": "Ein Smartphone, Parfum - oder Ramsch? Retouren-Automaten mit sogenannten Mystery Boxes versprechen Überraschungen zum kleinen Preis. Das Geschäft mit den geheimnisvollen Paketen boomt. Von Anke Heinhaus.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/retouren-mystery-boxes-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-12T07:06:26+00:00"
-  },
-  {
-   "t": "Was der digitale Euro bringen soll",
-   "s": "Die EU hat beschlossen, den digitalen Euro im Jahr 2029 einzuführen. Für die Umsetzung ist die EZB zuständig, die schon in den Startlöchern sitzt. Doch am Erfolg des Projektes gibt es auch Zweifel. Von Klaus-Rainer Jackisch.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-12T06:48:12+00:00"
-  },
-  {
-   "t": "Spritpreisdeckel kommt - was sich an der Tankstelle ändert",
-   "s": "Der Bundestag hat die Einführung eines Spritpreisdeckels beschlossen. Außerdem soll zum Jahreswechsel die 12-Uhr-Regel für Tankstellen abgeschafft werden. Was Verbraucherinnen und Verbraucher wissen müssen.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-11T11:32:04+00:00"
-  },
-  {
-   "t": "Bundestag beschließt neue Regeln für Wind- und Solarstrom",
-   "s": "Nach monatelangen Verhandlungen innerhalb der Koalition hat der Bundestag nun kurz vor Jahresende noch die EEG-Reform und das Netzpaket verabschiedet. Wirtschaftsministerin Reiche musste dabei einige Zugeständnisse machen.",
-   "u": "https://www.tagesschau.de/wirtschaft/energie/bundestag-beschliesst-reform-oekostromfoerderung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T16:09:05+00:00"
-  },
-  {
    "t": "Frühstartrente: Altersvorsorge ab dem Kindesalter",
    "s": "Die Frühstartrente kommt: Kindern ab sechs Jahren will der Staat monatlich zehn Euro für die Altersvorsorge zahlen. Die Förderung soll auch den Umgang mit Aktien vermitteln – und die Rente zukunftsfester machen.",
    "u": "https://www.deutschlandfunk.de/fruehstartrente-altersvorsorge-2027-100.html",
@@ -164,11 +122,53 @@
    "d": "2026-12-10T13:53:00+00:00"
   },
   {
-   "t": "Wo die Energiewende gerade in Fahrt kommt",
-   "s": "In Norddeutschland wird Wasserstoff aus Windstrom erzeugt, in ehemaligen Gaskavernen wird er eingelagert, und auf dem Gelände früherer Atomkraftwerke entstehen Stromspeicher. Ist Deutschland auf dem Weg in ein neues Energiezeitalter? Von L.-M. Hiltscher.",
-   "u": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-06T13:51:20+00:00"
+   "t": "Was ist uns die Natur wert?",
+   "s": "Ohne Bestäubung, sauberes Wasser und fruchtbare Böden ginge vielen Unternehmen das Geschäft aus. Trotzdem tauchen diese Leistungen der Natur in keiner Bilanz auf. Sollten sie einen Preis bekommen?",
+   "u": "https://www.deutschlandfunk.de/natur-umweltschutz-biodiversitaet-zertifikate-wirtschaft-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-06T13:42:00+00:00"
+  },
+  {
+   "t": "Die tragbare Mine",
+   "s": "Altbatterien gelten als \"Urban Mine\": eine wertvolle Rohstoffquelle. In ihnen stecken wertvolle Metalle, die sich recyceln lassen. Eine neue Studie zeigt jedoch, dass dieses Potenzial bislang nur unzureichend genutzt wird.Von Jonas Kyora",
+   "u": "https://www.deutschlandfunk.de/altbatterien-recycling-urban-mining-kreislaufwirtschaft-un-studie-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-05T08:42:00+00:00"
+  },
+  {
+   "t": "Ford, Opel, VW: Was Regionen bleibt, wenn das Werk schließt",
+   "s": "Ford beendet nach fast 100 Jahren die Produktion in Köln. Was wird aus einer Region, wenn der Autobauer die Bänder stoppt? Antworten lassen sich am ehemalige Opel-Standort Bochum und in der \"VW-Stadt\" Zwickau finden.",
+   "u": "https://www.deutschlandfunk.de/ford-koeln-autoindustrie-werksschliessung-vw-zwickau-opel-bochum-strukturwandel-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-02T17:39:00+00:00"
+  },
+  {
+   "t": "Hype um Anthropic und Co: Platzt die KI-Blase?",
+   "s": "Gewaltige Kosten, riskante Finanzierung, Billig-Konkurrenz aus China: Wie stabil ist der Boom US-amerikanischer KI-Firmen? Ökonomen sind sich uneins.",
+   "u": "https://www.deutschlandfunk.de/ki-blase-anthropic-openai-aktien-risiko-wirtschaft-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-11-26T15:09:00+00:00"
+  },
+  {
+   "t": "Lehrstellen bleiben frei – und trotzdem finden Jugendliche keinen Platz",
+   "s": "Zehntausende Ausbildungsplätze bleiben unbesetzt, während ebenso viele junge Menschen keine Stelle finden. Warum kommen Betriebe und Bewerber nicht zusammen?",
+   "u": "https://www.deutschlandfunk.de/lehrstellen-frei-jugendliche-finden-keinen-ausbildungsplatz-mismatch-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-11-24T12:50:00+00:00"
+  },
+  {
+   "t": "Rückkehr von Nvidia-Chef – Vertane Chance für einen Neuanfang",
+   "s": "Die Rückkehr von Jensen Huang an die Spitze des Chipherstellers Nvidia zeigt, dass der Verhaltenskodex zwar für die Beschäftigten, nicht aber für den Mann an der Spitze gilt. Die Chance für einen Neuanfang ohne Personenkult ist damit vertan.Von Mischa Ehrhardt",
+   "u": "https://www.deutschlandfunk.de/kommentar-nvidia-chef-rueckkehr-vertane-chance-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-11-24T11:10:00+00:00"
+  },
+  {
+   "t": "Wie Tabaklobby und Politik ums Rauchen ringen",
+   "s": "Wenige Branchen vertreten ihre Interessen wohl so robust wie die Tabakindustrie. Kritiker werfen ihr aggressives Lobbying vor. Doch nicht nur in Deutschland gibt es Konflikte um die Eindämmung der Nikotinabhängigkeit.",
+   "u": "https://www.deutschlandfunk.de/tabaklobby-vapes-zigaretten-streeck-tabaksteuer-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-11-23T11:43:00+00:00"
   }
  ]
 }

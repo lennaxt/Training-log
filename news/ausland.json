@@ -1,13 +1,97 @@
 {
  "name": "Ausland",
- "updated": "2026-12-15T15:26:05+00:00",
+ "updated": "2026-12-16T09:30:06+00:00",
  "items": [
+  {
+   "t": "Russland: Wie Putin in Kaliningrad eine Drohkulisse aufbaut",
+   "s": "Die Exklave Kaliningrad ist für Russland von großer strategischer Bedeutung. Präsident Putin behauptet, der Westen wolle sie Russland entreißen - und kündigt an, dort das Militär zu verstärken. Vor Ort zeigen sich die Menschen verunsichert. Von S. Laack.",
+   "u": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T08:27:43+00:00"
+  },
+  {
+   "t": "Wie der Rundfunk in der Slowakei zum Sprachrohr der Regierung wurde",
+   "s": "In Sachsen-Anhalt berät der Landtag auf Antrag der AfD-Minderheitsregierung über den öffentlich-rechtlichen Rundfunk. Die AfD will einen \"Grundfunk\" schaffen. Journalisten in der Slowakei kommt das bekannt vor. Von M. Allweiss.",
+   "u": "https://www.tagesschau.de/ausland/europa/slowakei-rundfunk-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T08:14:11+00:00"
+  },
+  {
+   "t": "Thailand nimmt Abschied von früherer Königin Sirikit",
+   "s": "Zehntausende bei einem Trauerzug und ein eigens errichtetes Krematorium: Mit feierlichen Zeremonien hat Thailand seiner früheren Königin Sirikit nochmals die Ehre erwiesen. In Bangkok sind Zehntausende auf den Straßen.",
+   "u": "https://www.tagesschau.de/ausland/asien/thailand-abschied-einaescherung-koenigin-sirikit-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T08:11:38+00:00"
+  },
+  {
+   "t": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten",
+   "s": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T07:28:26+00:00"
+  },
+  {
+   "t": "Die Lehren aus dem G20-Gipfel",
+   "s": "Beim G20-Gipfel ging es vor allem um KI und Energie - Klimaschutz und der Krieg gegen die Ukraine werden in der Abschlusserklärung nicht erwähnt. Europa ließ aufhorchen, doch das Verhältnis zu Russland dürfte schlechter geworden sein. Von S. Fritz.",
+   "u": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T06:42:07+00:00"
+  },
+  {
+   "t": "USA: ICE-Beamter angeklagt, der tödliche Schüsse auf Alex Pretti abgab",
+   "s": "Ein Krankenpfleger, der nach zehn Schüssen stirbt. Der Fall von Alex Pretti hatte vor knapp einem Jahr in den USA Entsetzen ausgelöst - und eine Debatte über die ICE-Einsätze angestoßen. Nun wurde einer der Beamten angeklagt. Von C. Kühntopp.",
+   "u": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T03:55:34+00:00"
+  },
+  {
+   "t": "Kuba will mehr als 700 Gefangene begnadigen",
+   "s": "Anlässlich des Weihnachtsfestes will Kuba mehr als 700 Menschen vorzeitig aus der Haft entlassen. Offen bleibt, ob politische Gefangene darunter sind. Laut Menschenrechtsorganisationen sitzen Hunderte Menschen aus politischen Gründen in Haft.",
+   "u": "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T02:50:42+00:00"
+  },
+  {
+   "t": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
+   "s": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
+   "u": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T01:32:05+00:00"
+  },
+  {
+   "t": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
+   "s": "Sichere Energiequellen - auch aus neuen Technologien - und der Umgang mit KI: Das waren die Themen des zweiten Tages beim G20-Gipfel. Die Ukraine und das Klima hingegen fehlen in der Abschlusserklärung. Von Samuel Jackisch.",
+   "u": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-15T21:41:20+00:00"
+  },
   {
    "t": "EU-Parlament will \"Verbrenner-Aus\" aufweichen",
    "s": "Das Europaparlament hat sich für eine Lockerung des \"Verbrenner-Aus\" ausgesprochen. Folgen die EU-Staaten dem Votum, kann die Autoindustrie auch nach 2035 neue Verbrenner und Hybridfahrzeuge verkaufen.",
    "u": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html",
    "q": "Tagesschau",
-   "d": "2026-12-15T14:07:27+00:00"
+   "d": "2026-12-15T17:53:49+00:00"
+  },
+  {
+   "t": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
+   "s": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
+   "u": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
+   "q": "Tagesschau",
+   "d": "2026-12-15T16:55:38+00:00"
+  },
+  {
+   "t": "ESA-Treffen in Rom: Europa will bei Raumfahrt unabhängiger werden",
+   "s": "Europas Raumfahrtbehörde ESA will schon bald Astronauten ins All schicken - eigenständig und ohne Hilfe der NASA. Ein Treffen in Rom soll jetzt den Grundstein dafür legen. Raumfahrtministerin Bär spricht von einer \"starken Botschaft\".",
+   "u": "https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-15T16:32:44+00:00"
+  },
+  {
+   "t": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+   "s": "Es soll der größte Austausch seit Kriegsbeginn werden: Insgesamt mehr als 3.000 Kriegsgefangene wollen Russland und die Ukraine bis morgen übergeben. In einer ersten Phase wurden nun jeweils 500 Menschen freigelassen.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html",
+   "q": "Tagesschau",
+   "d": "2026-12-15T16:06:33+00:00"
   },
   {
    "t": "EuGH: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt",
@@ -15,13 +99,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/eugh-slowakei-roma-diskriminierung-100.html",
    "q": "Tagesschau",
    "d": "2026-12-15T14:01:08+00:00"
-  },
-  {
-   "t": "NATO-Länder kaufen \"Patriot\"-Raketen für 2,4 Milliarden Euro",
-   "s": "Der Bedarf an Flugabwehrsystemen ist groß. Deutschland und drei weitere europäische NATO-Länder haben deshalb nun den Bau neuer \"Patriot\"-Raketen beauftragt - im Umfang von 2,4 Milliarden Euro. Produziert wird in Bayern.",
-   "u": "https://www.tagesschau.de/ausland/europa/nato-patriot-kauf-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-15T12:07:43+00:00"
   },
   {
    "t": "G20-Gipfel in Florida endet - Energie und Innovation im Fokus",
@@ -80,13 +157,6 @@
    "d": "2026-12-14T20:17:57+00:00"
   },
   {
-   "t": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
-   "s": "Eine Gold-Statue und US-Kampfjets: US-Präsident Trump fährt beim G20-Treffen groß auf. Im Mittelpunkt steht vor allem China. Der Ukraine-Krieg ist nur am Rande Thema. Kanzler Merz findet dennoch deutliche Worte für Putin. Von S. Jackisch.",
-   "u": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T19:03:17+00:00"
-  },
-  {
    "t": "Nach Explosionen in Serbien: Große Hilfsbereitschaft, doch die Fragen bleiben",
    "s": "Die Lager sind voll und viele spenden Blut - die Hilfsbereitschaft nach der Explosion in einer Sprengstofffabrik in Serbien ist weiterhin groß. Doch die Menschen stellen Fragen. Von Silke Hahne.",
    "u": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hilfsbereitschaft-100.html",
@@ -99,76 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
    "q": "Tagesschau",
    "d": "2026-12-14T17:24:56+00:00"
-  },
-  {
-   "t": "Grooming-Gang-Skandal: Großbritannien ringt um Aufklärung",
-   "s": "Heute beginnen in Großbritannien die ersten öffentlichen Anhörungen zu den sogenannten Grooming-Gangs: Banden, die Mädchen gezielt sexuell ausbeuten und missbrauchen. Nicht zuletzt Elon Musk hatte sich in die Aufarbeitung eingemischt. Von Mareike Aden.",
-   "u": "https://www.tagesschau.de/ausland/europa/grossbritannien-grooming-gangs-anhoerungen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T16:10:17+00:00"
-  },
-  {
-   "t": "Südafrika von G20-Gipfel ausgeladen: Frust beim Gründungsmitglied",
-   "s": "1999 wurden die G20 gegründet - auch von Südafrika. Doch vom aktuellen Gipfel der Mitglieder wurde das Land ausgeladen. Zu groß sind die Zerwürfnisse mit der Regierung von US-Präsident Trump. Experten sehen auch noch andere Gründe. Von S. Ueberbach.",
-   "u": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T14:23:04+00:00"
-  },
-  {
-   "t": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
-   "s": "Im Sommer hatte es einen Cyberangriff auf den britischen Energiesektor gegeben - jetzt hat Premierminister Burnham den russischen Geheimdienst beschuldigt, dahinter zu stecken. Moskau dementiert die Vorwürfe.",
-   "u": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T12:51:37+00:00"
-  },
-  {
-   "t": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
-   "s": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
-   "u": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T11:10:37+00:00"
-  },
-  {
-   "t": "EU einigt sich auf Sanktionen gegen russischen Sport",
-   "s": "Kurz vor dem Start des G20-Treffens in den USA hat sich die EU auf ein weiteres Sanktionspaket gegen Russland geeinigt. Dazu gehören auch Maßnahmen gegen russische Sportler.",
-   "u": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T10:56:06+00:00"
-  },
-  {
-   "t": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
-   "s": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
-   "u": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T10:37:08+00:00"
-  },
-  {
-   "t": "Ecuador ruft wegen El Niño Notstand aus",
-   "s": "Starkregen, Erdrutsche und etliche Tote: In Ecuador sind die Folgen von El Niño besonders dramatisch. Um den Menschen im Land schneller helfen zu können, hat die Regierung nun den Notstand erklärt.",
-   "u": "https://www.tagesschau.de/ausland/ecuador-notstand-el-nino-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T07:01:12+00:00"
-  },
-  {
-   "t": "Australien gedenkt der Opfer des Anschlags am Bondi Beach",
-   "s": "Der Terroranschlag erschütterte ganz Australien: Vor einem Jahr erschossen zwei Männer 15 Menschen bei einem Chanukka-Fest am Bondi Beach. Heute gedenken die Menschen der Opfer. Von Jennifer Johnston.",
-   "u": "https://www.tagesschau.de/ausland/gedenken-bondi-beach-102.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T06:15:41+00:00"
-  },
-  {
-   "t": "Explosionen in Sprengstofffabrik: Große Trauer und viele Spekulationen",
-   "s": "Nach der Explosion in der Sprengstofffabrik in Serbien stehen die Ermittler noch ganz am Anfang. Auf das zerstörte Gelände konnten sie bisher kaum vordringen. Wohl auch deshalb gibt es viele Spekulationen zur Unglücksursache. Von Oliver Soos.",
-   "u": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-tote-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T05:43:54+00:00"
-  },
-  {
-   "t": "G20 in Miami - Trumps etwas anderer Gipfel",
-   "s": "In der Nähe von Miami beginnt heute der G20-Gipfel. US-Präsident Trump lädt in sein Golfresort Doral ein. Inhaltlich setzen die USA andere Schwerpunkte als die Gastgeber der Vorjahre. Von Nina Barth.",
-   "u": "https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T04:28:04+00:00"
   }
  ]
 }
