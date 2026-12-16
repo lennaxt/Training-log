@@ -1,7 +1,77 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-16T09:30:07+00:00",
+ "updated": "2026-12-16T22:38:22+00:00",
  "items": [
+  {
+   "t": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
+   "s": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
+   "u": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T20:32:23+00:00"
+  },
+  {
+   "t": "Marktbericht: Wo bleibt die Weihnachtsrally?",
+   "s": "Zins- und KI-Sorgen drücken weiter auf die Stimmung am Aktienmarkt. Eine Weihnachtsrally ist damit weiter nicht in Sicht. Der DAX fiel vor dem morgigen Zinsentscheid der EZB weiter zurück.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T17:15:11+00:00"
+  },
+  {
+   "t": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
+   "s": "Jahrelang wurde verhandelt, im Januar gab es die Einigung, nun steht die Unterschrift auf dem Papier: Die EU und Indien unterzeichneten ein Freihandelsabkommen. Was regelt es? Und wie eng sind die gegenseitigen Handelsbeziehungen bislang?",
+   "u": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T16:07:31+00:00"
+  },
+  {
+   "t": "EU und Indien unterzeichnen Freihandelsabkommen",
+   "s": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faißt.",
+   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T15:27:13+00:00"
+  },
+  {
+   "t": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
+   "s": "Die Bundesregierung will enge Grenzen für mögliche Vergesellschaftungen von Wohnraum setzen. Nun hat sich das Kabinett auf Eckpunkte geeinigt. Die Immobilienwirtschaft begrüßt die Pläne - und drängt auf schnelle Umsetzung.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T14:02:51+00:00"
+  },
+  {
+   "t": "Reiche verstärkt Gasvorsorge für den Winter",
+   "s": "Die Gasspeicher sind derzeit vergleichsweise wenig gefüllt. Wirtschaftsministerin Reiche will die Gasversorgung mit Blick auf den Winter nun zusätzlich absichern. Es gebe aber keinen Grund zur Sorge, sagte die CDU-Politikerin.",
+   "u": "https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T13:16:05+00:00"
+  },
+  {
+   "t": "Marktbericht: EZB vor weiterer Zinserhöhung",
+   "s": "Die Märkte rechnen am Donnerstag wegen der hohen Inflation fest mit der dritten Zinserhöhung der EZB in diesem Jahr. Aber ist damit auch der Zinsgipfel erreicht? Es bleibt viel Verunsicherung.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T13:04:58+00:00"
+  },
+  {
+   "t": "Pensionen im Öffentlichen Dienst steigen um 4,7 Prozent",
+   "s": "Die Pensionen im Öffentlichen Dienst sind in diesem Jahr gestiegen. Das durchschnittliche Ruhegehalt war rund 4,7 Prozent höher als vor Jahresfrist. Zugleich stieg die Zahl von Ruheständlern im Staatsdienst.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T12:21:52+00:00"
+  },
+  {
+   "t": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden",
+   "s": "Die britische Regierung hat Änderungen bei der Finanzierung der öffentlich-rechtlichen Rundfunkanstalt BBC angekündigt. Künftig soll jeder Haushalt im Vereinigten Königreich einen Beitrag zahlen.",
+   "u": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T11:59:54+00:00"
+  },
+  {
+   "t": "Gender Pay Gap 2026 leicht verringert",
+   "s": "Die sogenannte Gender Pay Gap ist 2026 etwas kleiner geworden. Im unteren Lohnsegment ist der Abstand gering, während bei den Spitzenposten Frauen im Schnitt deutlich weniger verdienen als Männer.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/gender-pay-gap-gesunken-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T11:05:05+00:00"
+  },
   {
    "t": "Update Wirtschaft vom 16.12.2026",
    "s": "Update Wirtschaft vom 16.12.2026",
@@ -22,13 +92,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html",
    "q": "Tagesschau",
    "d": "2026-12-16T07:31:18+00:00"
-  },
-  {
-   "t": "Marktbericht: DAX schwächer erwartet",
-   "s": "Die Marke von 25.000 Punkten im DAX könnte heute wackeln. Schwache Vorgaben von der Wall Street lassen zu Handelsbeginn Kursverluste erwarten. Neben den KI-Sorgen spielen auch Zinssorgen eine Rolle.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T06:37:45+00:00"
   },
   {
    "t": "Wirtschaft vor acht vom 15.12.2026",
@@ -106,69 +169,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
    "q": "Tagesschau",
    "d": "2026-12-14T19:15:41+00:00"
-  },
-  {
-   "t": "Frühstartrente: Altersvorsorge ab dem Kindesalter",
-   "s": "Die Frühstartrente kommt: Kindern ab sechs Jahren will der Staat monatlich zehn Euro für die Altersvorsorge zahlen. Die Förderung soll auch den Umgang mit Aktien vermitteln – und die Rente zukunftsfester machen.",
-   "u": "https://www.deutschlandfunk.de/fruehstartrente-altersvorsorge-2027-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-10T15:16:00+00:00"
-  },
-  {
-   "t": "Wasserstoff aus der Erde: Neue Hoffnung für die Energiewende?",
-   "s": "Wasserstoff klimafreundlich herzustellen ist teuer und energieaufwendig. Im Erdinneren könnten sich gewaltige Mengen natürlichen Wasserstoffs befinden. Wie lässt er sich fördern und was könnte er zur Energiewende beitragen?",
-   "u": "https://www.deutschlandfunk.de/natuerlicher-wasserstoff-energiewende-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-10T13:53:00+00:00"
-  },
-  {
-   "t": "Was ist uns die Natur wert?",
-   "s": "Ohne Bestäubung, sauberes Wasser und fruchtbare Böden ginge vielen Unternehmen das Geschäft aus. Trotzdem tauchen diese Leistungen der Natur in keiner Bilanz auf. Sollten sie einen Preis bekommen?",
-   "u": "https://www.deutschlandfunk.de/natur-umweltschutz-biodiversitaet-zertifikate-wirtschaft-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-06T13:42:00+00:00"
-  },
-  {
-   "t": "Die tragbare Mine",
-   "s": "Altbatterien gelten als \"Urban Mine\": eine wertvolle Rohstoffquelle. In ihnen stecken wertvolle Metalle, die sich recyceln lassen. Eine neue Studie zeigt jedoch, dass dieses Potenzial bislang nur unzureichend genutzt wird.Von Jonas Kyora",
-   "u": "https://www.deutschlandfunk.de/altbatterien-recycling-urban-mining-kreislaufwirtschaft-un-studie-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-05T08:42:00+00:00"
-  },
-  {
-   "t": "Ford, Opel, VW: Was Regionen bleibt, wenn das Werk schließt",
-   "s": "Ford beendet nach fast 100 Jahren die Produktion in Köln. Was wird aus einer Region, wenn der Autobauer die Bänder stoppt? Antworten lassen sich am ehemalige Opel-Standort Bochum und in der \"VW-Stadt\" Zwickau finden.",
-   "u": "https://www.deutschlandfunk.de/ford-koeln-autoindustrie-werksschliessung-vw-zwickau-opel-bochum-strukturwandel-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-02T17:39:00+00:00"
-  },
-  {
-   "t": "Hype um Anthropic und Co: Platzt die KI-Blase?",
-   "s": "Gewaltige Kosten, riskante Finanzierung, Billig-Konkurrenz aus China: Wie stabil ist der Boom US-amerikanischer KI-Firmen? Ökonomen sind sich uneins.",
-   "u": "https://www.deutschlandfunk.de/ki-blase-anthropic-openai-aktien-risiko-wirtschaft-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-11-26T15:09:00+00:00"
-  },
-  {
-   "t": "Lehrstellen bleiben frei – und trotzdem finden Jugendliche keinen Platz",
-   "s": "Zehntausende Ausbildungsplätze bleiben unbesetzt, während ebenso viele junge Menschen keine Stelle finden. Warum kommen Betriebe und Bewerber nicht zusammen?",
-   "u": "https://www.deutschlandfunk.de/lehrstellen-frei-jugendliche-finden-keinen-ausbildungsplatz-mismatch-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-11-24T12:50:00+00:00"
-  },
-  {
-   "t": "Rückkehr von Nvidia-Chef – Vertane Chance für einen Neuanfang",
-   "s": "Die Rückkehr von Jensen Huang an die Spitze des Chipherstellers Nvidia zeigt, dass der Verhaltenskodex zwar für die Beschäftigten, nicht aber für den Mann an der Spitze gilt. Die Chance für einen Neuanfang ohne Personenkult ist damit vertan.Von Mischa Ehrhardt",
-   "u": "https://www.deutschlandfunk.de/kommentar-nvidia-chef-rueckkehr-vertane-chance-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-11-24T11:10:00+00:00"
-  },
-  {
-   "t": "Wie Tabaklobby und Politik ums Rauchen ringen",
-   "s": "Wenige Branchen vertreten ihre Interessen wohl so robust wie die Tabakindustrie. Kritiker werfen ihr aggressives Lobbying vor. Doch nicht nur in Deutschland gibt es Konflikte um die Eindämmung der Nikotinabhängigkeit.",
-   "u": "https://www.deutschlandfunk.de/tabaklobby-vapes-zigaretten-streeck-tabaksteuer-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-11-23T11:43:00+00:00"
   }
  ]
 }

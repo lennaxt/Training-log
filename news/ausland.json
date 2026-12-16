@@ -1,13 +1,55 @@
 {
  "name": "Ausland",
- "updated": "2026-12-16T09:30:06+00:00",
+ "updated": "2026-12-16T22:38:21+00:00",
  "items": [
   {
-   "t": "Russland: Wie Putin in Kaliningrad eine Drohkulisse aufbaut",
-   "s": "Die Exklave Kaliningrad ist für Russland von großer strategischer Bedeutung. Präsident Putin behauptet, der Westen wolle sie Russland entreißen - und kündigt an, dort das Militär zu verstärken. Vor Ort zeigen sich die Menschen verunsichert. Von S. Laack.",
-   "u": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html",
+   "t": "UN-Soldaten bei israelischem Beschuss getötet",
+   "s": "In Syrien sind zwei UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor.",
+   "u": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-16T08:27:43+00:00"
+   "d": "2026-12-16T19:32:00+00:00"
+  },
+  {
+   "t": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
+   "s": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T18:37:22+00:00"
+  },
+  {
+   "t": "Streit über Gedenkfeier für Holocaust-Überlebende Kolinka",
+   "s": "Frankreich ehrt die verstorbene Holocaust-Zeitzeugin Ginette Kolinka am Donnerstag mit einer Gedenkfeier. Doch dass auch Vertreter des rechtsnationalen Rassemblement National eingeladen sind, empört ihre Familie. Von Julia Borutta.",
+   "u": "https://www.tagesschau.de/ausland/europa/holocaust-ueberlebende-feier-frankreich-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T17:43:45+00:00"
+  },
+  {
+   "t": "Ukraine und Russland setzen Gefangenenaustausch fort",
+   "s": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T13:57:27+00:00"
+  },
+  {
+   "t": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden",
+   "s": "Die britische Regierung hat Änderungen bei der Finanzierung der öffentlich-rechtlichen Rundfunkanstalt BBC angekündigt. Künftig soll jeder Haushalt im Vereinigten Königreich einen Beitrag zahlen.",
+   "u": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T11:59:54+00:00"
+  },
+  {
+   "t": "Zahl der Todesopfer nach Explosion in indischer Kohlemine steigt",
+   "s": "Durch eine schwere Explosion in einer Kohlemine wurden in Indien etwa 50 Bergleute verschüttet. Die Zahl der Todesopfer ist mittlerweile auf mindestens 18 gestiegen. Erste Kritik an möglichen Sicherheitsmängeln wird laut.",
+   "u": "https://www.tagesschau.de/ausland/asien/indien-explosion-kohlemine-todesopfer-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T11:00:01+00:00"
+  },
+  {
+   "t": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
+   "s": "Eine russische Firma soll mit Hilfe von KI junge Männer aus Simbabwe und Ecuador mit falschen Jobangeboten geködert und in den Ukraine-Krieg geschickt haben. Anthropic, OpenAI und Meta wollen das Programm aufgedeckt haben. Von G. Biesinger.",
+   "u": "https://www.tagesschau.de/ausland/amerika/us-tech-desinformationskampagne-russland-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T09:54:19+00:00"
   },
   {
    "t": "Wie der Rundfunk in der Slowakei zum Sprachrohr der Regierung wurde",
@@ -38,8 +80,8 @@
    "d": "2026-12-16T06:42:07+00:00"
   },
   {
-   "t": "USA: ICE-Beamter angeklagt, der tödliche Schüsse auf Alex Pretti abgab",
-   "s": "Ein Krankenpfleger, der nach zehn Schüssen stirbt. Der Fall von Alex Pretti hatte vor knapp einem Jahr in den USA Entsetzen ausgelöst - und eine Debatte über die ICE-Einsätze angestoßen. Nun wurde einer der Beamten angeklagt. Von C. Kühntopp.",
+   "t": "US-Beamter nach tödlichen Schüssen auf Alex Pretti angeklagt",
+   "s": "Ein Krankenpfleger, der nach zehn Schüssen stirbt. Der Fall von Alex Pretti hatte vor knapp einem Jahr in den USA Entsetzen ausgelöst - und eine Debatte über die ICE-Einsätze angestoßen. Nun wurde ein Grenzschutzbeamter angeklagt. Von C. Kühntopp.",
    "u": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html",
    "q": "Tagesschau",
    "d": "2026-12-16T03:55:34+00:00"
@@ -127,48 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html",
    "q": "Tagesschau",
    "d": "2026-12-15T04:05:18+00:00"
-  },
-  {
-   "t": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?",
-   "s": "Während die EU-Staaten noch nach einer gemeinsamen Position suchen, will sich das EU-Parlament heute festlegen: Die Abgeordneten entscheiden über ihre Position bei der Abkehr vom \"Verbrenner-Aus\". Von Sarah López.",
-   "u": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-104.html",
-   "q": "Tagesschau",
-   "d": "2026-12-15T02:42:52+00:00"
-  },
-  {
-   "t": "USA drohen Kuba erneut und bieten Führung Exil in der Türkei an",
-   "s": "Die USA drohen einem Bericht zufolge mit einer Intervention in Kuba und drängen zugleich die Spitze des sozialistischen Staates ins Exil. Davon lässt sich Havanna angeblich wenig beeindrucken. Von Jenny Barke.",
-   "u": "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-15T00:55:31+00:00"
-  },
-  {
-   "t": "Prozessauftakt zu geplanten Anschlägen auf Synagogen in Köln und Malmö",
-   "s": "In der schwedischen Hauptstadt Stockholm beginnt heute ein Terrorprozess mit Verbindungen nach Deutschland. Der Angeklagte soll unter anderem Anschläge auf Synagogen in Köln und Malmö geplant haben. Von Jana Sinram.",
-   "u": "https://www.tagesschau.de/ausland/prozessauftakt-geplante-anschlaege-koeln-malmoe-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T23:33:22+00:00"
-  },
-  {
-   "t": "Indigenen-Anführer Raoni Metuktire: Der Hüter des Amazonas ist tot",
-   "s": "Sein Engagement für den Regenwald machte ihn weltbekannt. Indigenen-Anführer Raoni Metuktire traf Päpste, Monarchen und legte sich mit manchem Politiker an. Nun starb er im Alter von 94 Jahren.",
-   "u": "https://www.tagesschau.de/ausland/amerika/brasilien-metuktire-amazonas-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T20:17:57+00:00"
-  },
-  {
-   "t": "Nach Explosionen in Serbien: Große Hilfsbereitschaft, doch die Fragen bleiben",
-   "s": "Die Lager sind voll und viele spenden Blut - die Hilfsbereitschaft nach der Explosion in einer Sprengstofffabrik in Serbien ist weiterhin groß. Doch die Menschen stellen Fragen. Von Silke Hahne.",
-   "u": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hilfsbereitschaft-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T17:56:55+00:00"
-  },
-  {
-   "t": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
-   "s": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh.",
-   "u": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T17:24:56+00:00"
   }
  ]
 }
