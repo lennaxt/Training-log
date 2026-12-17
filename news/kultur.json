@@ -1,7 +1,14 @@
 {
  "name": "Kultur",
- "updated": "2026-12-16T22:38:25+00:00",
+ "updated": "2026-12-17T09:52:53+00:00",
  "items": [
+  {
+   "t": "Epstein-Akten: Trump legt Veto gegen Gesetz zur Aufarbeitung ein",
+   "s": "Vor einem Jahr unterschrieb Trump unter Druck ein Gesetz zur Freigabe der Epstein-Akten. Einem neuen Gesetz zur Aufarbeitung schiebt er nun einen Riegel vor.",
+   "u": "https://taz.de/Epstein-Akten/!6239288/",
+   "q": "taz",
+   "d": "2026-12-17T07:03:00+00:00"
+  },
   {
    "t": "Eskalation nach Abschiebe-Razzia: US-Grenzbeamter wegen tödlichen Schüssen angeklagt",
    "s": "Ein Mitarbeiter der U.S. Border Patrol wird wegen Totschlags angeklagt. Er hatte bei einer Abschiebe-Razzia einen Krankenpfleger erschossen.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/EU-Mercosur-Abkommen-und-Paraguay/!6233290/",
    "q": "taz",
    "d": "2026-12-08T18:00:00+00:00"
-  },
-  {
-   "t": "Haushaltsstreit in den USA: Washington vor Regierungsstillstand",
-   "s": "US-Präsident Donald Trump droht den Demokraten mit dem Stopp der Ukraine-Hilfen und Truppenabzügen aus Europa und Asien. Ohne Einigung droht ein Shutdown.",
-   "u": "https://taz.de/Haushaltsstreit-in-den-USA/!6237011/",
-   "q": "taz",
-   "d": "2026-12-08T17:21:00+00:00"
   }
  ]
 }

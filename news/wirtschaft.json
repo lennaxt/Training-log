@@ -1,20 +1,62 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-16T22:38:22+00:00",
+ "updated": "2026-12-17T09:52:46+00:00",
  "items": [
+  {
+   "t": "Reformpaket für mehr Mieterschutz: Bundestag verschärft Mietrecht",
+   "s": "Der Bundestag hat ein Reformpaket für einen besseren Mieterschutz beschlossen. Vorgesehen sind etwa strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möbilierter Wohnungen.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T09:37:40+00:00"
+  },
+  {
+   "t": "Update Wirtschaft vom 17.12.2026",
+   "s": "Update Wirtschaft vom 17.12.2026",
+   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1702848.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T08:56:18+00:00"
+  },
+  {
+   "t": "Marktbericht: Gute Vorgaben für den DAX von der Wall Street",
+   "s": "Die Halbleiterbranche bestimmt weiter das Börsengeschehen. Gute Prognosen und neue Kooperationen haben in den USA zu einer Erholung der wichtigen Indizes geführt. Das verspricht Auftrieb für den DAX.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T06:47:59+00:00"
+  },
+  {
+   "t": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
+   "s": "Was in Köln angekündigt wurde, ist in Saarlouis Realität: Dort hat Ford vor einem Jahr die Autoproduktion eingestellt. Welche Folgen hat das für den Arbeitsmarkt und für die Stadt? Von Jimmy Both und Lars Ohlinger.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-saarlouis-120.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T05:58:00+00:00"
+  },
+  {
+   "t": "Missbrauch von Kassenleistungen: Teure Geschenke",
+   "s": "Dubiose Firmen schicken Bettauflagen und andere Hilfsmittel an Pflegebedürftige - auf Kosten der Krankenkassen. Das Modell lädt ein zum Betrug. Nach Recherchen von NDR, WDR und SZ zahlen die Kassen dafür in diesem Jahr rund 720 Millionen Euro.",
+   "u": "https://www.tagesschau.de/investigativ/ndr-wdr/pflegeboxen-krankenkassen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T05:00:47+00:00"
+  },
+  {
+   "t": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
+   "s": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina Schreiber.",
+   "u": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T05:00:28+00:00"
+  },
+  {
+   "t": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
+   "s": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde.",
+   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-16T23:29:23+00:00"
+  },
   {
    "t": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
    "s": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
    "u": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
    "q": "Tagesschau",
    "d": "2026-12-16T20:32:23+00:00"
-  },
-  {
-   "t": "Marktbericht: Wo bleibt die Weihnachtsrally?",
-   "s": "Zins- und KI-Sorgen drücken weiter auf die Stimmung am Aktienmarkt. Eine Weihnachtsrally ist damit weiter nicht in Sicht. Der DAX fiel vor dem morgigen Zinsentscheid der EZB weiter zurück.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T17:15:11+00:00"
   },
   {
    "t": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
@@ -73,13 +115,6 @@
    "d": "2026-12-16T11:05:05+00:00"
   },
   {
-   "t": "Update Wirtschaft vom 16.12.2026",
-   "s": "Update Wirtschaft vom 16.12.2026",
-   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1702112.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T09:16:27+00:00"
-  },
-  {
    "t": "Nvidia-Chef Huang räumt Berichten zufolge weitere Affären ein",
    "s": "Nvidia-Chef Jensen Huang soll laut Medienberichten vor dem US-Geheimdienst-Ausschuss weitere Affären eingeräumt haben. US-Präsident Trump sagte, die Situation habe der amerikanischen Wirtschaft geschadet.",
    "u": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-weitere-affaeren-100.html",
@@ -129,46 +164,11 @@
    "d": "2026-12-15T13:17:00+00:00"
   },
   {
-   "t": "EU gibt grünes Licht für Teslas Fahrassistenten frei",
-   "s": "Die EU ebnet den Weg für eine Genehmigung des Tesla-Assistenten für teilautonomes Fahren. Vertreter der 27 Mitgliedstaaten stimmten in Brüssel dafür. Doch es bleiben Fragen zur Sicherheit der Technologie.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-15T13:02:35+00:00"
-  },
-  {
-   "t": "Saturn verschwindet aus Innenstädten - Marke soll bleiben",
-   "s": "Bis auf eine Filiale schließen die restlichen Standorte der Elektronikmarktkette Saturn. Nach der Übernahme durch einen chinesischen Händler sind weitere Veränderungen bei dem Unternehmen zu erwarten, zu dem auch MediaMarkt gehört.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-15T10:19:02+00:00"
-  },
-  {
    "t": "\"Hidden Champions\" an der Börse - das Beispiel Symrise",
    "s": "Die \"heimlichen\" Weltmarktführer unter den deutschen Firmen gelten als Rückgrat der Wirtschaft. Meist sind sie mittelständisch geprägt, doch einige von ihnen findet man auch an der Börse. Von Bianca von der Au.",
    "u": "https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html",
    "q": "Tagesschau",
    "d": "2026-12-15T07:49:24+00:00"
-  },
-  {
-   "t": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?",
-   "s": "Während die EU-Staaten noch nach einer gemeinsamen Position suchen, will sich das EU-Parlament heute festlegen: Die Abgeordneten entscheiden über ihre Position bei der Abkehr vom \"Verbrenner-Aus\". Von Sarah López.",
-   "u": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-104.html",
-   "q": "Tagesschau",
-   "d": "2026-12-15T02:42:52+00:00"
-  },
-  {
-   "t": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
-   "s": "Basstölpel statt Beethoven: Die Europäische Zentralbank hat die Motivserie bekannt gegeben, die bald die Euro-Banknoten zieren soll. Zuvor hatten fast zehn Millionen Menschen über die neuen Geldscheine abgestimmt.",
-   "u": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T19:15:41+00:00"
-  },
-  {
-   "t": "Bilderstrecke: Die neuen Euro-Geldscheine mit Vögeln im Überblick",
-   "s": "Im Wettbewerb um das Design der dritten Euro-Banknotenserie hat sich der Entwurf des deutschen Ateliers Goppel-Toperngpong zum Thema \"Flüsse und Vögel\" durchgesetzt. Die neuen Scheine im Überblick.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T19:15:41+00:00"
   }
  ]
 }

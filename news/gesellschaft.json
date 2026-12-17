@@ -1,7 +1,14 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-16T22:38:25+00:00",
+ "updated": "2026-12-17T09:52:52+00:00",
  "items": [
+  {
+   "t": "+++ Nachrichten im Ukraine-Krieg +++: EU will Beitrittsverhandlung mit Ukraine voranbringen",
+   "s": "Die EU macht Tempo bei den Beitrittsverhandlungen mit der Ukraine. Über die weitere finanzielle Unterstützung soll im Januar diskutiert werden.",
+   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6239290/",
+   "q": "taz",
+   "d": "2026-12-17T08:02:00+00:00"
+  },
   {
    "t": "Russlands Erdölförderung: Die Tankstelle der Welt trocknet aus",
    "s": "Einst führte die Russische Föderation die Liste globaler Erdölexporteure an. Doch das Ende dieses Wirtschaftsmodells zeichnet sich ab. Was ist da los?",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Explosion-in-Serbien/!6238085/",
    "q": "taz",
    "d": "2026-12-13T08:53:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Ukraine-Krieg +++: Videoschalte mit Putin bei G20",
-   "s": "Eigentlich wollte der US-Präsident Kremlchef Putin sogar vor Ort in Miami dabeihaben. Dieser sagte ab. Nun soll sich Putin wohl zumindest zuschalten.",
-   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6238073/",
-   "q": "taz",
-   "d": "2026-12-13T08:37:00+00:00"
   }
  ]
 }

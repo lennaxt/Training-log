@@ -1,7 +1,140 @@
 {
  "name": "Inland",
- "updated": "2026-12-16T22:38:21+00:00",
+ "updated": "2026-12-17T09:52:45+00:00",
  "items": [
+  {
+   "t": "Offener Brief für ein AfD-Verbot: „Tun Sie es jetzt, solange es noch geht“",
+   "s": "Hape Kerkeling, Luisa Neubauer und über 100 weitere Prominente fordern die sofortige Vorbereitung eines AfD-Verbots. Der Bundesrat stimmt am Freitag ab.",
+   "u": "https://taz.de/Offener-Brief-fuer-ein-AfD-Verbot/!6239311/",
+   "q": "taz",
+   "d": "2026-12-17T09:45:00+00:00"
+  },
+  {
+   "t": "Erhebung des Statistischen Bundesamts: Zahl der Pflegebedürftigen deutlich gestiegen",
+   "s": "Zum Jahresende 2025 waren rund 6,4 Millionen Menschen in Deutschland pflegebedürftig. Viele von ihnen wurden zu Hause versorgt.",
+   "u": "https://taz.de/Zahl-der-Pflegebeduerftigen-deutlich-gestiegen/!6239319/",
+   "q": "taz",
+   "d": "2026-12-17T09:41:00+00:00"
+  },
+  {
+   "t": "Reformpaket für mehr Mieterschutz: Bundestag verschärft Mietrecht",
+   "s": "Der Bundestag hat ein Reformpaket für einen besseren Mieterschutz beschlossen. Vorgesehen sind etwa strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möbilierter Wohnungen.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T09:37:40+00:00"
+  },
+  {
+   "t": "Zahl der Pflegebedürftigen laut Statistischem Bundesamt stark gestiegen",
+   "s": "In Deutschland waren laut Statistischem Bundesamt Ende 2025 etwa 6,4 Millionen Menschen auf Pflege angewiesen - mehr als doppelt so viel wie noch 2015. Die neue Pflegereform könnte die Zahl jedoch wieder sinken lassen.",
+   "u": "https://www.tagesschau.de/inland/gesellschaft/pflegebeduerftige-anzahl-gestiegen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T09:34:13+00:00"
+  },
+  {
+   "t": "Schwesig stellt sich hinter Koalition und Kanzler",
+   "s": "Als Ministerpräsidentin hat Schwesig wiederholt Kritik an der Bundesregierung und Kanzler Merz geübt. Als voraussichtlich künftige SPD-Chefin bekennt sie sich nun zur Koalition - und kritisiert öffentlich ausgetragene Debatten.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T09:08:27+00:00"
+  },
+  {
+   "t": "Urteil im Maut-Prozess: Scheuer wegen Falschaussage verurteilt",
+   "s": "Andreas Scheuer ist zu einer Bewährungsstrafe verurteilt worden. Nach Überzeugung des Gerichts hat er zur gescheiterten Pkw-Maut falsche Aussagen gemacht.",
+   "u": "https://taz.de/Urteil-im-Maut-Prozess/!6239313/",
+   "q": "taz",
+   "d": "2026-12-17T09:00:00+00:00"
+  },
+  {
+   "t": "Nach dem Sturz des Assad-Regimes: BAMF will Schutzstatus von Syrern strenger prüfen",
+   "s": "Rund eine Million Menschen aus Syrien leben in Deutschland. Sie flohen vor dem Bürgerkrieg unter Assad. Einem Teil droht nun womöglich die Abschiebung.",
+   "u": "https://taz.de/Nach-dem-Sturz-des-Assad-Regimes/!6239299/",
+   "q": "taz",
+   "d": "2026-12-17T08:28:00+00:00"
+  },
+  {
+   "t": "Haushaltskürzungen in Sachsen-Anhalt: Frauenhäuser vorerst sicher",
+   "s": "Zuletzt drohte Ministerpräsident Ulrich Siegmund (AfD), Gelder für Frauenhäuser einzukürzen. Nun hat er die Finanzierung trotz Haushaltssperre zugesagt.",
+   "u": "https://taz.de/Haushaltskuerzungen-in-Sachsen-Anhalt/!6239291/",
+   "q": "taz",
+   "d": "2026-12-17T08:25:00+00:00"
+  },
+  {
+   "t": "Bildungsministerkonferenz in Berlin: Abwarten, was die AfD überhaupt hinbekommt",
+   "s": "An diesem Donnerstag treffen sich die Bildungsminister:innen, nun ist ein AfD-Politiker unter ihnen. Wie gehen sie mit dessen rechtsextremen Plänen um?",
+   "u": "https://taz.de/Bildungsministerkonferenz-in-Berlin/!6239006/",
+   "q": "taz",
+   "d": "2026-12-17T08:22:00+00:00"
+  },
+  {
+   "t": "+++ Nachrichten im Ukraine-Krieg +++: EU will Beitrittsverhandlung mit Ukraine voranbringen",
+   "s": "Die EU macht Tempo bei den Beitrittsverhandlungen mit der Ukraine. Über die weitere finanzielle Unterstützung soll im Januar diskutiert werden.",
+   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6239290/",
+   "q": "taz",
+   "d": "2026-12-17T08:02:00+00:00"
+  },
+  {
+   "t": "Heil für Co-Vorsitz der SPD nominiert: SPD soll führende Kraft der Mitte werden",
+   "s": "Nach langem Ringen steht fest: Manuela Schwesig und Hubertus Heil sollen die SPD aus der Krise führen. Die Messlatte legt Schwesig schon mal hoch.",
+   "u": "https://taz.de/Heil-fuer-Ko-Vorsitz-der-SPD-nominiert/!6239292/",
+   "q": "taz",
+   "d": "2026-12-17T08:00:00+00:00"
+  },
+  {
+   "t": "Was kann die AfD in der Bildungspolitik in Sachsen-Anhalt ändern?",
+   "s": "Mehr Bismarck, weniger Hitler; Inklusion abschaffen und Unterricht zu Hause. In Sachen Bildungspolitik hat die AfD in Sachsen-Anhalt viele Pläne. Doch nicht alle sind rechtlich umsetzbar. Von Max Bauer und Alexandra Tadey.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-bildung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T07:27:17+00:00"
+  },
+  {
+   "t": "Grüne Sziborra-Seidlitz: \"Die AfD will unseren Verfassungsstaat zerstören\"",
+   "s": "Die Grünen in Sachsen-Anhalt lehnen eine Zusammenarbeit mit der AfD-Landesregierung strikt ab. Die Fraktionsvorsitzende Susan Sziborra-Seidlitz betont, auch eine demokratische Wahl mache Demokratiefeinde nicht zu Demokraten.Heinlein, Stefan",
+   "u": "https://www.deutschlandfunk.de/int-susan-sziborra-seidlitz-gruene-zum-umgang-mit-der-afd-in-sachsen-anhalt-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-17T07:12:28+00:00"
+  },
+  {
+   "t": "Epstein-Akten: Trump legt Veto gegen Gesetz zur Aufarbeitung ein",
+   "s": "Vor einem Jahr unterschrieb Trump unter Druck ein Gesetz zur Freigabe der Epstein-Akten. Einem neuen Gesetz zur Aufarbeitung schiebt er nun einen Riegel vor.",
+   "u": "https://taz.de/Epstein-Akten/!6239288/",
+   "q": "taz",
+   "d": "2026-12-17T07:03:00+00:00"
+  },
+  {
+   "t": "11KM-Podcast: AfD und Hells Angels: Wie tief sind die Verbindungen?",
+   "s": "Was machen führende Mitglieder der Hells Angels auf einer AfD-Wahlparty? Und welche Überschneidungen gibt es zwischen den Rockern und der gewaltbereiten Neonazi-Szene? Der Podcast 11KM sucht Antworten.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-hells-angels-afd-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T06:41:35+00:00"
+  },
+  {
+   "t": "Doppelspitze - Schwesig und Heil sollen die SPD aus der Krise führen",
+   "s": "Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig und der frühere Bundesarbeitsminister Heil kandidieren gemeinsam für den SPD-Parteivorsitz. Jochen Ott, SPD-Fraktionschef in NRW, will trotz Vorbehalten gegenüber Heil die Doppelspitze unterstützen.Heinlein, Stefan",
+   "u": "https://www.deutschlandfunk.de/interview-jochen-ott-spd-zur-besetzung-des-parteivorstandes-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-17T06:18:53+00:00"
+  },
+  {
+   "t": "Identitäre Bewegung: Das Spendennetzwerk des Martin Sellner",
+   "s": "Der „Remigrations“-Vordenker Martin Sellner unterhält ein lukratives Spendennetzwerk. Wer steckt hinter den Finanzströmen?",
+   "u": "https://taz.de/Identitaere-Bewegung/!6239206/",
+   "q": "taz",
+   "d": "2026-12-17T06:05:00+00:00"
+  },
+  {
+   "t": "Bundeswehr - Wenn Reservisten nicht mehr Nein sagen können",
+   "s": "Die Bundeswehr braucht mehr Reservisten. Deshalb will die Bundesregierung mit dem Reservestärkungsgesetz deren Verfügbarkeit erhöhen. Bastian Ernst (CDU) vom Reservistenverband verteidigt das Gesetz gegen Kritik.Heinlein, Stefan",
+   "u": "https://www.deutschlandfunk.de/bastian-ernst-cdu-reservistenverband-zum-reservestaerkungsgesetz-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-17T05:49:31+00:00"
+  },
+  {
+   "t": "Frauen und Familien: Regierung will mehr Syrern den Schutz aberkennen",
+   "s": "Die Bundesregierung hatte eine \"Migrationswende\" angekündigt. Nun soll auch künftig der Schutzstatus von syrischen Frauen und Familien überprüft werden - für Menschen, die teilweise seit mehr als zehn Jahren hier leben. Von I. Schayani und S. Govedarica.",
+   "u": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T04:05:54+00:00"
+  },
   {
    "t": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
    "s": "Der Vorschlag für die neue SPD-Führung steht: Nach Manuela Schwesig nominierten SPD-Präsidium und Vorstand auch Ex-Arbeitsminister Hubertus Heil einstimmig für die künftige Doppelspitze. Über die Neuaufstellung entscheidet ein Bundesparteitag Mitte Januar.",
@@ -36,139 +169,6 @@
    "u": "https://taz.de/Kriegsgefangene/!6239272/",
    "q": "taz",
    "d": "2026-12-16T18:20:00+00:00"
-  },
-  {
-   "t": "Kündigung der Medienstaatsverträge: Wer ist hier schlecht informiert?",
-   "s": "Die AfD-Regierung will die Verträge kündigen, die die öffentlich-rechtlichen Medien in Sachsen-Anhalt regeln. Das wird teuer, mahnt die Opposition.",
-   "u": "https://taz.de/Kuendigung-der-Medienstaatsvertraege-in-Sachsen-Anhalt-Das-ist-alles-nicht-durchdacht/!6239212/",
-   "q": "taz",
-   "d": "2026-12-16T18:13:00+00:00"
-  },
-  {
-   "t": "Korruptionsverfahren in Spanien: Ex-Innenminister muss 12 Jahre in Haft",
-   "s": "In Spanien wurde Jorge Fernández Díaz von der konservativen PP verurteilt. Er hatte mithilfe einer Polizeieinheit in einem Korruptionsfall Beweise vernichtet.",
-   "u": "https://taz.de/Korruptionsverfahren-in-Spanien/!6239024/",
-   "q": "taz",
-   "d": "2026-12-16T18:07:00+00:00"
-  },
-  {
-   "t": "Nach dem G20-Gipfel: Welche Rolle hat Europa in der Welt?",
-   "s": "Als historisches Treffen bezeichnete US-Präsident Donald Trump den G20-Gipfel in seinem Golfresort in Miami. Viele Beobachter sehen das anders. Doch was hat der Gipfel den Europäern gebracht? Und wie ist nun Europas Lage in einer komplizierten Welt?Rahmlow, Axel",
-   "u": "https://www.deutschlandfunk.de/nach-dem-g20-gipfel-welche-rolle-hat-europa-in-der-welt-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-16T18:05:00+00:00"
-  },
-  {
-   "t": "Afghanistan-Aufnahmeprogramm: Weitere Familien durften einreisen",
-   "s": "Nach wie vor sind die Aufnahmeprogramme für gefährdete Menschen aus Afghanistan nicht abgeschlossen. Nun durften weitere vier Familien und eine Frau nach Deutschland einreisen. Mehrere Hundert warten weiterhin. Von Claudia Kornmeier.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T17:25:32+00:00"
-  },
-  {
-   "t": "Zukünftiger EZB-Chef Hernández de Cos: Herr über den Euro",
-   "s": "Mit Pablo Hernández de Cos übernimmt ein Spanier die Führung der Europäischen Zentralbank. Er verfolgt einen anderen Ansatz als seine Vorgängerin.",
-   "u": "https://taz.de/Neuer-EZB-Chef-Pablo-Hernandez-de-Cos-Er-verfolgt-einen-anderen-Ansatz-als-Lagarde/!6239094/",
-   "q": "taz",
-   "d": "2026-12-16T17:20:00+00:00"
-  },
-  {
-   "t": "Gefangenenaustausch mit Russland: 1.000 Gefangene und keine Feuerpause",
-   "s": "Russland und Ukraine vollziehen den bisher größten Austausch von Kriegsgefangenen. Die schweren russischen Angriffe auf die Ukraine gehen weiter.",
-   "u": "https://taz.de/Gefangenenaustausch-mit-Russland/!6239052/",
-   "q": "taz",
-   "d": "2026-12-16T17:19:00+00:00"
-  },
-  {
-   "t": "SPD-Vorsitz: Mit Heil gegen die Langeweile?",
-   "s": "Er war schon Generalsekretär und Vize-Fraktionschef der SPD - jetzt soll Hubertus Heil neben Manuela Schwesig an die Parteispitze rücken. Wofür steht der Mann, der seit 1988 Mitglied der SPD ist? Von Georg Schwarte.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/hubertus-heil-spd-vorsitz-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T16:31:34+00:00"
-  },
-  {
-   "t": "Mitte-links-Bündnis: Ukraine-Hilfe entzweit Italiens Opposition",
-   "s": "Italiens PD und Fünf-Sterne-Bewegung ringen um die Haltung zu Waffenlieferungen. Der Streit prägt die Vorwahl für die gemeinsame Kandidatur bei der Präsidentschaftswahl.",
-   "u": "https://taz.de/Mitte-links-Buendnis/!6239023/",
-   "q": "taz",
-   "d": "2026-12-16T16:07:00+00:00"
-  },
-  {
-   "t": "Sachsen-Anhalt: Landtag bringt Kündigung von Medienstaatsverträgen auf den Weg",
-   "s": "Der Landtag in Sachsen-Anhalt hat grünes Licht für einen ersten Antrag zur Kündigung der Medienstaatsverträge gegeben. 43 der 82 anwesenden Abgeordneten stimmten für die Vorlage der regierenden AfD, 39 dagegen.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T16:04:23+00:00"
-  },
-  {
-   "t": "Wohnungspolitik - Verbot von Vergesellschaftung durch die Hintertür?",
-   "s": "Das Grundgesetz ermöglicht die Vergesellschaftung von Wohnraum. Bundesinnenminister Dobrindt will dafür die Hürden deutlich erhöhen. Doch wie weit darf der Bund dabei gehen? Und: Sachsen-Anhalt und die Zukunft des öffentlich-rechtlichen Rundfunks.Stephanie Rohde",
-   "u": "https://www.deutschlandfunk.de/wohnungspolitik-vergesellschaftung-rundfunkstaatsvertraege-kuendigung-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-16T16:00:00+00:00"
-  },
-  {
-   "t": "Neue SPD-Doppelspitze: Heilsbringerin will Heil",
-   "s": "Die designierte SPD-Chefin Manuela Schwesig hat sich entschieden: Ex-Arbeitsminister Hubertus Heil soll neben ihr Co-Vorsitzender der Partei werden.",
-   "u": "https://taz.de/Neue-SPD-Doppelspitze/!6238963/",
-   "q": "taz",
-   "d": "2026-12-16T15:54:00+00:00"
-  },
-  {
-   "t": "Südafrika: Allmählich verliert der ANC die Kontrolle",
-   "s": "Nach ihrer Niederlage bei den Kommunalwahlen fährt Südafrikas historische Befreiungsbewegung einen Schlingerkurs. Eine Regierungskrise rückt näher.",
-   "u": "https://taz.de/Politische-Spannungen-in-Suedafrika/!6238379/",
-   "q": "taz",
-   "d": "2026-12-16T15:26:00+00:00"
-  },
-  {
-   "t": "Kampf gegen Homosexualität in Ghana: Schwulenhatz in Endlosschleife",
-   "s": "Ghanas Parlament hat schon wieder ein Gesetz zur Kriminalisierung von Homosexualität verabschiedet. Unterschreibt es der Präsident diesmal?",
-   "u": "https://taz.de/Kampf-gegen-Homosexualitaet-in-Ghana/!6239008/",
-   "q": "taz",
-   "d": "2026-12-16T15:18:00+00:00"
-  },
-  {
-   "t": "BBC-Krise: Die TV-Gebühr wird zur britischen Bürgerpflicht",
-   "s": "Großbritanniens Labour-Regierung will die bestehende BBC-Gebühr abschaffen. An ihre Stelle soll eine Mediengebühr treten, die alle zahlen müssen.",
-   "u": "https://taz.de/Labour-will-BBC-Gebuehr-abschaffen-Dafuer-soll-eine-Mediengebuehr-kommen-die-alle-zahlen-muessen/!6239021/",
-   "q": "taz",
-   "d": "2026-12-16T15:11:00+00:00"
-  },
-  {
-   "t": "Gibt es eine „neue christliche Linke“ in den USA?",
-   "s": "Jahrelang hat die religiöse Rechte die öffentliche Wahrnehmung in den USA dominiert. Nachdem auffällig viele bekennende Christen als Kandidaten der Demokraten bei den Zwischenwahlen gewonnen haben, ist von einer neuen christlichen Linken die Rede.",
-   "u": "https://www.deutschlandfunk.de/usa-demokraten-christliche-linke-midterms-religion-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-16T14:06:00+00:00"
-  },
-  {
-   "t": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
-   "s": "Die Bundesregierung will enge Grenzen für mögliche Vergesellschaftungen von Wohnraum setzen. Nun hat sich das Kabinett auf Eckpunkte geeinigt. Die Immobilienwirtschaft begrüßt die Pläne - und drängt auf schnelle Umsetzung.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T14:02:51+00:00"
-  },
-  {
-   "t": "CDU-Staatssekretär in der AfD-Regierung: Mohrings Wohnhaus stand kurz vor Zwangsversteigerung",
-   "s": "CDU-Politiker Mike Mohring ist in Sachsen-Anhalt nun Staatssekretär im Finanzministerium. Privat drohte ihm eine Zwangsversteigerung. Er bestreitet einen Zusammenhang.",
-   "u": "https://taz.de/CDU-Staatssekretaer-in-der-AfD-Regierung/!6239122/",
-   "q": "taz",
-   "d": "2026-12-16T13:43:00+00:00"
-  },
-  {
-   "t": "Opposition in der Türkei: Die „Yeni Parti“ wird kaltgestellt",
-   "s": "Rückzüge, Austritte, Wechsel zur AKP von Staatschef Erdoğan: Die von Ex-CHP-Politikern gegründete neue Partei steht vor dem Aus. Der Druck ist zu stark.",
-   "u": "https://taz.de/Opposition-in-der-Tuerkei/!6239016/",
-   "q": "taz",
-   "d": "2026-12-16T12:44:00+00:00"
-  },
-  {
-   "t": "Bericht zur Rüstungsexportpolitik: Entfesselte Waffenlieferungen",
-   "s": "Die deutschen Rüstungsexporte sind weiter auf Rekordniveau. Der alternative Rüstungsexportbericht warnt vor der Absenkung von Kontrollstandards.",
-   "u": "https://taz.de/Bericht-zur-Ruestungsexportpolitik/!6238862/",
-   "q": "taz",
-   "d": "2026-12-16T12:36:00+00:00"
   }
  ]
 }
