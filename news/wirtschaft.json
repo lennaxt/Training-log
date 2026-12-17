@@ -1,13 +1,90 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-17T09:52:46+00:00",
+ "updated": "2026-12-17T19:45:14+00:00",
  "items": [
+  {
+   "t": "Wirtschaft vor acht vom 15.12.2026",
+   "s": "Wirtschaft vor acht vom 15.12.2026",
+   "u": "https://www.tagesschau.de/video/video-1703242.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T18:49:56+00:00"
+  },
+  {
+   "t": "BGH-Urteil: Auch Cookie-Drittanbieter können haften",
+   "s": "Cookies sind nur erlaubt, wenn Nutzer zustimmen. Oft werden sie aber nicht vom Webseitenbetreiber gesetzt, sondern von einem Drittanbieter - und ohne Einwilligung gespeichert. Diese können dafür haftbar gemacht werden, so der BGH. Von N. Vack.",
+   "u": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T17:52:20+00:00"
+  },
+  {
+   "t": "Marktbericht: DAX auf Erholungskurs",
+   "s": "Nach der erwartungsgemäßen Zinsanhebung der Europäischen Zentralbank (EZB) hat der DAX seine Gewinne gehalten. Starke Vorgaben der US-Börsen sorgten für die solide Erholung.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T17:11:04+00:00"
+  },
+  {
+   "t": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
+   "s": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina Schreiber.",
+   "u": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T15:12:55+00:00"
+  },
+  {
+   "t": "EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation",
+   "s": "Die Europäische Zentralbank erwartet eine höhere Inflation im Euroraum. Um den Preisdruck zu dämpfen, hat sie zum dritten Mal in diesem Jahr den Leitzins angehoben.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T14:40:59+00:00"
+  },
+  {
+   "t": "So schlagen Tages- und Festgeld die Inflation",
+   "s": "Banken geben die höheren Leitzinsen zunehmend an Verbraucher weiter. Tages- und Festgeldzinsen sind so hoch wie lange nicht. Es gilt aber einiges zu beachten. Von Christian Sachsinger.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T13:36:49+00:00"
+  },
+  {
+   "t": "2026 sind laut IW weniger Wohnungen neu gebaut worden.",
+   "s": "Die Zahl der neu gebauten Wohnungen dürfte dieses Jahr unter 200.000 sinken, trotz mehr Baugenehmigungen. Dass weniger gebaut wurde, hat verschiedene Gründe. Die gestiegenen Bauzinsen sind nur einer davon.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-wohnungen-bauen-zinsen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T13:01:17+00:00"
+  },
   {
    "t": "Reformpaket für mehr Mieterschutz: Bundestag verschärft Mietrecht",
    "s": "Der Bundestag hat ein Reformpaket für einen besseren Mieterschutz beschlossen. Vorgesehen sind etwa strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möbilierter Wohnungen.",
    "u": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-17T09:37:40+00:00"
+   "d": "2026-12-17T12:52:34+00:00"
+  },
+  {
+   "t": "Bundestag beschließt Beschleunigung des Glasfaserausbaus",
+   "s": "Schnelleres Internet für Deutschland: Der Bundestag hat eine Reform beschlossen, die den Ausbau von Glasfaser und Mobilfunk beschleunigen soll. Dafür sollen unter anderem Genehmigungsverfahren verkürzt und Bürokratie abgebaut werden.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/glasfaserausbau-internet-mobilfunk-reform-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T12:48:15+00:00"
+  },
+  {
+   "t": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
+   "s": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
+   "u": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-werken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T10:48:45+00:00"
+  },
+  {
+   "t": "Ifo-Index: Stimmung in der Wirtschaft hellt sich leicht auf",
+   "s": "In der deutschen Wirtschaft nimmt die Zuversicht zum Jahresende weiter zu. Die Stimmung hellte sich im Dezember zum achten Mal in Folge auf. Der ifo-Index erreichte den höchsten Stand seit Frühjahr 2023.",
+   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T10:21:37+00:00"
+  },
+  {
+   "t": "Ex-Verkehrsminister Scheuer wegen Falschaussage im Ausschuss zur Pkw-Maut verurteilt",
+   "s": "Das Landgericht Berlin hat Ex-Verkehrsminister Scheuer wegen Falschaussage zu einer Bewährungsstrafe verurteilt. Laut Gericht hat er vor dem Untersuchungsausschuss im Zusammenhang mit der gescheiterten Pkw-Maut unwahre Angaben gemacht.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T10:07:42+00:00"
   },
   {
    "t": "Update Wirtschaft vom 17.12.2026",
@@ -15,13 +92,6 @@
    "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1702848.html",
    "q": "Tagesschau",
    "d": "2026-12-17T08:56:18+00:00"
-  },
-  {
-   "t": "Marktbericht: Gute Vorgaben für den DAX von der Wall Street",
-   "s": "Die Halbleiterbranche bestimmt weiter das Börsengeschehen. Gute Prognosen und neue Kooperationen haben in den USA zu einer Erholung der wichtigen Indizes geführt. Das verspricht Auftrieb für den DAX.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T06:47:59+00:00"
   },
   {
    "t": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
@@ -38,25 +108,11 @@
    "d": "2026-12-17T05:00:47+00:00"
   },
   {
-   "t": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
-   "s": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina Schreiber.",
-   "u": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T05:00:28+00:00"
-  },
-  {
    "t": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
    "s": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde.",
    "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
    "q": "Tagesschau",
    "d": "2026-12-16T23:29:23+00:00"
-  },
-  {
-   "t": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
-   "s": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
-   "u": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T20:32:23+00:00"
   },
   {
    "t": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
@@ -110,65 +166,9 @@
   {
    "t": "Gender Pay Gap 2026 leicht verringert",
    "s": "Die sogenannte Gender Pay Gap ist 2026 etwas kleiner geworden. Im unteren Lohnsegment ist der Abstand gering, während bei den Spitzenposten Frauen im Schnitt deutlich weniger verdienen als Männer.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/gender-pay-gap-gesunken-100.html",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/gender-pay-gap-verringert-100.html",
    "q": "Tagesschau",
    "d": "2026-12-16T11:05:05+00:00"
-  },
-  {
-   "t": "Nvidia-Chef Huang räumt Berichten zufolge weitere Affären ein",
-   "s": "Nvidia-Chef Jensen Huang soll laut Medienberichten vor dem US-Geheimdienst-Ausschuss weitere Affären eingeräumt haben. US-Präsident Trump sagte, die Situation habe der amerikanischen Wirtschaft geschadet.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-weitere-affaeren-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T08:25:27+00:00"
-  },
-  {
-   "t": "Sparen fürs Alter: Das bietet der ETF-Markt",
-   "s": "Wenig Risiko, niedrige Kosten: Anleger greifen gerne zu breit gestreuten Aktienfonds, sogenannten ETFs. Der Markt wandelt sich. Was hat er zu bieten, wenn es um das staatliche Altersvorsorgedepot geht? Von Sebastian Schreiber.",
-   "u": "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T07:31:18+00:00"
-  },
-  {
-   "t": "Wirtschaft vor acht vom 15.12.2026",
-   "s": "Wirtschaft vor acht vom 15.12.2026",
-   "u": "https://www.tagesschau.de/video/video-1701790.html",
-   "q": "Tagesschau",
-   "d": "2026-12-15T19:00:02+00:00"
-  },
-  {
-   "t": "Gas ersetzt Kohlekraft in Frankfurt - warum es deswegen Streit gibt",
-   "s": "Der Frankfurter Energieversorger Mainova eröffnet ein neues Gaskraftwerk und beendet dafür die Verbrennung von Kohle. Das senkt den CO2-Ausstoß deutlich. Trotzdem gibt es Streit. Von Arne Bartram.",
-   "u": "https://www.tagesschau.de/wirtschaft/energie/gas-statt-kohle-mainova-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-15T15:19:00+00:00"
-  },
-  {
-   "t": "Gas- und Rohöl-Preise sinken deutlich: Wird Heizen bald billiger?",
-   "s": "Der europäische Gaspreis ist erstmals seit mehr als zwei Monaten unter 70 Euro gefallen. Und auch Rohöl ist günstiger geworden. Was das für Verbraucher und ihre Heizkosten bedeutet.",
-   "u": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-15T15:18:13+00:00"
-  },
-  {
-   "t": "Städten und Gemeinden geht das Geld aus",
-   "s": "Viele Kommunen stecken tief in der Finanzkrise, auch weil Bund und Länder Leistungen beschließen, die Städte und Gemeinden bezahlen müssen. Für politische Gestaltung bleibt kaum Geld.",
-   "u": "https://www.deutschlandfunk.de/kommunen-steuern-finanzkrise-schulden-haushaltssperre-konnexitaetsprinzip-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-15T13:46:00+00:00"
-  },
-  {
-   "t": "Kommentar zur Mietrechtskommission: Ein guter Kompromiss",
-   "s": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Allein, dass sich die Mieter, Vermieter und Fachleute in der Kommission einigen konnten, ist bei dem existenziellen Thema ein Erfolg. Der Kompromiss sollte nun nicht zerredet werden.Ein Kommentar von Gudula Geuther",
-   "u": "https://www.deutschlandfunk.de/kommentar-mietrechtskommission-mietpreisbremse-wucher-mieten-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-15T13:17:00+00:00"
-  },
-  {
-   "t": "\"Hidden Champions\" an der Börse - das Beispiel Symrise",
-   "s": "Die \"heimlichen\" Weltmarktführer unter den deutschen Firmen gelten als Rückgrat der Wirtschaft. Meist sind sie mittelständisch geprägt, doch einige von ihnen findet man auch an der Börse. Von Bianca von der Au.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-15T07:49:24+00:00"
   }
  ]
 }

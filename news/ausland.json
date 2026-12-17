@@ -1,13 +1,55 @@
 {
  "name": "Ausland",
- "updated": "2026-12-17T09:52:45+00:00",
+ "updated": "2026-12-17T19:45:13+00:00",
  "items": [
+  {
+   "t": "Auch US-Senat überstimmt Trumps Epstein-Veto",
+   "s": "Nach dem US-Repräsentantenhaus hat auch der Senat das Veto von Präsident Trump überstimmt: Damit kann ein Gesetz zur weiteren Aufarbeitung des Skandals rund um den verstorbenen Sexualstraftäter Epstein in Kraft treten.",
+   "u": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T19:22:08+00:00"
+  },
+  {
+   "t": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
+   "s": "Ein neues Gesetz soll die Aufarbeitung des Epstein-Skandals vorantreiben - in letzter Minute schob US-Präsident Trump dem einen Riegel vor - und legte sein Veto ein. Das will das Repräsentantenhaus aber nicht akzeptieren.",
+   "u": "https://www.tagesschau.de/ausland/amerika/epstein-trump-repraesentantenhaus-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T16:34:16+00:00"
+  },
+  {
+   "t": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt",
+   "s": "Fünf jahrhundertealte Baumgiganten sollten von Südafrika nach Georgien geschmuggelt werden. In letzter Sekunde vereitelte der Zoll den Coup. Nun sind die streng geschützten Affenbrotbäume wieder in heimischer Erde. Von S. Ueberbach.",
+   "u": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T15:08:29+00:00"
+  },
+  {
+   "t": "Premier Burnham will britisches Parlament reformieren",
+   "s": "Das britische Oberhaus besteht überwiegend aus ernannten Lords auf Lebenszeit. Premier Burnham will diese Kammer nun durch einen gewählten Senat ersetzen. Das ist nur ein Teil seines Zehnjahresplans.",
+   "u": "https://www.tagesschau.de/ausland/europa/grossbritannien-parlament-burnham-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T14:42:50+00:00"
+  },
+  {
+   "t": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?",
+   "s": "Die Explosion in der Sprengstofffabrik in Baric hat fast das ganze Werk zerstört. Das hat nicht nur Folgen für die serbische Industrie - es könnte auch ein Rückschlag für die Aufrüstung Europas sein. Von Silke Hahne.",
+   "u": "https://www.tagesschau.de/ausland/europa/serbien-explodierte-fabrik-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T14:17:13+00:00"
+  },
+  {
+   "t": "Anhörung zum Nvidia-Skandal: US-Handelsminister Lutnick vor US-Kongress",
+   "s": "Die Affäre rund um den Chip-Hersteller Nvidia ist heute Thema im US-Kongress. Mit US-Handelsminister Lutnick wird erstmals auch ein Mitglied der Trump-Administration öffentlich verhört. Unter Eid und via Livestream. Von Anne Schneider.",
+   "u": "https://www.tagesschau.de/ausland/amerika/nvidia-lutnick-kongress-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T12:21:23+00:00"
+  },
   {
    "t": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
    "s": "US-Präsident Trump hat sein Veto gegen ein Gesetz zur Aufarbeitung des Epstein-Skandals eingelegt - und stellt sich damit gegen den Kongress. Das Veto ist ein seltener Vorgang und könnte den Druck auf Trump im Epstein-Fall weiter erhöhen.",
    "u": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-17T06:39:32+00:00"
+   "d": "2026-12-17T09:55:24+00:00"
   },
   {
    "t": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
@@ -127,48 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
    "q": "Tagesschau",
    "d": "2026-12-16T01:32:05+00:00"
-  },
-  {
-   "t": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
-   "s": "Sichere Energiequellen - auch aus neuen Technologien - und der Umgang mit KI: Das waren die Themen des zweiten Tages beim G20-Gipfel. Die Ukraine und das Klima hingegen fehlen in der Abschlusserklärung. Von Samuel Jackisch.",
-   "u": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-15T21:41:20+00:00"
-  },
-  {
-   "t": "EU-Parlament will \"Verbrenner-Aus\" aufweichen",
-   "s": "Das Europaparlament hat sich für eine Lockerung des \"Verbrenner-Aus\" ausgesprochen. Folgen die EU-Staaten dem Votum, kann die Autoindustrie auch nach 2035 neue Verbrenner und Hybridfahrzeuge verkaufen.",
-   "u": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html",
-   "q": "Tagesschau",
-   "d": "2026-12-15T17:53:49+00:00"
-  },
-  {
-   "t": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
-   "s": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
-   "u": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
-   "q": "Tagesschau",
-   "d": "2026-12-15T16:55:38+00:00"
-  },
-  {
-   "t": "ESA-Treffen in Rom: Europa will bei Raumfahrt unabhängiger werden",
-   "s": "Europas Raumfahrtbehörde ESA will schon bald Astronauten ins All schicken - eigenständig und ohne Hilfe der NASA. Ein Treffen in Rom soll jetzt den Grundstein dafür legen. Raumfahrtministerin Bär spricht von einer \"starken Botschaft\".",
-   "u": "https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-15T16:32:44+00:00"
-  },
-  {
-   "t": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
-   "s": "Es soll der größte Austausch seit Kriegsbeginn werden: Insgesamt mehr als 3.000 Kriegsgefangene wollen Russland und die Ukraine bis morgen übergeben. In einer ersten Phase wurden nun jeweils 500 Menschen freigelassen.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html",
-   "q": "Tagesschau",
-   "d": "2026-12-15T16:06:33+00:00"
-  },
-  {
-   "t": "EuGH: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt",
-   "s": "Schon seit Jahren wirft die EU-Kommission der Slowakei vor, Kinder aus Roma-Familien im Schulsystem zu diskriminieren. Der EuGH hat nun einen Teil der Vorwürfe bestätigt. Von Klaus Hempel.",
-   "u": "https://www.tagesschau.de/ausland/europa/eugh-slowakei-roma-diskriminierung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-15T14:01:08+00:00"
   }
  ]
 }

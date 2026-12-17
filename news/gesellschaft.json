@@ -1,10 +1,52 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-17T09:52:52+00:00",
+ "updated": "2026-12-17T19:45:18+00:00",
  "items": [
   {
+   "t": "Geheimes Cyber-Netzwerk: Sabotage im Namen von „Legoland“",
+   "s": "Ein geheimes Cyber-Netzwerk europäischer Staaten unterstützt die Ukraine offenbar mehr als bisher bekannt. Mittendrin: der niederländische Geheimdienst.",
+   "u": "https://taz.de/Geheimes-Cyber-Netzwerk/!6239623/",
+   "q": "taz",
+   "d": "2026-12-17T17:14:00+00:00"
+  },
+  {
+   "t": "Labour-Partei in London: Labours Weihnachtslektüre für zehn Jahre",
+   "s": "In Großbritannien stellt die sozialdemokratische Regierung von Premier Andy Burnham ihren Zehn-Jahres-Plan vor. Kernpunkte liegen in der Sozialpolitik.",
+   "u": "https://taz.de/Labour-Partei-in-London/!6239558/",
+   "q": "taz",
+   "d": "2026-12-17T17:13:00+00:00"
+  },
+  {
+   "t": "Schweden gilt als rauchfrei: Nie mehr vor die Tür",
+   "s": "Nur noch 4,8 Prozent der 16- bis 84-jährigen Schwe­d:innen rauchen. Also so richtig, mit Qualm und Husten. Unsere Autorin ist noch nicht ganz so weit.",
+   "u": "https://taz.de/Schweden-gilt-als-rauchfrei/!6239343/",
+   "q": "taz",
+   "d": "2026-12-17T15:30:00+00:00"
+  },
+  {
+   "t": "Abgespeckter EU-Gipfel: EU beschenkt Selenskyj vor Weihnachten",
+   "s": "Bei ihrem Kurzgipfel widmen sich die EU-Mitgliedsländer vor allem der Ukraine. Noch 2026 sollen die letzten Kapitel für den Beitritt geöffnet werden.",
+   "u": "https://taz.de/Abgespeckter-EU-Gipfel/!6239407/",
+   "q": "taz",
+   "d": "2026-12-17T15:28:00+00:00"
+  },
+  {
+   "t": "Großbritannien: Premier Burnham will Oberhaus abschaffen",
+   "s": "Der britische Premierminister Andy Burnham plant eine Reform des parlamentarischen Systems. Er will das jahrhundertealte House of Lords abschaffen.",
+   "u": "https://taz.de/Grossbritannien/!6239514/",
+   "q": "taz",
+   "d": "2026-12-17T14:21:00+00:00"
+  },
+  {
+   "t": "Gedenken an KZ-Überlebende Kolinka: Enkel bleibt aus Protest der Trauerfeier fern",
+   "s": "Frankreich nimmt Abschied von der Holocaust-Überlebenden Ginette Kolinka. Die Anwesenheit rechtspopulistischer Politiker überschattet die Gedenkfeier.",
+   "u": "https://taz.de/Gedenken-an-KZ-Ueberlebende-Kolinka/!6239455/",
+   "q": "taz",
+   "d": "2026-12-17T13:03:00+00:00"
+  },
+  {
    "t": "+++ Nachrichten im Ukraine-Krieg +++: EU will Beitrittsverhandlung mit Ukraine voranbringen",
-   "s": "Die EU macht Tempo bei den Beitrittsverhandlungen mit der Ukraine. Über die weitere finanzielle Unterstützung soll im Januar diskutiert werden.",
+   "s": "Der EuGH hat die früheren EU-Sanktionen gegen zwei russische Oligarchen für rechtmäßig erklärt. Die EU macht Tempo bei den Beitrittsverhandlungen mit der Ukraine.",
    "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6239290/",
    "q": "taz",
    "d": "2026-12-17T08:02:00+00:00"
@@ -127,48 +169,6 @@
    "u": "https://taz.de/Hybride-Kriegsfuehrung-im-Ostseeraum/!6238019/",
    "q": "taz",
    "d": "2026-12-14T15:32:00+00:00"
-  },
-  {
-   "t": "Nach Explosion in Serbien: Verschärfte Sicherheitsvorkehrungen für die Rüstungsbranche",
-   "s": "14 Menschen starben bei der Explosion der Sprengstofffabrik. Nun verschärft Serbien die Sicherheitsvorkehrungen innerhalb der Rüstungsindustrie.",
-   "u": "https://taz.de/Nach-Explosion-in-Serbien/!6238329/",
-   "q": "taz",
-   "d": "2026-12-14T09:18:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Ukrainekrieg +++: Russland kündigt Waffenruhe über Weihnachten an",
-   "s": "Russland wird im Ukrainekrieg eine begrenzte Waffenruhe über Weihnachten einhalten. Großbritannien macht Russland für Cyberangriff verantwortlich.",
-   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6238314/",
-   "q": "taz",
-   "d": "2026-12-14T07:41:00+00:00"
-  },
-  {
-   "t": "Vertagter EU-Gipfel: Nichts mit Warten aufs Christkind",
-   "s": "Trotz Sondertreffen und Verhandlungen im Hintergrund einigt sich die EU nicht auf ein mehrjähriges Budget. Der Termin für den Showdown ist geplatzt.",
-   "u": "https://taz.de/Vertagter-EU-Gipfel/!6238107/",
-   "q": "taz",
-   "d": "2026-12-13T15:04:00+00:00"
-  },
-  {
-   "t": "Nach Explosion in Serbien: Tote, Hunderte Verletzte und jede Menge Spekulationen",
-   "s": "Nach der tödlichen Explosion in einer serbischen Rüstungsfabrik nahe Belgrad wird nach der Ursache geforscht. Belege für Sabotage gibt es bislang nicht.",
-   "u": "https://taz.de/Nach-Explosion-in-Serbien/!6238093/",
-   "q": "taz",
-   "d": "2026-12-13T12:52:00+00:00"
-  },
-  {
-   "t": "Belgiens Premier de Wever tritt zurück: Politische Gräben und ein ratloser König",
-   "s": "Der belgische Premier De Wever konnte Sparpläne nicht umsetzen und der König lässt ihn zurücktreten. Neuwahlen will keiner, doch wie geht es weiter?",
-   "u": "https://taz.de/Belgiens-Premier-de-Wever-tritt-zurueck/!6238123/",
-   "q": "taz",
-   "d": "2026-12-13T12:42:00+00:00"
-  },
-  {
-   "t": "Explosion in Serbien: Dreitägige Staatstrauer begonnen",
-   "s": "Nach Explosionen in einer Sprengstofffabrik hat in Serbien eine dreitägige Staatstrauer begonnen. Sabotage wird von Sicherheitsbehörden nicht ausgeschlossen.",
-   "u": "https://taz.de/Explosion-in-Serbien/!6238085/",
-   "q": "taz",
-   "d": "2026-12-13T08:53:00+00:00"
   }
  ]
 }
