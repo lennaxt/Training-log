@@ -1,7 +1,14 @@
 {
  "name": "Ausland",
- "updated": "2026-12-17T19:45:13+00:00",
+ "updated": "2026-12-18T00:36:05+00:00",
  "items": [
+  {
+   "t": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab",
+   "s": "Der regierungsinterne Streit rund um den Nvidia-Skandal in den USA spitzt sich weiter zu: Handelsminister Lutnick wehrt sich gegen Vorwürfe von Finanzminister Bessent. Und auch mit Justizminister Blanche geriet er öffentlich aneinander.",
+   "u": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-17T21:27:17+00:00"
+  },
   {
    "t": "Auch US-Senat überstimmt Trumps Epstein-Veto",
    "s": "Nach dem US-Repräsentantenhaus hat auch der Senat das Veto von Präsident Trump überstimmt: Damit kann ein Gesetz zur weiteren Aufarbeitung des Skandals rund um den verstorbenen Sexualstraftäter Epstein in Kraft treten.",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html",
    "q": "Tagesschau",
    "d": "2026-12-16T02:50:42+00:00"
-  },
-  {
-   "t": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
-   "s": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
-   "u": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T01:32:05+00:00"
   }
  ]
 }
