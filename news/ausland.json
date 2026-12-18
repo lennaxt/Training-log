@@ -1,7 +1,28 @@
 {
  "name": "Ausland",
- "updated": "2026-12-18T00:36:05+00:00",
+ "updated": "2026-12-18T09:38:17+00:00",
  "items": [
+  {
+   "t": "Krim-Brücke: Ukraine greift offenbar erneut an",
+   "s": "Die Ukraine hat nach russischen Angaben erneut die Brücke zur annektierten Halbinsel Krim angegriffen. Der Verkehr wurde eingestellt. Die russische Armee transportiert über die Brücke unter anderem militärische Ausrüstung.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T09:14:17+00:00"
+  },
+  {
+   "t": "Peru: Tote und Verletzte durch Erdrutsch",
+   "s": "Nach schweren Regenfällen haben sich in Peru Teile eines Hangs gelöst und mehrere Häuser unter sich begraben. Mindestens 19 Menschen starben, unter ihnen viele Kinder. Rettungskräfte suchen weiter nach Verschütteten.",
+   "u": "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T07:53:06+00:00"
+  },
+  {
+   "t": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
+   "s": "Das US-Präsidenten-Veto wurde überwältigend überstimmt, bei zusammen nur sechs Gegenstimmen. Das zweite Epstein-Transparenz-Gesetz ist damit in Kraft. Seine Republikaner marschieren offenbar nicht mehr im Gleichschritt hinter ihm her. Von C. Kühntopp.",
+   "u": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T04:00:39+00:00"
+  },
   {
    "t": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab",
    "s": "Der regierungsinterne Streit rund um den Nvidia-Skandal in den USA spitzt sich weiter zu: Handelsminister Lutnick wehrt sich gegen Vorwürfe von Finanzminister Bessent. Und auch mit Justizminister Blanche geriet er öffentlich aneinander.",
@@ -148,27 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
    "q": "Tagesschau",
    "d": "2026-12-16T07:28:26+00:00"
-  },
-  {
-   "t": "Die Lehren aus dem G20-Gipfel",
-   "s": "Beim G20-Gipfel ging es vor allem um KI und Energie - Klimaschutz und der Krieg gegen die Ukraine werden in der Abschlusserklärung nicht erwähnt. Europa ließ aufhorchen, doch das Verhältnis zu Russland dürfte schlechter geworden sein. Von S. Fritz.",
-   "u": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T06:42:07+00:00"
-  },
-  {
-   "t": "US-Beamter nach tödlichen Schüssen auf Alex Pretti angeklagt",
-   "s": "Ein Krankenpfleger, der nach zehn Schüssen stirbt. Der Fall von Alex Pretti hatte vor knapp einem Jahr in den USA Entsetzen ausgelöst - und eine Debatte über die ICE-Einsätze angestoßen. Nun wurde ein Grenzschutzbeamter angeklagt. Von C. Kühntopp.",
-   "u": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T03:55:34+00:00"
-  },
-  {
-   "t": "Kuba will mehr als 700 Gefangene begnadigen",
-   "s": "Anlässlich des Weihnachtsfestes will Kuba mehr als 700 Menschen vorzeitig aus der Haft entlassen. Offen bleibt, ob politische Gefangene darunter sind. Laut Menschenrechtsorganisationen sitzen Hunderte Menschen aus politischen Gründen in Haft.",
-   "u": "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T02:50:42+00:00"
   }
  ]
 }

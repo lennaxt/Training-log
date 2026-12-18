@@ -1,7 +1,35 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-18T00:36:07+00:00",
+ "updated": "2026-12-18T09:38:18+00:00",
  "items": [
+  {
+   "t": "Update Wirtschaft vom 18.12.2026",
+   "s": "Update Wirtschaft vom 18.12.2026",
+   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T09:08:15+00:00"
+  },
+  {
+   "t": "Netflix sichert sich in den USA WM-Übertragungsrechte bis 2034",
+   "s": "Netflix hat sich in den USA die Übertragungsrechte für die nächsten beiden Männer- und Frauen-Weltmeisterschaften bis 2034 gesichert. Dafür soll der Konzern mehrere Milliarden Dollar geboten haben.",
+   "u": "https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T08:13:42+00:00"
+  },
+  {
+   "t": "Marktbericht: Was bringt der Hexensabbat?",
+   "s": "Stoppt der große Verfallstag die DAX-Erholung? Beobachter sind gespannt, ob der deutsche Leitindex die 25.000 Punkte-Marke halten kann. Die US-Börsen hatten am Vortag deutlich zugelegt.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T06:42:33+00:00"
+  },
+  {
+   "t": "Börsenskandale: Was können die Anleger daraus lernen?",
+   "s": "Falsche Zahlen, falsche Versprechen: Nicht immer geht in den börsennotierten Unternehmen alles mit rechten Dingen zu. Für die geschädigten Anleger geht es darum, den Verlust möglichst gering zu halten. Von Sebastian Schreiber.",
+   "u": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T05:08:12+00:00"
+  },
   {
    "t": "Wirtschaft vor acht vom 15.12.2026",
    "s": "Wirtschaft vor acht vom 15.12.2026",
@@ -15,13 +43,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
    "q": "Tagesschau",
    "d": "2026-12-17T17:52:20+00:00"
-  },
-  {
-   "t": "Marktbericht: DAX auf Erholungskurs",
-   "s": "Nach der erwartungsgemäßen Zinsanhebung der Europäischen Zentralbank (EZB) hat der DAX seine Gewinne gehalten. Starke Vorgaben der US-Börsen sorgten für die solide Erholung.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T17:11:04+00:00"
   },
   {
    "t": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
@@ -45,13 +66,6 @@
    "d": "2026-12-17T13:36:49+00:00"
   },
   {
-   "t": "2026 sind laut IW weniger Wohnungen neu gebaut worden.",
-   "s": "Die Zahl der neu gebauten Wohnungen dürfte dieses Jahr unter 200.000 sinken, trotz mehr Baugenehmigungen. Dass weniger gebaut wurde, hat verschiedene Gründe. Die gestiegenen Bauzinsen sind nur einer davon.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-wohnungen-bauen-zinsen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T13:01:17+00:00"
-  },
-  {
    "t": "Reformpaket für mehr Mieterschutz: Bundestag verschärft Mietrecht",
    "s": "Der Bundestag hat ein Reformpaket für einen besseren Mieterschutz beschlossen. Vorgesehen sind etwa strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möbilierter Wohnungen.",
    "u": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
@@ -66,13 +80,6 @@
    "d": "2026-12-17T12:48:15+00:00"
   },
   {
-   "t": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
-   "s": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
-   "u": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-werken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T10:48:45+00:00"
-  },
-  {
    "t": "Ifo-Index: Stimmung in der Wirtschaft hellt sich leicht auf",
    "s": "In der deutschen Wirtschaft nimmt die Zuversicht zum Jahresende weiter zu. Die Stimmung hellte sich im Dezember zum achten Mal in Folge auf. Der ifo-Index erreichte den höchsten Stand seit Frühjahr 2023.",
    "u": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html",
@@ -85,13 +92,6 @@
    "u": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html",
    "q": "Tagesschau",
    "d": "2026-12-17T10:07:42+00:00"
-  },
-  {
-   "t": "Update Wirtschaft vom 17.12.2026",
-   "s": "Update Wirtschaft vom 17.12.2026",
-   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1702848.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T08:56:18+00:00"
   },
   {
    "t": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
@@ -129,20 +129,6 @@
    "d": "2026-12-16T15:27:13+00:00"
   },
   {
-   "t": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
-   "s": "Die Bundesregierung will enge Grenzen für mögliche Vergesellschaftungen von Wohnraum setzen. Nun hat sich das Kabinett auf Eckpunkte geeinigt. Die Immobilienwirtschaft begrüßt die Pläne - und drängt auf schnelle Umsetzung.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T14:02:51+00:00"
-  },
-  {
-   "t": "Reiche verstärkt Gasvorsorge für den Winter",
-   "s": "Die Gasspeicher sind derzeit vergleichsweise wenig gefüllt. Wirtschaftsministerin Reiche will die Gasversorgung mit Blick auf den Winter nun zusätzlich absichern. Es gebe aber keinen Grund zur Sorge, sagte die CDU-Politikerin.",
-   "u": "https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T13:16:05+00:00"
-  },
-  {
    "t": "Marktbericht: EZB vor weiterer Zinserhöhung",
    "s": "Die Märkte rechnen am Donnerstag wegen der hohen Inflation fest mit der dritten Zinserhöhung der EZB in diesem Jahr. Aber ist damit auch der Zinsgipfel erreicht? Es bleibt viel Verunsicherung.",
    "u": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
@@ -150,25 +136,39 @@
    "d": "2026-12-16T13:04:58+00:00"
   },
   {
-   "t": "Pensionen im Öffentlichen Dienst steigen um 4,7 Prozent",
-   "s": "Die Pensionen im Öffentlichen Dienst sind in diesem Jahr gestiegen. Das durchschnittliche Ruhegehalt war rund 4,7 Prozent höher als vor Jahresfrist. Zugleich stieg die Zahl von Ruheständlern im Staatsdienst.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T12:21:52+00:00"
+   "t": "Städten und Gemeinden geht das Geld aus",
+   "s": "Viele Kommunen stecken tief in der Finanzkrise, auch weil Bund und Länder Leistungen beschließen, die Städte und Gemeinden bezahlen müssen. Für politische Gestaltung bleibt kaum Geld.",
+   "u": "https://www.deutschlandfunk.de/kommunen-steuern-finanzkrise-schulden-haushaltssperre-konnexitaetsprinzip-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-15T13:46:00+00:00"
   },
   {
-   "t": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden",
-   "s": "Die britische Regierung hat Änderungen bei der Finanzierung der öffentlich-rechtlichen Rundfunkanstalt BBC angekündigt. Künftig soll jeder Haushalt im Vereinigten Königreich einen Beitrag zahlen.",
-   "u": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T11:59:54+00:00"
+   "t": "Kommentar zur Mietrechtskommission: Ein guter Kompromiss",
+   "s": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Allein, dass sich die Mieter, Vermieter und Fachleute in der Kommission einigen konnten, ist bei dem existenziellen Thema ein Erfolg. Der Kompromiss sollte nun nicht zerredet werden.Ein Kommentar von Gudula Geuther",
+   "u": "https://www.deutschlandfunk.de/kommentar-mietrechtskommission-mietpreisbremse-wucher-mieten-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-15T13:17:00+00:00"
   },
   {
-   "t": "Gender Pay Gap 2026 leicht verringert",
-   "s": "Die sogenannte Gender Pay Gap ist 2026 etwas kleiner geworden. Im unteren Lohnsegment ist der Abstand gering, während bei den Spitzenposten Frauen im Schnitt deutlich weniger verdienen als Männer.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/gender-pay-gap-verringert-100.html",
+   "t": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
+   "s": "Basstölpel statt Beethoven: Die Europäische Zentralbank hat die Motivserie bekannt gegeben, die bald die Euro-Banknoten zieren soll. Zuvor hatten fast zehn Millionen Menschen über die neuen Geldscheine abgestimmt.",
+   "u": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-16T11:05:05+00:00"
+   "d": "2026-12-14T19:15:41+00:00"
+  },
+  {
+   "t": "Bilderstrecke: Die neuen Euro-Geldscheine mit Vögeln im Überblick",
+   "s": "Im Wettbewerb um das Design der dritten Euro-Banknotenserie hat sich der Entwurf des deutschen Ateliers Goppel-Toperngpong zum Thema \"Flüsse und Vögel\" durchgesetzt. Die neuen Scheine im Überblick.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-14T19:15:41+00:00"
+  },
+  {
+   "t": "Frühstartrente: Altersvorsorge ab dem Kindesalter",
+   "s": "Die Frühstartrente kommt: Kindern ab sechs Jahren will der Staat monatlich zehn Euro für die Altersvorsorge zahlen. Die Förderung soll auch den Umgang mit Aktien vermitteln – und die Rente zukunftsfester machen.",
+   "u": "https://www.deutschlandfunk.de/fruehstartrente-altersvorsorge-2027-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-10T15:16:00+00:00"
   }
  ]
 }

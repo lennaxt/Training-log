@@ -1,10 +1,101 @@
 {
  "name": "Inland",
- "updated": "2026-12-18T00:36:05+00:00",
+ "updated": "2026-12-18T09:38:16+00:00",
  "items": [
   {
+   "t": "Proteste in Israel: Zusammenstöße zwischen Regierungsgegnern und Polizei",
+   "s": "Wieder gingen Gegner der neuen Regierung auf die Straße. Wieder gab es Ausschreitungen – und dutzende Festnahmen.",
+   "u": "https://taz.de/Proteste-in-Israel/!6239654/",
+   "q": "taz",
+   "d": "2026-12-18T08:47:00+00:00"
+  },
+  {
+   "t": "+++ Nachrichten im Ukraine-Krieg +++: Ukraine greift erneut Krim-Brücke an",
+   "s": "Nach ukrainischen Angriffen ist der Verkehr auf der Krim-Brücke laut Besatzern gestoppt. Deutschland hat über 30.000 ukrainische Soldaten ausgebildet.",
+   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6239661/",
+   "q": "taz",
+   "d": "2026-12-18T08:43:00+00:00"
+  },
+  {
+   "t": "Tagebuch aus Kasachstan: Wo Lenin in einem ganz kleinen Weg verschwunden ist",
+   "s": "In der Stadt Semei wurden die Büsten sowjetischer Revolutionäre demontiert. Vor drei Jahren gab es noch Proteste. Nun ist das große Lenin-Denkmal weg.",
+   "u": "https://taz.de/Tagebuch-aus-Kasachstan/!6238355/",
+   "q": "taz",
+   "d": "2026-12-18T08:30:00+00:00"
+  },
+  {
+   "t": "Prüfung von AfD-Verbotsverfahren: CSU will keine Bund-Länder-Arbeitsgruppe",
+   "s": "Die CSU lehnt die Einrichtung einer Bund-Länder-Gruppe zum Umgang mit der AfD ab und macht einen alternativen Vorschlag.",
+   "u": "https://taz.de/Pruefung-von-AfD-Verbotsverfahren/!6239646/",
+   "q": "taz",
+   "d": "2026-12-18T08:23:00+00:00"
+  },
+  {
+   "t": "Bund-Länder-Arbeitsgruppe prüft: Hätte ein AfD-Verbotsantrag eine Chance?",
+   "s": "Eine Bund-Länder-Arbeitsgruppe soll über den rechtlichen Umgang mit der AfD beraten. Eine Option: ein Verbotsverfahren. Wie würde es ablaufen und was wären die rechtlichen Voraussetzungen? Von F. Bräutigam, K. Schwartz und C. Kehlbach.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T08:16:14+00:00"
+  },
+  {
+   "t": "Außenministertreffen in Berlin: Was das Format E4-R4 erreichen will",
+   "s": "Kann dieses Treffen Bewegung in festgefahrene diplomatische Bemühungen bringen? Außenminister Wadephul empfängt heute seine Amtskollegen im Format E4-R4. Was sich hinter dem Kürzel verbirgt und was das Treffen bringen soll. Von Christina Nagel.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/diplomatie-treffen-berlin-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T08:14:40+00:00"
+  },
+  {
+   "t": "Kongress überstimmt Trump-Veto: Epstein-Gesetz kann in Kraft treten",
+   "s": "Mit klarer Mehrheit kippt der Kongress Trumps Veto gegen das Epstein-Gesetz. Auch aus den eigenen Reihen erfährt der US-Präsident Widerstand.",
+   "u": "https://taz.de/Kongress-ueberstimmt-Trump-Veto/!6239644/",
+   "q": "taz",
+   "d": "2026-12-18T07:45:00+00:00"
+  },
+  {
+   "t": "Bundespräsidentenwahl 2027: Linke nominiert Başay-Yıldız",
+   "s": "Die Anwältin kandidert für das höchste Staatsamt als Steinmeier-Nachfolgerin. Im Prozess gegen die Terrorgruppe NSU vertrat sie Angehörige eines Opfers.",
+   "u": "https://taz.de/Bundespraesidentenwahl-2027/!6239643/",
+   "q": "taz",
+   "d": "2026-12-18T07:09:00+00:00"
+  },
+  {
+   "t": "11KM: Warum die Sanierung bei der Bahn kaum vorankommt",
+   "s": "Die Deutsche Bahn steckt Milliarden ins marode Schienennetz. Die Generalsanierung kommt nur schleppend voran. 11KM über das Grundsatzproblem hinter Zugausfällen und Verspätungen.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-bahn-generalsanierung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T06:32:50+00:00"
+  },
+  {
+   "t": "NSU-Opfer-Anwältin Basay-Yıldız kandidiert für Steinmeier-Nachfolge",
+   "s": "Seda Başay-Yıldız wurde als Anwältin der NSU-Opfer bekannt. Nun nominiert Die Linke die Hessin als Kandidatin für das Amt der Bundespräsidentin. In der ARD spricht sie über ihre Kandidatur. Von Alexander Budweg.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-nachfolge-nsu-anwaeltin-linkspartei-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T06:19:15+00:00"
+  },
+  {
+   "t": "AfD-Verbotsverfahren - Grote (SPD): Das Momentum ist jetzt da",
+   "s": "Andy Grote (SPD) spricht sich für eine Arbeitsgruppe aus, um ein AfD-Verbotsverfahren zu prüfen. Sachsen-Anhalt sollte daran jedoch nicht beteiligt werden. Hamburgs Innensenator widerspricht Kritik, der Zeitpunkt für eine Verbotsprüfung sei zu spät.Schmidt-Mattern, Barbara",
+   "u": "https://www.deutschlandfunk.de/afd-verbot-pruefverfahren-interview-andy-grote-spd-innen-senator-hamburg-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-18T06:18:00+00:00"
+  },
+  {
+   "t": "Bundestag schließt Lücke bei Rentenausgleich nach Scheidung",
+   "s": "Eine Lücke beim Rentenausgleich zwischen geschiedenen Eheleuten wurde vom Bundestag geschlossen. Künftig werden auch nachträgliche Korrekturen berücksichtigt. Damit soll Altersarmut bekämpft werden, insbesondere bei Frauen.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/rentenausgleich-scheidung-bundestag-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T03:51:55+00:00"
+  },
+  {
+   "t": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren",
+   "s": "Der Bundesrat diskutiert heute über eine Initiative zur Prüfung der Chancen für ein AfD-Verbot. Zehn Bundesländer sprechen sich dafür aus, eine Arbeitsgruppe mit dem Bund einzurichten. Bundesinnenminister Dobrindt hat einen Gegenvorschlag.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T02:03:27+00:00"
+  },
+  {
    "t": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
-   "s": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zusätzlich soll die Reserve bis 2033 mindestens 200.000 Menschen aufgestockt werden.",
+   "s": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zudem soll die Reserve bis 2033 auf mindestens 200.000 Menschen aufgestockt werden.",
    "u": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
    "q": "Tagesschau",
    "d": "2026-12-18T00:07:46+00:00"
@@ -78,97 +169,6 @@
    "u": "https://taz.de/Labour-Partei-in-London/!6239558/",
    "q": "taz",
    "d": "2026-12-17T17:13:00+00:00"
-  },
-  {
-   "t": "Gelder für Rüstung: 20 Milliarden Euro in einer halben Stunde",
-   "s": "In seiner letzten Sitzung vor Weihnachten gibt der Haushaltsausschuss neue Mittel für die Bundeswehr frei. Doch die Parlamentarier sind zunehmend verärgert.",
-   "u": "https://taz.de/Gelder-fuer-Ruestung/!6239228/",
-   "q": "taz",
-   "d": "2026-12-17T17:03:00+00:00"
-  },
-  {
-   "t": "Milliarden-Rüstungsdeal für Bundeswehr mit Israel geschlossen",
-   "s": "Für Israel ist es eines der größten Rüstungsexportgeschäfte bislang: Die Bundeswehr soll Raketen geliefert bekommen, später sollen diese auch in Deutschland produziert werden. Es geht um rund 4,3 Milliarden Euro Gesamtwert.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T16:56:20+00:00"
-  },
-  {
-   "t": "Deutsch-israelische Waffengeschäfte: Historischer Milliarden-Rüstungsdeal mit Israel",
-   "s": "Die Bundeswehr will Präzisionsraketen von Elbit Systems, eine gemeinsame Produktion in Deutschland ist geplant. Es geht um rund 4,3 Milliarden Euro",
-   "u": "https://taz.de/Deutsch-israelische-Waffengeschaefte/!6239619/",
-   "q": "taz",
-   "d": "2026-12-17T16:55:00+00:00"
-  },
-  {
-   "t": "US-Parlament zu Epstein Files: Dicke Schlappe für Trump",
-   "s": "Das Repräsentantenhaus will die Freigabe bisher geschwärzter Infos in den Epstein Files. Ganze 405 Abgeordnete haben das Veto des Präsidenten überstimmt.",
-   "u": "https://taz.de/US-Parlament-zu-Epstein-Files/!6239400/",
-   "q": "taz",
-   "d": "2026-12-17T16:50:00+00:00"
-  },
-  {
-   "t": "Mord an Jacky Liang: Ein Mord, Rassismus und große Verunsicherung",
-   "s": "In New York City wurde der Mordprozess um den getöteten chinesischen Koch Jacky Liang eröffnet. Donald Trump wettert gegen „rechtlose“ liberale Städte.",
-   "u": "https://taz.de/Mord-an-Jacky-Liang/!6239405/",
-   "q": "taz",
-   "d": "2026-12-17T16:27:00+00:00"
-  },
-  {
-   "t": "Reform des Mietrechts: Ein ranziges Sofa reicht nicht mehr aus",
-   "s": "Der Bundestag hat ein schärferes Mietrecht auf den Weg gebracht. Möbliertes Wohnen, Kurzzeitmieten und Indexmieten sollen strenger reguliert werden.",
-   "u": "https://taz.de/Ein-ranziges-Sofa-reicht-nicht-aus-Bundestag-staerkt-Mieterrechte/!6239297/",
-   "q": "taz",
-   "d": "2026-12-17T15:56:00+00:00"
-  },
-  {
-   "t": "Betreiber von Online-Drogenhandel im Darknet muss in Haft",
-   "s": "Er betrieb die einst weltweit größte Drogenplattform im Darknet - und verdiente damit Millionen. Nun hat das Landgericht Frankfurt einen 31-Jährigen dafür zu einer langen Haftstrafe verurteilt.",
-   "u": "https://www.tagesschau.de/inland/gesellschaft/haftstrafe-fuer-betreiber-von-drogenhandel-darknet-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T15:42:58+00:00"
-  },
-  {
-   "t": "Schweden gilt als rauchfrei: Nie mehr vor die Tür",
-   "s": "Nur noch 4,8 Prozent der 16- bis 84-jährigen Schwe­d:innen rauchen. Also so richtig, mit Qualm und Husten. Unsere Autorin ist noch nicht ganz so weit.",
-   "u": "https://taz.de/Schweden-gilt-als-rauchfrei/!6239343/",
-   "q": "taz",
-   "d": "2026-12-17T15:30:00+00:00"
-  },
-  {
-   "t": "Abgespeckter EU-Gipfel: EU beschenkt Selenskyj vor Weihnachten",
-   "s": "Bei ihrem Kurzgipfel widmen sich die EU-Mitgliedsländer vor allem der Ukraine. Noch 2026 sollen die letzten Kapitel für den Beitritt geöffnet werden.",
-   "u": "https://taz.de/Abgespeckter-EU-Gipfel/!6239407/",
-   "q": "taz",
-   "d": "2026-12-17T15:28:00+00:00"
-  },
-  {
-   "t": "Großbritannien: Premier Burnham will Oberhaus abschaffen",
-   "s": "Der britische Premierminister Andy Burnham plant eine Reform des parlamentarischen Systems. Er will das jahrhundertealte House of Lords abschaffen.",
-   "u": "https://taz.de/Grossbritannien/!6239514/",
-   "q": "taz",
-   "d": "2026-12-17T14:21:00+00:00"
-  },
-  {
-   "t": "Sechs Monate GEAS: Verschärfte Asylpolitik, mangelnde Solidarität",
-   "s": "Seit dem 12. Juni gilt in der EU ein reformiertes Asylsystem: Screenings an den Außengrenzen, schnellere Asylverfahren, aber auch mehr Solidarität untereinander. Gerade damit scheint es noch nicht recht zu klappen.",
-   "u": "https://www.deutschlandfunk.de/geas-reform-asylpolitik-eu-migration-solidaritaet-bilanz-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-17T14:00:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Nahostkonflikt +++: Eisenkot am Dienstag zum Antrittsbesuch bei Trump",
-   "s": "Im besetzten Westjordanland sollen mehr als 3.000 neue Wohnungen entstehen. Nepal verlangt Aufklärung zum Tod seiner UN-Friedenssoldaten von Israel.",
-   "u": "https://taz.de/-Nachrichten-im-Nahostkonflikt-/!6239408/",
-   "q": "taz",
-   "d": "2026-12-17T13:05:00+00:00"
-  },
-  {
-   "t": "Gedenken an KZ-Überlebende Kolinka: Enkel bleibt aus Protest der Trauerfeier fern",
-   "s": "Frankreich nimmt Abschied von der Holocaust-Überlebenden Ginette Kolinka. Die Anwesenheit rechtspopulistischer Politiker überschattet die Gedenkfeier.",
-   "u": "https://taz.de/Gedenken-an-KZ-Ueberlebende-Kolinka/!6239455/",
-   "q": "taz",
-   "d": "2026-12-17T13:03:00+00:00"
   }
  ]
 }
