@@ -1,7 +1,49 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-18T09:38:18+00:00",
+ "updated": "2026-12-18T19:45:41+00:00",
  "items": [
+  {
+   "t": "Wirtschaft vor acht vom 18.12.2026",
+   "s": "Wirtschaft vor acht vom 18.12.2026",
+   "u": "https://www.tagesschau.de/video/video-1703840.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T18:52:25+00:00"
+  },
+  {
+   "t": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
+   "s": "Der milliardenschwere Einstieg des Bundes beim Panzerbauer KNDS ist unter Dach und Fach. Deutschland und Frankreich halten künftig gleich viele Anteile. KNDS produziert unter anderem den Kampfpanzer \"Leopard 2\".",
+   "u": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T17:22:37+00:00"
+  },
+  {
+   "t": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie",
+   "s": "Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute. Gut ein Drittel der geförderten E-Autos wird laut Studie außerhalb der EU produziert - vor allem in China.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T14:09:48+00:00"
+  },
+  {
+   "t": "Marktbericht: EZB bleibt beim Zinsausblick vorsichtig",
+   "s": "Die EZB erwartet weiter eine hartnäckige Inflation und fährt dabei auf Sicht. Entsprechend dürfte im kommenden Jahr mit einem weiteren Zinsschritt zu rechnen sein.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T13:15:30+00:00"
+  },
+  {
+   "t": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
+   "s": "Die deutsche Wirtschaft dürfte in den kommenden Jahren moderat wachsen. Die Bundesbank erwartet durch staatliche Investitionen und steigende Exporte einen anhaltenden Aufschwung. Gleichzeitig bleiben strukturelle Probleme.",
+   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T11:30:51+00:00"
+  },
+  {
+   "t": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel",
+   "s": "Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt. Zuvor hatte die Bundesregierung den Ländern noch Zugeständnisse gemacht und damit einen Vermittlungsausschuss verhindert. Auch das Aus der 12-Uhr-Regel ist beschlossen.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T10:23:08+00:00"
+  },
   {
    "t": "Update Wirtschaft vom 18.12.2026",
    "s": "Update Wirtschaft vom 18.12.2026",
@@ -17,13 +59,6 @@
    "d": "2026-12-18T08:13:42+00:00"
   },
   {
-   "t": "Marktbericht: Was bringt der Hexensabbat?",
-   "s": "Stoppt der große Verfallstag die DAX-Erholung? Beobachter sind gespannt, ob der deutsche Leitindex die 25.000 Punkte-Marke halten kann. Die US-Börsen hatten am Vortag deutlich zugelegt.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T06:42:33+00:00"
-  },
-  {
    "t": "Börsenskandale: Was können die Anleger daraus lernen?",
    "s": "Falsche Zahlen, falsche Versprechen: Nicht immer geht in den börsennotierten Unternehmen alles mit rechten Dingen zu. Für die geschädigten Anleger geht es darum, den Verlust möglichst gering zu halten. Von Sebastian Schreiber.",
    "u": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
@@ -31,25 +66,11 @@
    "d": "2026-12-18T05:08:12+00:00"
   },
   {
-   "t": "Wirtschaft vor acht vom 15.12.2026",
-   "s": "Wirtschaft vor acht vom 15.12.2026",
-   "u": "https://www.tagesschau.de/video/video-1703242.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T18:49:56+00:00"
-  },
-  {
    "t": "BGH-Urteil: Auch Cookie-Drittanbieter können haften",
    "s": "Cookies sind nur erlaubt, wenn Nutzer zustimmen. Oft werden sie aber nicht vom Webseitenbetreiber gesetzt, sondern von einem Drittanbieter - und ohne Einwilligung gespeichert. Diese können dafür haftbar gemacht werden, so der BGH. Von N. Vack.",
    "u": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
    "q": "Tagesschau",
    "d": "2026-12-17T17:52:20+00:00"
-  },
-  {
-   "t": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
-   "s": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina Schreiber.",
-   "u": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T15:12:55+00:00"
   },
   {
    "t": "EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation",
@@ -66,20 +87,6 @@
    "d": "2026-12-17T13:36:49+00:00"
   },
   {
-   "t": "Reformpaket für mehr Mieterschutz: Bundestag verschärft Mietrecht",
-   "s": "Der Bundestag hat ein Reformpaket für einen besseren Mieterschutz beschlossen. Vorgesehen sind etwa strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möbilierter Wohnungen.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T12:52:34+00:00"
-  },
-  {
-   "t": "Bundestag beschließt Beschleunigung des Glasfaserausbaus",
-   "s": "Schnelleres Internet für Deutschland: Der Bundestag hat eine Reform beschlossen, die den Ausbau von Glasfaser und Mobilfunk beschleunigen soll. Dafür sollen unter anderem Genehmigungsverfahren verkürzt und Bürokratie abgebaut werden.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/glasfaserausbau-internet-mobilfunk-reform-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T12:48:15+00:00"
-  },
-  {
    "t": "Ifo-Index: Stimmung in der Wirtschaft hellt sich leicht auf",
    "s": "In der deutschen Wirtschaft nimmt die Zuversicht zum Jahresende weiter zu. Die Stimmung hellte sich im Dezember zum achten Mal in Folge auf. Der ifo-Index erreichte den höchsten Stand seit Frühjahr 2023.",
    "u": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html",
@@ -87,25 +94,11 @@
    "d": "2026-12-17T10:21:37+00:00"
   },
   {
-   "t": "Ex-Verkehrsminister Scheuer wegen Falschaussage im Ausschuss zur Pkw-Maut verurteilt",
-   "s": "Das Landgericht Berlin hat Ex-Verkehrsminister Scheuer wegen Falschaussage zu einer Bewährungsstrafe verurteilt. Laut Gericht hat er vor dem Untersuchungsausschuss im Zusammenhang mit der gescheiterten Pkw-Maut unwahre Angaben gemacht.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T10:07:42+00:00"
-  },
-  {
    "t": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
    "s": "Was in Köln angekündigt wurde, ist in Saarlouis Realität: Dort hat Ford vor einem Jahr die Autoproduktion eingestellt. Welche Folgen hat das für den Arbeitsmarkt und für die Stadt? Von Jimmy Both und Lars Ohlinger.",
    "u": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-saarlouis-120.html",
    "q": "Tagesschau",
    "d": "2026-12-17T05:58:00+00:00"
-  },
-  {
-   "t": "Missbrauch von Kassenleistungen: Teure Geschenke",
-   "s": "Dubiose Firmen schicken Bettauflagen und andere Hilfsmittel an Pflegebedürftige - auf Kosten der Krankenkassen. Das Modell lädt ein zum Betrug. Nach Recherchen von NDR, WDR und SZ zahlen die Kassen dafür in diesem Jahr rund 720 Millionen Euro.",
-   "u": "https://www.tagesschau.de/investigativ/ndr-wdr/pflegeboxen-krankenkassen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T05:00:47+00:00"
   },
   {
    "t": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
@@ -169,6 +162,13 @@
    "u": "https://www.deutschlandfunk.de/fruehstartrente-altersvorsorge-2027-100.html",
    "q": "Deutschlandfunk",
    "d": "2026-12-10T15:16:00+00:00"
+  },
+  {
+   "t": "Wasserstoff aus der Erde: Neue Hoffnung für die Energiewende?",
+   "s": "Wasserstoff klimafreundlich herzustellen ist teuer und energieaufwendig. Im Erdinneren könnten sich gewaltige Mengen natürlichen Wasserstoffs befinden. Wie lässt er sich fördern und was könnte er zur Energiewende beitragen?",
+   "u": "https://www.deutschlandfunk.de/natuerlicher-wasserstoff-energiewende-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-10T13:53:00+00:00"
   }
  ]
 }

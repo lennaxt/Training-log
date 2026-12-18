@@ -1,7 +1,35 @@
 {
  "name": "Ausland",
- "updated": "2026-12-18T09:38:17+00:00",
+ "updated": "2026-12-18T19:45:39+00:00",
  "items": [
+  {
+   "t": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig",
+   "s": "Dutzende Kilometer Zaun, Patrouillenwege und jede Menge Überwachungstechnik: Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt. Zuvor hatte das EU- und NATO-Land schon die Grenzübergänge nach Russland geschlossen.",
+   "u": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T17:14:48+00:00"
+  },
+  {
+   "t": "Mindestens 16 Tote bei Bootsunglück vor Lampedusa",
+   "s": "Kurz vor Erreichen der Küste Lampedusas ist ein Flüchtlingsboot untergegangen. Mindestens 16 Menschen starben, ausschließlich Frauen und Kinder. Die Fluchtroute über das Mittelmeer gilt immer noch als die gefährlichste auf dem Weg nach Europa.",
+   "u": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T16:36:19+00:00"
+  },
+  {
+   "t": "Netanjahu-Lager mobilisiert nach Krawallen gegen Eisenkot",
+   "s": "Israels rechte Opposition will am Samstag erneut gegen die neue Regierung von Premier Eisenkot auf die Straße gehen. Am Donnerstag kam es bei Protesten zu gewaltsamen Ausschreitungen. Dutzende Menschen wurden festgenommen.",
+   "u": "https://www.tagesschau.de/ausland/asien/israel-proteste-eisenkot-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T13:45:53+00:00"
+  },
+  {
+   "t": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
+   "s": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern. Was Trumps Niederlage bedeutet - und was nun mit den Akten geschieht.",
+   "u": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T09:39:20+00:00"
+  },
   {
    "t": "Krim-Brücke: Ukraine greift offenbar erneut an",
    "s": "Die Ukraine hat nach russischen Angaben erneut die Brücke zur annektierten Halbinsel Krim angegriffen. Der Verkehr wurde eingestellt. Die russische Armee transportiert über die Brücke unter anderem militärische Ausrüstung.",
@@ -101,13 +129,6 @@
    "d": "2026-12-17T00:40:22+00:00"
   },
   {
-   "t": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
-   "s": "Der Sicherheitsrat der Vereinten Nationen gilt in den großen Konflikten als blockiert. Auch auf die Nachfolge für den UN-Spitzenposten kann sich das Gremium weiterhin nicht einigen.",
-   "u": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T00:12:23+00:00"
-  },
-  {
    "t": "UN-Soldaten bei israelischem Beschuss getötet",
    "s": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor.",
    "u": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
@@ -143,32 +164,11 @@
    "d": "2026-12-16T11:00:01+00:00"
   },
   {
-   "t": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
-   "s": "Eine russische Firma soll mit Hilfe von KI junge Männer aus Simbabwe und Ecuador mit falschen Jobangeboten geködert und in den Ukraine-Krieg geschickt haben. Anthropic, OpenAI und Meta wollen das Programm aufgedeckt haben. Von G. Biesinger.",
-   "u": "https://www.tagesschau.de/ausland/amerika/us-tech-desinformationskampagne-russland-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T09:54:19+00:00"
-  },
-  {
    "t": "Wie der Rundfunk in der Slowakei zum Sprachrohr der Regierung wurde",
    "s": "In Sachsen-Anhalt berät der Landtag auf Antrag der AfD-Minderheitsregierung über den öffentlich-rechtlichen Rundfunk. Die AfD will einen \"Grundfunk\" schaffen. Journalisten in der Slowakei kommt das bekannt vor. Von M. Allweiss.",
    "u": "https://www.tagesschau.de/ausland/europa/slowakei-rundfunk-100.html",
    "q": "Tagesschau",
    "d": "2026-12-16T08:14:11+00:00"
-  },
-  {
-   "t": "Thailand nimmt Abschied von früherer Königin Sirikit",
-   "s": "Zehntausende bei einem Trauerzug und ein eigens errichtetes Krematorium: Mit feierlichen Zeremonien hat Thailand seiner früheren Königin Sirikit nochmals die Ehre erwiesen. In Bangkok sind Zehntausende auf den Straßen.",
-   "u": "https://www.tagesschau.de/ausland/asien/thailand-abschied-einaescherung-koenigin-sirikit-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T08:11:38+00:00"
-  },
-  {
-   "t": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten",
-   "s": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T07:28:26+00:00"
   }
  ]
 }

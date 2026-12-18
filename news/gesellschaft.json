@@ -1,13 +1,34 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-18T09:38:20+00:00",
+ "updated": "2026-12-18T19:45:43+00:00",
  "items": [
   {
-   "t": "Proteste in Israel: Zusammenstöße zwischen Regierungsgegnern und Polizei",
-   "s": "Wieder gingen Gegner der neuen Regierung auf die Straße. Wieder gab es Ausschreitungen – und dutzende Festnahmen.",
-   "u": "https://taz.de/Proteste-in-Israel/!6239654/",
+   "t": "Ukraines Präsident: An der Macht klebt Selenskyj nicht",
+   "s": "Wolodymyr Selenskyj hat angekündigt, nach dem Krieg nicht mehr Präsident zu sein. Damit lässt er sich vom Narrativ des russischen Präsidenten treiben.",
+   "u": "https://taz.de/Ukraines-Praesident/!6236269/",
    "q": "taz",
-   "d": "2026-12-18T08:47:00+00:00"
+   "d": "2026-12-18T18:53:00+00:00"
+  },
+  {
+   "t": "EU-Studie zu Russland: Moskau zahlt jährlich 7 Milliarden Euro für Propaganda",
+   "s": "Mit einem riesigen Netzwerk versucht Russland, die Meinung im Westen zu beeinflussen. Die Mittel, die die EU dagegen zur Verfügung stellt, sind klein.",
+   "u": "https://taz.de/EU-Studie-zu-Russland/!6239878/",
+   "q": "taz",
+   "d": "2026-12-18T16:55:00+00:00"
+  },
+  {
+   "t": "Reform des britischen Parlaments: Sinnvolle Reform oder Abrissbirne?",
+   "s": "Premier Andy Burnham will das britische Oberhaus abschaffen. Das sorgt für großen Wirbel. Selbst das Königshaus mischt sich ein.",
+   "u": "https://taz.de/Premier-Andy-Burnham-will-das-britische-Oberhaus-abschaffen-Sinnvoll-oder-fatal/!6239887/",
+   "q": "taz",
+   "d": "2026-12-18T16:31:00+00:00"
+  },
+  {
+   "t": "Assistierter Suizid: Das eigene Verfallsdatum",
+   "s": "Wer darf über den eigenen Tod bestimmen? In der Türkei möchte der Großonkel unseres Kolumnisten nicht mehr leben. Gesetze für einen assistierten Suizid gibt es nicht.",
+   "u": "https://taz.de/Assistierter-Suizid/!6239345/",
+   "q": "taz",
+   "d": "2026-12-18T10:45:00+00:00"
   },
   {
    "t": "+++ Nachrichten im Ukraine-Krieg +++: Ukraine greift erneut Krim-Brücke an",
@@ -148,27 +169,6 @@
    "u": "https://taz.de/Praesidentschaftswahl-in-Frankreich/!6238684/",
    "q": "taz",
    "d": "2026-12-16T05:53:00+00:00"
-  },
-  {
-   "t": "EU-Antirassismusrichtlinie verletzt: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt",
-   "s": "Der Vorwurf der Diskriminierung von Roma-Kindern in slowakischen Schulen besteht seit Jahren. Nun entschied das höchste EU-Gericht – mit welchen Folgen?",
-   "u": "https://taz.de/Slowakei-wegen-Diskriminierung-von-Roma-Kindern-verurteilt/!6238803/",
-   "q": "taz",
-   "d": "2026-12-15T14:03:00+00:00"
-  },
-  {
-   "t": "G20-Gipfel in Miami: Trump und Erdoğan kommen ins Geschäft",
-   "s": "Der US-Präsident gibt grünes Licht für den Verkauf des Kampfjets F-35 an die Türkei. Dafür muss sich diese von russischer Raketenabwehr trennen.",
-   "u": "https://taz.de/G20-Gipfel-in-Miami/!6238716/",
-   "q": "taz",
-   "d": "2026-12-15T14:00:00+00:00"
-  },
-  {
-   "t": "Armenische Identität: Russisch als Fenster zur Welt",
-   "s": "Während sich Armenien politisch von Moskau entfernt, sprechen immer mehr Menschen die Sprache der alten Zentralmacht. Was bleibt von der eigenen Identität?",
-   "u": "https://taz.de/Russisch-ist-in-Armenien-weiterhin-mehr-als-eine-Fremdsprache-Was-macht-das-mit-dem-Land/!6237223/",
-   "q": "taz",
-   "d": "2026-12-15T11:00:00+00:00"
   }
  ]
 }
