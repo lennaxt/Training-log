@@ -1,7 +1,35 @@
 {
  "name": "Inland",
- "updated": "2026-12-19T19:07:07+00:00",
+ "updated": "2026-12-19T23:52:51+00:00",
  "items": [
+  {
+   "t": "Unterwegs mit einem Evakuierungsteam: Und sie schießen immer weiter",
+   "s": "Für die Feiertage ist in der Ukraine eine Feuerpause angekündigt. Im ukrainisch kontrollierten Teil von Donezk verspricht sich davon niemand was.",
+   "u": "https://taz.de/Unterwegs-mit-einem-Evakuierungsteam/!6236329/",
+   "q": "taz",
+   "d": "2026-12-19T20:19:00+00:00"
+  },
+  {
+   "t": "AfD in Magdeburg: Säuselnd verkauft die Frau rechten Dreck als Notwendigkeit",
+   "s": "Das Kabinett von Ulrich Siegmund kommt ohne Frauen aus. Zum Glück fand sich für das Amt der Sprecherin schließlich doch noch eine.",
+   "u": "https://taz.de/AfD-in-Magdeburg/!6236266/",
+   "q": "taz",
+   "d": "2026-12-19T20:18:00+00:00"
+  },
+  {
+   "t": "Koalitionsverhandlungen in Berlin: Stoppt die SPD-Basis Rot-Grün-Rot?",
+   "s": "Ob die Basis dem Regierungsbündnis ihren Segen geben wird, ist offen. Die SPD-Mitglieder in der Hauptstadt wollen laut einer Umfrage etwas anderes.",
+   "u": "https://taz.de/Koalitionsverhandlungen-in-Berlin/!6236254/",
+   "q": "taz",
+   "d": "2026-12-19T20:18:00+00:00"
+  },
+  {
+   "t": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
+   "s": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner berührende Worte gefunden. Der Bundespräsident kritisierte den damaligen Mangel an Hilfsangeboten.",
+   "u": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-19T20:06:45+00:00"
+  },
   {
    "t": "Widersprüchliche UN-Resolution: Doppeldenk macht’s möglich!",
    "s": "Sanktionen sind Kolonialismus, sagt Russland und bringt eine Resolution bei den Vereinten Nationen ein. Unterstützt von weiteren Topdemokratien.",
@@ -116,7 +144,7 @@
   },
   {
    "t": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
-   "s": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
+   "s": "Der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt jährt sich zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
    "u": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
    "q": "Tagesschau",
    "d": "2026-12-19T04:00:25+00:00"
@@ -141,34 +169,6 @@
    "u": "https://taz.de/Schritte-gegen-AfD/!6236261/",
    "q": "taz",
    "d": "2026-12-18T19:11:00+00:00"
-  },
-  {
-   "t": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen",
-   "s": "Ilse Aigner soll Frank-Walter Steinmeier nachfolgen: Die Spitzen von Union, SPD und Grünen haben Bayerns Landtagspräsidentin offiziell für das Bundespräsidentenamt vorgeschlagen. Ihre Wahl am 30. Januar gilt als sicher.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T18:53:05+00:00"
-  },
-  {
-   "t": "Ukraines Präsident: An der Macht klebt Selenskyj nicht",
-   "s": "Wolodymyr Selenskyj hat angekündigt, nach dem Krieg nicht mehr Präsident zu sein. Damit lässt er sich vom Narrativ des russischen Präsidenten treiben.",
-   "u": "https://taz.de/Ukraines-Praesident/!6236269/",
-   "q": "taz",
-   "d": "2026-12-18T18:53:00+00:00"
-  },
-  {
-   "t": "Neue SPD-Spitze: Gemütlicher wird's für Merz nicht",
-   "s": "Die Suche war holprig, nun hat die SPD ihr neues Spitzenduo. Keine schlechte Wahl: Schwesig kann gewinnen, Heil ist bundespolitisch beschlagen.",
-   "u": "https://taz.de/Neue-SPD-Spitze/!6236279/",
-   "q": "taz",
-   "d": "2026-12-18T18:40:00+00:00"
-  },
-  {
-   "t": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
-   "s": "Am Ende war die Mehrheit überdeutlich: Zwölf der 16 Bundesländer stimmten im Bundesrat für eine Arbeitsgruppe, die ein AfD-Verbot prüfen soll. Vorausgegangen war eine lange und lebhafte Debatte. Von Dagmar Pepping.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T17:54:31+00:00"
   }
  ]
 }

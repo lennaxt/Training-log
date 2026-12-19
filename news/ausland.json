@@ -1,7 +1,14 @@
 {
  "name": "Ausland",
- "updated": "2026-12-19T19:07:07+00:00",
+ "updated": "2026-12-19T23:52:52+00:00",
  "items": [
+  {
+   "t": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
+   "s": "Begleitet von einem massiven Polizeiaufgebot haben in Frankreich erneut Tausende Menschen gegen soziale Ungleichheit und hohe Preise demonstriert. Laut Innenminister Nuñez wurden fast 700 Menschen festgenommen.",
+   "u": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
+   "q": "Tagesschau",
+   "d": "2026-12-19T20:11:20+00:00"
+  },
   {
    "t": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
    "s": "Die Sicherheitsvorkehrungen sind immens: In Frankreich sind wegen neuer Proteste gegen soziale Ungleichheit und hohe Preise 70.000 Polizisten im Einsatz. An den Demonstrationen beteiligen sich bislang aber nur wenige Menschen.",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
    "q": "Tagesschau",
    "d": "2026-12-16T23:08:28+00:00"
-  },
-  {
-   "t": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
-   "s": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T18:37:22+00:00"
   }
  ]
 }
