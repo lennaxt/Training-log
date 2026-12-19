@@ -1,7 +1,14 @@
 {
  "name": "Kultur",
- "updated": "2026-12-19T09:14:52+00:00",
+ "updated": "2026-12-19T19:07:11+00:00",
  "items": [
+  {
+   "t": "Stadtgespräch aus Havanna: Außen Spekulationen, innen ein Haufen Alltagsprobleme",
+   "s": "Die Welt spekuliert über eine drohende US-Invasion in Kuba. Im Land will man sich die Weihnachtsfreude nicht nehmen lassen.",
+   "u": "https://taz.de/Greift-Trump-Kuba-an-Wie-sich-diese-Spekulation-auf-den-Alltag-in-Havanna-auswirkt/!6236330/",
+   "q": "taz",
+   "d": "2026-12-19T12:34:00+00:00"
+  },
   {
    "t": "Somalier in den USA: US-Regierung ebnet Weg für Abschiebungen",
    "s": "Laut Außenministerium ist Somalia eine „terroristische Bedrohung“ für die USA. Damit verschärft die Trump-Regierung den Kurs gegen das ostafrikanische Land.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Prominente-linke-US-Abgeordnete/!6237224/",
    "q": "taz",
    "d": "2026-12-09T07:07:00+00:00"
-  },
-  {
-   "t": "New Yorker Knast Rikers Island: Was tun mit der Hölle auf Erden?",
-   "s": "Seit Jahrzehnten beißen sich New Yorker Bürgermeister die Zähne an Rikers Island aus. Zohran Mamdani hat ambitionierte Pläne, um die Gefängnisinsel zu schließen.",
-   "u": "https://taz.de/New-Yorker-Knast-Rikers-Island/!6236455/",
-   "q": "taz",
-   "d": "2026-12-08T18:34:00+00:00"
   }
  ]
 }

@@ -1,7 +1,70 @@
 {
  "name": "Inland",
- "updated": "2026-12-19T09:14:46+00:00",
+ "updated": "2026-12-19T19:07:07+00:00",
  "items": [
+  {
+   "t": "Widersprüchliche UN-Resolution: Doppeldenk macht’s möglich!",
+   "s": "Sanktionen sind Kolonialismus, sagt Russland und bringt eine Resolution bei den Vereinten Nationen ein. Unterstützt von weiteren Topdemokratien.",
+   "u": "https://taz.de/Widerspruechliche-UN-Resolution/!6236297/",
+   "q": "taz",
+   "d": "2026-12-19T16:32:00+00:00"
+  },
+  {
+   "t": "SPD-Präsidium einig bei weiterem Spitzenpersonal",
+   "s": "Die SPD soll mit Schwesig und Heil eine neue Führung bekommen. Aber wer wird künftig hinter dieser Doppelspitze stehen? Die Plätze im Präsidium sind umkämpft, es gab Unstimmigkeiten. Jetzt wurde ein Personalpaket zusammengestellt. Von Moritz Rödle.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-19T16:08:54+00:00"
+  },
+  {
+   "t": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
+   "s": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen.",
+   "u": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-19T15:33:42+00:00"
+  },
+  {
+   "t": "AfD-Regierung in Sachsen-Anhalt: Die Wunder bleiben aus",
+   "s": "Ein Soßenwerk muss schließen, ein Arzt bleibt standhaft, und im Landtag isst Ulrich Siegmund Bratwurst. Ein Blick ins AfD-regierte Sachsen-Anhalt.",
+   "u": "https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6236262/",
+   "q": "taz",
+   "d": "2026-12-19T14:31:00+00:00"
+  },
+  {
+   "t": "Zehn Jahre Anschlag am Breitscheidplatz: Polizei nimmt islamistischen Gefährder vorsorglich fest",
+   "s": "Die Berliner Polizei nimmt einen islamistischen Gefährder fest, der gegen Auflagen verstoßen haben soll. Merz: Tun alles, damit Weihnachtsmärkte sicher bleiben.",
+   "u": "https://taz.de/Polizei-nimmt-islamistischen-Gefaehrder-vorsorglich-fest/!6239969/",
+   "q": "taz",
+   "d": "2026-12-19T13:52:00+00:00"
+  },
+  {
+   "t": "Trotz Beschluss des Bundesrats: Dobrindt gegen AG zur Prüfung eines AfD-Verbots",
+   "s": "Die Mehrheit der Länder fordert eine Bund-Länder-Gruppe, um die Erfolgschancen eines AfD-Verbots auszuloten. Der Bundesinnenminister will einen anderen Weg.",
+   "u": "https://taz.de/Dobrindt-gegen-AG-zur-Pruefung-eines-AfD-Verbots/!6239967/",
+   "q": "taz",
+   "d": "2026-12-19T13:19:00+00:00"
+  },
+  {
+   "t": "+++ Nachrichten im Ukraine-Krieg +++: Rumänien wirft Russland Drohnenangriffe auf Schiffe vor",
+   "s": "Immer wieder werden Schiffe im Schwarzen Meer attackiert, zuletzt sollen drei Schiffe ins Visier geraten sein. Staatschef Dan macht Russland verantwortlich.",
+   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6239960/",
+   "q": "taz",
+   "d": "2026-12-19T12:37:00+00:00"
+  },
+  {
+   "t": "Stadtgespräch aus Havanna: Außen Spekulationen, innen ein Haufen Alltagsprobleme",
+   "s": "Die Welt spekuliert über eine drohende US-Invasion in Kuba. Im Land will man sich die Weihnachtsfreude nicht nehmen lassen.",
+   "u": "https://taz.de/Greift-Trump-Kuba-an-Wie-sich-diese-Spekulation-auf-den-Alltag-in-Havanna-auswirkt/!6236330/",
+   "q": "taz",
+   "d": "2026-12-19T12:34:00+00:00"
+  },
+  {
+   "t": "Schicksalsjahr des Kanzlers: Völlig losgelöst",
+   "s": "In Miami feiert Friedrich Merz einen außenpolitischen Triumph. Doch er ist ein Kanzler auf Abruf. Selbst seine größten Fans hoffen 2027 auf Veränderung.",
+   "u": "https://taz.de/Schicksalsjahr-des-Kanzlers/!6236314/",
+   "q": "taz",
+   "d": "2026-12-19T11:36:00+00:00"
+  },
   {
    "t": "US-Südkoreanischer Handelsstreit: Trump droht Südkorea mit Truppenabzug",
    "s": "Der US-Präsident will Handelsungleichgewicht mit Südkorea ‌abbauen und mehr Geld für US-Truppen. Und redet beiläufig über ein Treffen mit Nordkoreas Machthaber.",
@@ -10,8 +73,15 @@
    "d": "2026-12-19T08:58:00+00:00"
   },
   {
-   "t": "Neueinstellungen der AfD-Regierung: AfD schwächt Verfassungstreueprüfung in Sachsen-Anhalt",
-   "s": "Die AfD-Regierung in Sachsen-Anhalt schwächt die Verfassungstreueprüfung für Staatsbedienstete. Wohl um leichter Gleichgesinnte anstellen zu können.",
+   "t": "Kommentar zu AfD-Prüfverfahren: Ein unglücklicher Antrag",
+   "s": "Geht es nach dem Bundesrat, sollen Bund und Länder ein AfD-Verbot prüfen lassen. Der Beschluss kommt zur Unzeit. Doch auch der Gegenvorschlag von Innenminister Dobrindt kann nicht überzeugen.Von Gudula Geuther",
+   "u": "https://www.deutschlandfunk.de/afd-verbot-bundesrat-bundeslaender-dobrindt-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-19T08:54:00+00:00"
+  },
+  {
+   "t": "Neueinstellungen der AfD-Regierung: AfD ändert Verfassungstreue-Prüfung in Sachsen-Anhalt",
+   "s": "Die AfD-Regierung in Sachsen-Anhalt verändert die Verfassungstreueprüfung für Staatsbedienstete. Wohl um leichter Gleichgesinnte anstellen zu können.",
    "u": "https://taz.de/Neueinstellungen-der-AfD-Regierung/!6239948/",
    "q": "taz",
    "d": "2026-12-19T08:49:00+00:00"
@@ -99,76 +169,6 @@
    "u": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
    "q": "Tagesschau",
    "d": "2026-12-18T17:54:31+00:00"
-  },
-  {
-   "t": "Başay-Yıldız als Bundespräsidentin?: Sie ist „wie eine große Schwester“",
-   "s": "Die Linkspartei hat Seda Başay-Yıldız als Kandidatin für das Amt der Bundespräsidentin vorgeschlagen. Was ist die Frankfurter NSU-Anwältin für ein Mensch?",
-   "u": "https://taz.de/Neue-Idee-fuer-Bundespraesidentin/!6239694/",
-   "q": "taz",
-   "d": "2026-12-18T17:49:00+00:00"
-  },
-  {
-   "t": "Brandmauer gegen Böllerverbot: An Silvester darf weiter geknallt werden",
-   "s": "Der Bundestag debattiert über ein Verbot privater Silvesterknallerei. Doch Anträge von Grünen und Linken bleiben gegen Union, SPD und AfD chancenlos.",
-   "u": "https://taz.de/Brandmauer-gegen-Boellerverbot/!6239697/",
-   "q": "taz",
-   "d": "2026-12-18T17:06:00+00:00"
-  },
-  {
-   "t": "AfD scheitert mit Klage: OB-Kandidaten dürfen auf Verfassungstreue überprüft werden",
-   "s": "Die AfD wollte nicht, dass Wahlausschüsse die OB-Kandidat:innen überprüfen dürfen. Vor dem Landesverfassungsgericht Rheinland-Pfalz hat die rechtsextreme Landtagsfraktion verloren.",
-   "u": "https://taz.de/AfD-scheitert-mit-Klage/!6239908/",
-   "q": "taz",
-   "d": "2026-12-18T16:57:00+00:00"
-  },
-  {
-   "t": "EU-Studie zu Russland: Moskau zahlt jährlich 7 Milliarden Euro für Propaganda",
-   "s": "Mit einem riesigen Netzwerk versucht Russland, die Meinung im Westen zu beeinflussen. Die Mittel, die die EU dagegen zur Verfügung stellt, sind klein.",
-   "u": "https://taz.de/EU-Studie-zu-Russland/!6239878/",
-   "q": "taz",
-   "d": "2026-12-18T16:55:00+00:00"
-  },
-  {
-   "t": "Von Pflegereform bis Zuckersteuer: Was der Bundesrat noch gebilligt hat",
-   "s": "Von Pflegereform über Zuckersteuer bis Spritpreisdeckel: Der Bundesrat hat über zahlreiche Gesetze abgestimmt - einige greifen bereits ab Januar. Ein Überblick über alle beschlossenen Regelungen.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T16:33:43+00:00"
-  },
-  {
-   "t": "Reform des britischen Parlaments: Sinnvolle Reform oder Abrissbirne?",
-   "s": "Premier Andy Burnham will das britische Oberhaus abschaffen. Das sorgt für großen Wirbel. Selbst das Königshaus mischt sich ein.",
-   "u": "https://taz.de/Premier-Andy-Burnham-will-das-britische-Oberhaus-abschaffen-Sinnvoll-oder-fatal/!6239887/",
-   "q": "taz",
-   "d": "2026-12-18T16:31:00+00:00"
-  },
-  {
-   "t": "Europa rückt zusammen",
-   "s": "Von Russlands Krieg gegen die Ukraine bis zu Trumps Zickzackkurs: Im Jahr 2026 wurde die Weltordnung weiter erschüttert. Zugleich findet Deutschland neue Partner. Der Jahresrückblick mit den Host von „Streitkräfte und Strategien“ und „Lage der Nation“.Wurzel, Steffen; Sittler, Friederike; Engelke, Anna; Buermeyer, Ulf",
-   "u": "https://www.deutschlandfunk.de/politikpodcast-jahresrueckblick-2026-europa-rueckt-zusammen-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-18T16:30:00+00:00"
-  },
-  {
-   "t": "Außenministertreffen: \"Wir brauchen eine diplomatische Lösung\"",
-   "s": "Die Angriffe auf Handelsschiffe in der Golf-Region halten an, Vermittlungsbemühungen der USA treten auf der Stelle. Europäer und Regionalmächte beraten nun in Berlin - und rufen zu Deeskalation und Dialog auf.",
-   "u": "https://www.tagesschau.de/inland/aussenministertreffen-berlin-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T16:10:53+00:00"
-  },
-  {
-   "t": "Terror in Berlin – die Lehren aus dem Anschlag auf den Breitscheidplatz",
-   "s": "Vor zehn Jahren erschütterte ein Terroranschlag Berlin, der Islamist Anis Amri griff mit einem Lkw den Weihnachtsmarkt auf dem Breitscheidplatz an. Was haben Staat und Behörden daraus gelernt?",
-   "u": "https://www.deutschlandfunk.de/berlin-terror-anschlag-breitscheidplatz-jahrestag-anis-amri-gefaehrder-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-18T16:06:00+00:00"
-  },
-  {
-   "t": "Prüfung eines AfD-Verbots: Länder sagen Ja",
-   "s": "Wie aussichtsreich ist ein AfD-Verbotsverfahren? Der Bundesrat will, dass eine Arbeitsgruppe das prüft. Aber macht der Bund mit? Alexander Dobrindt hat einen Alternativvorschlag. Und: Fast alle Republikaner stimmen gegen Epstein-Veto von Trump.Stephanie Rohde",
-   "u": "https://www.deutschlandfunk.de/afd-verbot-epstein-trump-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-18T16:00:00+00:00"
   }
  ]
 }

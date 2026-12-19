@@ -1,7 +1,14 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-19T09:14:48+00:00",
+ "updated": "2026-12-19T19:07:08+00:00",
  "items": [
+  {
+   "t": "Wie die VW-Krise Beschäftigten auch eine Chance bieten kann",
+   "s": "Die Autobranche steckt in der Krise. Niedersachsen ist mit dem angeschlagenen VW-Konzern besonders betroffen. Doch für manche Beschäftigte liegt in der Krise auch eine Chance. Von Helmut Eickhoff.",
+   "u": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-19T09:53:39+00:00"
+  },
   {
    "t": "Wirtschaft vor acht vom 18.12.2026",
    "s": "Wirtschaft vor acht vom 18.12.2026",
@@ -162,13 +169,6 @@
    "u": "https://www.deutschlandfunk.de/fruehstartrente-altersvorsorge-2027-100.html",
    "q": "Deutschlandfunk",
    "d": "2026-12-10T15:16:00+00:00"
-  },
-  {
-   "t": "Wasserstoff aus der Erde: Neue Hoffnung für die Energiewende?",
-   "s": "Wasserstoff klimafreundlich herzustellen ist teuer und energieaufwendig. Im Erdinneren könnten sich gewaltige Mengen natürlichen Wasserstoffs befinden. Wie lässt er sich fördern und was könnte er zur Energiewende beitragen?",
-   "u": "https://www.deutschlandfunk.de/natuerlicher-wasserstoff-energiewende-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-10T13:53:00+00:00"
   }
  ]
 }

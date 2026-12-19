@@ -1,13 +1,48 @@
 {
  "name": "Ausland",
- "updated": "2026-12-19T09:14:47+00:00",
+ "updated": "2026-12-19T19:07:07+00:00",
  "items": [
+  {
+   "t": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
+   "s": "Die Sicherheitsvorkehrungen sind immens: In Frankreich sind wegen neuer Proteste gegen soziale Ungleichheit und hohe Preise 70.000 Polizisten im Einsatz. An den Demonstrationen beteiligen sich bislang aber nur wenige Menschen.",
+   "u": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
+   "q": "Tagesschau",
+   "d": "2026-12-19T15:53:12+00:00"
+  },
+  {
+   "t": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
+   "s": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung. Der republikanische Bundesstaat Oklahoma verklagt nun das Justizministerium auf Herausgabe von Dokumenten.",
+   "u": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-19T14:36:27+00:00"
+  },
+  {
+   "t": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
+   "s": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
+   "u": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-19T14:31:49+00:00"
+  },
   {
    "t": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
    "s": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
    "u": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-19T08:27:03+00:00"
+   "d": "2026-12-19T12:25:03+00:00"
+  },
+  {
+   "t": "Forschung aus Ghana: KI-Waffen auf Bestellung?",
+   "s": "Jedermann kann mithilfe von KI entwickelte Biowaffen bestellen - davor warnt ein KI-Unternehmen aus Ghana. In einem Experiment konnte sein eigenes Modell in kurzer Zeit eigenständig Tausende neuer Substanzen entwickeln. Von Georg Restle.",
+   "u": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-19T12:09:38+00:00"
+  },
+  {
+   "t": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
+   "s": "Die israelische Polizei bereitet sich mit einem Großaufgebot auf erneute Proteste des rechten Lagers vor. Zuletzt wurden dort Parolen wie \"Tod den Arabern\" gerufen. Arabische Israelis leben in ständiger Angst vor Gewalt. Von F. Boeselager.",
+   "u": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-19T11:12:25+00:00"
   },
   {
    "t": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
@@ -17,7 +52,7 @@
    "d": "2026-12-19T08:21:55+00:00"
   },
   {
-   "t": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
+   "t": "Erschossener US-Krankenversicherungschef: Mehr als 35 Jahre Haft für Luigi Mangione",
    "s": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis. Von M. Ganslmeier.",
    "u": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
    "q": "Tagesschau",
@@ -108,13 +143,6 @@
    "d": "2026-12-17T12:21:23+00:00"
   },
   {
-   "t": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
-   "s": "US-Präsident Trump hat sein Veto gegen ein Gesetz zur Aufarbeitung des Epstein-Skandals eingelegt - und stellt sich damit gegen den Kongress. Das Veto ist ein seltener Vorgang und könnte den Druck auf Trump im Epstein-Fall weiter erhöhen.",
-   "u": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T09:55:24+00:00"
-  },
-  {
    "t": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
    "s": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
    "u": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
@@ -141,34 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
    "q": "Tagesschau",
    "d": "2026-12-16T18:37:22+00:00"
-  },
-  {
-   "t": "Ukraine und Russland setzen Gefangenenaustausch fort",
-   "s": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T13:57:27+00:00"
-  },
-  {
-   "t": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden",
-   "s": "Die britische Regierung hat Änderungen bei der Finanzierung der öffentlich-rechtlichen Rundfunkanstalt BBC angekündigt. Künftig soll jeder Haushalt im Vereinigten Königreich einen Beitrag zahlen.",
-   "u": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T11:59:54+00:00"
-  },
-  {
-   "t": "Zahl der Todesopfer nach Explosion in indischer Kohlemine steigt",
-   "s": "Durch eine schwere Explosion in einer Kohlemine wurden in Indien etwa 50 Bergleute verschüttet. Die Zahl der Todesopfer ist mittlerweile auf mindestens 18 gestiegen. Erste Kritik an möglichen Sicherheitsmängeln wird laut.",
-   "u": "https://www.tagesschau.de/ausland/asien/indien-explosion-kohlemine-todesopfer-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T11:00:01+00:00"
-  },
-  {
-   "t": "Wie der Rundfunk in der Slowakei zum Sprachrohr der Regierung wurde",
-   "s": "In Sachsen-Anhalt berät der Landtag auf Antrag der AfD-Minderheitsregierung über den öffentlich-rechtlichen Rundfunk. Die AfD will einen \"Grundfunk\" schaffen. Journalisten in der Slowakei kommt das bekannt vor. Von M. Allweiss.",
-   "u": "https://www.tagesschau.de/ausland/europa/slowakei-rundfunk-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T08:14:11+00:00"
   }
  ]
 }
