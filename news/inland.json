@@ -1,7 +1,14 @@
 {
  "name": "Inland",
- "updated": "2026-12-18T19:45:39+00:00",
+ "updated": "2026-12-19T00:30:38+00:00",
  "items": [
+  {
+   "t": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
+   "s": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte Tschentscher in den tagesthemen.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-18T23:02:23+00:00"
+  },
   {
    "t": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
    "s": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen.",
@@ -40,7 +47,7 @@
   {
    "t": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
    "s": "Am Ende war die Mehrheit überdeutlich: Zwölf der 16 Bundesländer stimmten im Bundesrat für eine Arbeitsgruppe, die ein AfD-Verbot prüfen soll. Vorausgegangen war eine lange und lebhafte Debatte. Von Dagmar Pepping.",
-   "u": "https://www.tagesschau.de/inland/afd-pruefverfahren-100.html",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
    "q": "Tagesschau",
    "d": "2026-12-18T17:54:31+00:00"
   },
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html",
    "q": "Tagesschau",
    "d": "2026-12-18T12:25:41+00:00"
-  },
-  {
-   "t": "Bund-Länder-Arbeitsgruppe prüft: Hätte ein AfD-Verbotsantrag eine Chance?",
-   "s": "Eine Bund-Länder-Arbeitsgruppe soll über den rechtlichen Umgang mit der AfD beraten. Eine Option: ein Verbotsverfahren. Wie würde es ablaufen und was wären die rechtlichen Voraussetzungen? Von F. Bräutigam, K. Schwartz und C. Kehlbach.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T12:25:31+00:00"
   }
  ]
 }
