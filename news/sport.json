@@ -1,7 +1,14 @@
 {
  "name": "Sport",
- "updated": "2026-12-19T00:30:46+00:00",
+ "updated": "2026-12-19T09:14:53+00:00",
  "items": [
+  {
+   "t": "US-Südkoreanischer Handelsstreit: Trump droht Südkorea mit Truppenabzug",
+   "s": "Der US-Präsident will Handelsungleichgewicht mit Südkorea ‌abbauen und mehr Geld für US-Truppen. Und redet beiläufig über ein Treffen mit Nordkoreas Machthaber.",
+   "u": "https://taz.de/Trump-droht-Suedkorea-mit-Truppenabzug-bei-ausbleibenden-Zahlungen/!6239951/",
+   "q": "taz",
+   "d": "2026-12-19T08:58:00+00:00"
+  },
   {
    "t": "Afghanistans Islamisten: Taliban strenger bei Umsetzung von Arbeitsverbot für Frauen",
    "s": "Arbeitsrechte für Frauen sind in Afghanistan bereits massiv eingeschränkt. Jetzt bedrohen striktere Regelungen Impfkampagnen gegen Kinderlähmung.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Stadtgespraech-aus-Seoul/!6227894/",
    "q": "taz",
    "d": "2026-11-28T10:52:00+00:00"
-  },
-  {
-   "t": "Wahlen in Neuseeland: Unerwartete Königsmacher in Neuseeland",
-   "s": "Drei Wochen nach der Parlamentswahl steht Neuseeland vor einer schwierigen Regierungsbildung. Die kleine Zentrumspartei Opportunity wird entscheidend.",
-   "u": "https://taz.de/Wahlen-in-Neuseeland/!6233784/",
-   "q": "taz",
-   "d": "2026-11-27T09:20:00+00:00"
   }
  ]
 }
