@@ -1,7 +1,14 @@
 {
  "name": "Kultur",
- "updated": "2026-12-20T09:24:19+00:00",
+ "updated": "2026-12-20T19:20:25+00:00",
  "items": [
+  {
+   "t": "US-Senat blockiert: Trumps Verteidigungshaushalt geht nicht durch",
+   "s": "Der US-Präsident wollte Militärausgaben in Höhe von 1,15 Billionen US-Dollar. Im Kongress scheiterte das an Demokraten und auch eigenen Abgeordneten.",
+   "u": "https://taz.de/US-Senat-blockiert/!6240056/",
+   "q": "taz",
+   "d": "2026-12-20T10:48:00+00:00"
+  },
   {
    "t": "Stadtgespräch aus Havanna: Außen Spekulationen, innen ein Haufen Alltagsprobleme",
    "s": "Die Welt spekuliert über eine drohende US-Invasion in Kuba. Im Land will man sich die Weihnachtsfreude nicht nehmen lassen.",
@@ -134,13 +141,6 @@
    "u": "https://taz.de/Umweltkatastrophe-in-Brasilien/!6237740/",
    "q": "taz",
    "d": "2026-12-11T07:16:00+00:00"
-  },
-  {
-   "t": "EU-Mercosur-Abkommen: Chance für gerechteren Handel",
-   "s": "Uruguay setzt große Hoffnungen in das Abkommen mit der EU. Es soll ein Gegenmodell zu Protektionismus und autoritärer Machtpolitik schaffen.",
-   "u": "https://taz.de/EU-Mercosur-Abkommen/!6233281/",
-   "q": "taz",
-   "d": "2026-12-11T06:00:00+00:00"
   },
   {
    "t": "Gewalt in New York City: Auf Gesicht und Nacken gesprungen",

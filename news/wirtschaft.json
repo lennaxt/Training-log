@@ -1,7 +1,35 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-20T09:24:16+00:00",
+ "updated": "2026-12-20T19:20:21+00:00",
  "items": [
+  {
+   "t": "Senkt mehr Kooperation zwischen Stadtwerken die Stromkosten?",
+   "s": "Mehr als 850 Netzbetreiber bringen in Deutschland den Strom in jeden Haushalt - historisch gewachsen und oft ineffizient. Kooperationen und Fusionen könnten die Kosten für Verbraucher senken. Doch es gibt auch Bedenken. Von Steffen Clement.",
+   "u": "https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-20T14:23:16+00:00"
+  },
+  {
+   "t": "Bilanz des Einzelhandels: Weihnachtsgeschäft enttäuscht erneut",
+   "s": "Für den Einzelhandel ist es die wichtigste Zeit im Jahr - aber auch diesmal sind viele Händler vom Weihnachtsgeschäft enttäuscht. Einige von ihnen hoffen allerdings noch auf Käufe in letzter Minute.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-20T12:21:16+00:00"
+  },
+  {
+   "t": "Wie wirtschaftlich sind Weihnachtsmärkte noch?",
+   "s": "Glühwein, Lebkuchen und Bratwurst lassen auf Weihnachtsmärkten die Kassen klingeln. Doch die Gewinnmargen schrumpfen. Wie rentabel ist das Geschäft noch? Von Oliver Bemelmann und Christoph Mautes.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-20T10:42:44+00:00"
+  },
+  {
+   "t": "Weihnachten – Kapitalismus, Kaufrausch und Krise",
+   "s": "Weihnachten ist schon längst nicht mehr nur ein religiöses Fest, sondern fest in den Händen der Wegwerf- und Konsumgesellschaft. Doch wann begann der Drang zum weihnachtlichen Massenkonsum – und ändert sich etwas in der Multikrise?",
+   "u": "https://www.deutschlandfunk.de/weihnachten-kapitalismus-konsum-geschenke-krise-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-20T09:58:00+00:00"
+  },
   {
    "t": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
    "s": "Die hohen Spritpreise treiben auch die Kosten im Nahverkehr in die Höhe. Ein Brandenburger Landkreis hofft auf neue, klimafreundliche Wasserstoff-Busse. Doch lohnt sich der Umstieg wirklich? Von Tom Garus und Phillip Manske.",
@@ -141,34 +169,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
    "q": "Tagesschau",
    "d": "2026-12-16T13:04:58+00:00"
-  },
-  {
-   "t": "Städten und Gemeinden geht das Geld aus",
-   "s": "Viele Kommunen stecken tief in der Finanzkrise, auch weil Bund und Länder Leistungen beschließen, die Städte und Gemeinden bezahlen müssen. Für politische Gestaltung bleibt kaum Geld.",
-   "u": "https://www.deutschlandfunk.de/kommunen-steuern-finanzkrise-schulden-haushaltssperre-konnexitaetsprinzip-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-15T13:46:00+00:00"
-  },
-  {
-   "t": "Kommentar zur Mietrechtskommission: Ein guter Kompromiss",
-   "s": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Allein, dass sich die Mieter, Vermieter und Fachleute in der Kommission einigen konnten, ist bei dem existenziellen Thema ein Erfolg. Der Kompromiss sollte nun nicht zerredet werden.Ein Kommentar von Gudula Geuther",
-   "u": "https://www.deutschlandfunk.de/kommentar-mietrechtskommission-mietpreisbremse-wucher-mieten-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-15T13:17:00+00:00"
-  },
-  {
-   "t": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
-   "s": "Basstölpel statt Beethoven: Die Europäische Zentralbank hat die Motivserie bekannt gegeben, die bald die Euro-Banknoten zieren soll. Zuvor hatten fast zehn Millionen Menschen über die neuen Geldscheine abgestimmt.",
-   "u": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T19:15:41+00:00"
-  },
-  {
-   "t": "Bilderstrecke: Die neuen Euro-Geldscheine mit Vögeln im Überblick",
-   "s": "Im Wettbewerb um das Design der dritten Euro-Banknotenserie hat sich der Entwurf des deutschen Ateliers Goppel-Toperngpong zum Thema \"Flüsse und Vögel\" durchgesetzt. Die neuen Scheine im Überblick.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T19:15:41+00:00"
   }
  ]
 }

@@ -1,9 +1,142 @@
 {
  "name": "Inland",
- "updated": "2026-12-20T09:24:14+00:00",
+ "updated": "2026-12-20T19:20:20+00:00",
  "items": [
   {
-   "t": "+++ Nachrichten im Ukraine-Krieg +++: Geheimdienste sehen Russland hinter Explosion in Serbien",
+   "t": "Diskussion über AfD-Verbot: Eine wirklich ganz famose Idee!",
+   "s": "Alexander Dobrindt (CSU) will die Arbeitsgruppe zum AfD-Verbot nicht einberufen. Dabei ist rechtsextrem schon per Definition verfassungsfeindlich.",
+   "u": "https://taz.de/Diskussion-ueber-AfD-Verbot/!6235474/",
+   "q": "taz",
+   "d": "2026-12-20T18:35:00+00:00"
+  },
+  {
+   "t": "Russlands hybride Kriegsführung: Stören, sabotieren, ins Wanken bringen",
+   "s": "In Osteuropa häuft sich Sabotage, hinter der Russland stecken soll. In der Ostsee, im Schwarzen Meer – und in Serbien bei der Fabrikexplosion.",
+   "u": "https://taz.de/Russlands-hybride-Kriegsfuehrung/!6240059/",
+   "q": "taz",
+   "d": "2026-12-20T18:32:00+00:00"
+  },
+  {
+   "t": "Explosion in serbischer Munitionsfabrik: Zwischen den Fronten",
+   "s": "Der Angriff auf ein Rüstungsunternehmen nahe Belgrad schwächt Serbien mitten im Machtwechsel. Die neue Regierung muss sich klar positionieren.",
+   "u": "https://taz.de/Explosion-in-serbischer-Munitionsfabrik/!6240060/",
+   "q": "taz",
+   "d": "2026-12-20T18:32:00+00:00"
+  },
+  {
+   "t": "Demonstrationen in Israel: Klare Kante gegen Rassisten",
+   "s": "Israels neue Regierung hat einen politischen Wandel versprochen. Sie muss die Gewalt gegen die arabische Bevölkerung stoppen, will sie glaubhaft sein.",
+   "u": "https://taz.de/Demonstrationen-in-Israel/!6240016/",
+   "q": "taz",
+   "d": "2026-12-20T16:30:00+00:00"
+  },
+  {
+   "t": "Prüfung eines AfD-Verbotsantrags: Eine Alternative von Dobrindt",
+   "s": "Die Bundesländer wollen die Erfolgsaussichten eines AfD-Verbotsantrags prüfen. Innenminister Dobrindt setzt stattdessen auf ein Expertengremium.",
+   "u": "https://taz.de/Pruefung-eines-AfD-Verbotsantrags/!6240027/",
+   "q": "taz",
+   "d": "2026-12-20T16:30:00+00:00"
+  },
+  {
+   "t": "Ukraine, Vögel auf Euros, AfD: „Selenskyj, übernehmen Sie“",
+   "s": "Diese Woche: über Machtwechsel in Kyjiw und Moskau, überfremdete Euroscheine und die AfD in Sachsen-Anhalt als Altpartei.",
+   "u": "https://taz.de/Ukraine-Voegel-auf-Euros-AfD/!6240004/",
+   "q": "taz",
+   "d": "2026-12-20T15:58:00+00:00"
+  },
+  {
+   "t": "Prozess wird neu aufgerollt: Totschlag oder doch Mord aus rassistischen Motiven?",
+   "s": "Mahdi Ben Nacer wurde 2023 erschossen, ein AfD-Anhänger wurde dafür sehr milde verurteilt. Wegen rechtlicher Fehler beginnt nun ein Revisionsprozess.",
+   "u": "https://taz.de/Prozess-wird-neu-aufgerollt/!6240046/",
+   "q": "taz",
+   "d": "2026-12-20T15:18:00+00:00"
+  },
+  {
+   "t": "Bauamnestie in Italien: Gebaut, vergessen, bald legal",
+   "s": "Rechtzeitig vor Weihnachten dürfte Freude bei Italiens Eigenheimbesitzern aufkommen. Ministerpräsidentin Meloni beschert ihnen eine „Bauamnestie“.",
+   "u": "https://taz.de/Bauamnestie-in-Italien/!6240058/",
+   "q": "taz",
+   "d": "2026-12-20T14:53:00+00:00"
+  },
+  {
+   "t": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\"",
+   "s": "Die AfD wirbt damit, jüdisches Leben in Deutschland zu schützen. Kann eine Partei, der Rechtsextremismus und antisemitische Rhetorik vorgeworfen werden, \"Schutzmacht\" für Juden in Deutschland sein? Von Gabor Halasz.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-20T14:15:49+00:00"
+  },
+  {
+   "t": "Neue Kämpfe in DR Kongo: UN-Blauhelme sollen ins Kriegsgebiet zurückkehren",
+   "s": "Der UN-Sicherheitsrat stoppt den Abzug aus der DR Kongo: UN-Soldaten sollen nach Süd-Kivu zurück. Dort sind Kongos Rebellen erneut auf dem Vormarsch.",
+   "u": "https://taz.de/Neue-Kaempfe-in-DR-Kongo/!6240057/",
+   "q": "taz",
+   "d": "2026-12-20T13:49:00+00:00"
+  },
+  {
+   "t": "Kommentar zur Ukraine: Kritische Medien sind im Krieg noch wichtiger",
+   "s": "In der Ukraine decken Journalisten immer wieder Korruption auf. Doch Präsident Selenskyj gibt kritischen Medien keine Interviews und schränkt Berichterstattung ein. Dabei stärkt der Kampf gegen Vetternwirtschaft auch die Verteidigung gegen Russland.Von Florian Kellermann",
+   "u": "https://www.deutschlandfunk.de/kommentar-selenskyj-korruption-kritik-medien-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-20T13:31:00+00:00"
+  },
+  {
+   "t": "Anti-Eisenkot-Proteste in Israel: Radikale Kraftprobe",
+   "s": "Erneut protestieren tausende Pro-Netanjahu-Anhänger:innen in Tel Aviv gewaltvoll gegen die neue israelische Regierung. Es droht politische Instabilität.",
+   "u": "https://taz.de/Anti-Eisenkot-Proteste-in-Israel/!6239983/",
+   "q": "taz",
+   "d": "2026-12-20T13:26:00+00:00"
+  },
+  {
+   "t": "Debatte um AfD-Verbot: NRW-Ministerpräsident Wüst dringt auf Einigung",
+   "s": "Der Bundesrat fordert eine Bund-Länder-Arbeitsgruppe, um die Option eines Verbotsverfahrens auszuloten. Der Bundesinnenminister hält dagegen. Und nun?",
+   "u": "https://taz.de/Debatte-um-AfD-Verbot/!6240129/",
+   "q": "taz",
+   "d": "2026-12-20T13:14:00+00:00"
+  },
+  {
+   "t": "Demonstration in Beirut: Tausende Hisbollah-Anhänger folgen Protestaufruf",
+   "s": "Mit einer Großkundgebung in Beirut erhöht die Hisbollah weiter den Druck auf die Regierung. Wie weit wird der Machtkampf gehen?",
+   "u": "https://taz.de/Demonstration-in-Beirut/!6240124/",
+   "q": "taz",
+   "d": "2026-12-20T12:39:00+00:00"
+  },
+  {
+   "t": "Demokratische Projekte in Sachsen-Anhalt: Schöne Bescherung",
+   "s": "Die AfD hat in Sachsen-Anhalt die kritische Zivilgesellschaft zum Gegner erklärt. Der springen nun Promis und Stiftungen zur Seite. Reicht das?",
+   "u": "https://taz.de/Demokratische-Projekte-in-Sachsen-Anhalt/!6236263/",
+   "q": "taz",
+   "d": "2026-12-20T12:17:00+00:00"
+  },
+  {
+   "t": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
+   "s": "Seit der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremst Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Und Ministerpräsident Wüst ruft zum Kompromiss auf.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-20T11:36:08+00:00"
+  },
+  {
+   "t": "US-Senat blockiert: Trumps Verteidigungshaushalt geht nicht durch",
+   "s": "Der US-Präsident wollte Militärausgaben in Höhe von 1,15 Billionen US-Dollar. Im Kongress scheiterte das an Demokraten und auch eigenen Abgeordneten.",
+   "u": "https://taz.de/US-Senat-blockiert/!6240056/",
+   "q": "taz",
+   "d": "2026-12-20T10:48:00+00:00"
+  },
+  {
+   "t": "Freie Wähler in Bayern: In Aiwangers Fußstapfen",
+   "s": "Nach dem Tod von Hubert Aiwanger küren die Freien Wähler eine neue Doppelspitze: Fabian Mehring und Sonja Rahm sollen die Partei führen.",
+   "u": "https://taz.de/Freie-Waehler-in-Bayern/!6240003/",
+   "q": "taz",
+   "d": "2026-12-20T10:23:00+00:00"
+  },
+  {
+   "t": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
+   "s": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
+   "u": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-20T09:57:16+00:00"
+  },
+  {
+   "t": "+++ Nachrichten im Ukrainekrieg +++: Geheimdienste sehen Russland hinter Explosion in Serbien",
    "s": "US-Geheimdienste vermuten, dass Moskau für die Explosion der Sprengstofffabrik verantwortlich ist. Die Ukraine attackiert erneut die Krim-Brücke.",
    "u": "https://taz.de/-Nachrichten-im-UkraineKrieg-/!6239985/",
    "q": "taz",
@@ -36,139 +169,6 @@
    "u": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
    "q": "Tagesschau",
    "d": "2026-12-20T04:53:55+00:00"
-  },
-  {
-   "t": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
-   "s": "Nachdem der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremste Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Auch die SPD meldet sich zu Wort.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-20T04:40:12+00:00"
-  },
-  {
-   "t": "Unterwegs mit einem Evakuierungsteam: Und sie schießen immer weiter",
-   "s": "Für die Feiertage ist in der Ukraine eine Feuerpause angekündigt. Im ukrainisch kontrollierten Teil von Donezk verspricht sich davon niemand was.",
-   "u": "https://taz.de/Unterwegs-mit-einem-Evakuierungsteam/!6236329/",
-   "q": "taz",
-   "d": "2026-12-19T20:19:00+00:00"
-  },
-  {
-   "t": "AfD in Magdeburg: Säuselnd verkauft die Frau rechten Dreck als Notwendigkeit",
-   "s": "Das Kabinett von Ulrich Siegmund kommt ohne Frauen aus. Zum Glück fand sich für das Amt der Sprecherin schließlich doch noch eine.",
-   "u": "https://taz.de/AfD-in-Magdeburg/!6236266/",
-   "q": "taz",
-   "d": "2026-12-19T20:18:00+00:00"
-  },
-  {
-   "t": "Koalitionsverhandlungen in Berlin: Stoppt die SPD-Basis Rot-Grün-Rot?",
-   "s": "Ob die Basis dem Regierungsbündnis ihren Segen geben wird, ist offen. Die SPD-Mitglieder in der Hauptstadt wollen laut einer Umfrage etwas anderes.",
-   "u": "https://taz.de/Koalitionsverhandlungen-in-Berlin/!6236254/",
-   "q": "taz",
-   "d": "2026-12-19T20:18:00+00:00"
-  },
-  {
-   "t": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
-   "s": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner berührende Worte gefunden. Der Bundespräsident kritisierte den damaligen Mangel an Hilfsangeboten.",
-   "u": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-19T20:06:45+00:00"
-  },
-  {
-   "t": "Widersprüchliche UN-Resolution: Doppeldenk macht’s möglich!",
-   "s": "Sanktionen sind Kolonialismus, sagt Russland und bringt eine Resolution bei den Vereinten Nationen ein. Unterstützt von weiteren Topdemokratien.",
-   "u": "https://taz.de/Widerspruechliche-UN-Resolution/!6236297/",
-   "q": "taz",
-   "d": "2026-12-19T16:32:00+00:00"
-  },
-  {
-   "t": "SPD-Präsidium einig bei weiterem Spitzenpersonal",
-   "s": "Die SPD soll mit Schwesig und Heil eine neue Führung bekommen. Aber wer wird künftig hinter dieser Doppelspitze stehen? Die Plätze im Präsidium sind umkämpft, es gab Unstimmigkeiten. Jetzt wurde ein Personalpaket zusammengestellt. Von Moritz Rödle.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-19T16:08:54+00:00"
-  },
-  {
-   "t": "AfD-Regierung in Sachsen-Anhalt: Die Wunder bleiben aus",
-   "s": "Ein Soßenwerk muss schließen, ein Arzt bleibt standhaft, und im Landtag isst Ulrich Siegmund Bratwurst. Ein Blick ins AfD-regierte Sachsen-Anhalt.",
-   "u": "https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6236262/",
-   "q": "taz",
-   "d": "2026-12-19T14:31:00+00:00"
-  },
-  {
-   "t": "Zehn Jahre Anschlag am Breitscheidplatz: Polizei nimmt islamistischen Gefährder vorsorglich fest",
-   "s": "Die Berliner Polizei nimmt einen islamistischen Gefährder fest, der gegen Auflagen verstoßen haben soll. Merz: Tun alles, damit Weihnachtsmärkte sicher bleiben.",
-   "u": "https://taz.de/Polizei-nimmt-islamistischen-Gefaehrder-vorsorglich-fest/!6239969/",
-   "q": "taz",
-   "d": "2026-12-19T13:52:00+00:00"
-  },
-  {
-   "t": "Trotz Beschluss des Bundesrats: Dobrindt gegen AG zur Prüfung eines AfD-Verbots",
-   "s": "Die Mehrheit der Länder fordert eine Bund-Länder-Gruppe, um die Erfolgschancen eines AfD-Verbots auszuloten. Der Bundesinnenminister will einen anderen Weg.",
-   "u": "https://taz.de/Dobrindt-gegen-AG-zur-Pruefung-eines-AfD-Verbots/!6239967/",
-   "q": "taz",
-   "d": "2026-12-19T13:19:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Ukraine-Krieg +++: Rumänien wirft Russland Drohnenangriffe auf Schiffe vor",
-   "s": "Immer wieder werden Schiffe im Schwarzen Meer attackiert, zuletzt sollen drei Schiffe ins Visier geraten sein. Staatschef Dan macht Russland verantwortlich.",
-   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6239960/",
-   "q": "taz",
-   "d": "2026-12-19T12:37:00+00:00"
-  },
-  {
-   "t": "Stadtgespräch aus Havanna: Außen Spekulationen, innen ein Haufen Alltagsprobleme",
-   "s": "Die Welt spekuliert über eine drohende US-Invasion in Kuba. Im Land will man sich die Weihnachtsfreude nicht nehmen lassen.",
-   "u": "https://taz.de/Greift-Trump-Kuba-an-Wie-sich-diese-Spekulation-auf-den-Alltag-in-Havanna-auswirkt/!6236330/",
-   "q": "taz",
-   "d": "2026-12-19T12:34:00+00:00"
-  },
-  {
-   "t": "Schicksalsjahr des Kanzlers: Völlig losgelöst",
-   "s": "In Miami feiert Friedrich Merz einen außenpolitischen Triumph. Doch er ist ein Kanzler auf Abruf. Selbst seine größten Fans hoffen 2027 auf Veränderung.",
-   "u": "https://taz.de/Schicksalsjahr-des-Kanzlers/!6236314/",
-   "q": "taz",
-   "d": "2026-12-19T11:36:00+00:00"
-  },
-  {
-   "t": "US-Südkoreanischer Handelsstreit: Trump droht Südkorea mit Truppenabzug",
-   "s": "Der US-Präsident will Handelsungleichgewicht mit Südkorea ‌abbauen und mehr Geld für US-Truppen. Und redet beiläufig über ein Treffen mit Nordkoreas Machthaber.",
-   "u": "https://taz.de/Trump-droht-Suedkorea-mit-Truppenabzug-bei-ausbleibenden-Zahlungen/!6239951/",
-   "q": "taz",
-   "d": "2026-12-19T08:58:00+00:00"
-  },
-  {
-   "t": "Kommentar zu AfD-Prüfverfahren: Ein unglücklicher Antrag",
-   "s": "Geht es nach dem Bundesrat, sollen Bund und Länder ein AfD-Verbot prüfen lassen. Der Beschluss kommt zur Unzeit. Doch auch der Gegenvorschlag von Innenminister Dobrindt kann nicht überzeugen.Von Gudula Geuther",
-   "u": "https://www.deutschlandfunk.de/afd-verbot-bundesrat-bundeslaender-dobrindt-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-19T08:54:00+00:00"
-  },
-  {
-   "t": "Neueinstellungen der AfD-Regierung: AfD lockert Prüfung der Verfassungstreue in Sachsen-Anhalt",
-   "s": "Die AfD-Regierung in Sachsen-Anhalt verändert die Verfassungstreueprüfung für Staatsbedienstete. So lassen sich Gleichgesinnte leichter anstellen.",
-   "u": "https://taz.de/Neueinstellungen-der-AfD-Regierung/!6239948/",
-   "q": "taz",
-   "d": "2026-12-19T08:49:00+00:00"
-  },
-  {
-   "t": "Somalier in den USA: US-Regierung ebnet Weg für Abschiebungen",
-   "s": "Laut Außenministerium ist Somalia eine „terroristische Bedrohung“ für die USA. Damit verschärft die Trump-Regierung den Kurs gegen das ostafrikanische Land.",
-   "u": "https://taz.de/US-Regierung-ebnet-Weg-fuer-Abschiebung-von-Somaliern-ohne-dauerhaften-Aufenthalt/!6239949/",
-   "q": "taz",
-   "d": "2026-12-19T08:17:00+00:00"
-  },
-  {
-   "t": "Breitscheidplatz: Islamistischer Terroranschlag auf den Weihnachtsmarkt",
-   "s": "Der Anschlag auf einen Berliner Weihnachtsmarkt vor zehn Jahren kostete 13 Menschenleben. In der Folge wurden Behördenfehler bekannt, die auch politische Folgen hatten. Die Aufarbeitung ist bis heute nicht abgeschlossen.Praun, Matthieu",
-   "u": "https://www.deutschlandfunk.de/19-12-2016-anschlag-auf-den-weihnachtsmarkt-am-berliner-breitscheidplatz-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-19T07:44:00+00:00"
-  },
-  {
-   "t": "Mord an US-Versicherungschef: Ein Held, der keiner ist",
-   "s": "Luigi Mangione ist zu einer langen Haftstrafe verurteilt worden. Seine Tat löste in den USA eine Debatte über das Gesundheitssystem aus.",
-   "u": "https://taz.de/Mord-an-US-Versicherungschef/!6239782/",
-   "q": "taz",
-   "d": "2026-12-19T07:42:00+00:00"
   }
  ]
 }
