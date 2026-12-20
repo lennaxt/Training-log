@@ -1,7 +1,35 @@
 {
  "name": "Ausland",
- "updated": "2026-12-19T23:52:52+00:00",
+ "updated": "2026-12-20T09:24:15+00:00",
  "items": [
+  {
+   "t": "Neue Welle von Cyberangriffen in Australien",
+   "s": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
+   "u": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-20T08:17:01+00:00"
+  },
+  {
+   "t": "Angriffe auf Ecuadors Fischer: \"Das Meer ist zum Schlachtfeld geworden\"",
+   "s": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
+   "u": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-20T07:46:03+00:00"
+  },
+  {
+   "t": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+   "s": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
+   "u": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+   "q": "Tagesschau",
+   "d": "2026-12-20T02:36:21+00:00"
+  },
+  {
+   "t": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+   "s": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
+   "u": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-20T01:08:18+00:00"
+  },
   {
    "t": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
    "s": "Begleitet von einem massiven Polizeiaufgebot haben in Frankreich erneut Tausende Menschen gegen soziale Ungleichheit und hohe Preise demonstriert. Laut Innenminister Nuñez wurden fast 700 Menschen festgenommen.",
@@ -115,13 +143,6 @@
    "d": "2026-12-17T19:22:08+00:00"
   },
   {
-   "t": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
-   "s": "Ein neues Gesetz soll die Aufarbeitung des Epstein-Skandals vorantreiben - in letzter Minute schob US-Präsident Trump dem einen Riegel vor - und legte sein Veto ein. Das will das Repräsentantenhaus aber nicht akzeptieren.",
-   "u": "https://www.tagesschau.de/ausland/amerika/epstein-trump-repraesentantenhaus-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T16:34:16+00:00"
-  },
-  {
    "t": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt",
    "s": "Fünf jahrhundertealte Baumgiganten sollten von Südafrika nach Georgien geschmuggelt werden. In letzter Sekunde vereitelte der Zoll den Coup. Nun sind die streng geschützten Affenbrotbäume wieder in heimischer Erde. Von S. Ueberbach.",
    "u": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html",
@@ -143,32 +164,11 @@
    "d": "2026-12-17T14:17:13+00:00"
   },
   {
-   "t": "Anhörung zum Nvidia-Skandal: US-Handelsminister Lutnick vor US-Kongress",
-   "s": "Die Affäre rund um den Chip-Hersteller Nvidia ist heute Thema im US-Kongress. Mit US-Handelsminister Lutnick wird erstmals auch ein Mitglied der Trump-Administration öffentlich verhört. Unter Eid und via Livestream. Von Anne Schneider.",
-   "u": "https://www.tagesschau.de/ausland/amerika/nvidia-lutnick-kongress-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T12:21:23+00:00"
-  },
-  {
    "t": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
    "s": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
    "u": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
    "q": "Tagesschau",
    "d": "2026-12-17T05:35:21+00:00"
-  },
-  {
-   "t": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
-   "s": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
-   "u": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T04:41:32+00:00"
-  },
-  {
-   "t": "UN-Soldaten bei israelischem Beschuss getötet",
-   "s": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor.",
-   "u": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T23:08:28+00:00"
   }
  ]
 }

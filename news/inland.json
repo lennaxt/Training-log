@@ -1,7 +1,49 @@
 {
  "name": "Inland",
- "updated": "2026-12-19T23:52:51+00:00",
+ "updated": "2026-12-20T09:24:14+00:00",
  "items": [
+  {
+   "t": "+++ Nachrichten im Ukraine-Krieg +++: Geheimdienste sehen Russland hinter Explosion in Serbien",
+   "s": "US-Geheimdienste vermuten, dass Moskau für die Explosion der Sprengstofffabrik verantwortlich ist. Die Ukraine attackiert erneut die Krim-Brücke.",
+   "u": "https://taz.de/-Nachrichten-im-UkraineKrieg-/!6239985/",
+   "q": "taz",
+   "d": "2026-12-20T08:38:00+00:00"
+  },
+  {
+   "t": "Linken-Chefin Ines Schwerdtner: Theoretisch läuft’s",
+   "s": "Ines Schwerdtner, Chefin der Linken, denkt viel über ihre Partei nach. Deren Erfolg möchte sie halten. Manchmal kämpft sie dabei gegen sich selbst.",
+   "u": "https://taz.de/Linken-Chefin-Ines-Schwerdtner/!6236356/",
+   "q": "taz",
+   "d": "2026-12-20T08:09:00+00:00"
+  },
+  {
+   "t": "Protesttag in Frankreich: Zehntausende demonstrieren gegen hohe Lebenshaltungskosten",
+   "s": "70.000 Polizisten setzt Frankreich gegen die Proteste ein, doch die Beteiligung bleibt unter früheren Hochständen. Innenminister spricht von 662 Festnahmen.",
+   "u": "https://taz.de/Zehntausende-demonstrieren-gegen-hohe-Lebenshaltungskosten/!6239984/",
+   "q": "taz",
+   "d": "2026-12-20T07:48:00+00:00"
+  },
+  {
+   "t": "Deutsches Prostitutionsgesetz: \"Sexarbeitende hatten keine Rechte\"",
+   "s": "Seit 2001 wird Sexarbeit nicht mehr als sittenwidrig betrachtet. Prostituierte sollten durch das Prostitutionsgesetz rechtlich besser abgesichert werden und Zugang zur Sozialversicherung erhalten. Doch Anspruch und Realität klaffen auseinander.Peetz, Katharina",
+   "u": "https://www.deutschlandfunk.de/20-12-2001-deutsches-prostitutionsgesetz-unterzeichnet-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-20T07:25:00+00:00"
+  },
+  {
+   "t": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
+   "s": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen.",
+   "u": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-20T04:53:55+00:00"
+  },
+  {
+   "t": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
+   "s": "Nachdem der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremste Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Auch die SPD meldet sich zu Wort.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-20T04:40:12+00:00"
+  },
   {
    "t": "Unterwegs mit einem Evakuierungsteam: Und sie schießen immer weiter",
    "s": "Für die Feiertage ist in der Ukraine eine Feuerpause angekündigt. Im ukrainisch kontrollierten Teil von Donezk verspricht sich davon niemand was.",
@@ -43,13 +85,6 @@
    "u": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html",
    "q": "Tagesschau",
    "d": "2026-12-19T16:08:54+00:00"
-  },
-  {
-   "t": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
-   "s": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen.",
-   "u": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-19T15:33:42+00:00"
   },
   {
    "t": "AfD-Regierung in Sachsen-Anhalt: Die Wunder bleiben aus",
@@ -108,8 +143,8 @@
    "d": "2026-12-19T08:54:00+00:00"
   },
   {
-   "t": "Neueinstellungen der AfD-Regierung: AfD ändert Verfassungstreue-Prüfung in Sachsen-Anhalt",
-   "s": "Die AfD-Regierung in Sachsen-Anhalt verändert die Verfassungstreueprüfung für Staatsbedienstete. Wohl um leichter Gleichgesinnte anstellen zu können.",
+   "t": "Neueinstellungen der AfD-Regierung: AfD lockert Prüfung der Verfassungstreue in Sachsen-Anhalt",
+   "s": "Die AfD-Regierung in Sachsen-Anhalt verändert die Verfassungstreueprüfung für Staatsbedienstete. So lassen sich Gleichgesinnte leichter anstellen.",
    "u": "https://taz.de/Neueinstellungen-der-AfD-Regierung/!6239948/",
    "q": "taz",
    "d": "2026-12-19T08:49:00+00:00"
@@ -134,41 +169,6 @@
    "u": "https://taz.de/Mord-an-US-Versicherungschef/!6239782/",
    "q": "taz",
    "d": "2026-12-19T07:42:00+00:00"
-  },
-  {
-   "t": "Demir (SPD): Neues Mietgesetz wird Millionen Mietern helfen",
-   "s": "Die Mietrechtsreform der Bundesregierung ist die größte seit zehn Jahren, sagt Hakan Demir (SPD). Es werde Menschen vor der Obdachlosigkeit bewahren. Allerdings wünscht er sich härtere Sanktionierung bei den \"schwarzen Schafen\" unter den Vermietern.Strauß, Tobias",
-   "u": "https://www.deutschlandfunk.de/interview-mit-hakan-demir-spd-zu-mietenpaket-ii-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-19T06:15:00+00:00"
-  },
-  {
-   "t": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
-   "s": "Der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt jährt sich zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
-   "u": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-19T04:00:25+00:00"
-  },
-  {
-   "t": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
-   "s": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte der SPD-Politiker in den tagesthemen.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T23:02:23+00:00"
-  },
-  {
-   "t": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
-   "s": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T19:25:47+00:00"
-  },
-  {
-   "t": "Schritte gegen die AfD: Wie steht es um ein Verbotsverfahren?",
-   "s": "Der Bundesrat hat eine Arbeitsgruppe gegründet, die rechtliche Schritte gegen die AfD prüfen soll. Ganz schön mutlos, findet unser Autor.",
-   "u": "https://taz.de/Schritte-gegen-AfD/!6236261/",
-   "q": "taz",
-   "d": "2026-12-18T19:11:00+00:00"
   }
  ]
 }
