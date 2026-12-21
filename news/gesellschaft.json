@@ -1,7 +1,35 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-21T10:37:26+00:00",
+ "updated": "2026-12-21T22:38:29+00:00",
  "items": [
+  {
+   "t": "Sprengstofffabrik in Polen: In Bydgoszcz geht die Angst um",
+   "s": "Seit Russland verdächtigt wird, hinter der Explosion der Sprengstofffabrik in Serbien zu stecken, gilt auch Europas größte TNT-Fabrik als gefährdet.",
+   "u": "https://taz.de/Sprengstofffabrik-in-Polen/!6240271/",
+   "q": "taz",
+   "d": "2026-12-21T19:03:00+00:00"
+  },
+  {
+   "t": "Russische Drohnen an der EU-Außengrenze: Am anderen Ufer ist Krieg",
+   "s": "In einem Dorf in Rumänien leben die Bewohner im Rhythmus des Drohnenalarms: Auf der anderen Donauseite ist die Ukraine. Der Krieg ist hier sehr nah.",
+   "u": "https://taz.de/Russische-Drohnen-an-der-EU-Aussengrenze/!6240136/",
+   "q": "taz",
+   "d": "2026-12-21T19:02:00+00:00"
+  },
+  {
+   "t": "Vier Festnahmen in Polen: Verdacht auf Sabotage im Auftrag Russlands",
+   "s": "Vier polnische Staatsbürger sollen für den russischen Militärgeheimdienst gearbeitet haben. Sie befinden sich in Untersuchungshaft.",
+   "u": "https://taz.de/Vier-Festnahmen-in-Polen/!6240342/",
+   "q": "taz",
+   "d": "2026-12-21T14:37:00+00:00"
+  },
+  {
+   "t": "Serbien: Ex-Ministerpräsident unter Korruptionsverdacht verhaftet",
+   "s": "Serbiens Ex-Ministerpräsident Vučević wurde wegen Korruptionsverdachts festgenommen. Die Vorwürfe beziehen sich auf seine Zeit als Bürgermeister.",
+   "u": "https://taz.de/Serbien/!6240267/",
+   "q": "taz",
+   "d": "2026-12-21T10:55:00+00:00"
+  },
   {
    "t": "Internationale Zusammenarbeit: Schlechte Zeiten für den Multilateralismus",
    "s": "Ohne Kooperation lassen sich nur wenige Probleme lösen. Zielführend kann die Suche nach dem kleinsten gemeinsamen Nenner in kleinen Gruppen sein.",
@@ -141,34 +169,6 @@
    "u": "https://taz.de/Schweden-gilt-als-rauchfrei/!6239343/",
    "q": "taz",
    "d": "2026-12-17T15:30:00+00:00"
-  },
-  {
-   "t": "Abgespeckter EU-Gipfel: EU beschenkt Selenskyj vor Weihnachten",
-   "s": "Bei ihrem Kurzgipfel widmen sich die EU-Mitgliedsländer vor allem der Ukraine. Noch 2026 sollen die letzten Kapitel für den Beitritt geöffnet werden.",
-   "u": "https://taz.de/Abgespeckter-EU-Gipfel/!6239407/",
-   "q": "taz",
-   "d": "2026-12-17T15:28:00+00:00"
-  },
-  {
-   "t": "Großbritannien: Premier Burnham will Oberhaus abschaffen",
-   "s": "Der britische Premierminister Andy Burnham plant eine Reform des parlamentarischen Systems. Er will das jahrhundertealte House of Lords abschaffen.",
-   "u": "https://taz.de/Grossbritannien/!6239514/",
-   "q": "taz",
-   "d": "2026-12-17T14:21:00+00:00"
-  },
-  {
-   "t": "Gedenken an KZ-Überlebende Kolinka: Enkel bleibt aus Protest der Trauerfeier fern",
-   "s": "Frankreich nimmt Abschied von der Holocaust-Überlebenden Ginette Kolinka. Die Anwesenheit rechtspopulistischer Politiker überschattet die Gedenkfeier.",
-   "u": "https://taz.de/Gedenken-an-KZ-Ueberlebende-Kolinka/!6239455/",
-   "q": "taz",
-   "d": "2026-12-17T13:03:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Ukraine-Krieg +++: EU will Beitrittsverhandlung mit Ukraine voranbringen",
-   "s": "Der EuGH hat die früheren EU-Sanktionen gegen zwei russische Oligarchen für rechtmäßig erklärt. Die EU macht Tempo bei den Beitrittsverhandlungen mit der Ukraine.",
-   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6239290/",
-   "q": "taz",
-   "d": "2026-12-17T08:02:00+00:00"
   }
  ]
 }

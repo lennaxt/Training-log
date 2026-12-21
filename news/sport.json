@@ -1,7 +1,14 @@
 {
  "name": "Sport",
- "updated": "2026-12-21T10:37:28+00:00",
+ "updated": "2026-12-21T22:38:31+00:00",
  "items": [
+  {
+   "t": "Ausbeutung von Migranten in Thailand: Bootsflucht aus Bangladesch endet im Geiselcamp",
+   "s": "Thailands Behörden finden auf einer Insel ein von Schleppern betriebenes Lager. Dort wurden Migranten festgehalten, um von ihnen Geld zu erpressen.",
+   "u": "https://taz.de/Ausbeutung-von-Migranten-in-Thailand/!6240270/",
+   "q": "taz",
+   "d": "2026-12-21T15:44:00+00:00"
+  },
   {
    "t": "US-südkoreanischer Handelsstreit: Trump droht Südkorea mit Truppenabzug",
    "s": "Der US-Präsident will Handelsungleichgewicht mit Südkorea ‌abbauen und mehr Geld für US-Truppen. Und redet beiläufig über ein Treffen mit Nordkoreas Machthaber.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Kommunalwahlen-in-Taiwan/!6234048/",
    "q": "taz",
    "d": "2026-11-29T08:18:00+00:00"
-  },
-  {
-   "t": "Stadtgespräch aus Seoul: Metalldetektoren gegen KI-Betrug",
-   "s": "Die südkoreanische Aufnahmeprüfung Suneung ist ein Großereignis im Land. Damit Schü­le­r*in­nen keine KI nutzen, gibt es aufwändigste Sicherheitsvorkehrungen.",
-   "u": "https://taz.de/Stadtgespraech-aus-Seoul/!6227894/",
-   "q": "taz",
-   "d": "2026-11-28T10:52:00+00:00"
   }
  ]
 }

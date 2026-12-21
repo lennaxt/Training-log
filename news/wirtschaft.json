@@ -1,20 +1,41 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-21T10:37:23+00:00",
+ "updated": "2026-12-21T22:38:26+00:00",
  "items": [
+  {
+   "t": "Marktbericht: Klares Plus zum Wochenstart",
+   "s": "Pünktlich zur Weihnachtswoche hat der Wind an der Börse wieder gedreht. Der DAX verbuchte seinen dritten Gewinntag in Folge. Auch Nachrichten deutscher Unternehmen weckten neue KI-Fantasie.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T17:33:03+00:00"
+  },
+  {
+   "t": "IG Metall will zum Jahresanfang zu Warnstreiks bei VW aufrufen",
+   "s": "Die Fronten im Tarifkonflikt bei Volkswagen sind verhärtet. Der Konzern plant deutliche Einschnitte. Die IG Metall fordert dagegen mehr Gehalt für die Beschäftigten. Nun will die Gewerkschaft den Druck mit Warnstreiks erhöhen.",
+   "u": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T15:29:36+00:00"
+  },
+  {
+   "t": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
+   "s": "Cyberattacken auf Finanzinstitute nehmen zu. Verbraucher sollten deshalb vorsichtshalber ausreichend Bargeld im Haushalt haben, rät Anneli Tuominen, Bankenaufseherin der Europäischen Zentralbank.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T14:53:47+00:00"
+  },
+  {
+   "t": "Telekom plant riesiges KI-Rechenzentrum",
+   "s": "Auch in Europa denken Unternehmen und Politik mit Blick auf Künstliche Intelligenz mittlerweile in größeren Dimensionen. Die Deutsche Telekom will nun in Bayern ihre erste \"KI-Gigafactory\" errichten.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T13:45:06+00:00"
+  },
   {
    "t": "ifo-Institut: Unternehmen planen weiteren Stellenabbau",
    "s": "Obwohl sich die Aussichten für die deutsche Wirtschaft zuletzt verbessert haben, sinkt die Einstellungsbereitschaft der Firmen. Vor allem die Autoindustrie will Personal abbauen. Die Elektrobranche sucht dagegen weiter Fachkräfte.",
    "u": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-stellenabbau-unternehmen-autobranche-elektroindustrie-100.html",
    "q": "Tagesschau",
    "d": "2026-12-21T09:42:05+00:00"
-  },
-  {
-   "t": "Marktbericht: DAX setzt Erholung fort",
-   "s": "Der DAX erholt sich zum Auftakt der Weihnachtswoche weiter. Experten trauen den Märkten nun wieder eine Jahresendrally zu - wenn auch in abgespeckter Form. Entscheidend könnten US-Inflationsdaten am Mittwoch sein.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-21T09:16:46+00:00"
   },
   {
    "t": "Kitas: Zwischen Bildungsanspruch und Betreuungsnot",
@@ -43,13 +64,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html",
    "q": "Tagesschau",
    "d": "2026-12-20T14:23:16+00:00"
-  },
-  {
-   "t": "Bilanz des Einzelhandels: Weihnachtsgeschäft enttäuscht erneut",
-   "s": "Für den Einzelhandel ist es die wichtigste Zeit im Jahr - aber auch diesmal sind viele Händler vom Weihnachtsgeschäft enttäuscht. Einige von ihnen hoffen allerdings noch auf Käufe in letzter Minute.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-20T12:21:16+00:00"
   },
   {
    "t": "Wie wirtschaftlich sind Weihnachtsmärkte noch?",
@@ -87,74 +101,11 @@
    "d": "2026-12-18T18:52:25+00:00"
   },
   {
-   "t": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
-   "s": "Der milliardenschwere Einstieg des Bundes beim Panzerbauer KNDS ist unter Dach und Fach. Deutschland und Frankreich halten künftig gleich viele Anteile. KNDS produziert unter anderem den Kampfpanzer \"Leopard 2\".",
-   "u": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T17:22:37+00:00"
-  },
-  {
-   "t": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie",
-   "s": "Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute. Gut ein Drittel der geförderten E-Autos wird laut Studie außerhalb der EU produziert - vor allem in China.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T14:09:48+00:00"
-  },
-  {
-   "t": "Marktbericht: EZB bleibt beim Zinsausblick vorsichtig",
-   "s": "Die EZB erwartet weiter eine hartnäckige Inflation und fährt dabei auf Sicht. Entsprechend dürfte im kommenden Jahr mit einem weiteren Zinsschritt zu rechnen sein.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T13:15:30+00:00"
-  },
-  {
-   "t": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
-   "s": "Die deutsche Wirtschaft dürfte in den kommenden Jahren moderat wachsen. Die Bundesbank erwartet durch staatliche Investitionen und steigende Exporte einen anhaltenden Aufschwung. Gleichzeitig bleiben strukturelle Probleme.",
-   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T11:30:51+00:00"
-  },
-  {
-   "t": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel",
-   "s": "Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt. Zuvor hatte die Bundesregierung den Ländern noch Zugeständnisse gemacht und damit einen Vermittlungsausschuss verhindert. Auch das Aus der 12-Uhr-Regel ist beschlossen.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T10:23:08+00:00"
-  },
-  {
    "t": "Update Wirtschaft vom 18.12.2026",
    "s": "Update Wirtschaft vom 18.12.2026",
    "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
    "q": "Tagesschau",
    "d": "2026-12-18T09:08:15+00:00"
-  },
-  {
-   "t": "Netflix sichert sich in den USA WM-Übertragungsrechte bis 2034",
-   "s": "Netflix hat sich in den USA die Übertragungsrechte für die nächsten beiden Männer- und Frauen-Weltmeisterschaften bis 2034 gesichert. Dafür soll der Konzern mehrere Milliarden Dollar geboten haben.",
-   "u": "https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T08:13:42+00:00"
-  },
-  {
-   "t": "Börsenskandale: Was können die Anleger daraus lernen?",
-   "s": "Falsche Zahlen, falsche Versprechen: Nicht immer geht in den börsennotierten Unternehmen alles mit rechten Dingen zu. Für die geschädigten Anleger geht es darum, den Verlust möglichst gering zu halten. Von Sebastian Schreiber.",
-   "u": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T05:08:12+00:00"
-  },
-  {
-   "t": "BGH-Urteil: Auch Cookie-Drittanbieter können haften",
-   "s": "Cookies sind nur erlaubt, wenn Nutzer zustimmen. Oft werden sie aber nicht vom Webseitenbetreiber gesetzt, sondern von einem Drittanbieter - und ohne Einwilligung gespeichert. Diese können dafür haftbar gemacht werden, so der BGH. Von N. Vack.",
-   "u": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T17:52:20+00:00"
-  },
-  {
-   "t": "EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation",
-   "s": "Die Europäische Zentralbank erwartet eine höhere Inflation im Euroraum. Um den Preisdruck zu dämpfen, hat sie zum dritten Mal in diesem Jahr den Leitzins angehoben.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T14:40:59+00:00"
   },
   {
    "t": "So schlagen Tages- und Festgeld die Inflation",
@@ -164,11 +115,60 @@
    "d": "2026-12-17T13:36:49+00:00"
   },
   {
-   "t": "Ifo-Index: Stimmung in der Wirtschaft hellt sich leicht auf",
-   "s": "In der deutschen Wirtschaft nimmt die Zuversicht zum Jahresende weiter zu. Die Stimmung hellte sich im Dezember zum achten Mal in Folge auf. Der ifo-Index erreichte den höchsten Stand seit Frühjahr 2023.",
-   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html",
+   "t": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
+   "s": "Was in Köln angekündigt wurde, ist in Saarlouis Realität: Dort hat Ford vor einem Jahr die Autoproduktion eingestellt. Welche Folgen hat das für den Arbeitsmarkt und für die Stadt? Von Jimmy Both und Lars Ohlinger.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-saarlouis-120.html",
    "q": "Tagesschau",
-   "d": "2026-12-17T10:21:37+00:00"
+   "d": "2026-12-17T05:58:00+00:00"
+  },
+  {
+   "t": "Städten und Gemeinden geht das Geld aus",
+   "s": "Viele Kommunen stecken tief in der Finanzkrise, auch weil Bund und Länder Leistungen beschließen, die Städte und Gemeinden bezahlen müssen. Für politische Gestaltung bleibt kaum Geld.",
+   "u": "https://www.deutschlandfunk.de/kommunen-steuern-finanzkrise-schulden-haushaltssperre-konnexitaetsprinzip-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-15T13:46:00+00:00"
+  },
+  {
+   "t": "Kommentar zur Mietrechtskommission: Ein guter Kompromiss",
+   "s": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Allein, dass sich die Mieter, Vermieter und Fachleute in der Kommission einigen konnten, ist bei dem existenziellen Thema ein Erfolg. Der Kompromiss sollte nun nicht zerredet werden.Ein Kommentar von Gudula Geuther",
+   "u": "https://www.deutschlandfunk.de/kommentar-mietrechtskommission-mietpreisbremse-wucher-mieten-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-15T13:17:00+00:00"
+  },
+  {
+   "t": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
+   "s": "Basstölpel statt Beethoven: Die Europäische Zentralbank hat die Motivserie bekannt gegeben, die bald die Euro-Banknoten zieren soll. Zuvor hatten fast zehn Millionen Menschen über die neuen Geldscheine abgestimmt.",
+   "u": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-14T19:15:41+00:00"
+  },
+  {
+   "t": "Bilderstrecke: Die neuen Euro-Geldscheine mit Vögeln im Überblick",
+   "s": "Im Wettbewerb um das Design der dritten Euro-Banknotenserie hat sich der Entwurf des deutschen Ateliers Goppel-Toperngpong zum Thema \"Flüsse und Vögel\" durchgesetzt. Die neuen Scheine im Überblick.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-14T19:15:41+00:00"
+  },
+  {
+   "t": "Frühstartrente: Altersvorsorge ab dem Kindesalter",
+   "s": "Die Frühstartrente kommt: Kindern ab sechs Jahren will der Staat monatlich zehn Euro für die Altersvorsorge zahlen. Die Förderung soll auch den Umgang mit Aktien vermitteln – und die Rente zukunftsfester machen.",
+   "u": "https://www.deutschlandfunk.de/fruehstartrente-altersvorsorge-2027-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-10T15:16:00+00:00"
+  },
+  {
+   "t": "Wasserstoff aus der Erde: Neue Hoffnung für die Energiewende?",
+   "s": "Wasserstoff klimafreundlich herzustellen ist teuer und energieaufwendig. Im Erdinneren könnten sich gewaltige Mengen natürlichen Wasserstoffs befinden. Wie lässt er sich fördern und was könnte er zur Energiewende beitragen?",
+   "u": "https://www.deutschlandfunk.de/natuerlicher-wasserstoff-energiewende-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-10T13:53:00+00:00"
+  },
+  {
+   "t": "Was ist uns die Natur wert?",
+   "s": "Ohne Bestäubung, sauberes Wasser und fruchtbare Böden ginge vielen Unternehmen das Geschäft aus. Trotzdem tauchen diese Leistungen der Natur in keiner Bilanz auf. Sollten sie einen Preis bekommen?",
+   "u": "https://www.deutschlandfunk.de/natur-umweltschutz-biodiversitaet-zertifikate-wirtschaft-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-06T13:42:00+00:00"
   }
  ]
 }

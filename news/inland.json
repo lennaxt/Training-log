@@ -1,13 +1,153 @@
 {
  "name": "Inland",
- "updated": "2026-12-21T10:37:21+00:00",
+ "updated": "2026-12-21T22:38:25+00:00",
  "items": [
+  {
+   "t": "Sprengstofffabrik in Polen: In Bydgoszcz geht die Angst um",
+   "s": "Seit Russland verdächtigt wird, hinter der Explosion der Sprengstofffabrik in Serbien zu stecken, gilt auch Europas größte TNT-Fabrik als gefährdet.",
+   "u": "https://taz.de/Sprengstofffabrik-in-Polen/!6240271/",
+   "q": "taz",
+   "d": "2026-12-21T19:03:00+00:00"
+  },
+  {
+   "t": "Russische Drohnen an der EU-Außengrenze: Am anderen Ufer ist Krieg",
+   "s": "In einem Dorf in Rumänien leben die Bewohner im Rhythmus des Drohnenalarms: Auf der anderen Donauseite ist die Ukraine. Der Krieg ist hier sehr nah.",
+   "u": "https://taz.de/Russische-Drohnen-an-der-EU-Aussengrenze/!6240136/",
+   "q": "taz",
+   "d": "2026-12-21T19:02:00+00:00"
+  },
+  {
+   "t": "Steigende Suizidzahlen: Die Würde des Sterbenden vor dem Tod",
+   "s": "Die Zahl der Suizide steigt wieder an. Das liegt auch an den Möglichkeiten der Sterbehilfe. Aber warum wollen so viele freiwillig gehen?",
+   "u": "https://taz.de/Steigende-Suizidzahlen/!6235451/",
+   "q": "taz",
+   "d": "2026-12-21T19:01:00+00:00"
+  },
+  {
+   "t": "Neue israelische Regierung: Eine Ideologin an der Spitze des Verteidigungsministeriums",
+   "s": "Ayelet Shaked, bekannt als Drahtzieherin der umstrittenen Justizreform und rechte Vordenkerin, ist zurück in der israelischen Politik. Wofür steht sie nun?",
+   "u": "https://taz.de/Neue-israelische-Regierung/!6240281/",
+   "q": "taz",
+   "d": "2026-12-21T18:59:00+00:00"
+  },
+  {
+   "t": "Laurens Nothdurft im MDR-Rundfunkrat: Die „Abschaffer“ der AfD sitzen jetzt in den Gremien",
+   "s": "Vor Jahren hatten die etablierten Parteien versucht, AfD-Vertreter von den Rundfunkräten fernzuhalten. Genau das könnte sich jetzt rächen.",
+   "u": "https://taz.de/Laurens-Nothdurft-im-MDR-Rundfunkrat/!6240257/",
+   "q": "taz",
+   "d": "2026-12-21T18:59:00+00:00"
+  },
+  {
+   "t": "Neue SPD-Strategie: Weniger Funktionärspartei",
+   "s": "Die SPD Sachsen-Anhalt will sich auf das Wesentliche konzentrieren – ist aber schon wieder dabei, sich selbst zu zerlegen. Ein schlechter Zeitpunkt.",
+   "u": "https://taz.de/Weniger-Funktionaerspartei/!6240338/",
+   "q": "taz",
+   "d": "2026-12-21T18:57:00+00:00"
+  },
+  {
+   "t": "Streit um AfD-Verbot: Selbst ein Arbeitskreis ist Dobrindt zuviel",
+   "s": "SPD-Politiker pochen nach dem Bundesratsbeschluss auf die Bund-Länder-Gruppe zur Prüfung des AfD-Verbots. Dobrindt hatte Alternativvorschläge gemacht.",
+   "u": "https://taz.de/Streit-um-AfD-Verbot/!6240291/",
+   "q": "taz",
+   "d": "2026-12-21T18:55:00+00:00"
+  },
+  {
+   "t": "Frauenhäuser: Statt mehr Schutzplätzen drohen Kürzungen",
+   "s": "Die Bundesländer sollen ab Januar Frauenhäuser und Beratungsstellen ausbauen. Sie übernehmen die Finanzierung von den Kommunen. Doch bei der Umsetzung gibt es Probleme, die sogar erst einmal zu weniger Schutzplätzen führen könnten.Von Timo Stukenberg",
+   "u": "https://www.deutschlandfunk.de/gewaelthilfegesetz-frauenhaeuser-kuerzungen-laender-2027-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-21T17:30:00+00:00"
+  },
+  {
+   "t": "Kosten für Pflegeheime deutlich gestiegen",
+   "s": "Etwa 800.000 Menschen in Deutschland leben in Pflegeheimen. Nur einen Teil der Kosten für ihre Versorgung übernimmt die Pflegeversicherung, den Rest zahlen sie selbst. Dieser Eigenanteil ist zuletzt deutlich gestiegen.",
+   "u": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T17:26:02+00:00"
+  },
+  {
+   "t": "Psychische Gesundheit und Sterbehilfe: Zahl der Suizide erneut gestiegen",
+   "s": "In allen Altersgruppen gab es 2025 mehr Fälle. Gewerbliche Sterbehilfe hat daran einen hohen Anteil, aber auch gesellschaftliche Fehlentwicklungen.",
+   "u": "https://taz.de/Psychische-Gesundheit-und-Sterbehilfe/!6240248/",
+   "q": "taz",
+   "d": "2026-12-21T17:11:00+00:00"
+  },
+  {
+   "t": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
+   "s": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder drängen dennoch auf ein abgestimmtes Vorgehen. Von Dagmar Pepping.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T16:53:50+00:00"
+  },
+  {
+   "t": "Pro-Hisbollah-Proteste im Libanon: Steigt nun die nächste Gruppe in den Protest ein?",
+   "s": "Erstmals laufen Anhänger der Amal-Bewegung mit. Die Demonstrationen von Hisbollah-Anhängern verschärfen dennoch die konfessionellen Spannungen im Libanon.",
+   "u": "https://taz.de/Pro-Hisbollah-Proteste-im-Libanon/!6240276/",
+   "q": "taz",
+   "d": "2026-12-21T16:34:00+00:00"
+  },
+  {
+   "t": "Ausbeutung von Migranten in Thailand: Bootsflucht aus Bangladesch endet im Geiselcamp",
+   "s": "Thailands Behörden finden auf einer Insel ein von Schleppern betriebenes Lager. Dort wurden Migranten festgehalten, um von ihnen Geld zu erpressen.",
+   "u": "https://taz.de/Ausbeutung-von-Migranten-in-Thailand/!6240270/",
+   "q": "taz",
+   "d": "2026-12-21T15:44:00+00:00"
+  },
+  {
+   "t": "Nach sechs Jahren Ermittlungen: Haftbefehle nach Hafenexplosion in Beirut erlassen",
+   "s": "Bei der Explosion von Ammoniumnitrat in der libanesischen Kapitale kamen 2020 mehr als 200 Menschen ums Leben. Politische Einmischung bremste die Ermittlungen lange aus.",
+   "u": "https://taz.de/Nach-sechs-Jahren-Ermittlungen/!6240457/",
+   "q": "taz",
+   "d": "2026-12-21T15:38:00+00:00"
+  },
+  {
+   "t": "Digitale Ausweismöglichkeit: Was für die digitale Brieftasche spricht – und was dagegen",
+   "s": "Am 2. Januar startet in Deutschland die App d-you, mit der Bür­ge­r Dokumente speichern und sich ausweisen können. Was kann die digitale Brieftasche?",
+   "u": "https://taz.de/Digitale-Ausweismoeglichkeit/!6236299/",
+   "q": "taz",
+   "d": "2026-12-21T15:25:00+00:00"
+  },
+  {
+   "t": "Vier Festnahmen in Polen: Verdacht auf Sabotage im Auftrag Russlands",
+   "s": "Vier polnische Staatsbürger sollen für den russischen Militärgeheimdienst gearbeitet haben. Sie befinden sich in Untersuchungshaft.",
+   "u": "https://taz.de/Vier-Festnahmen-in-Polen/!6240342/",
+   "q": "taz",
+   "d": "2026-12-21T14:37:00+00:00"
+  },
+  {
+   "t": "Kürzungen in der Asylverfahrensberatung: Keine Beratung, kein Asyl",
+   "s": "Die Asylverfahrensberatung wird zusammengekürzt. Viele Asylsuchende können ab 2027 nicht mehr auf Unterstützung bei der Antragsstellung hoffen.",
+   "u": "https://taz.de/Kuerzungen-in-der-Asylverfahrensberatung/!6239129/",
+   "q": "taz",
+   "d": "2026-12-21T12:24:00+00:00"
+  },
   {
    "t": "SPD für Kompromisslösung bei AfD-Verbotsprüfung",
    "s": "Für die Prüfung eines AfD-Verbotsverfahrens lehnt Innenminister Dobrindt eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe ab. Die SPD beharrt auf deren Einsetzung - bringt nun aber eine Kompromisslösung ins Gespräch.",
    "u": "https://www.tagesschau.de/inland/innenpolitik/pruefung-afd-verbot-debatte-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-21T10:31:36+00:00"
+   "d": "2026-12-21T11:40:50+00:00"
+  },
+  {
+   "t": "Nahost: Wieder Tote bei Angriffen Israels in Gaza",
+   "s": "Auch nach dem Machtwechsel in Israel gehen die Angriffe in Gaza weiter. Trotz Waffenruhe wurden laut Palästinensern sieben Menschen getötet.",
+   "u": "https://taz.de/Nahost/!6240240/",
+   "q": "taz",
+   "d": "2026-12-21T10:58:00+00:00"
+  },
+  {
+   "t": "Serbien: Ex-Ministerpräsident unter Korruptionsverdacht verhaftet",
+   "s": "Serbiens Ex-Ministerpräsident Vučević wurde wegen Korruptionsverdachts festgenommen. Die Vorwürfe beziehen sich auf seine Zeit als Bürgermeister.",
+   "u": "https://taz.de/Serbien/!6240267/",
+   "q": "taz",
+   "d": "2026-12-21T10:55:00+00:00"
+  },
+  {
+   "t": "Forscher zu jüdisch-arabischer Beziehung: „Das soziale Schamgefühl in Israel ist erodiert“",
+   "s": "Nohad Ali forscht zu Gewalt gegen arabische Israelis und Palästinenser. Dies sind seine wichtigsten Forderungen an die neue israelische Regierung.",
+   "u": "https://taz.de/Forscher-zu-juedisch-arabischer-Beziehung/!6240108/",
+   "q": "taz",
+   "d": "2026-12-21T10:53:00+00:00"
   },
   {
    "t": "Kitas: Zwischen Bildungsanspruch und Betreuungsnot",
@@ -29,146 +169,6 @@
    "u": "https://taz.de/Neuer-UN-Generalsekretaer/!6240207/",
    "q": "taz",
    "d": "2026-12-21T08:05:00+00:00"
-  },
-  {
-   "t": "Energieknappheit im Irankrieg: Teheran muss für einen Tag Behörden und Schulen schließen",
-   "s": "Die USA üben ökonomischen Druck auf den Iran aus. Die Währung ist auf einem Allzeit-Tief, es gibt erhebliche Engpässe bei der Gasversorgung.",
-   "u": "https://taz.de/Energie-Knappheit-im-Iran-Krieg/!6240202/",
-   "q": "taz",
-   "d": "2026-12-21T08:01:00+00:00"
-  },
-  {
-   "t": "Steigende Pflegekosten: Teurer Heimaufenthalt",
-   "s": "Der Eigenanteil für vollstationäre Pflege steigt auf über 3.300 Euro im Median. Am teuersten sind die Heime im Südwesten.",
-   "u": "https://taz.de/Steigende-Pflegekosten/!6240197/",
-   "q": "taz",
-   "d": "2026-12-21T07:46:00+00:00"
-  },
-  {
-   "t": "MDR-Rundfunkrat: AfD-Landesregierung entsendet Nothdurft",
-   "s": "Die AfD will den öffentlich-rechtlichen Rundfunk umbauen. Nun sitzt ausgerechnet Sachsen-Anhalts neuer Staatskanzleichef Laurens Nothdurft im MDR-Aufsichtsgremium.",
-   "u": "https://taz.de/MDR-Rundfunkrat/!6240196/",
-   "q": "taz",
-   "d": "2026-12-21T07:44:00+00:00"
-  },
-  {
-   "t": "Pro-Hisbollah-Protest im Libanon: Ein Todesopfer durch Schüsse auf Hisbollah-Anhänger",
-   "s": "Erneut protestieren Zehntausende in der libanesischen Kapitale Beirut. Regierungschef Salam appelliert, kein weiteres Blut dürfe vergossen werden.",
-   "u": "https://taz.de/Pro-Hisbollah-Protest-im-Libanon/!6240199/",
-   "q": "taz",
-   "d": "2026-12-21T07:39:00+00:00"
-  },
-  {
-   "t": "Shimon Stein warnt vor weiterer Eskalation in Israel",
-   "s": "Der Ex-Botschafter befürchtet, dass sich die gewaltsamen Proteste in Israel ausweiten. Im schlimmsten Fall könnte dies in einen Bürgerkrieg münden, sagt Shimon Stein. An Israels neuen Regierungschef Eisenkot stellt er eine klare Forderung.Engels, Silvia",
-   "u": "https://www.deutschlandfunk.de/interview-shimon-stein-ex-botschafter-israels-in-berlin-zur-lage-in-israel-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-21T07:12:00+00:00"
-  },
-  {
-   "t": "Prozess um Verbrechen im Schwarzwald: War es ein rassistischer Mord?",
-   "s": "Mahdi ben Nacer wurde 2023 in einer Geflüchtetenunterkunft erschossen. Hatte der Schütze ein rassistisches Motiv? Nein, urteilte das Landgericht - und verurteilte ihn wegen Totschlags. Jetzt wird der Prozess neu aufgerollt. Von Max Bauer.",
-   "u": "https://www.tagesschau.de/inland/gesellschaft/getoeteter-tunesier-schwarzwald-prozess-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-21T06:26:13+00:00"
-  },
-  {
-   "t": "Internationale Zusammenarbeit: Schlechte Zeiten für den Multilateralismus",
-   "s": "Ohne Kooperation lassen sich nur wenige Probleme lösen. Zielführend kann die Suche nach dem kleinsten gemeinsamen Nenner in kleinen Gruppen sein.",
-   "u": "https://taz.de/Internationale-Zusammenarbeit/!6239732/",
-   "q": "taz",
-   "d": "2026-12-21T06:07:00+00:00"
-  },
-  {
-   "t": "Linke im EU-Parlament über rechte Kräfte: „Verwenden wir das Geld für Sozialausgaben oder Waffen?“",
-   "s": "Manon Aubry und Martin Schirdewan, die Vorsitzenden der Linksfraktion im EU-Parlament, über linke Strategien gegen den Rechtsruck in Europa.",
-   "u": "https://taz.de/Linke-im-EU-Parlament-ueber-rechte-Kraefte/!6239406/",
-   "q": "taz",
-   "d": "2026-12-21T06:04:00+00:00"
-  },
-  {
-   "t": "Bundesnetzagentur: Gasversorgung gesichert trotz niedriger Füllstände",
-   "s": "Klaus Müller, Präsident der Bundesnetzagentur, hält die Füllstände der Gasspeicher in Deutschland für ausreichend. Grund für die hohen Preise sei die andauernde Blockade der Straße von Hormus. Er erklärt, warum es dennoch keinen Grund zur Sorge gibt.Engels, Silvia",
-   "u": "https://www.deutschlandfunk.de/interview-klaus-mueller-bundesnetzagentur-ist-die-gasversorgung-sichergestellt-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-21T05:50:00+00:00"
-  },
-  {
-   "t": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
-   "s": "US-Geheimdienste vermuten offenbar Russland hinter der Explosion in Serbien. Das verstärkt auch in Deutschland die Sorge vor Sabotage: Der Chef des Verteidigungsausschusses fordert ein gemeinsames Lagezentrum aller Sicherheitsbehörden.",
-   "u": "https://www.tagesschau.de/inland/roewekamp-lagezentrum-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-21T04:09:14+00:00"
-  },
-  {
-   "t": "Schwarz-rote Koalition: Warum die Steuerreform nicht vor Weihnachten kommt",
-   "s": "Viele Beobachter haben ein Déjà-vu: Wie bei der Rente hält die schwarz-rote Koalition auch bei der Einkommensteuerreform ihren Zeitplan nicht ein. Sie schafft es nicht, ein Paket zu schnüren, das für Union und SPD etwas enthält. Von J. Mayr.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-21T03:21:00+00:00"
-  },
-  {
-   "t": "Diskussion über AfD-Verbot: Eine wirklich ganz famose Idee!",
-   "s": "Alexander Dobrindt (CSU) will die Arbeitsgruppe zum AfD-Verbot nicht einberufen. Dabei ist rechtsextrem schon per Definition verfassungsfeindlich.",
-   "u": "https://taz.de/Diskussion-ueber-AfD-Verbot/!6235474/",
-   "q": "taz",
-   "d": "2026-12-20T18:35:00+00:00"
-  },
-  {
-   "t": "Russlands hybride Kriegsführung: Stören, sabotieren, ins Wanken bringen",
-   "s": "In Osteuropa häuft sich Sabotage, hinter der Russland stecken soll. In der Ostsee, im Schwarzen Meer – und in Serbien bei der Fabrikexplosion.",
-   "u": "https://taz.de/Russlands-hybride-Kriegsfuehrung/!6240059/",
-   "q": "taz",
-   "d": "2026-12-20T18:32:00+00:00"
-  },
-  {
-   "t": "Explosion in serbischer Munitionsfabrik: Zwischen den Fronten",
-   "s": "Der Angriff auf ein Rüstungsunternehmen nahe Belgrad schwächt Serbien mitten im Machtwechsel. Die neue Regierung muss sich klar positionieren.",
-   "u": "https://taz.de/Explosion-in-serbischer-Munitionsfabrik/!6240060/",
-   "q": "taz",
-   "d": "2026-12-20T18:32:00+00:00"
-  },
-  {
-   "t": "Demonstrationen in Israel: Klare Kante gegen Rassisten",
-   "s": "Israels neue Regierung hat einen politischen Wandel versprochen. Sie muss die Gewalt gegen die arabische Bevölkerung stoppen, will sie glaubhaft sein.",
-   "u": "https://taz.de/Demonstrationen-in-Israel/!6240016/",
-   "q": "taz",
-   "d": "2026-12-20T16:30:00+00:00"
-  },
-  {
-   "t": "Prüfung eines AfD-Verbotsantrags: Eine Alternative von Dobrindt",
-   "s": "Die Bundesländer wollen die Erfolgsaussichten eines AfD-Verbotsantrags prüfen. Innenminister Dobrindt setzt stattdessen auf ein Expertengremium.",
-   "u": "https://taz.de/Pruefung-eines-AfD-Verbotsantrags/!6240027/",
-   "q": "taz",
-   "d": "2026-12-20T16:30:00+00:00"
-  },
-  {
-   "t": "Ukraine, Vögel auf Euros, AfD: „Selenskyj, übernehmen Sie“",
-   "s": "Diese Woche: über Machtwechsel in Kyjiw und Moskau, überfremdete Euroscheine und die AfD in Sachsen-Anhalt als Altpartei.",
-   "u": "https://taz.de/Ukraine-Voegel-auf-Euros-AfD/!6240004/",
-   "q": "taz",
-   "d": "2026-12-20T15:58:00+00:00"
-  },
-  {
-   "t": "Prozess wird neu aufgerollt: Totschlag oder doch Mord aus rassistischen Motiven?",
-   "s": "Mahdi Ben Nacer wurde 2023 erschossen, ein AfD-Anhänger wurde dafür sehr milde verurteilt. Wegen rechtlicher Fehler beginnt nun ein Revisionsprozess.",
-   "u": "https://taz.de/Prozess-wird-neu-aufgerollt/!6240046/",
-   "q": "taz",
-   "d": "2026-12-20T15:18:00+00:00"
-  },
-  {
-   "t": "Bauamnestie in Italien: Gebaut, vergessen, bald legal",
-   "s": "Rechtzeitig vor Weihnachten dürfte Freude bei Italiens Eigenheimbesitzern aufkommen. Ministerpräsidentin Meloni beschert ihnen eine „Bauamnestie“.",
-   "u": "https://taz.de/Bauamnestie-in-Italien/!6240058/",
-   "q": "taz",
-   "d": "2026-12-20T14:53:00+00:00"
-  },
-  {
-   "t": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\"",
-   "s": "Die AfD wirbt damit, jüdisches Leben in Deutschland zu schützen. Kann eine Partei, der Rechtsextremismus und antisemitische Rhetorik vorgeworfen werden, \"Schutzmacht\" für Juden in Deutschland sein? Von Gabor Halasz.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-20T14:15:49+00:00"
   }
  ]
 }

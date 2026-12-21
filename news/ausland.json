@@ -1,7 +1,63 @@
 {
  "name": "Ausland",
- "updated": "2026-12-21T10:37:22+00:00",
+ "updated": "2026-12-21T22:38:26+00:00",
  "items": [
+  {
+   "t": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
+   "s": "Monatelang haben die Staaten im UN-Sicherheitsrat versucht, sich auf einen neuen Generalsekretär zu einigen. Nun gibt es eine Übergangslösung. Die langjährige UN-Diplomatin Pollard soll das Amt ab Januar für zwei Monate übernehmen.",
+   "u": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T21:55:27+00:00"
+  },
+  {
+   "t": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
+   "s": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung, verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von Oliver Soos.",
+   "u": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T20:51:23+00:00"
+  },
+  {
+   "t": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
+   "s": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
+   "u": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T19:20:02+00:00"
+  },
+  {
+   "t": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
+   "s": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac.",
+   "u": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T16:35:32+00:00"
+  },
+  {
+   "t": "Mord an Journalist Hrant Dink: Neue Ermittlungen in der Türkei",
+   "s": "Vor fast 20 Jahren wurde der türkisch-armenische Journalist Dink in Istanbul erschossen. Ein damals minderjähriger Nationalist wurde dafür verurteilt. Doch nun sieht die türkische Justiz Anlass für neue Ermittlungen.",
+   "u": "https://www.tagesschau.de/ausland/europa/mord-dink-ermittlungen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T15:01:49+00:00"
+  },
+  {
+   "t": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
+   "s": "In Polen sind laut Innenminister Siemoniak vier mutmaßliche Agenten festgenommen worden. Die polnischen Staatsbürger sollen Brandanschläge für das russische Militär geplant haben. Auch ein Italiener war demnach beteiligt.",
+   "u": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T13:45:29+00:00"
+  },
+  {
+   "t": "Nach Machtwechsel in Serbien: Ex-Ministerpräsident wegen Korruptionsvorwürfen verhaftet",
+   "s": "Für Serbiens früheren Regierungschef Vucevic und weitere Verdächtige ist wegen Korruptionsvorwürfen U-Haft angeordnet worden. Bei den Ermittlungen geht es um mehr als 300.000 Euro und eine Straße, die nie gebaut wurde.",
+   "u": "https://www.tagesschau.de/ausland/europa/serbien-vucevic-verhaftet-korruption-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T13:44:44+00:00"
+  },
+  {
+   "t": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
+   "s": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
+   "u": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T12:26:40+00:00"
+  },
   {
    "t": "Innerparteiliche Gräben: Trump attackiert 17 Republikaner heftig",
    "s": "Ein ganzer \"Friedhof\": US-Präsident Trump postet Bilder mit Grabsteinen. Damit kritisiert er auch Republikaner, die 2021 für seine Amtsenthebung stimmten. Der Zeitpunkt gibt aber Rätsel auf.",
@@ -113,62 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
    "q": "Tagesschau",
    "d": "2026-12-19T14:31:49+00:00"
-  },
-  {
-   "t": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
-   "s": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
-   "u": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-19T12:25:03+00:00"
-  },
-  {
-   "t": "Forschung aus Ghana: KI-Waffen auf Bestellung?",
-   "s": "Jedermann kann mithilfe von KI entwickelte Biowaffen bestellen - davor warnt ein KI-Unternehmen aus Ghana. In einem Experiment konnte sein eigenes Modell in kurzer Zeit eigenständig Tausende neuer Substanzen entwickeln. Von Georg Restle.",
-   "u": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-19T12:09:38+00:00"
-  },
-  {
-   "t": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
-   "s": "Die israelische Polizei bereitet sich mit einem Großaufgebot auf erneute Proteste des rechten Lagers vor. Zuletzt wurden dort Parolen wie \"Tod den Arabern\" gerufen. Arabische Israelis leben in ständiger Angst vor Gewalt. Von F. Boeselager.",
-   "u": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-19T11:12:25+00:00"
-  },
-  {
-   "t": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
-   "s": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühntopp.",
-   "u": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-19T08:21:55+00:00"
-  },
-  {
-   "t": "Erschossener US-Krankenversicherungschef: Mehr als 35 Jahre Haft für Luigi Mangione",
-   "s": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis. Von M. Ganslmeier.",
-   "u": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-19T01:06:33+00:00"
-  },
-  {
-   "t": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig",
-   "s": "Dutzende Kilometer Zaun, Patrouillenwege und jede Menge Überwachungstechnik: Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt. Zuvor hatte das EU- und NATO-Land schon die Grenzübergänge nach Russland geschlossen.",
-   "u": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T17:14:48+00:00"
-  },
-  {
-   "t": "Netanjahu-Lager mobilisiert nach Krawallen gegen Eisenkot",
-   "s": "Israels rechte Opposition will am Samstag erneut gegen die neue Regierung von Premier Eisenkot auf die Straße gehen. Am Donnerstag kam es bei Protesten zu gewaltsamen Ausschreitungen. Dutzende Menschen wurden festgenommen.",
-   "u": "https://www.tagesschau.de/ausland/asien/israel-proteste-eisenkot-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T13:45:53+00:00"
-  },
-  {
-   "t": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
-   "s": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern. Was Trumps Niederlage bedeutet - und was nun mit den Akten geschieht.",
-   "u": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T09:39:20+00:00"
   }
  ]
 }
