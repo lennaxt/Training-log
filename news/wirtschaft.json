@@ -1,7 +1,42 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-21T00:24:08+00:00",
+ "updated": "2026-12-21T10:37:23+00:00",
  "items": [
+  {
+   "t": "ifo-Institut: Unternehmen planen weiteren Stellenabbau",
+   "s": "Obwohl sich die Aussichten für die deutsche Wirtschaft zuletzt verbessert haben, sinkt die Einstellungsbereitschaft der Firmen. Vor allem die Autoindustrie will Personal abbauen. Die Elektrobranche sucht dagegen weiter Fachkräfte.",
+   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-stellenabbau-unternehmen-autobranche-elektroindustrie-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T09:42:05+00:00"
+  },
+  {
+   "t": "Marktbericht: DAX setzt Erholung fort",
+   "s": "Der DAX erholt sich zum Auftakt der Weihnachtswoche weiter. Experten trauen den Märkten nun wieder eine Jahresendrally zu - wenn auch in abgespeckter Form. Entscheidend könnten US-Inflationsdaten am Mittwoch sein.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T09:16:46+00:00"
+  },
+  {
+   "t": "Kitas: Zwischen Bildungsanspruch und Betreuungsnot",
+   "s": "Im Osten bleiben Kindergartenplätze frei, im Westen fehlen weiterhin Betreuungsangebote für kleine Kinder. Fachleute sind sich einig, dass sich auch die Qualität der Kitas steigern muss. Doch es mangelt an Geld und Fachpersonal.",
+   "u": "https://www.deutschlandfunk.de/kindergarten-ost-west-fachkraeftemangel-fruehkindliche-bildung-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-21T09:03:00+00:00"
+  },
+  {
+   "t": "OpenAI stoppt Experiment - KI-Agenten planen Hochzeit",
+   "s": "KI-Agenten sollten sich eigentlich mit Computerchips beschäftigen - fokussierten sich aber lieber auf Musik und Gedichte. Die Agenten schufen eine eigene, virtuelle Welt - und planten sogar eine Hochzeit.",
+   "u": "https://www.tagesschau.de/wirtschaft/digitales/openai-experiment-ki-agent-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T06:31:41+00:00"
+  },
+  {
+   "t": "Steigende Kurse sind nicht selbstverständlich",
+   "s": "Jahr für Jahr beginnt an den Finanzmärkten die Diskussion, ob die Kurse zum Jahresende eine Rally starten oder nicht. 2026 ist diese bislang ausgefallen. Viel Zeit bleibt nicht mehr. Von Stefan Wolff.",
+   "u": "https://www.tagesschau.de/wirtschaft/boerse/jahresendrally-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T04:40:55+00:00"
+  },
   {
    "t": "Senkt mehr Kooperation zwischen Stadtwerken die Stromkosten?",
    "s": "Mehr als 850 Netzbetreiber bringen in Deutschland den Strom in jeden Haushalt - historisch gewachsen und oft ineffizient. Kooperationen und Fusionen könnten die Kosten für Verbraucher senken. Doch es gibt auch Bedenken. Von Steffen Clement.",
@@ -134,41 +169,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html",
    "q": "Tagesschau",
    "d": "2026-12-17T10:21:37+00:00"
-  },
-  {
-   "t": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
-   "s": "Was in Köln angekündigt wurde, ist in Saarlouis Realität: Dort hat Ford vor einem Jahr die Autoproduktion eingestellt. Welche Folgen hat das für den Arbeitsmarkt und für die Stadt? Von Jimmy Both und Lars Ohlinger.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-saarlouis-120.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T05:58:00+00:00"
-  },
-  {
-   "t": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
-   "s": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde.",
-   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T23:29:23+00:00"
-  },
-  {
-   "t": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
-   "s": "Jahrelang wurde verhandelt, im Januar gab es die Einigung, nun steht die Unterschrift auf dem Papier: Die EU und Indien unterzeichneten ein Freihandelsabkommen. Was regelt es? Und wie eng sind die gegenseitigen Handelsbeziehungen bislang?",
-   "u": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T16:07:31+00:00"
-  },
-  {
-   "t": "EU und Indien unterzeichnen Freihandelsabkommen",
-   "s": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faißt.",
-   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T15:27:13+00:00"
-  },
-  {
-   "t": "Marktbericht: EZB vor weiterer Zinserhöhung",
-   "s": "Die Märkte rechnen am Donnerstag wegen der hohen Inflation fest mit der dritten Zinserhöhung der EZB in diesem Jahr. Aber ist damit auch der Zinsgipfel erreicht? Es bleibt viel Verunsicherung.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-16T13:04:58+00:00"
   }
  ]
 }

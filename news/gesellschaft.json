@@ -1,7 +1,21 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-21T00:24:11+00:00",
+ "updated": "2026-12-21T10:37:26+00:00",
  "items": [
+  {
+   "t": "Internationale Zusammenarbeit: Schlechte Zeiten für den Multilateralismus",
+   "s": "Ohne Kooperation lassen sich nur wenige Probleme lösen. Zielführend kann die Suche nach dem kleinsten gemeinsamen Nenner in kleinen Gruppen sein.",
+   "u": "https://taz.de/Internationale-Zusammenarbeit/!6239732/",
+   "q": "taz",
+   "d": "2026-12-21T06:07:00+00:00"
+  },
+  {
+   "t": "Linke im EU-Parlament über rechte Kräfte: „Verwenden wir das Geld für Sozialausgaben oder Waffen?“",
+   "s": "Manon Aubry und Martin Schirdewan, die Vorsitzenden der Linksfraktion im EU-Parlament, über linke Strategien gegen den Rechtsruck in Europa.",
+   "u": "https://taz.de/Linke-im-EU-Parlament-ueber-rechte-Kraefte/!6239406/",
+   "q": "taz",
+   "d": "2026-12-21T06:04:00+00:00"
+  },
   {
    "t": "Explosion in serbischer Munitionsfabrik: Zwischen den Fronten",
    "s": "Der Angriff auf ein Rüstungsunternehmen nahe Belgrad schwächt Serbien mitten im Machtwechsel. Die neue Regierung muss sich klar positionieren.",
@@ -66,7 +80,7 @@
    "d": "2026-12-19T12:37:00+00:00"
   },
   {
-   "t": "Ukraines Präsident: An der Macht klebt Selenskyj nicht",
+   "t": "Präsident der Ukraine: An der Macht klebt Selenskyj nicht",
    "s": "Wolodymyr Selenskyj hat angekündigt, nach dem Krieg nicht mehr Präsident zu sein. Damit lässt er sich vom Narrativ des russischen Präsidenten treiben.",
    "u": "https://taz.de/Ukraines-Praesident/!6236269/",
    "q": "taz",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6239290/",
    "q": "taz",
    "d": "2026-12-17T08:02:00+00:00"
-  },
-  {
-   "t": "Russlands Erdölförderung: Die Tankstelle der Welt trocknet aus",
-   "s": "Einst führte die Russische Föderation die Liste globaler Erdölexporteure an. Doch das Ende dieses Wirtschaftsmodells zeichnet sich ab. Was ist da los?",
-   "u": "https://taz.de/Russlands-Erdoelfoerderung/!6239049/",
-   "q": "taz",
-   "d": "2026-12-16T18:30:00+00:00"
-  },
-  {
-   "t": "Kriegsgefangene: „Mich empört die Zusammenstellung der Austauschlisten“",
-   "s": "Der bislang größte Gefangenenaustausch zwischen Moskau und Kyjiw ist abgeschlossen. Väter kinderreicher Familien waren dem Kreml offenbar nicht wichtig.",
-   "u": "https://taz.de/Kriegsgefangene/!6239272/",
-   "q": "taz",
-   "d": "2026-12-16T18:20:00+00:00"
   }
  ]
 }

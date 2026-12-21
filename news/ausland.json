@@ -1,20 +1,41 @@
 {
  "name": "Ausland",
- "updated": "2026-12-21T00:24:06+00:00",
+ "updated": "2026-12-21T10:37:22+00:00",
  "items": [
+  {
+   "t": "Innerparteiliche Gräben: Trump attackiert 17 Republikaner heftig",
+   "s": "Ein ganzer \"Friedhof\": US-Präsident Trump postet Bilder mit Grabsteinen. Damit kritisiert er auch Republikaner, die 2021 für seine Amtsenthebung stimmten. Der Zeitpunkt gibt aber Rätsel auf.",
+   "u": "https://www.tagesschau.de/ausland/amerika/trump-kritik-republikaner-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T08:20:53+00:00"
+  },
+  {
+   "t": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
+   "s": "Die Nitro-Chem im polnischen Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Der Sprengstoff wird für Artilleriegeschosse gebraucht. Nach der Explosion in Serbien hat Polen den Schutz der Fabrik verstärkt. Von Palina Milling.",
+   "u": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T02:27:05+00:00"
+  },
+  {
+   "t": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
+   "s": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meier.",
+   "u": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T01:15:00+00:00"
+  },
+  {
+   "t": "Brisante Wende im griechischen Abhörskandal",
+   "s": "Politiker, Journalisten und Militärs sind in Griechenland Opfer von Abhör-Aktionen mit der Spähsoftware Predator geworden. Die Regierung hat eine staatliche Beteiligung stets bestritten. Nun gibt es eine brisante Wende. Von Moritz Pompl.",
+   "u": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-21T00:58:49+00:00"
+  },
   {
    "t": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
    "s": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
    "u": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
    "q": "Tagesschau",
    "d": "2026-12-20T20:43:17+00:00"
-  },
-  {
-   "t": "Neuer ukrainischer Angriff auf Krim-Brücke",
-   "s": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
-   "u": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-20T17:56:12+00:00"
   },
   {
    "t": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
@@ -29,13 +50,6 @@
    "u": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html",
    "q": "Tagesschau",
    "d": "2026-12-20T12:38:56+00:00"
-  },
-  {
-   "t": "Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel",
-   "s": "Bei Protesten der rechten Opposition ist es in Israel erneut zu schweren Ausschreitungen gekommen. Der frühere Premier Netanjahu heizt diese an. Experten warnen vor einer Gefahr für die Stabilität des Landes.",
-   "u": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-20T11:20:24+00:00"
   },
   {
    "t": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
@@ -155,20 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
    "q": "Tagesschau",
    "d": "2026-12-18T09:39:20+00:00"
-  },
-  {
-   "t": "Peru: Tote und Verletzte durch Erdrutsch",
-   "s": "Nach schweren Regenfällen haben sich in Peru Teile eines Hangs gelöst und mehrere Häuser unter sich begraben. Mindestens 19 Menschen starben, unter ihnen viele Kinder. Rettungskräfte suchen weiter nach Verschütteten.",
-   "u": "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T07:53:06+00:00"
-  },
-  {
-   "t": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
-   "s": "Das US-Präsidenten-Veto wurde überwältigend überstimmt, bei zusammen nur sechs Gegenstimmen. Das zweite Epstein-Transparenz-Gesetz ist damit in Kraft. Seine Republikaner marschieren offenbar nicht mehr im Gleichschritt hinter ihm her. Von C. Kühntopp.",
-   "u": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T04:00:39+00:00"
   }
  ]
 }
