@@ -1,7 +1,14 @@
 {
  "name": "Ausland",
- "updated": "2026-12-20T19:20:20+00:00",
+ "updated": "2026-12-21T00:24:06+00:00",
  "items": [
+  {
+   "t": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
+   "s": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
+   "u": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-20T20:43:17+00:00"
+  },
   {
    "t": "Neuer ukrainischer Angriff auf Krim-Brücke",
    "s": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html",
    "q": "Tagesschau",
    "d": "2026-12-18T04:00:39+00:00"
-  },
-  {
-   "t": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab",
-   "s": "Der regierungsinterne Streit rund um den Nvidia-Skandal in den USA spitzt sich weiter zu: Handelsminister Lutnick wehrt sich gegen Vorwürfe von Finanzminister Bessent. Und auch mit Justizminister Blanche geriet er öffentlich aneinander.",
-   "u": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T21:27:17+00:00"
   }
  ]
 }
