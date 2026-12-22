@@ -1,7 +1,56 @@
 {
  "name": "Ausland",
- "updated": "2026-12-21T22:38:26+00:00",
+ "updated": "2026-12-22T10:15:49+00:00",
  "items": [
+  {
+   "t": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
+   "s": "Moskaus Zentrum strahlt im weihnachtlichen Lichterglanz. Doch hinter der vermeintlich heilen Welt sorgen sich die Menschen: Laut Umfragen wünschen mehr als zwei Drittel ein Ende der Feindseligkeiten - mehr als je zuvor. Von Silke Diettrich.",
+   "u": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
+   "q": "Tagesschau",
+   "d": "2026-12-22T09:05:03+00:00"
+  },
+  {
+   "t": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+   "s": "Der US-Kongress verbietet gewisse Wetten bei sogenannten Prediction Markets. Das soll Wetten auf Terrorismus, Attentate, Krieg, militärische Operationen der USA oder ähnliche Aktivitäten ausschließen. Nun muss US-Präsident Trump noch zustimmen.",
+   "u": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-22T08:59:05+00:00"
+  },
+  {
+   "t": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
+   "s": "Rund 100 Millionen ausländische Besucher kamen in diesem Jahr nach Spanien. Vermutlich löst Spanien damit Frankreich als meistbesuchtes Land der Welt ab. Der Erfolg hat unterschiedliche Gründe. Von Sebastian Kisters.",
+   "u": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-22T08:29:09+00:00"
+  },
+  {
+   "t": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+   "s": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
+   "u": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-22T08:09:53+00:00"
+  },
+  {
+   "t": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
+   "s": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
+   "u": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-22T06:42:13+00:00"
+  },
+  {
+   "t": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
+   "s": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
+   "u": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-22T06:11:22+00:00"
+  },
+  {
+   "t": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
+   "s": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
+   "u": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-22T01:22:36+00:00"
+  },
   {
    "t": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
    "s": "Monatelang haben die Staaten im UN-Sicherheitsrat versucht, sich auf einen neuen Generalsekretär zu einigen. Nun gibt es eine Übergangslösung. Die langjährige UN-Diplomatin Pollard soll das Amt ab Januar für zwei Monate übernehmen.",
@@ -11,7 +60,7 @@
   },
   {
    "t": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
-   "s": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung, verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von Oliver Soos.",
+   "s": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von O. Soos.",
    "u": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
    "q": "Tagesschau",
    "d": "2026-12-21T20:51:23+00:00"
@@ -25,17 +74,10 @@
   },
   {
    "t": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
-   "s": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac.",
+   "s": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
    "u": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
    "q": "Tagesschau",
    "d": "2026-12-21T16:35:32+00:00"
-  },
-  {
-   "t": "Mord an Journalist Hrant Dink: Neue Ermittlungen in der Türkei",
-   "s": "Vor fast 20 Jahren wurde der türkisch-armenische Journalist Dink in Istanbul erschossen. Ein damals minderjähriger Nationalist wurde dafür verurteilt. Doch nun sieht die türkische Justiz Anlass für neue Ermittlungen.",
-   "u": "https://www.tagesschau.de/ausland/europa/mord-dink-ermittlungen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-21T15:01:49+00:00"
   },
   {
    "t": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
@@ -127,48 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html",
    "q": "Tagesschau",
    "d": "2026-12-20T07:46:03+00:00"
-  },
-  {
-   "t": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
-   "s": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
-   "u": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
-   "q": "Tagesschau",
-   "d": "2026-12-20T02:36:21+00:00"
-  },
-  {
-   "t": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
-   "s": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
-   "u": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-20T01:08:18+00:00"
-  },
-  {
-   "t": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
-   "s": "Begleitet von einem massiven Polizeiaufgebot haben in Frankreich erneut Tausende Menschen gegen soziale Ungleichheit und hohe Preise demonstriert. Laut Innenminister Nuñez wurden fast 700 Menschen festgenommen.",
-   "u": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
-   "q": "Tagesschau",
-   "d": "2026-12-19T20:11:20+00:00"
-  },
-  {
-   "t": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
-   "s": "Die Sicherheitsvorkehrungen sind immens: In Frankreich sind wegen neuer Proteste gegen soziale Ungleichheit und hohe Preise 70.000 Polizisten im Einsatz. An den Demonstrationen beteiligen sich bislang aber nur wenige Menschen.",
-   "u": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
-   "q": "Tagesschau",
-   "d": "2026-12-19T15:53:12+00:00"
-  },
-  {
-   "t": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
-   "s": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung. Der republikanische Bundesstaat Oklahoma verklagt nun das Justizministerium auf Herausgabe von Dokumenten.",
-   "u": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-19T14:36:27+00:00"
-  },
-  {
-   "t": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
-   "s": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
-   "u": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-19T14:31:49+00:00"
   }
  ]
 }

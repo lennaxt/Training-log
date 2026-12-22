@@ -1,7 +1,84 @@
 {
  "name": "Inland",
- "updated": "2026-12-21T22:38:25+00:00",
+ "updated": "2026-12-22T10:15:48+00:00",
  "items": [
+  {
+   "t": "Ärger für Anarcho-Gewerkschaft: Kontenkündigungen nun auch bei der FAU",
+   "s": "Nach der Roten Hilfe wurden auch bei vier Syndikaten der Anarcho-Gewerkschaft Konten gekündigt. Dort gibt man sich kämpferisch und klagt dagegen.",
+   "u": "https://taz.de/Aerger-fuer-Anarcho-Gewerkschaft/!6240370/",
+   "q": "taz",
+   "d": "2026-12-22T09:46:00+00:00"
+  },
+  {
+   "t": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
+   "s": "Der Bundesrat will bei der Prüfung eines möglichen AfD-Verbotsverfahrens auf eine Arbeitsgruppe setzen. Von Kanzler Merz kommt dazu nun ein deutliches Nein. Auch andere Stimmen aus der Union sehen darin den falschen Weg im Umgang mit der AfD.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-22T09:14:24+00:00"
+  },
+  {
+   "t": "Studie zur Mietbelastung: Kaum bezahlbarer Wohnraum für Singles und Alleinerziehende",
+   "s": "Menschen, die schon lange in einer Wohnung leben, sind laut einer Studie nicht stärker belastet. Wer umzieht oder arm ist, hat eine stärkere Belastung.",
+   "u": "https://taz.de/Studie-zur-Mietbelastung/!6240529/",
+   "q": "taz",
+   "d": "2026-12-22T09:09:00+00:00"
+  },
+  {
+   "t": "Neue Spannungen im Nahen Osten: Der Irankrieg meldet sich zurück",
+   "s": "Iran beschießt Kuwait, USA greifen Miliz in Irak mit Drohnen an. Israels neuer Regierungschef fliegt in die USA und nennt Iran „das wichtigste Thema“.",
+   "u": "https://taz.de/Neue-Spannungen-im-Nahen-Osten/!6240523/",
+   "q": "taz",
+   "d": "2026-12-22T08:35:00+00:00"
+  },
+  {
+   "t": "Politologin über Frauenrechte: „Es wäre falsch, in vorauseilenden Gehorsam zu verfallen“",
+   "s": "Die AfD Sachsen-Anhalt will Gleichstellungsbeauftragte abschaffen. Doch Gleichberechtigung kann sie nicht aushebeln, sagt Politologin Rauchut.",
+   "u": "https://taz.de/Politologin-ueber-Frauenrechte/!6238486/",
+   "q": "taz",
+   "d": "2026-12-22T08:07:00+00:00"
+  },
+  {
+   "t": "Mit Roboterhunden gegen den Stress für Kinder im Krankenhaus",
+   "s": "Krankenhausaufenthalte sind für Kinder oft beängstigend. Sie bekommen schmerzhafte Behandlungen, sind in ihrer Bewegung eingeschränkt und müssen oft lange warten. Um ihnen beizustehen, erprobt eine Klinik den Einsatz von Roboterhunden. Von Anke Hahn.",
+   "u": "https://www.tagesschau.de/inland/gesellschaft/roboter-hunde-fuer-kranke-kinder-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-22T08:06:00+00:00"
+  },
+  {
+   "t": "Nach Nvidia-Affäre: US-Kongress erschwert Chiplieferungen nach China",
+   "s": "Die Kontroverse um Nvidia-Chef Jensen Huang rückte den Zugang Chinas zu KI-Chips aus den USA in den Fokus. Der US-Kongress greift nun durch.",
+   "u": "https://taz.de/Nach-Nvidia-Affaere/!6240521/",
+   "q": "taz",
+   "d": "2026-12-22T08:05:00+00:00"
+  },
+  {
+   "t": "Vorläufige Generalsekretärin: UN-Sicherheitsrat nominiert Catherine Pollard",
+   "s": "Der UN-Sicherheitsrat empfiehlt Pollard aus Guyana als kommissarische Generalsekretärin. Die Suche nach der dauerhaften Nachfolge ist festgefahren.",
+   "u": "https://taz.de/Vorlaeufige-Generalsekretaerin/!6240516/",
+   "q": "taz",
+   "d": "2026-12-22T07:26:00+00:00"
+  },
+  {
+   "t": "Prüfverfahren für Parteiverbot: Merz sagt Nein zur Bund-Länder-Arbeitsgruppe zur AfD",
+   "s": "Eine Absage an die Prüfung des AfD-Verbots: Nach Innenminister Dobrindt stellt sich nun auch Kanzler Merz gegen den Beschluss des Bundesrats.",
+   "u": "https://taz.de/Pruefverfahren-fuer-Parteiverbot/!6240517/",
+   "q": "taz",
+   "d": "2026-12-22T07:23:00+00:00"
+  },
+  {
+   "t": "Labour-Regierung in Großbritannien: Burnham Blues",
+   "s": "Sechs Monate nach Keir Starmers Rücktritt weiß die britische Labour-Regierung immer noch nicht, was sie will. Droht die Flucht in den Populismus?",
+   "u": "https://taz.de/Labour-Regierung-in-Grossbritannien/!6240255/",
+   "q": "taz",
+   "d": "2026-12-22T06:07:00+00:00"
+  },
+  {
+   "t": "CDU-Politiker setzt auf bessere Vernetzung im Kampf gegen Sabotage",
+   "s": "Nach der Explosion in einer serbischen Sprengstofffabrik und dem Verdacht auf russische Sabotage fordern Experten mehr Schutz für Rüstungsfabriken in Deutschland. Marc Henrichmann (CDU) hält dagegen deutsche Sicherheitsbehörden für gut aufgestellt.May, Philipp",
+   "u": "https://www.deutschlandfunk.de/moegliche-russische-sabotage-in-serbien-interview-marc-henrichmann-pkgr-cdu-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-22T05:46:00+00:00"
+  },
   {
    "t": "Sprengstofffabrik in Polen: In Bydgoszcz geht die Angst um",
    "s": "Seit Russland verdächtigt wird, hinter der Explosion der Sprengstofffabrik in Serbien zu stecken, gilt auch Europas größte TNT-Fabrik als gefährdet.",
@@ -92,83 +169,6 @@
    "u": "https://taz.de/Ausbeutung-von-Migranten-in-Thailand/!6240270/",
    "q": "taz",
    "d": "2026-12-21T15:44:00+00:00"
-  },
-  {
-   "t": "Nach sechs Jahren Ermittlungen: Haftbefehle nach Hafenexplosion in Beirut erlassen",
-   "s": "Bei der Explosion von Ammoniumnitrat in der libanesischen Kapitale kamen 2020 mehr als 200 Menschen ums Leben. Politische Einmischung bremste die Ermittlungen lange aus.",
-   "u": "https://taz.de/Nach-sechs-Jahren-Ermittlungen/!6240457/",
-   "q": "taz",
-   "d": "2026-12-21T15:38:00+00:00"
-  },
-  {
-   "t": "Digitale Ausweismöglichkeit: Was für die digitale Brieftasche spricht – und was dagegen",
-   "s": "Am 2. Januar startet in Deutschland die App d-you, mit der Bür­ge­r Dokumente speichern und sich ausweisen können. Was kann die digitale Brieftasche?",
-   "u": "https://taz.de/Digitale-Ausweismoeglichkeit/!6236299/",
-   "q": "taz",
-   "d": "2026-12-21T15:25:00+00:00"
-  },
-  {
-   "t": "Vier Festnahmen in Polen: Verdacht auf Sabotage im Auftrag Russlands",
-   "s": "Vier polnische Staatsbürger sollen für den russischen Militärgeheimdienst gearbeitet haben. Sie befinden sich in Untersuchungshaft.",
-   "u": "https://taz.de/Vier-Festnahmen-in-Polen/!6240342/",
-   "q": "taz",
-   "d": "2026-12-21T14:37:00+00:00"
-  },
-  {
-   "t": "Kürzungen in der Asylverfahrensberatung: Keine Beratung, kein Asyl",
-   "s": "Die Asylverfahrensberatung wird zusammengekürzt. Viele Asylsuchende können ab 2027 nicht mehr auf Unterstützung bei der Antragsstellung hoffen.",
-   "u": "https://taz.de/Kuerzungen-in-der-Asylverfahrensberatung/!6239129/",
-   "q": "taz",
-   "d": "2026-12-21T12:24:00+00:00"
-  },
-  {
-   "t": "SPD für Kompromisslösung bei AfD-Verbotsprüfung",
-   "s": "Für die Prüfung eines AfD-Verbotsverfahrens lehnt Innenminister Dobrindt eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe ab. Die SPD beharrt auf deren Einsetzung - bringt nun aber eine Kompromisslösung ins Gespräch.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/pruefung-afd-verbot-debatte-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-21T11:40:50+00:00"
-  },
-  {
-   "t": "Nahost: Wieder Tote bei Angriffen Israels in Gaza",
-   "s": "Auch nach dem Machtwechsel in Israel gehen die Angriffe in Gaza weiter. Trotz Waffenruhe wurden laut Palästinensern sieben Menschen getötet.",
-   "u": "https://taz.de/Nahost/!6240240/",
-   "q": "taz",
-   "d": "2026-12-21T10:58:00+00:00"
-  },
-  {
-   "t": "Serbien: Ex-Ministerpräsident unter Korruptionsverdacht verhaftet",
-   "s": "Serbiens Ex-Ministerpräsident Vučević wurde wegen Korruptionsverdachts festgenommen. Die Vorwürfe beziehen sich auf seine Zeit als Bürgermeister.",
-   "u": "https://taz.de/Serbien/!6240267/",
-   "q": "taz",
-   "d": "2026-12-21T10:55:00+00:00"
-  },
-  {
-   "t": "Forscher zu jüdisch-arabischer Beziehung: „Das soziale Schamgefühl in Israel ist erodiert“",
-   "s": "Nohad Ali forscht zu Gewalt gegen arabische Israelis und Palästinenser. Dies sind seine wichtigsten Forderungen an die neue israelische Regierung.",
-   "u": "https://taz.de/Forscher-zu-juedisch-arabischer-Beziehung/!6240108/",
-   "q": "taz",
-   "d": "2026-12-21T10:53:00+00:00"
-  },
-  {
-   "t": "Kitas: Zwischen Bildungsanspruch und Betreuungsnot",
-   "s": "Im Osten bleiben Kindergartenplätze frei, im Westen fehlen weiterhin Betreuungsangebote für kleine Kinder. Fachleute sind sich einig, dass sich auch die Qualität der Kitas steigern muss. Doch es mangelt an Geld und Fachpersonal.",
-   "u": "https://www.deutschlandfunk.de/kindergarten-ost-west-fachkraeftemangel-fruehkindliche-bildung-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-21T09:03:00+00:00"
-  },
-  {
-   "t": "Sozialdemokraten in Sachsen-Anhalt: Ge­nos­s:in­nen wollen „Bewegungspartei“ werden",
-   "s": "Die SPD will sich nach der Landtagswahl in Sachsen-Anhalt in der Opposition neu aufstellen. Aber geeint? Der neue Vorsitzende kommt nur knapp ins Amt.",
-   "u": "https://taz.de/SPD-in-Sachsen-Anhalt-sortiert-sich/!6239973/",
-   "q": "taz",
-   "d": "2026-12-21T08:07:00+00:00"
-  },
-  {
-   "t": "Neuer UN-Generalsekretär: Eine Übergangslösung soll Abhilfe schaffen",
-   "s": "In rund zwei Wochen läuft die Amtszeit des UN-Generalsekretärs António Guterres aus. Wer ihm nachfolgen soll, ist weiterhin ungeklärt.",
-   "u": "https://taz.de/Neuer-UN-Generalsekretaer/!6240207/",
-   "q": "taz",
-   "d": "2026-12-21T08:05:00+00:00"
   }
  ]
 }
