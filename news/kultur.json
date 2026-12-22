@@ -1,7 +1,21 @@
 {
  "name": "Kultur",
- "updated": "2026-12-22T10:15:54+00:00",
+ "updated": "2026-12-22T20:51:41+00:00",
  "items": [
+  {
+   "t": "Übergangslösung an der UN-Spitze: Ein Scherbenhaufen namens UNO",
+   "s": "Der UN-Sicherheitsrat hat nur eine Zwischenlösung für das Amt des UN-Generalsekretärs beschlossen. Immerhin verhindert das vorerst Schlimmeres.",
+   "u": "https://taz.de/Uebergangsloesung-an-der-UN-Spitze/!6240537/",
+   "q": "taz",
+   "d": "2026-12-22T18:44:00+00:00"
+  },
+  {
+   "t": "UN-Sicherheitsrat nominiert Pollard: Eine Frau als Zwischenlösung",
+   "s": "Catherine Pollard aus Guyana übernimmt kommissarisch die UN-Führung – mitten in einer Finanzkrise. Die Nachfolge von António Guterres bleibt weiter ungeklärt.",
+   "u": "https://taz.de/UN-Sicherheitsrat-nominiert-Pollard/!6240587/",
+   "q": "taz",
+   "d": "2026-12-22T12:27:00+00:00"
+  },
   {
    "t": "Nach Nvidia-Affäre: US-Kongress erschwert Chiplieferungen nach China",
    "s": "Die Kontroverse um Nvidia-Chef Jensen Huang rückte den Zugang Chinas zu KI-Chips aus den USA in den Fokus. Der US-Kongress greift nun durch.",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Gewalt-in-New-York-City/!6237588/",
    "q": "taz",
    "d": "2026-12-10T14:59:00+00:00"
-  },
-  {
-   "t": "Kampf gegen Korruption in den USA: Amtsträgern soll der Neuerwerb von Aktien verboten werden",
-   "s": "Im Repräsentantenhaus nimmt ein Gesetz zur Einschränkung des Aktienhandels für Amtsträger die erste Hürde. Kritikern geht es aber nicht weit genug.",
-   "u": "https://taz.de/Kampf-gegen-Korruption-in-den-USA/!6237534/",
-   "q": "taz",
-   "d": "2026-12-10T08:49:00+00:00"
-  },
-  {
-   "t": "UNO sucht neue Generalsekretärin: Mit Sudans Blut im Diplomatengepäck an die Spitze der UNO?",
-   "s": "Zum Jahresende endet die Amtszeit von UN-Generalsekretär Guterres. Der UN-Sicherheitsrat ist sich uneins, wer ihm nachfolgen soll – aus guten Gründen.",
-   "u": "https://taz.de/UNO-sucht-neue-Generalsekretaerin/!6237308/",
-   "q": "taz",
-   "d": "2026-12-09T18:32:00+00:00"
   }
  ]
 }

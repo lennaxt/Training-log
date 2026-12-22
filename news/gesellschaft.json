@@ -1,7 +1,28 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-22T10:15:53+00:00",
+ "updated": "2026-12-22T20:51:40+00:00",
  "items": [
+  {
+   "t": "Sabotage bei Rüstungsfirmen: Vom Raunen in die Tat",
+   "s": "Die Sabotage-Einschläge in Europa rücken näher und werden heftiger. Nötige Schutzmaßnahmen gibt es offenbar nicht. Damit hat Putin sein Ziel schon erreicht.",
+   "u": "https://taz.de/Sabotage-bei-Ruestungsfirmen/!6240629/",
+   "q": "taz",
+   "d": "2026-12-22T17:13:00+00:00"
+  },
+  {
+   "t": "Rechtsradikale in Österreich: Jubel für die AfD, Geld für AUF1",
+   "s": "Ein Bericht zeigt Kontakte der FPÖ zu Identitären, Burschenschaften und rechtsextremen Medien. Viele davon führen nach Deutschland, vor allem zur AfD.",
+   "u": "https://taz.de/Rechtsradikale-in-Oesterreich/!6240626/",
+   "q": "taz",
+   "d": "2026-12-22T17:01:00+00:00"
+  },
+  {
+   "t": "Weihnachtskonzerte in der Ukraine: Mit dem Glockenlied gegen den Krieg",
+   "s": "Schauspieler auf der Straße, Weihnachtslieder in der U-Bahn: Im fünften Kriegswinter halten sich die Menschen in Kyjiw an ihrem kulturellen Erbe fest.",
+   "u": "https://taz.de/Weihnachtskonzerte-in-der-Ukraine/!6240622/",
+   "q": "taz",
+   "d": "2026-12-22T14:46:00+00:00"
+  },
   {
    "t": "Vorläufige Generalsekretärin: UN-Sicherheitsrat nominiert Catherine Pollard",
    "s": "Der UN-Sicherheitsrat empfiehlt Pollard aus Guyana als kommissarische Generalsekretärin. Die Suche nach der dauerhaften Nachfolge ist festgefahren.",
@@ -148,27 +169,6 @@
    "u": "https://taz.de/Assistierter-Suizid/!6239345/",
    "q": "taz",
    "d": "2026-12-18T10:45:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Ukraine-Krieg +++: Ukraine greift erneut Krim-Brücke an",
-   "s": "Nach ukrainischen Angriffen ist der Verkehr auf der Krim-Brücke laut Besatzern gestoppt. Deutschland hat über 30.000 ukrainische Soldaten ausgebildet.",
-   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6239661/",
-   "q": "taz",
-   "d": "2026-12-18T08:43:00+00:00"
-  },
-  {
-   "t": "Tagebuch aus Kasachstan: Wo Lenin in einem ganz kleinen Weg verschwunden ist",
-   "s": "In der Stadt Semei wurden die Büsten sowjetischer Revolutionäre demontiert. Vor drei Jahren gab es noch Proteste. Nun ist das große Lenin-Denkmal weg.",
-   "u": "https://taz.de/Tagebuch-aus-Kasachstan/!6238355/",
-   "q": "taz",
-   "d": "2026-12-18T08:30:00+00:00"
-  },
-  {
-   "t": "Geheimes Cyber-Netzwerk: Sabotage im Namen von „Legoland“",
-   "s": "Ein geheimes Cyber-Netzwerk europäischer Staaten unterstützt die Ukraine offenbar mehr als bisher bekannt. Mittendrin: der niederländische Geheimdienst.",
-   "u": "https://taz.de/Geheimes-Cyber-Netzwerk/!6239623/",
-   "q": "taz",
-   "d": "2026-12-17T17:14:00+00:00"
   }
  ]
 }

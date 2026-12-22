@@ -1,7 +1,14 @@
 {
  "name": "Wissen",
- "updated": "2026-12-22T10:15:51+00:00",
+ "updated": "2026-12-22T20:51:38+00:00",
  "items": [
+  {
+   "t": "Atemwegs-Virus: Was zu den MERS-Fällen in China bekannt ist",
+   "s": "Drei Menschen in China haben sich mit MERS infiziert - ein Erreger aus der Familie der Coronaviren, der vor allem auf der Arabischen Halbinsel bekannt ist. Unklar ist, wo sie sich angesteckt haben. Gibt es Anlass zur Sorge auch in Europa? Von J. Budde.",
+   "u": "https://www.tagesschau.de/wissen/gesundheit/mers-coronavirus-in-china-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-22T18:40:59+00:00"
+  },
   {
    "t": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
    "s": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina Schreiber.",
@@ -87,13 +94,6 @@
    "d": "2026-12-10T16:36:33+00:00"
   },
   {
-   "t": "Mission im Weltall: Merkur-Sonde BepiColombo erfolgreich getrennt",
-   "s": "Acht Jahre ist die Weltraumsonde BepiColombo bereits unterwegs. Jetzt gelang ein besonders kritisches Manöver der Mission: Die Sonde trennte sich in zwei Teilsonden auf. Sie sollen nun den Merkur näher erforschen. Von Nina Kunze.",
-   "u": "https://www.tagesschau.de/wissen/weltraum/weltraumsonde-bepicolombo-getrennt-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-10T12:56:00+00:00"
-  },
-  {
    "t": "November laut EU-Klimadienst global erstmals über Zwei-Grad-Marke",
    "s": "In Deutschland war der November kalt, global gesehen war das völlig anders: Die Durchschnittstemperatur lag um 2,05 Grad über dem Referenzwert aus vorindustrieller Zeit. Laut EU-Klimadienst ein \"Vorgeschmack\" auf das künftige Klima.",
    "u": "https://www.tagesschau.de/wissen/klima/eu-klimadienst-copernicus-klima-100.html",
@@ -136,13 +136,6 @@
    "d": "2026-11-25T14:05:33+00:00"
   },
   {
-   "t": "Olivia Henke, Stiftung Allianz für Entwicklung und Klima, zum Scheitern der Klimakonferenz",
-   "s": "Olivia Henke, Stiftung Allianz für Entwicklung und Klima, zum Scheitern der Klimakonferenz",
-   "u": "https://www.tagesschau.de/video/video-1688610.html",
-   "q": "Tagesschau",
-   "d": "2026-11-23T17:25:41+00:00"
-  },
-  {
    "t": "COP31 scheitert an Ölstaaten-Blockade und Finanzierung für globalen Süden",
    "s": "COP31 scheitert an Ölstaaten-Blockade und Finanzierung für globalen Süden",
    "u": "https://www.tagesschau.de/video/video-1688424.html",
@@ -169,6 +162,13 @@
    "u": "https://www.tagesschau.de/wissen/forschung/anthropic-riemannsche-vermutung-loesung-100.html",
    "q": "Tagesschau",
    "d": "2026-11-23T07:46:12+00:00"
+  },
+  {
+   "t": "Warum die Jugend der Gen Z im Dauerkrisenmodus steckt",
+   "s": "Von Kriegen bis Klimawandel - Jugendliche sehen sich stärker als frühere Generationen durch einen Mix aus Dauerkrisen bedroht. Von der Politik fühlen sie sich im Stich gelassen und fürchten um ihre Zukunft. Von Sven Kästner.",
+   "u": "https://www.tagesschau.de/wissen/forschung/jugendliche-in-der-dauerkrise-100.html",
+   "q": "Tagesschau",
+   "d": "2026-11-20T11:40:13+00:00"
   }
  ]
 }

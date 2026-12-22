@@ -1,13 +1,41 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-22T10:15:51+00:00",
+ "updated": "2026-12-22T20:51:38+00:00",
  "items": [
   {
-   "t": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
-   "s": "Kurz vor den Feiertagen springt der DAX nach oben, zeitweise sogar über die Marke von 26.000 Punkten. Doch die Sorgen in der KI-Welt wegen der neuen US-Exportkontrollen für Chips werden größer.",
+   "t": "Wirtschaft vor acht vom 22.12.2026",
+   "s": "Wirtschaft vor acht vom 22.12.2026",
+   "u": "https://www.tagesschau.de/video/video-1705728.html",
+   "q": "Tagesschau",
+   "d": "2026-12-22T18:56:54+00:00"
+  },
+  {
+   "t": "Marktbericht: Weihnachtsrally am Aktienmarkt",
+   "s": "Zwei Tage vor Heiligabend ging die Weihnachtsrally weiter. Der DAX legte zum vierten Mal in Folge zu. Getrübt wurde die Stimmung durch die neuen US-Exportkontrollen für Halbleiterprodukte.",
    "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-22T09:02:41+00:00"
+   "d": "2026-12-22T17:43:20+00:00"
+  },
+  {
+   "t": "US-Exportkontrollen sollen auch Europäer treffen",
+   "s": "Mit seinen strikteren Exportkontrollen für Computerchips trifft der US-Kongress auch Unternehmen in Europa. Besonders der Anlagenbauer ASML könnte Geschäft einbüßen - und mit ihm seine deutschen Zulieferer. Von Detlev Landmesser.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/us-exportkontrollen-asml-zeiss-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-22T13:19:58+00:00"
+  },
+  {
+   "t": "Wie stark steigen Mieten und Hauspreise in den kommenden Jahren?",
+   "s": "Mieten und Kaufpreise werden Wirtschaftsforschern zufolge in den kommenden Jahren weiter steigen - allerdings eher moderat. Doch knapper Wohnraum und fehlende bezahlbare Angebote bleiben ein großes Problem.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/mieten-kaufpreise-haeuser-wohnungen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-22T13:16:39+00:00"
+  },
+  {
+   "t": "Arbeitsmarkt: Das Studium verliert an Strahlkraft",
+   "s": "Die Arbeitswelt wandelt sich gerade in einem enormen Tempo. In diesem Jahr waren so viele Akademiker arbeitslos wie noch nie zuvor, Berufsanfänger haben es schwer. Hat das Studium ausgedient?",
+   "u": "https://www.deutschlandfunk.de/arbeitsmarkt-studium-ausbildung-akademiker-arbeitslosigkeit-ki-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-22T13:03:00+00:00"
   },
   {
    "t": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
@@ -22,13 +50,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/verbraucher/fruehstartrente-aktien-sparen-100.html",
    "q": "Tagesschau",
    "d": "2026-12-22T08:17:52+00:00"
-  },
-  {
-   "t": "Wirtschaft vor acht vom 21.12.2026",
-   "s": "Wirtschaft vor acht vom 21.12.2026",
-   "u": "https://www.tagesschau.de/video/video-1705268.html",
-   "q": "Tagesschau",
-   "d": "2026-12-22T06:38:43+00:00"
   },
   {
    "t": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
@@ -148,27 +169,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
    "q": "Tagesschau",
    "d": "2026-12-14T19:15:41+00:00"
-  },
-  {
-   "t": "Frühstartrente: Altersvorsorge ab dem Kindesalter",
-   "s": "Die Frühstartrente kommt: Kindern ab sechs Jahren will der Staat monatlich zehn Euro für die Altersvorsorge zahlen. Die Förderung soll auch den Umgang mit Aktien vermitteln – und die Rente zukunftsfester machen.",
-   "u": "https://www.deutschlandfunk.de/fruehstartrente-altersvorsorge-2027-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-10T15:16:00+00:00"
-  },
-  {
-   "t": "Wasserstoff aus der Erde: Neue Hoffnung für die Energiewende?",
-   "s": "Wasserstoff klimafreundlich herzustellen ist teuer und energieaufwendig. Im Erdinneren könnten sich gewaltige Mengen natürlichen Wasserstoffs befinden. Wie lässt er sich fördern und was könnte er zur Energiewende beitragen?",
-   "u": "https://www.deutschlandfunk.de/natuerlicher-wasserstoff-energiewende-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-10T13:53:00+00:00"
-  },
-  {
-   "t": "Was ist uns die Natur wert?",
-   "s": "Ohne Bestäubung, sauberes Wasser und fruchtbare Böden ginge vielen Unternehmen das Geschäft aus. Trotzdem tauchen diese Leistungen der Natur in keiner Bilanz auf. Sollten sie einen Preis bekommen?",
-   "u": "https://www.deutschlandfunk.de/natur-umweltschutz-biodiversitaet-zertifikate-wirtschaft-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-06T13:42:00+00:00"
   }
  ]
 }
