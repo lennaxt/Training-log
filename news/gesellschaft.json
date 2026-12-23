@@ -1,7 +1,56 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-23T10:02:59+00:00",
+ "updated": "2026-12-23T20:43:05+00:00",
  "items": [
+  {
+   "t": "Krieg in der Ukraine: Vorweihnachtliche „Grüße“ aus Moskau",
+   "s": "Kurz vor Inkrafttreten einer Feuerpause überzieht Russland die Ukraine mit Drohnen- und Raketenangriffen. Wieder sind Tote und Verletzte zu beklagen.",
+   "u": "https://taz.de/Krieg-in-der-Ukraine/!6240875/",
+   "q": "taz",
+   "d": "2026-12-23T19:25:00+00:00"
+  },
+  {
+   "t": "Nach Ankündigung des Innenministeriums: Polen begrüßt Änderungen bei deutschen Grenzkontrollen",
+   "s": "Weniger feste Kontrollen, dafür mehr mobile Fahndungen: Der deutsche Kurswechsel bei den Grenzkontrollen kommt beim Nachbarn gut an.",
+   "u": "https://taz.de/Nach-Ankuendigung-des-Innenministeriums/!6240898/",
+   "q": "taz",
+   "d": "2026-12-23T17:06:00+00:00"
+  },
+  {
+   "t": "Demokratie lohnt sich: Ungarn erhält wieder Milliarden von EU",
+   "s": "Weil Viktor Órban sich nicht um die Werte der EU scherte, zahlte Brüssel Ungarn gewisse Gelder nicht aus. Nach dem Regierungswechsel in Budapest fließen sie wieder.",
+   "u": "https://taz.de/Demokratie-lohnt-sich/!6240878/",
+   "q": "taz",
+   "d": "2026-12-23T15:26:00+00:00"
+  },
+  {
+   "t": "Nach der Wahl in Spanien: Rechte und Rechtsradikale Seit' an Seit'",
+   "s": "In der konstituierenden Sitzung wählen PP und Vox gemeinsam eine konservative Parlamentspräsidentin. Über eine Koalition wird weiter verhandelt.",
+   "u": "https://taz.de/Regierungsbildung-in-Spanien/!6240890/",
+   "q": "taz",
+   "d": "2026-12-23T15:19:00+00:00"
+  },
+  {
+   "t": "Demograf über Geburtenrate in Russland: „Das größte Problem ist die Sterblichkeit der Männer“",
+   "s": "Russland befindet sich in einer demografischen Krise, sagt der Demograf Aby Schukjurow. Der Mangel an Männern, die in der Ukraine gestorben sind, sei gravierend.",
+   "u": "https://taz.de/Demograf-ueber-Geburtenrate-in-Russland/!6240681/",
+   "q": "taz",
+   "d": "2026-12-23T11:57:00+00:00"
+  },
+  {
+   "t": "Sprengstofffabrik in Serbien: Drohnen aus Moskau verursachten offenbar Explosion",
+   "s": "Bei der Explosion in Serbien starben 20 Menschen. Laut der „New York Times“ gibt es Hinweise auf eine Beteiligung des russischen Militärgeheimdienstes.",
+   "u": "https://taz.de/Sprengstofffabrik-in-Serbien/!6240867/",
+   "q": "taz",
+   "d": "2026-12-23T11:50:00+00:00"
+  },
+  {
+   "t": "Serbien nach der Wahl: Studenten benennen Ex-Banker als Regierungschef",
+   "s": "Dejan Šoškić trat einst aus Protest gegen Eingriffe in die Notenbank zurück. Nun soll der Ex-Gouverneur die neue Regierung führen.",
+   "u": "https://taz.de/Serbien/!6240841/",
+   "q": "taz",
+   "d": "2026-12-23T10:33:00+00:00"
+  },
   {
    "t": "+++ Nachrichten im Ukrainekrieg +++: Wadephul und Rutte warnen vor Tricksereien Russlands",
    "s": "Bundesaußenminister und Nato-Chef sehen keinen baldigen Frieden. Kurz vor einer Weihnachtswaffenruhe beschießen die Kriegsparteien gegenseitig Städte.",
@@ -10,7 +59,7 @@
    "d": "2026-12-23T08:08:00+00:00"
   },
   {
-   "t": "Sabotage bei Rüstungsfirmen: Vom Raunen in die Tat",
+   "t": "Sabotage bei Rüstungsfirmen: Vom Raunen zur Tat",
    "s": "Die Sabotage-Einschläge in Europa rücken näher und werden heftiger. Nötige Schutzmaßnahmen gibt es offenbar nicht. Damit hat Putin sein Ziel schon erreicht.",
    "u": "https://taz.de/Sabotage-bei-Ruestungsfirmen/!6240629/",
    "q": "taz",
@@ -115,60 +164,11 @@
    "d": "2026-12-20T14:53:00+00:00"
   },
   {
-   "t": "+++ Nachrichten im Ukrainekrieg +++: Geheimdienste sehen Russland hinter Explosion in Serbien",
-   "s": "US-Geheimdienste vermuten, dass Moskau für die Explosion der Sprengstofffabrik verantwortlich ist. Die Ukraine attackiert erneut die Krim-Brücke.",
+   "t": "+++ Nachrichten im Ukrainekrieg +++: Massive Luftangriffe vor der Waffenruhe",
+   "s": "Russland und die Ukraine melden heftige gegenseitige Angriffe. Die vereinbarte Waffenruhe in wenigen Stunden soll dennoch in Kraft treten.",
    "u": "https://taz.de/-Nachrichten-im-UkraineKrieg-/!6239985/",
    "q": "taz",
    "d": "2026-12-20T08:38:00+00:00"
-  },
-  {
-   "t": "Protesttag in Frankreich: Zehntausende demonstrieren gegen hohe Lebenshaltungskosten",
-   "s": "70.000 Polizisten setzt Frankreich gegen die Proteste ein, doch die Beteiligung bleibt unter früheren Hochständen. Innenminister spricht von 662 Festnahmen.",
-   "u": "https://taz.de/Zehntausende-demonstrieren-gegen-hohe-Lebenshaltungskosten/!6239984/",
-   "q": "taz",
-   "d": "2026-12-20T07:48:00+00:00"
-  },
-  {
-   "t": "Unterwegs mit einem Evakuierungsteam: Und sie schießen immer weiter",
-   "s": "Für die Feiertage ist in der Ukraine eine Feuerpause angekündigt. Im ukrainisch kontrollierten Teil von Donezk verspricht sich davon niemand was.",
-   "u": "https://taz.de/Unterwegs-mit-einem-Evakuierungsteam/!6236329/",
-   "q": "taz",
-   "d": "2026-12-19T20:19:00+00:00"
-  },
-  {
-   "t": "Widersprüchliche UN-Resolution: Doppeldenk macht’s möglich!",
-   "s": "Sanktionen sind Kolonialismus, sagt Russland und bringt eine Resolution bei den Vereinten Nationen ein. Unterstützt von weiteren Topdemokratien.",
-   "u": "https://taz.de/Widerspruechliche-UN-Resolution/!6236297/",
-   "q": "taz",
-   "d": "2026-12-19T16:32:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Ukrainekrieg +++: Rumänien wirft Russland Drohnenangriffe auf Schiffe vor",
-   "s": "Immer wieder werden Schiffe im Schwarzen Meer attackiert, zuletzt sollen drei Schiffe ins Visier geraten sein. Staatschef Dan macht Russland verantwortlich.",
-   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6239960/",
-   "q": "taz",
-   "d": "2026-12-19T12:37:00+00:00"
-  },
-  {
-   "t": "Präsident der Ukraine: An der Macht klebt Selenskyj nicht",
-   "s": "Wolodymyr Selenskyj hat angekündigt, nach dem Krieg nicht mehr Präsident zu sein. Damit lässt er sich vom Narrativ des russischen Präsidenten treiben.",
-   "u": "https://taz.de/Ukraines-Praesident/!6236269/",
-   "q": "taz",
-   "d": "2026-12-18T18:53:00+00:00"
-  },
-  {
-   "t": "EU-Studie zu Russland: Moskau zahlt jährlich 7 Milliarden Euro für Propaganda",
-   "s": "Mit einem riesigen Netzwerk versucht Russland, die Meinung im Westen zu beeinflussen. Die Mittel, die die EU dagegen zur Verfügung stellt, sind klein.",
-   "u": "https://taz.de/EU-Studie-zu-Russland/!6239878/",
-   "q": "taz",
-   "d": "2026-12-18T16:55:00+00:00"
-  },
-  {
-   "t": "Reform des britischen Parlaments: Sinnvolle Reform oder Abrissbirne?",
-   "s": "Premier Andy Burnham will das britische Oberhaus abschaffen. Das sorgt für großen Wirbel. Selbst das Königshaus mischt sich ein.",
-   "u": "https://taz.de/Premier-Andy-Burnham-will-das-britische-Oberhaus-abschaffen-Sinnvoll-oder-fatal/!6239887/",
-   "q": "taz",
-   "d": "2026-12-18T16:31:00+00:00"
   }
  ]
 }

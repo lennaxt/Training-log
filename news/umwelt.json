@@ -1,7 +1,77 @@
 {
  "name": "Umwelt",
- "updated": "2026-12-23T10:02:58+00:00",
+ "updated": "2026-12-23T20:43:04+00:00",
  "items": [
+  {
+   "t": "Betterplace-Chefin über Sachsen-Anhalt: „Nach der Ministerpräsidentenwahl stiegen die Spenden“",
+   "s": "Seit die AfD Sachsen-Anhalt regiert, gehen mehr Spenden in die Zivilgesellschaft. Eine Rolle spielen dabei Influencer, sagt Theresa Filipovic.",
+   "u": "https://taz.de/Betterplace-Chefin-ueber-Sachsen-Anhalt/!6240621/",
+   "q": "taz",
+   "d": "2026-12-23T19:26:00+00:00"
+  },
+  {
+   "t": "Mit wachsamen Nachbarn unterwegs: Auf Streife",
+   "s": "Ehrenamtliche Sicherheitspartner schauen in Bärenklau nach dem Rechten. Auch im Hennigsdorf soll es das nun geben – auf Antrag der AfD. Unterwegs in Brandenburg.",
+   "u": "https://taz.de/Mit-wachsamen-Nachbarn-unterwegs/!6236313/",
+   "q": "taz",
+   "d": "2026-12-23T16:56:00+00:00"
+  },
+  {
+   "t": "Tod des Journalisten Natiq Cavadlı: Zu hartnäckig für das Regime",
+   "s": "Nach 2 Jahren Untersuchungshaft ist der aserbaidschanische Journalist Natiq Cavadlı gestorben. Er arbeitete zuletzt für das Berliner Exilmedium Meydan TV.",
+   "u": "https://taz.de/Tod-des-Journalisten-Natiq-Cavadli/!6240570/",
+   "q": "taz",
+   "d": "2026-12-23T16:39:00+00:00"
+  },
+  {
+   "t": "Margarita Suslovic über das Jüdischsein: „Ein Koffer muss schon immer da in der Ecke stehen“",
+   "s": "Margarita Suslovic ist ukrainische Jüdin, für die ausgerechnet die spanische Sprache immer wieder zum Türöffner geworden ist – auch in Deutschland.",
+   "u": "https://taz.de/Margarita-Suslovic-ueber-das-Juedischsein/!6234535/",
+   "q": "taz",
+   "d": "2026-12-23T16:24:00+00:00"
+  },
+  {
+   "t": "Kinder, die pflegen: So jung und schon so viel zu tragen",
+   "s": "Sie helfen ihren Eltern, versorgen Geschwister und sind da, wenn niemand sonst helfen kann: Vier Betroffene erzählen, wie es ist, als Kind einen Menschen zu pflegen.",
+   "u": "https://taz.de/Kinder-die-pflegen/!6236315/",
+   "q": "taz",
+   "d": "2026-12-23T16:13:00+00:00"
+  },
+  {
+   "t": "Pflegende Angehörige: „Wir müssen sie aus der Kümmerrolle rausholen“",
+   "s": "Schon in jungen Jahren Angehörige zu pflegen, ist eine große Belastung. Pflege­wissen­schaftlerin Sabine Metzing erklärt, wie man Kinder unterstützen könnte.",
+   "u": "https://taz.de/Pflegende-Angehoerige/!6238360/",
+   "q": "taz",
+   "d": "2026-12-23T16:03:00+00:00"
+  },
+  {
+   "t": "Bau-Influencerin über neues Buch: „Ich kann das nicht diesen Arschlöchern überlassen“",
+   "s": "Cindy-Ariana Speich wurde berühmt, weil sie allein ein Haus renoviert hat – und das filmte. Ein Gespräch über Hater und den Mythos der starken Ostfrau.",
+   "u": "https://taz.de/Bau-Influencerin-aus-Sachsen-Anhalt/!6233433/",
+   "q": "taz",
+   "d": "2026-12-23T15:13:00+00:00"
+  },
+  {
+   "t": "Rechtswidrige Razzia nach Stromanschlag: Vermutungen sind kein Verdacht",
+   "s": "Die Polizei hatte nach einem Angriff auf den Technologiepark Berlin-Adlershof vier Linke durchsucht. Das hätte sie nicht gedurft, stellt jetzt das Landgericht klar.",
+   "u": "https://taz.de/Nach-Stromanschlag-in-Berlin/!6240852/",
+   "q": "taz",
+   "d": "2026-12-23T14:42:00+00:00"
+  },
+  {
+   "t": "AfD-Personal in Sachsen-Anhalt: Straftäter startet Job im Justizministerium",
+   "s": "Justizminister Brämer stellt einen vorbestraften Gewalttäter als Büroleiter ein. Der Innenminister sorgt dafür, dass Rechtsextreme Waffenscheine behalten.",
+   "u": "https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6240850/",
+   "q": "taz",
+   "d": "2026-12-23T13:38:00+00:00"
+  },
+  {
+   "t": "Maßnahmen gegen russische Schattenflotte: Kritik an der Bundesregierung auch aus den eigenen Reihen",
+   "s": "Deutschland unternimmt wenig gegen Tanker, die Sanktionen gegen Russland unterlaufen. Sogar aus der Koalition selbst ist die Rede von Appeasement.",
+   "u": "https://taz.de/Massnahmen-gegen-russische-Schattenflotte/!6240845/",
+   "q": "taz",
+   "d": "2026-12-23T12:41:00+00:00"
+  },
   {
    "t": "Befristete Arbeitsverträge: Deregulierung wird vor allem junge Menschen treffen",
    "s": "Laut DGB ist jeder dritte Beschäftigte unter 25 Jahren nur befristet angestellt. Schwarz-Rot will die Regeln für ihre Arbeitsverträge weiter lockern.",
@@ -11,7 +81,7 @@
   },
   {
    "t": "Kritik an Boris Rhein: „Er redet über alles, nur nicht über Hessen“",
-   "s": "Hessens Ministerpräsident blinkt nach rechts und kürzt bei Integration. Die Zustimmung für die CDU sinkt. Kein Wunder, meint der Grünen-Fraktionschef.",
+   "s": "Hessens Ministerpräsident blinkt nach rechts, kürzt bei der Integration und seine Partei wird immer unbeliebter. Kein Wunder, meint der Grünen-Fraktionschef.",
    "u": "https://taz.de/Kritik-an-Boris-Rhein/!6240387/",
    "q": "taz",
    "d": "2026-12-23T06:11:00+00:00"
@@ -99,76 +169,6 @@
    "u": "https://taz.de/Studie-zur-Mietbelastung/!6240529/",
    "q": "taz",
    "d": "2026-12-22T09:09:00+00:00"
-  },
-  {
-   "t": "Politologin über Frauenrechte: „Es wäre falsch, in vorauseilenden Gehorsam zu verfallen“",
-   "s": "Die AfD Sachsen-Anhalt will Gleichstellungsbeauftragte abschaffen. Doch Gleichberechtigung kann sie nicht aushebeln, sagt Politologin Rauchut.",
-   "u": "https://taz.de/Politologin-ueber-Frauenrechte/!6238486/",
-   "q": "taz",
-   "d": "2026-12-22T08:07:00+00:00"
-  },
-  {
-   "t": "Prüfverfahren für Parteiverbot: Merz sagt Nein zur Bund-Länder-Arbeitsgruppe zur AfD",
-   "s": "Eine Absage an die Prüfung des AfD-Verbots: Nach Innenminister Dobrindt stellt sich nun auch Kanzler Merz gegen den Beschluss des Bundesrats.",
-   "u": "https://taz.de/Pruefverfahren-fuer-Parteiverbot/!6240517/",
-   "q": "taz",
-   "d": "2026-12-22T07:23:00+00:00"
-  },
-  {
-   "t": "Steigende Suizidzahlen: Die Würde des Sterbenden vor dem Tod",
-   "s": "Die Zahl der Suizide steigt wieder an. Das liegt auch an den Möglichkeiten der Sterbehilfe. Aber warum wollen so viele freiwillig gehen?",
-   "u": "https://taz.de/Steigende-Suizidzahlen/!6235451/",
-   "q": "taz",
-   "d": "2026-12-21T19:01:00+00:00"
-  },
-  {
-   "t": "Laurens Nothdurft im MDR-Rundfunkrat: Die „Abschaffer“ der AfD sitzen jetzt in den Gremien",
-   "s": "Vor Jahren hatten die etablierten Parteien versucht, AfD-Vertreter von den Rundfunkräten fernzuhalten. Genau das könnte sich jetzt rächen.",
-   "u": "https://taz.de/Laurens-Nothdurft-im-MDR-Rundfunkrat/!6240257/",
-   "q": "taz",
-   "d": "2026-12-21T18:59:00+00:00"
-  },
-  {
-   "t": "Neue SPD-Strategie: Weniger Funktionärspartei",
-   "s": "Die SPD Sachsen-Anhalt will sich auf das Wesentliche konzentrieren – ist aber schon wieder dabei, sich selbst zu zerlegen. Ein schlechter Zeitpunkt.",
-   "u": "https://taz.de/Weniger-Funktionaerspartei/!6240338/",
-   "q": "taz",
-   "d": "2026-12-21T18:57:00+00:00"
-  },
-  {
-   "t": "Streit um AfD-Verbot: Selbst ein Arbeitskreis ist Dobrindt zuviel",
-   "s": "SPD-Politiker pochen nach dem Bundesratsbeschluss auf die Bund-Länder-Gruppe zur Prüfung des AfD-Verbots. Dobrindt hatte Alternativvorschläge gemacht.",
-   "u": "https://taz.de/Streit-um-AfD-Verbot/!6240291/",
-   "q": "taz",
-   "d": "2026-12-21T18:55:00+00:00"
-  },
-  {
-   "t": "Psychische Gesundheit und Sterbehilfe: Zahl der Suizide erneut gestiegen",
-   "s": "In allen Altersgruppen gab es 2025 mehr Fälle. Gewerbliche Sterbehilfe hat daran einen hohen Anteil, aber auch gesellschaftliche Fehlentwicklungen.",
-   "u": "https://taz.de/Psychische-Gesundheit-und-Sterbehilfe/!6240248/",
-   "q": "taz",
-   "d": "2026-12-21T17:11:00+00:00"
-  },
-  {
-   "t": "Grün-rote Koalition in Hannover: Zwölf Projekte und ein wenig vorweihnachtliche Harmonie",
-   "s": "Drei Monate nach der Kommunalwahl stellt Grün-Rot zwölf Maßnahmenpakete für Hannover vor. Der Koalitionsvertrag ist immer noch nicht ausgehandelt.",
-   "u": "https://taz.de/Gruen-rote-Koalition-in-Hannover/!6240250/",
-   "q": "taz",
-   "d": "2026-12-21T17:02:00+00:00"
-  },
-  {
-   "t": "Kürzungen in der Asylverfahrensberatung: Keine Beratung, kein Asyl",
-   "s": "Die Asylverfahrensberatung wird zusammengekürzt. Viele Asylsuchende können ab 2027 nicht mehr auf Unterstützung bei der Antragsstellung hoffen.",
-   "u": "https://taz.de/Kuerzungen-in-der-Asylverfahrensberatung/!6239129/",
-   "q": "taz",
-   "d": "2026-12-21T12:24:00+00:00"
-  },
-  {
-   "t": "Sozialdemokraten in Sachsen-Anhalt: Ge­nos­s:in­nen wollen „Bewegungspartei“ werden",
-   "s": "Die SPD will sich nach der Landtagswahl in Sachsen-Anhalt in der Opposition neu aufstellen. Aber geeint? Der neue Vorsitzende kommt nur knapp ins Amt.",
-   "u": "https://taz.de/SPD-in-Sachsen-Anhalt-sortiert-sich/!6239973/",
-   "q": "taz",
-   "d": "2026-12-21T08:07:00+00:00"
   }
  ]
 }
