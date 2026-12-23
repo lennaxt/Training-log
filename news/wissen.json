@@ -1,7 +1,14 @@
 {
  "name": "Wissen",
- "updated": "2026-12-22T20:51:38+00:00",
+ "updated": "2026-12-23T01:24:42+00:00",
  "items": [
+  {
+   "t": "SpaceX gelingt wichtiger Schritt hin zu wiederverwendbaren Raketen",
+   "s": "Das Raumfahrtunternehmen SpaceX von Tech-Milliardär Musk hat einen Erfolg erzielt. Es gelang, beide Raketenstufen einer schweren Starship-Rakete wieder zur Erde zurückfliegen zu lassen. Eine Premiere in der Raumfahrtindustrie.",
+   "u": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-22T20:55:45+00:00"
+  },
   {
    "t": "Atemwegs-Virus: Was zu den MERS-Fällen in China bekannt ist",
    "s": "Drei Menschen in China haben sich mit MERS infiziert - ein Erreger aus der Familie der Coronaviren, der vor allem auf der Arabischen Halbinsel bekannt ist. Unklar ist, wo sie sich angesteckt haben. Gibt es Anlass zur Sorge auch in Europa? Von J. Budde.",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/wissen/forschung/anthropic-riemannsche-vermutung-loesung-100.html",
    "q": "Tagesschau",
    "d": "2026-11-23T07:46:12+00:00"
-  },
-  {
-   "t": "Warum die Jugend der Gen Z im Dauerkrisenmodus steckt",
-   "s": "Von Kriegen bis Klimawandel - Jugendliche sehen sich stärker als frühere Generationen durch einen Mix aus Dauerkrisen bedroht. Von der Politik fühlen sie sich im Stich gelassen und fürchten um ihre Zukunft. Von Sven Kästner.",
-   "u": "https://www.tagesschau.de/wissen/forschung/jugendliche-in-der-dauerkrise-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-20T11:40:13+00:00"
   }
  ]
 }
