@@ -1,7 +1,14 @@
 {
  "name": "Wissen",
- "updated": "2026-12-23T01:24:42+00:00",
+ "updated": "2026-12-23T10:02:57+00:00",
  "items": [
+  {
+   "t": "Ein Supermond zu Weihnachten",
+   "s": "Schon im November gab es einen Supermond, jetzt kommt der nächste: Der Vollmond in der Nacht vom 23. auf den 24. Dezember ist der größte des ganzen Jahres. Er kommt der Erde besonders nah. Von Heike Westram.",
+   "u": "https://www.tagesschau.de/wissen/weltraum/supermond-dezember-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-23T08:08:42+00:00"
+  },
   {
    "t": "SpaceX gelingt wichtiger Schritt hin zu wiederverwendbaren Raketen",
    "s": "Das Raumfahrtunternehmen SpaceX von Tech-Milliardär Musk hat einen Erfolg erzielt. Es gelang, beide Raketenstufen einer schweren Starship-Rakete wieder zur Erde zurückfliegen zu lassen. Eine Premiere in der Raumfahrtindustrie.",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/wissen/forschung/schaltsekunde-abschaffung-100.html",
    "q": "Tagesschau",
    "d": "2026-11-23T10:28:51+00:00"
-  },
-  {
-   "t": "Riemannsche Vermutung: Mathe-Jahrhundertproblem mit KI gelöst?",
-   "s": "Die Riemannsche Vermutung über Primzahlen gilt als eines der größten Probleme der Mathematik. Nun könnte sie mithilfe der KI von Anthropic gelöst worden sein - fast zeitgleich mit dem Börsengang des US-Unternehmens.",
-   "u": "https://www.tagesschau.de/wissen/forschung/anthropic-riemannsche-vermutung-loesung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-23T07:46:12+00:00"
   }
  ]
 }

@@ -1,7 +1,21 @@
 {
  "name": "Kultur",
- "updated": "2026-12-23T01:24:45+00:00",
+ "updated": "2026-12-23T10:03:00+00:00",
  "items": [
+  {
+   "t": "Spekulationen über US-Invasion: US-Militär führt Militärmanöver bei Kuba durch",
+   "s": "Seit Längerem gibt es Gerüchte, dass das US-Militär Kuba angreifen könnte. Jetzt gibt es Militärübungen vor der Küste des Inselstaates.",
+   "u": "https://taz.de/Spekulationen-ueber-US-Invasion/!6240803/",
+   "q": "taz",
+   "d": "2026-12-23T08:00:00+00:00"
+  },
+  {
+   "t": "Trump trifft Eisenkot: Vorerst kein Plan für neue Militäraktion gegen Iran",
+   "s": "Thema des ersten Treffens zwischen Trump und Eisenkot war unter anderem der Iran-Krieg. Zu konkreten Schritten äußerten sich beide anschließend nicht.",
+   "u": "https://taz.de/Trump-trifft-Eisenkot/!6240798/",
+   "q": "taz",
+   "d": "2026-12-23T07:28:00+00:00"
+  },
   {
    "t": "Übergangslösung an der UN-Spitze: Ein Scherbenhaufen namens UNO",
    "s": "Der UN-Sicherheitsrat hat nur eine Zwischenlösung für das Amt des UN-Generalsekretärs beschlossen. Immerhin verhindert das vorerst Schlimmeres.",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Workshop-der-taz-panterstiftung/!6234992/",
    "q": "taz",
    "d": "2026-12-11T18:00:00+00:00"
-  },
-  {
-   "t": "Umweltkatastrophe in Brasilien: „Wir verlangen Entschädigung und Gerechtigkeit“",
-   "s": "Über 270 Menschen starben, als 2019 der Damm eines brasilianischen Erzbergwerks brach. Zertifiziert hatte diesen der TÜV SÜD. Die Opfer klagen nun in München.",
-   "u": "https://taz.de/Umweltkatastrophe-in-Brasilien/!6237740/",
-   "q": "taz",
-   "d": "2026-12-11T07:16:00+00:00"
-  },
-  {
-   "t": "Gewalt in New York City: Auf Gesicht und Nacken gesprungen",
-   "s": "Die tödliche Gewalt Minderjähriger gegen einen chinesischen Migranten in einer New Yorker U-Bahn löst in den USA Proteste aus. Was schockiert, ist die Willkürlichkeit.",
-   "u": "https://taz.de/Gewalt-in-New-York-City/!6237588/",
-   "q": "taz",
-   "d": "2026-12-10T14:59:00+00:00"
   }
  ]
 }

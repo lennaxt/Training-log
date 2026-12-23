@@ -1,7 +1,14 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-23T01:24:44+00:00",
+ "updated": "2026-12-23T10:02:59+00:00",
  "items": [
+  {
+   "t": "+++ Nachrichten im Ukrainekrieg +++: Wadephul und Rutte warnen vor Tricksereien Russlands",
+   "s": "Bundesaußenminister und Nato-Chef sehen keinen baldigen Frieden. Kurz vor einer Weihnachtswaffenruhe beschießen die Kriegsparteien gegenseitig Städte.",
+   "u": "https://taz.de/-Nachrichten-im-Ukrainekrieg-/!6240799/",
+   "q": "taz",
+   "d": "2026-12-23T08:08:00+00:00"
+  },
   {
    "t": "Sabotage bei Rüstungsfirmen: Vom Raunen in die Tat",
    "s": "Die Sabotage-Einschläge in Europa rücken näher und werden heftiger. Nötige Schutzmaßnahmen gibt es offenbar nicht. Damit hat Putin sein Ziel schon erreicht.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Premier-Andy-Burnham-will-das-britische-Oberhaus-abschaffen-Sinnvoll-oder-fatal/!6239887/",
    "q": "taz",
    "d": "2026-12-18T16:31:00+00:00"
-  },
-  {
-   "t": "Assistierter Suizid: Das eigene Verfallsdatum",
-   "s": "Wer darf über den eigenen Tod bestimmen? In der Türkei möchte der Großonkel unseres Kolumnisten nicht mehr leben. Gesetze für einen assistierten Suizid gibt es nicht.",
-   "u": "https://taz.de/Assistierter-Suizid/!6239345/",
-   "q": "taz",
-   "d": "2026-12-18T10:45:00+00:00"
   }
  ]
 }

@@ -1,27 +1,48 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-23T01:24:41+00:00",
+ "updated": "2026-12-23T10:02:57+00:00",
  "items": [
+  {
+   "t": "Marktbericht: DAX klettert weiter",
+   "s": "Die Weihnachtsrally läuft: Der Leitindex DAX steuert auf den fünften Gewinntag in Folge zu. Bis zum Handelsende sind aber noch einige Hürden zu nehmen - vor allem wichtige Inflationsdaten aus den USA.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-23T09:35:55+00:00"
+  },
+  {
+   "t": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
+   "s": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren Entwicklern bekannt war.",
+   "u": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-23T08:53:41+00:00"
+  },
+  {
+   "t": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
+   "s": "Nach dem kurzzeitigen Rücktritt von Konzernchef Huang will der US-Chiphersteller Nvidia auf einen erneuten Ausfall der Geschäftsführung vorbereitet sein. Ein Übergangsteam soll nun für so einen Fall bereitstehen.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-23T07:36:12+00:00"
+  },
+  {
+   "t": "Wenn Unternehmen für einen guten Zweck spenden",
+   "s": "Deutsche Unternehmen spenden jedes Jahr rund zwei Milliarden Euro. Warum die Firmen solche freiwilligen Zuwendungen leisten - und wer davon besonders profitiert. Von Antonia Marquardt.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/spenden-engagement-wohlfahrt-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-23T05:45:09+00:00"
+  },
+  {
+   "t": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
+   "s": "In den USA bauen große Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow.",
+   "u": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-23T05:43:58+00:00"
+  },
   {
    "t": "Wirtschaft vor acht vom 22.12.2026",
    "s": "Wirtschaft vor acht vom 22.12.2026",
    "u": "https://www.tagesschau.de/video/video-1705728.html",
    "q": "Tagesschau",
    "d": "2026-12-22T18:56:54+00:00"
-  },
-  {
-   "t": "Marktbericht: Weihnachtsrally am Aktienmarkt",
-   "s": "Zwei Tage vor Heiligabend ging die Weihnachtsrally weiter. Der DAX legte zum vierten Mal in Folge zu. Getrübt wurde die Stimmung durch die neuen US-Exportkontrollen für Halbleiterprodukte.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-22T17:43:20+00:00"
-  },
-  {
-   "t": "US-Exportkontrollen sollen auch Europäer treffen",
-   "s": "Mit seinen strikteren Exportkontrollen für Computerchips trifft der US-Kongress auch Unternehmen in Europa. Besonders der Anlagenbauer ASML könnte Geschäft einbüßen - und mit ihm seine deutschen Zulieferer. Von Detlev Landmesser.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/us-exportkontrollen-asml-zeiss-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-22T13:19:58+00:00"
   },
   {
    "t": "Wie stark steigen Mieten und Hauspreise in den kommenden Jahren?",
@@ -59,39 +80,11 @@
    "d": "2026-12-21T14:53:47+00:00"
   },
   {
-   "t": "ifo-Institut: Unternehmen planen weiteren Stellenabbau",
-   "s": "Obwohl sich die Aussichten für die deutsche Wirtschaft zuletzt verbessert haben, sinkt die Einstellungsbereitschaft der Firmen. Vor allem die Autoindustrie will Personal abbauen. Die Elektrobranche sucht dagegen weiter Fachkräfte.",
-   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-stellenabbau-unternehmen-autobranche-elektroindustrie-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-21T09:42:05+00:00"
-  },
-  {
    "t": "Kitas: Zwischen Bildungsanspruch und Betreuungsnot",
    "s": "Im Osten bleiben Kindergartenplätze frei, im Westen fehlen weiterhin Betreuungsangebote für kleine Kinder. Fachleute sind sich einig, dass sich auch die Qualität der Kitas steigern muss. Doch es mangelt an Geld und Fachpersonal.",
    "u": "https://www.deutschlandfunk.de/kindergarten-ost-west-fachkraeftemangel-fruehkindliche-bildung-100.html",
    "q": "Deutschlandfunk",
    "d": "2026-12-21T09:03:00+00:00"
-  },
-  {
-   "t": "OpenAI stoppt Experiment - KI-Agenten planen Hochzeit",
-   "s": "KI-Agenten sollten sich eigentlich mit Computerchips beschäftigen - fokussierten sich aber lieber auf Musik und Gedichte. Die Agenten schufen eine eigene, virtuelle Welt - und planten sogar eine Hochzeit.",
-   "u": "https://www.tagesschau.de/wirtschaft/digitales/openai-experiment-ki-agent-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-21T06:31:41+00:00"
-  },
-  {
-   "t": "Steigende Kurse sind nicht selbstverständlich",
-   "s": "Jahr für Jahr beginnt an den Finanzmärkten die Diskussion, ob die Kurse zum Jahresende eine Rally starten oder nicht. 2026 ist diese bislang ausgefallen. Viel Zeit bleibt nicht mehr. Von Stefan Wolff.",
-   "u": "https://www.tagesschau.de/wirtschaft/boerse/jahresendrally-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-21T04:40:55+00:00"
-  },
-  {
-   "t": "Senkt mehr Kooperation zwischen Stadtwerken die Stromkosten?",
-   "s": "Mehr als 850 Netzbetreiber bringen in Deutschland den Strom in jeden Haushalt - historisch gewachsen und oft ineffizient. Kooperationen und Fusionen könnten die Kosten für Verbraucher senken. Doch es gibt auch Bedenken. Von Steffen Clement.",
-   "u": "https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-20T14:23:16+00:00"
   },
   {
    "t": "Wie wirtschaftlich sind Weihnachtsmärkte noch?",
@@ -169,6 +162,13 @@
    "u": "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
    "q": "Tagesschau",
    "d": "2026-12-14T19:15:41+00:00"
+  },
+  {
+   "t": "Frühstartrente: Altersvorsorge ab dem Kindesalter",
+   "s": "Die Frühstartrente kommt: Kindern ab sechs Jahren will der Staat monatlich zehn Euro für die Altersvorsorge zahlen. Die Förderung soll auch den Umgang mit Aktien vermitteln – und die Rente zukunftsfester machen.",
+   "u": "https://www.deutschlandfunk.de/fruehstartrente-altersvorsorge-2027-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-10T15:16:00+00:00"
   }
  ]
 }

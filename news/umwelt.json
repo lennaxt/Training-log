@@ -1,7 +1,21 @@
 {
  "name": "Umwelt",
- "updated": "2026-12-23T01:24:43+00:00",
+ "updated": "2026-12-23T10:02:58+00:00",
  "items": [
+  {
+   "t": "Befristete Arbeitsverträge: Deregulierung wird vor allem junge Menschen treffen",
+   "s": "Laut DGB ist jeder dritte Beschäftigte unter 25 Jahren nur befristet angestellt. Schwarz-Rot will die Regeln für ihre Arbeitsverträge weiter lockern.",
+   "u": "https://taz.de/Befristete-Arbeitsvertraege/!6240802/",
+   "q": "taz",
+   "d": "2026-12-23T08:02:00+00:00"
+  },
+  {
+   "t": "Kritik an Boris Rhein: „Er redet über alles, nur nicht über Hessen“",
+   "s": "Hessens Ministerpräsident blinkt nach rechts und kürzt bei Integration. Die Zustimmung für die CDU sinkt. Kein Wunder, meint der Grünen-Fraktionschef.",
+   "u": "https://taz.de/Kritik-an-Boris-Rhein/!6240387/",
+   "q": "taz",
+   "d": "2026-12-23T06:11:00+00:00"
+  },
   {
    "t": "Friedrich Merz gegen AfD-Verbot: Wahnsinnig ermüdend",
    "s": "In einem Podcast äußerte sich Friedrich Merz gegen ein mögliches AfD-Verbot. Dabei braucht es dringend Entscheidungsfreude, auch bei anderen Themen.",
@@ -45,7 +59,7 @@
    "d": "2026-12-22T15:52:00+00:00"
   },
   {
-   "t": "NRW-Spitzenkandidatin des BSW: Keine Berührungsängste mit der AfD",
+   "t": "NRW-Spitzenkandidatin des BSW: Ganz nah bei der AfD",
    "s": "Die Publizistin Ulrike Guérot vertrat einst progressive Ideen, inzwischen redet sie auf AfD-Veranstaltungen. Nun wird sie BSW-Spitzenkandidatin in NRW.",
    "u": "https://taz.de/NRW-Spitzenkandidatin-des-BSW/!6240576/",
    "q": "taz",
@@ -60,7 +74,7 @@
   },
   {
    "t": "Am Flughafen München festgesetzt: Bundespolizei sperrt Vierjährige ein",
-   "s": "Die Behörden halten eine Mutter mit ihrem Kind am Flughafen München fest. Ihnen droht die Abschiebung, obwohl der Vater regulär in Deutschland lebt.",
+   "s": "Die Behörden halten eine Mutter mit ihrem Kind am Flughafen München fest. Ihnen droht die Rückschiebung, obwohl der Vater regulär in Deutschland lebt.",
    "u": "https://taz.de/Am-Flughafen-Muenchen-festgesetzt/!6240296/",
    "q": "taz",
    "d": "2026-12-22T14:05:00+00:00"
@@ -155,20 +169,6 @@
    "u": "https://taz.de/SPD-in-Sachsen-Anhalt-sortiert-sich/!6239973/",
    "q": "taz",
    "d": "2026-12-21T08:07:00+00:00"
-  },
-  {
-   "t": "Steigende Pflegekosten: Teurer Heimaufenthalt",
-   "s": "Der Eigenanteil für vollstationäre Pflege steigt auf über 3.300 Euro im Median. Am teuersten sind die Heime im Südwesten.",
-   "u": "https://taz.de/Steigende-Pflegekosten/!6240197/",
-   "q": "taz",
-   "d": "2026-12-21T07:46:00+00:00"
-  },
-  {
-   "t": "MDR-Rundfunkrat: AfD-Landesregierung entsendet Nothdurft",
-   "s": "Die AfD will den öffentlich-rechtlichen Rundfunk umbauen. Nun sitzt ausgerechnet Sachsen-Anhalts neuer Staatskanzleichef Laurens Nothdurft im MDR-Aufsichtsgremium.",
-   "u": "https://taz.de/MDR-Rundfunkrat/!6240196/",
-   "q": "taz",
-   "d": "2026-12-21T07:44:00+00:00"
   }
  ]
 }
