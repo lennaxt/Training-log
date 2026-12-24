@@ -1,7 +1,14 @@
 {
  "name": "Wissen",
- "updated": "2026-12-24T01:29:21+00:00",
+ "updated": "2026-12-24T10:25:09+00:00",
  "items": [
+  {
+   "t": "Warum Weihnachten kein Dickmacher sein muss",
+   "s": "Die Feiertage sind häufig auch ein Fest der Kalorien. Doch ist Weihnachten wirklich ein Dickmacher? Und was hat die kalte Jahreszeit mit Winterspeck zu tun? Antworten auf wichtige Fragen. Von Doris Tromballa.",
+   "u": "https://www.tagesschau.de/wissen/weihnachtsvoellerei-gewichtszunahme-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-24T07:56:53+00:00"
+  },
   {
    "t": "Ein Supermond zu Weihnachten",
    "s": "Schon im November gab es einen Supermond, jetzt kommt der nächste: Der Vollmond in der Nacht vom 23. auf den 24. Dezember ist der größte des ganzen Jahres. Er kommt der Erde besonders nah. Von Heike Westram.",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/video/video-1688400.html",
    "q": "Tagesschau",
    "d": "2026-11-23T11:33:53+00:00"
-  },
-  {
-   "t": "Schaltsekunde abgeschafft - kommt dafür die Schaltstunde?",
-   "s": "Ein internationales Gremium hat festgelegt: Künftig wird es keine Schaltsekunden mehr geben. 27 Mal wurde sie genutzt, um unsere Uhren mit der astronomischen Zeit in Einklang zu halten. Ein neues System käme erst im Jahr 3000 zum Einsatz.",
-   "u": "https://www.tagesschau.de/wissen/forschung/schaltsekunde-abschaffung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-11-23T10:28:51+00:00"
   }
  ]
 }

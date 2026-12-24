@@ -1,7 +1,14 @@
 {
  "name": "Kultur",
- "updated": "2026-12-24T01:29:23+00:00",
+ "updated": "2026-12-24T10:25:12+00:00",
  "items": [
+  {
+   "t": "Handelsstreit: USA pausieren Strafzölle gegen China um weitere sechs Monate",
+   "s": "Der Zollkonflikt zwischen den zwei größten Volkswirtschaften scheint sich vorerst zu entspannen. Doch der Zwist um den Export von KI-Chips geht weiter.",
+   "u": "https://taz.de/Handelsstreit/!6240940/",
+   "q": "taz",
+   "d": "2026-12-24T09:51:00+00:00"
+  },
   {
    "t": "Spekulationen über US-Invasion: US-Militär führt Militärmanöver bei Kuba durch",
    "s": "Seit Längerem gibt es Gerüchte, dass das US-Militär Kuba angreifen könnte. Jetzt gibt es Militärübungen vor der Küste des Inselstaates.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Haushaltspoltitk-in-den-USA/!6238044/",
    "q": "taz",
    "d": "2026-12-12T08:15:00+00:00"
-  },
-  {
-   "t": "Workshop der taz panterstiftung: Lateinamerika will mitgestalten",
-   "s": "Im Workshop „Euromérica“ der taz panterstiftung kommen Jour­na­lis­t:in­nen aus Lateinamerika zusammen und schreiben über die Beziehungen zu Europa.",
-   "u": "https://taz.de/Workshop-der-taz-panterstiftung/!6234992/",
-   "q": "taz",
-   "d": "2026-12-11T18:00:00+00:00"
   }
  ]
 }
