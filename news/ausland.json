@@ -1,7 +1,63 @@
 {
  "name": "Ausland",
- "updated": "2026-12-24T10:25:07+00:00",
+ "updated": "2026-12-24T20:39:48+00:00",
  "items": [
+  {
+   "t": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
+   "s": "Mindestens 115 Menschen sind in den vergangenen Tagen in Kinshasa nach heftigen Regenfällen gestorben. Neben Angst vor neuen Unwettern wächst in der Hauptstadt der Demokratischen Republik Kongo die Sorge vor Krankheiten.",
+   "u": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-24T20:11:33+00:00"
+  },
+  {
+   "t": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
+   "s": "Die ukrainische Stadt Oleschky war monatelang unter Beschuss und von der Außenwelt abgeschnitten. Iwan Filipows Frau wurde dort beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert. Geblieben ist ihm nur ihr Hund. Von F. Kellermann.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-24T18:00:35+00:00"
+  },
+  {
+   "t": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+   "s": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-24T16:31:03+00:00"
+  },
+  {
+   "t": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
+   "s": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
+   "u": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-24T16:17:52+00:00"
+  },
+  {
+   "t": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
+   "s": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
+   "u": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-24T14:16:26+00:00"
+  },
+  {
+   "t": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
+   "s": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-24T13:02:08+00:00"
+  },
+  {
+   "t": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
+   "s": "Im Nordwesten Pakistans hat ein Attentäter während einer Trauerfeier in einem Dorf eine Sprengstoffweste gezündet. Noch schwanken die Angaben zu Toten und Verletzten. Auch wer für die Tat verantwortlich ist, ist noch unklar.",
+   "u": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-24T11:51:01+00:00"
+  },
+  {
+   "t": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
+   "s": "Gestrichene Flüge, geflutete oder verschneite Straßen: Unwetter sorgen in den USA kurz vor Weihnachten für große Probleme im Reiseverkehr. In New Jersey wurde der Notstand ausgerufen. Die Menschen sollen zu Hause bleiben.",
+   "u": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-24T11:35:39+00:00"
+  },
   {
    "t": "Italien: Das Krippenspiel in der Höhlenstadt",
    "s": "Matera in Süditalien ist bekannt für seine Höhlen, die noch in den 1950er-Jahren bewohnt waren. Heute ist die Stadt Touristenziel und Filmkulisse - zur Weihnachtszeit wird sie zu einem großen Krippenspiel. Von T. Kleinjung.",
@@ -25,7 +81,7 @@
   },
   {
    "t": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
-   "s": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth .",
+   "s": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth.",
    "u": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html",
    "q": "Tagesschau",
    "d": "2026-12-24T07:24:37+00:00"
@@ -113,62 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
    "q": "Tagesschau",
    "d": "2026-12-23T07:39:06+00:00"
-  },
-  {
-   "t": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
-   "s": "In den USA bauen große Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow.",
-   "u": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T05:43:58+00:00"
-  },
-  {
-   "t": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
-   "s": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe.",
-   "u": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T01:22:53+00:00"
-  },
-  {
-   "t": "US-Zentrale des Roten Kreuzes vor Verkauf an Trump-Stiftung?",
-   "s": "Seit 1913 schon hat das Rote Kreuz in den USA seinen Sitz in der Nähe des Weißen Hauses. Der Kongress hatte es der Hilfsorganisation überlassen. Jetzt soll der Komplex verkauft werden - an eine Stiftung von Präsident Trump.",
-   "u": "https://www.tagesschau.de/ausland/amerika/zentrale-rotes-kreuz-usa-an-trump-stiftung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-22T14:22:53+00:00"
-  },
-  {
-   "t": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel",
-   "s": "\"Der Dicke\" hat einer Provinzstadt in Spanien schon vor Weihnachten einen wahren Freudentaumel beschert. Mehr als 800 Millionen Euro aus der Mega-Lotterie gehen dorthin. So viele Gewinner auf einem Fleck sind jedoch nicht ungewöhnlich.",
-   "u": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-22T13:29:00+00:00"
-  },
-  {
-   "t": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
-   "s": "Israels neuer Premier Eisenkot trifft US-Präsident Trump zu einem ersten persönlichen Gespräch. Nach turbulenten Jahren in den US-israelischen Beziehungen steht eine Neujustierung an. Eisenkot selbst dämpfte die Erwartungen. Von Julio Segador.",
-   "u": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-22T11:47:00+00:00"
-  },
-  {
-   "t": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
-   "s": "Um Brennstoff zu sparen, bleiben in Iran heute alle Schulen und Behörden geschlossen. Das Land fördert selbst viel Gas, leidet aber seit Langem unter Engpässen. Der Krieg hat die Lage noch verschärft.",
-   "u": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-22T10:20:33+00:00"
-  },
-  {
-   "t": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
-   "s": "Moskaus Zentrum strahlt im weihnachtlichen Lichterglanz. Doch hinter der vermeintlich heilen Welt sorgen sich die Menschen: Laut Umfragen wünschen mehr als zwei Drittel ein Ende der Feindseligkeiten - mehr als je zuvor. Von Silke Diettrich.",
-   "u": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
-   "q": "Tagesschau",
-   "d": "2026-12-22T09:05:03+00:00"
-  },
-  {
-   "t": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
-   "s": "Der US-Kongress verbietet gewisse Wetten bei sogenannten Prediction Markets. Das soll Wetten auf Terrorismus, Attentate, Krieg, militärische Operationen der USA oder ähnliche Aktivitäten ausschließen. Nun muss US-Präsident Trump noch zustimmen.",
-   "u": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-22T08:59:05+00:00"
   }
  ]
 }

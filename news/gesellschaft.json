@@ -1,7 +1,28 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-24T10:25:11+00:00",
+ "updated": "2026-12-24T20:39:52+00:00",
  "items": [
+  {
+   "t": "Russische Me­di­en­schaffende im Exil: Nackte Angst und pures Entsetzen",
+   "s": "Russischen Jour­na­lis­t*in­nen im lettischen Exil wurde die Aufenthaltserlaubnis annulliert. Schlimmstenfalles droht die Abschiebung nach Russland.",
+   "u": "https://taz.de/Russische-Medienschaffende-im-Exil/!6240947/",
+   "q": "taz",
+   "d": "2026-12-24T16:04:00+00:00"
+  },
+  {
+   "t": "Nach den Explosionen in Serbien: Fragen über Fragen",
+   "s": "Die Ursache für die Explosion in einem Rüstungsbetrieb in Barič ist weiter unklar. Auf ein Unglück deutet nur wenig hin. Hatte Moskau seine Hände im Spiel?",
+   "u": "https://taz.de/Nach-den-Explosionen-in-Serbien/!6240943/",
+   "q": "taz",
+   "d": "2026-12-24T14:16:00+00:00"
+  },
+  {
+   "t": "+++ Nachrichten im Ukraine-Krieg +++: Selenskyj will Waffenruhe verlängern",
+   "s": "Im Ukraine-Krieg soll bis Freitag eine Waffenruhe halten. Der ukrainische Präsident Selenskyj drängt auf eine Verlängerung, der Kreml bremst.",
+   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6240945/",
+   "q": "taz",
+   "d": "2026-12-24T14:01:00+00:00"
+  },
   {
    "t": "Krieg in der Ukraine: Vorweihnachtliche „Grüße“ aus Moskau",
    "s": "Kurz vor Inkrafttreten einer Feuerpause überzieht Russland die Ukraine mit Drohnen- und Raketenangriffen. Wieder sind Tote und Verletzte zu beklagen.",
@@ -148,27 +169,6 @@
    "u": "https://taz.de/Russlands-hybride-Kriegsfuehrung/!6240059/",
    "q": "taz",
    "d": "2026-12-20T18:32:00+00:00"
-  },
-  {
-   "t": "Ukraine, Vögel auf Euros, AfD: „Selenskyj, übernehmen Sie“",
-   "s": "Diese Woche: über Machtwechsel in Kyjiw und Moskau, überfremdete Euroscheine und die AfD in Sachsen-Anhalt als Altpartei.",
-   "u": "https://taz.de/Ukraine-Voegel-auf-Euros-AfD/!6240004/",
-   "q": "taz",
-   "d": "2026-12-20T15:58:00+00:00"
-  },
-  {
-   "t": "Bauamnestie in Italien: Gebaut, vergessen, bald legal",
-   "s": "Rechtzeitig vor Weihnachten dürfte Freude bei Italiens Eigenheimbesitzern aufkommen. Ministerpräsidentin Meloni beschert ihnen eine „Bauamnestie“.",
-   "u": "https://taz.de/Bauamnestie-in-Italien/!6240058/",
-   "q": "taz",
-   "d": "2026-12-20T14:53:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Ukrainekrieg +++: Massive Luftangriffe vor der Waffenruhe",
-   "s": "Russland und die Ukraine melden heftige gegenseitige Angriffe. Die vereinbarte Waffenruhe in wenigen Stunden soll dennoch in Kraft treten.",
-   "u": "https://taz.de/-Nachrichten-im-UkraineKrieg-/!6239985/",
-   "q": "taz",
-   "d": "2026-12-20T08:38:00+00:00"
   }
  ]
 }
