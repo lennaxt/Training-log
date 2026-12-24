@@ -1,7 +1,28 @@
 {
  "name": "Ausland",
- "updated": "2026-12-23T20:42:59+00:00",
+ "updated": "2026-12-24T01:29:19+00:00",
  "items": [
+  {
+   "t": "USA kündigen weitere Pause im Handelsstreit mit China an",
+   "s": "Die USA verlängern die Pause im Zoll- und Handelsstreit mit China. US-Präsident Trump kündigte an, dass der sogenannte Handelsfrieden nun bis zum 10. Juli kommenden Jahres dauern soll. Das sei mit China vereinbart worden.",
+   "u": "https://www.tagesschau.de/ausland/usa-china-handelsstreit-122.html",
+   "q": "Tagesschau",
+   "d": "2026-12-24T00:57:06+00:00"
+  },
+  {
+   "t": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+   "s": "Die erste von drei zweitägigen Waffenruhen zwischen Russland und der Ukraine ist in Kraft. Beide Seiten warnten sich gegenseitig davor, die Vereinbarung zu brechen. Zuvor hatte es massive russische Angriffe auf ukrainische Städte gegeben.",
+   "u": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
+   "q": "Tagesschau",
+   "d": "2026-12-23T22:45:50+00:00"
+  },
+  {
+   "t": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
+   "s": "In diesem Jahr ist das Klimaphänomen El Niño außergewöhnlich stark. Mehrere Länder Südamerikas berichten von Starkregen und Überschwemmungen. In Peru kamen zahlreiche Menschen ums Leben. Zehntausende in Paraguay mussten ihre Häuser verlassen.",
+   "u": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-23T20:53:25+00:00"
+  },
   {
    "t": "Präsidentschaftswahl in Frankreich vorverlegt",
    "s": "Ursprünglich sollte die zweite Rund der Präsidentschaftswahl in Frankreich am 2. Mai stattfinden. Doch es gab Bedenken. Am Tag der Arbeit gibt es traditionell große Demonstrationen. Nun wurde ein neuer Termin bekanntgegeben.",
@@ -148,27 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
    "q": "Tagesschau",
    "d": "2026-12-22T06:11:22+00:00"
-  },
-  {
-   "t": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
-   "s": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
-   "u": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
-   "q": "Tagesschau",
-   "d": "2026-12-22T01:22:36+00:00"
-  },
-  {
-   "t": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
-   "s": "Monatelang haben die Staaten im UN-Sicherheitsrat versucht, sich auf einen neuen Generalsekretär zu einigen. Nun gibt es eine Übergangslösung. Die langjährige UN-Diplomatin Pollard soll das Amt ab Januar für zwei Monate übernehmen.",
-   "u": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-21T21:55:27+00:00"
-  },
-  {
-   "t": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
-   "s": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von O. Soos.",
-   "u": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-21T20:51:23+00:00"
   }
  ]
 }

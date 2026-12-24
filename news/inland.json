@@ -1,7 +1,14 @@
 {
  "name": "Inland",
- "updated": "2026-12-23T20:42:58+00:00",
+ "updated": "2026-12-24T01:29:19+00:00",
  "items": [
+  {
+   "t": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
+   "s": "Bundespräsident Steinmeier betont in seiner letzten Weihnachtsansprache die Bedeutung von Dankbarkeit. Er selbst dankt Menschen, die sich für das Gemeinwohl einsetzen und ruft dazu auf, das weiter zu tun - \"ganz gleich, wer regiert\".",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html",
+   "q": "Tagesschau",
+   "d": "2026-12-23T23:01:20+00:00"
+  },
   {
    "t": "Hoffnung auf Menschen: Gut genug",
    "s": "Jedes Weihnachten diskutiert unser Autor mit seiner Mutter, ob der Mensch gut ist oder schlecht. Dieses Jahr fährt er mit Zweifeln zu ihr – doch nicht nur.",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/inland/nass-und-grau-wetter-ueber-weihnachten-100.html",
    "q": "Tagesschau",
    "d": "2026-12-23T13:06:54+00:00"
-  },
-  {
-   "t": "Trump trifft Eisenkot: Neue Verbündete und alte Gegner",
-   "s": "Das erste Treffen zwischen Trump und Eisenkot verlief harmonisch. Nun gehen Ex-Ministerpräsident Netanjahu langsam die Argumente für Widerstand aus.",
-   "u": "https://taz.de/Trump-trifft-Eisenkot/!6240805/",
-   "q": "taz",
-   "d": "2026-12-23T12:43:00+00:00"
   }
  ]
 }
