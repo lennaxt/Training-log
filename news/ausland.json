@@ -1,7 +1,21 @@
 {
  "name": "Ausland",
- "updated": "2026-12-24T20:39:48+00:00",
+ "updated": "2026-12-25T01:20:46+00:00",
  "items": [
+  {
+   "t": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
+   "s": "Am späten Abend hat Papst Leo XIV im Petersdom die Christmette gefeiert. In seiner Predigt formulierte er keine direkten politischen Apelle, zog aber Parallelen zur Gegenwart. Von A. Giordano.",
+   "u": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
+   "q": "Tagesschau",
+   "d": "2026-12-25T01:00:15+00:00"
+  },
+  {
+   "t": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
+   "s": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
+   "u": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-25T00:40:22+00:00"
+  },
   {
    "t": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
    "s": "Mindestens 115 Menschen sind in den vergangenen Tagen in Kinshasa nach heftigen Regenfällen gestorben. Neben Angst vor neuen Unwettern wächst in der Hauptstadt der Demokratischen Republik Kongo die Sorge vor Krankheiten.",
@@ -22,13 +36,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
    "q": "Tagesschau",
    "d": "2026-12-24T16:31:03+00:00"
-  },
-  {
-   "t": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-   "s": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
-   "u": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-24T16:17:52+00:00"
   },
   {
    "t": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html",
    "q": "Tagesschau",
    "d": "2026-12-23T09:12:13+00:00"
-  },
-  {
-   "t": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
-   "s": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
-   "u": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T07:39:06+00:00"
   }
  ]
 }
