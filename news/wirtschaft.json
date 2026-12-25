@@ -1,7 +1,14 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-25T01:20:47+00:00",
+ "updated": "2026-12-25T10:35:40+00:00",
  "items": [
+  {
+   "t": "Harry Potter kehrt zurück - diesmal als Serie",
+   "s": "30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden.",
+   "u": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-25T07:17:33+00:00"
+  },
   {
    "t": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
    "s": "Der Spritpreisdeckel löst im kommenden Jahr \"Tankrabatt\" und 12-Uhr-Regel ab. Ob das den gewünschten Effekt hat, stellt die Wirtschaftsweise Schnitzer infrage.",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html",
    "q": "Tagesschau",
    "d": "2026-12-17T13:36:49+00:00"
-  },
-  {
-   "t": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
-   "s": "Was in Köln angekündigt wurde, ist in Saarlouis Realität: Dort hat Ford vor einem Jahr die Autoproduktion eingestellt. Welche Folgen hat das für den Arbeitsmarkt und für die Stadt? Von Jimmy Both und Lars Ohlinger.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-saarlouis-120.html",
-   "q": "Tagesschau",
-   "d": "2026-12-17T05:58:00+00:00"
   }
  ]
 }

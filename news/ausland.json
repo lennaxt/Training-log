@@ -1,27 +1,55 @@
 {
  "name": "Ausland",
- "updated": "2026-12-25T01:20:46+00:00",
+ "updated": "2026-12-25T10:35:38+00:00",
  "items": [
-  {
-   "t": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
-   "s": "Am späten Abend hat Papst Leo XIV im Petersdom die Christmette gefeiert. In seiner Predigt formulierte er keine direkten politischen Apelle, zog aber Parallelen zur Gegenwart. Von A. Giordano.",
-   "u": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
-   "q": "Tagesschau",
-   "d": "2026-12-25T01:00:15+00:00"
-  },
   {
    "t": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
    "s": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
    "u": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-25T00:40:22+00:00"
+   "d": "2026-12-25T08:33:08+00:00"
   },
   {
-   "t": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
-   "s": "Mindestens 115 Menschen sind in den vergangenen Tagen in Kinshasa nach heftigen Regenfällen gestorben. Neben Angst vor neuen Unwettern wächst in der Hauptstadt der Demokratischen Republik Kongo die Sorge vor Krankheiten.",
-   "u": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
+   "t": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
+   "s": "Gestrichene Flüge, geflutete oder verschneite Straßen: An den Weihnachtstagen sorgen Unwetter in den USA für große Probleme im Reiseverkehr. Und in einigen Teilen des Landes drohen aufgrund des Starkregens nun noch Sturzfluten.",
+   "u": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-24T20:11:33+00:00"
+   "d": "2026-12-25T08:10:08+00:00"
+  },
+  {
+   "t": "Astronauten im Außeneinsatz zur Reparatur der ISS",
+   "s": "An der Internationalen Raumstation gibt es einen Defekt. Astronauten mussten deshalb an Heiligabend unerwartet zum Außeneinsatz aufbrechen - konnten das Problem aber noch nicht lösen.",
+   "u": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-25T08:05:40+00:00"
+  },
+  {
+   "t": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+   "s": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.",
+   "u": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-25T07:40:55+00:00"
+  },
+  {
+   "t": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+   "s": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
+   "u": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
+   "q": "Tagesschau",
+   "d": "2026-12-25T06:40:54+00:00"
+  },
+  {
+   "t": "Gaza-Krieg überschattet Mitternachtsmesse in Bethlehem",
+   "s": "In Bethlehem haben Einheimische und Besucher aus aller Welt die Mitternachtsmesse gefeiert. Trotz festlicher Stimmung überschatteten der Gaza-Krieg und seine Folgen den traditionellen Gottesdienst. Von Bettina Meier.",
+   "u": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-25T06:12:52+00:00"
+  },
+  {
+   "t": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
+   "s": "Am späten Abend hat Papst Leo XIV im Petersdom die Christmette gefeiert. In seiner Predigt formulierte er keine direkten politischen Appelle, zog aber Parallelen zur Gegenwart. Von A. Giordano.",
+   "u": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
+   "q": "Tagesschau",
+   "d": "2026-12-25T01:00:15+00:00"
   },
   {
    "t": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
@@ -57,13 +85,6 @@
    "u": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
    "q": "Tagesschau",
    "d": "2026-12-24T11:51:01+00:00"
-  },
-  {
-   "t": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
-   "s": "Gestrichene Flüge, geflutete oder verschneite Straßen: Unwetter sorgen in den USA kurz vor Weihnachten für große Probleme im Reiseverkehr. In New Jersey wurde der Notstand ausgerufen. Die Menschen sollen zu Hause bleiben.",
-   "u": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-24T11:35:39+00:00"
   },
   {
    "t": "Italien: Das Krippenspiel in der Höhlenstadt",
@@ -148,27 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html",
    "q": "Tagesschau",
    "d": "2026-12-23T13:49:48+00:00"
-  },
-  {
-   "t": "Serbiens Studentenliste nominiert Wirtschaftsprofessor als Premier",
-   "s": "Serbien bekommt einen neuen Regierungschef. Vertreter der Studentenbewegung einigten sich auf den früheren Notenbankchef Soskic als künftigen Premier. Doch der 59-Jährige ist unter den Studenten nicht unumstritten. Von Oliver Soos.",
-   "u": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T11:58:32+00:00"
-  },
-  {
-   "t": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
-   "s": "Beste Lage, Preis unter Marktwert und keine anderen Bieter: Trumps Regierung hat ein Grundstück nahe dem Weißen Haus verkauft. Käuferin ist eine Stiftung des Präsidenten. Die Demokraten sind empört. Von Carsten Kühntopp.",
-   "u": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T10:16:23+00:00"
-  },
-  {
-   "t": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
-   "s": "Die serbische Studentenbewegung hat den früheren Notenbankchef Soskic als Ministerpräsidenten nominiert. Der Wirtschaftsprofessor soll sich für einen funktionierenden Rechtsstaat und gegen Korruption einsetzen.",
-   "u": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T09:12:13+00:00"
   }
  ]
 }
