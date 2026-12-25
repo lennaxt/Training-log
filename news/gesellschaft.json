@@ -1,7 +1,35 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-25T10:35:42+00:00",
+ "updated": "2026-12-25T20:34:22+00:00",
  "items": [
+  {
+   "t": "Stadtgespräch aus Härnösand: „Gott ist nicht an Gebäude gebunden“",
+   "s": "In einem Dorf in Schweden ziehen die Menschen zum letzten Gottesdienst in ihrer Kirche. Hätte ihr Betrieb nicht gesichert werden können?",
+   "u": "https://taz.de/Stadtgespraech-aus-Haernoesand/!6235299/",
+   "q": "taz",
+   "d": "2026-12-25T16:55:00+00:00"
+  },
+  {
+   "t": "Weihnachtsbotschaft des Papstes: Leo XIV. appelliert an Menschlichkeit und warnt vor KI",
+   "s": "Leo XIV. hat am Freitag den traditionellen Segen „Urbi et Orbi“ gespendet. In seiner Ansprache auf dem Petersplatz in Rom verwies er auf Leid, Hunger und Kälte in Konfliktgebieten weltweit.",
+   "u": "https://taz.de/Weihnachtsbotschaft-des-Papstes/!6240955/",
+   "q": "taz",
+   "d": "2026-12-25T13:42:00+00:00"
+  },
+  {
+   "t": "+++ Nachrichten im Ukrainekrieg +++: Weihnachtswaffenruhe laut US-Militär weitgehend stabil",
+   "s": "Forderungen nach Verlängerung lehnt Moskau ab. Russland habe sein Land kurz vor einer Luftraumverletzung durch einen mutmaßlichen Marschflugkörper gewarnt, sagt der finnische Luftwaffenchef.",
+   "u": "https://taz.de/-Nachrichten-im-Ukrainekrieg-/!6240953/",
+   "q": "taz",
+   "d": "2026-12-25T13:01:00+00:00"
+  },
+  {
+   "t": "Tagebuch aus Belarus: Lametta wird ja nicht alt",
+   "s": "Gerade hatten unsere Autorin und ihr Sohn den Christbaum geschmückt, da wurde sie verhaftet. Der Baum blieb stehen – als Symbol der Freiheit.",
+   "u": "https://taz.de/Tagebuch-aus-Belarus/!6238357/",
+   "q": "taz",
+   "d": "2026-12-25T11:17:00+00:00"
+  },
   {
    "t": "Russische Me­di­en­schaffende im Exil: Nackte Angst und pures Entsetzen",
    "s": "Russischen Jour­na­lis­t*in­nen im lettischen Exil wurde die Aufenthaltserlaubnis annulliert. Schlimmstenfalles droht die Abschiebung nach Russland.",
@@ -141,34 +169,6 @@
    "u": "https://taz.de/Serbien/!6240267/",
    "q": "taz",
    "d": "2026-12-21T10:55:00+00:00"
-  },
-  {
-   "t": "Internationale Zusammenarbeit: Schlechte Zeiten für den Multilateralismus",
-   "s": "Ohne Kooperation lassen sich nur wenige Probleme lösen. Zielführend kann die Suche nach dem kleinsten gemeinsamen Nenner in kleinen Gruppen sein.",
-   "u": "https://taz.de/Internationale-Zusammenarbeit/!6239732/",
-   "q": "taz",
-   "d": "2026-12-21T06:07:00+00:00"
-  },
-  {
-   "t": "Linke im EU-Parlament über rechte Kräfte: „Verwenden wir das Geld für Sozialausgaben oder Waffen?“",
-   "s": "Manon Aubry und Martin Schirdewan, die Vorsitzenden der Linksfraktion im EU-Parlament, über linke Strategien gegen den Rechtsruck in Europa.",
-   "u": "https://taz.de/Linke-im-EU-Parlament-ueber-rechte-Kraefte/!6239406/",
-   "q": "taz",
-   "d": "2026-12-21T06:04:00+00:00"
-  },
-  {
-   "t": "Explosion in serbischer Munitionsfabrik: Zwischen den Fronten",
-   "s": "Der Angriff auf ein Rüstungsunternehmen nahe Belgrad schwächt Serbien mitten im Machtwechsel. Die neue Regierung muss sich klar positionieren.",
-   "u": "https://taz.de/Explosion-in-serbischer-Munitionsfabrik/!6240060/",
-   "q": "taz",
-   "d": "2026-12-20T18:32:00+00:00"
-  },
-  {
-   "t": "Russlands hybride Kriegsführung: Stören, sabotieren, ins Wanken bringen",
-   "s": "In Osteuropa häuft sich Sabotage, hinter der Russland stecken soll. In der Ostsee, im Schwarzen Meer – und in Serbien bei der Fabrikexplosion.",
-   "u": "https://taz.de/Russlands-hybride-Kriegsfuehrung/!6240059/",
-   "q": "taz",
-   "d": "2026-12-20T18:32:00+00:00"
   }
  ]
 }

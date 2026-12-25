@@ -1,7 +1,28 @@
 {
  "name": "Kultur",
- "updated": "2026-12-25T10:35:43+00:00",
+ "updated": "2026-12-25T20:34:23+00:00",
  "items": [
+  {
+   "t": "Richtungswechsel in den USA: Steht das Ende der Trump-Ära an?",
+   "s": "Die Demokraten gewinnen die Midterms in den USA, und der Senat schmettert Trumps Veto zu den Epstein-Akten ab. Kein Grund sich darauf auszuruhen.",
+   "u": "https://taz.de/Richtungswechsel-in-den-USA/!6235337/",
+   "q": "taz",
+   "d": "2026-12-25T17:43:00+00:00"
+  },
+  {
+   "t": "Weihnachten in Sucre: Wenn der Grinch dir auf dem Weg zur Toilette begegnet",
+   "s": "Boliviens Bevölkerung ächzt unter den immer weiter steigenden Lebenshaltungskosten. Begegnungen an einer Busbahnhofstoilette zu Weihnachten.",
+   "u": "https://taz.de/Weihnachten-in-Sucre/!6240479/",
+   "q": "taz",
+   "d": "2026-12-25T13:54:00+00:00"
+  },
+  {
+   "t": "Drohung mit US-Militäreinsatz gegen Kuba: Trump will in den „kommenden Wochen“ Entscheidung treffen",
+   "s": "Der Karibikstaat dürfe keine Waffen besitzen, die offensiv eingesetzt werden könnten, so Trump. Trinidad und Tobago bricht Beziehungen zu Kuba ab.",
+   "u": "https://taz.de/Drohung-mit-US-Militaereinsatz-gegen-Kuba/!6240949/",
+   "q": "taz",
+   "d": "2026-12-25T09:49:00+00:00"
+  },
   {
    "t": "Handelsstreit: USA pausieren Strafzölle gegen China um weitere sechs Monate",
    "s": "Der Zollkonflikt zwischen den zwei größten Volkswirtschaften scheint sich vorerst zu entspannen. Doch der Zwist um den Export von KI-Chips geht weiter.",
@@ -148,27 +169,6 @@
    "u": "https://taz.de/Anti-Gewalt-Massnahmen-in-Baltimore/!6234365/",
    "q": "taz",
    "d": "2026-12-14T06:16:00+00:00"
-  },
-  {
-   "t": "Gipfel-Treffen in Miami: G20 oder G2? Auf jeden Fall America first",
-   "s": "Die Vertreter der G20 treffen sich in Miami, US-Präsident Trump will vor allem seine Beziehung zu Chinas Staatschef Xi pflegen. Auf dem Golfplatz.",
-   "u": "https://taz.de/Gipfel-Treffen-in-Miami/!6238094/",
-   "q": "taz",
-   "d": "2026-12-13T18:33:00+00:00"
-  },
-  {
-   "t": "USA setzen Kubas Regierung unter Druck: Exil in der Türkei oder Militäroperation?",
-   "s": "Laut „New York Times“ haben die USA sechs kubanische Regierungsvertreter aufgefordert, in die Türkei zu gehen. Andernfalls drohe ein Einsatz wie in Venezuela.",
-   "u": "https://taz.de/USA-setzen-Kubas-Regierung-unter-Drukck/!6238046/",
-   "q": "taz",
-   "d": "2026-12-12T08:15:00+00:00"
-  },
-  {
-   "t": "Haushaltspolitik in den USA: Shutdown wenige Stunden vor Fristende abgewendet",
-   "s": "Das US-Parlament beschließt einen Übergangshaushalt. Damit ist der für Samstag drohende Stillstand aller Behörden und Ministerien voraussichtlich abgewendet.",
-   "u": "https://taz.de/Haushaltspoltitk-in-den-USA/!6238044/",
-   "q": "taz",
-   "d": "2026-12-12T08:15:00+00:00"
   }
  ]
 }

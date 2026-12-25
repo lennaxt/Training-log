@@ -1,13 +1,76 @@
 {
  "name": "Inland",
- "updated": "2026-12-25T10:35:38+00:00",
+ "updated": "2026-12-25T20:34:18+00:00",
  "items": [
+  {
+   "t": "Stadtgespräch aus Härnösand: „Gott ist nicht an Gebäude gebunden“",
+   "s": "In einem Dorf in Schweden ziehen die Menschen zum letzten Gottesdienst in ihrer Kirche. Hätte ihr Betrieb nicht gesichert werden können?",
+   "u": "https://taz.de/Stadtgespraech-aus-Haernoesand/!6235299/",
+   "q": "taz",
+   "d": "2026-12-25T16:55:00+00:00"
+  },
+  {
+   "t": "Kirchen rufen zu mehr Mitgefühl auf",
+   "s": "Mehr Zusammenhalt, weniger Ausgrenzung - dazu haben die Kirchen zu Weihnachten aufgerufen. Der Vorsitzende der Deutschen Bischofskonferenz beklagte gesellschaftliche Kälte und zunehmende sprachliche Verrohung.",
+   "u": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-25T16:02:39+00:00"
+  },
+  {
+   "t": "Weihnachten in Sucre: Wenn der Grinch dir auf dem Weg zur Toilette begegnet",
+   "s": "Boliviens Bevölkerung ächzt unter den immer weiter steigenden Lebenshaltungskosten. Begegnungen an einer Busbahnhofstoilette zu Weihnachten.",
+   "u": "https://taz.de/Weihnachten-in-Sucre/!6240479/",
+   "q": "taz",
+   "d": "2026-12-25T13:54:00+00:00"
+  },
+  {
+   "t": "Weihnachtsbotschaft des Papstes: Leo XIV. appelliert an Menschlichkeit und warnt vor KI",
+   "s": "Leo XIV. hat am Freitag den traditionellen Segen „Urbi et Orbi“ gespendet. In seiner Ansprache auf dem Petersplatz in Rom verwies er auf Leid, Hunger und Kälte in Konfliktgebieten weltweit.",
+   "u": "https://taz.de/Weihnachtsbotschaft-des-Papstes/!6240955/",
+   "q": "taz",
+   "d": "2026-12-25T13:42:00+00:00"
+  },
+  {
+   "t": "+++ Nachrichten im Ukrainekrieg +++: Weihnachtswaffenruhe laut US-Militär weitgehend stabil",
+   "s": "Forderungen nach Verlängerung lehnt Moskau ab. Russland habe sein Land kurz vor einer Luftraumverletzung durch einen mutmaßlichen Marschflugkörper gewarnt, sagt der finnische Luftwaffenchef.",
+   "u": "https://taz.de/-Nachrichten-im-Ukrainekrieg-/!6240953/",
+   "q": "taz",
+   "d": "2026-12-25T13:01:00+00:00"
+  },
+  {
+   "t": "US-Deportationen nach Eswatini: Abgeschoben in Afrikas absolute Monarchie",
+   "s": "Donald Trump schickt Kubaner, Jamaikaner und Vietnamnesen auch in das Reich Mswatis III. Trotz der Menschenrechtslage dort.",
+   "u": "https://taz.de/US-Deportationen-nach-Eswatini/!6235409/",
+   "q": "taz",
+   "d": "2026-12-25T11:57:00+00:00"
+  },
+  {
+   "t": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\"",
+   "s": "In seiner Weihnachtsansprache hat Bundespräsident Steinmeier an den Wert von Dankbarkeit erinnert und die Stärke der Demokratie betont. Vielfalt sei keine Last, sondern Stärke. Von Dietrich Karl Mäurer.",
+   "u": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-25T11:30:37+00:00"
+  },
+  {
+   "t": "Tagebuch aus Belarus: Lametta wird ja nicht alt",
+   "s": "Gerade hatten unsere Autorin und ihr Sohn den Christbaum geschmückt, da wurde sie verhaftet. Der Baum blieb stehen – als Symbol der Freiheit.",
+   "u": "https://taz.de/Tagebuch-aus-Belarus/!6238357/",
+   "q": "taz",
+   "d": "2026-12-25T11:17:00+00:00"
+  },
   {
    "t": "Demokratische Republik Kongo: Viele Tote bei Fluten und Erdrutschen in Kinshasa",
    "s": "In der Megastadt sind Armutsviertel in Flussnähe von den schweren Überschwemmungen besonders betroffen. Müll verstopft offene Abwasserkanäle.",
    "u": "https://taz.de/Demokratische-Republik-Kongo/!6240951/",
    "q": "taz",
    "d": "2026-12-25T10:18:00+00:00"
+  },
+  {
+   "t": "Die Rückkehr der Wildkatze: Wie Naturschutz gelingen kann",
+   "s": "Nur 0,6 Prozent der Fläche Deutschlands sind Wildnis. Viele Lebensräume stehen unter Druck. Doch es gibt auch Erfolge: Die Wildkatze breitet sich wieder aus, und an der Havel kehren seltene Arten zurück. Was es dafür braucht.",
+   "u": "https://www.deutschlandfunk.de/naturschutz-landwirtschaft-infrastruktur-wildkatze-wildnis-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-25T10:15:00+00:00"
   },
   {
    "t": "Drohung mit US-Militäreinsatz gegen Kuba: Trump will in den „kommenden Wochen“ Entscheidung treffen",
@@ -106,69 +169,6 @@
    "u": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
    "q": "Tagesschau",
    "d": "2026-12-24T08:48:06+00:00"
-  },
-  {
-   "t": "Sozialwissenschaftler Martin Bujard: „Viele wollen zwei Kinder“",
-   "s": "Aber dann kommt die Realität dazwischen. Ein Gespräch mit Martin Bujard über Geburtenraten und warum es eine bessere Familienpolitik braucht.",
-   "u": "https://taz.de/Sozialwissenschaftler-Martin-Bujard/!6235313/",
-   "q": "taz",
-   "d": "2026-12-24T08:03:00+00:00"
-  },
-  {
-   "t": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
-   "s": "Bundespräsident Steinmeier betont in seiner letzten Weihnachtsansprache die Bedeutung von Dankbarkeit. Er selbst dankt Menschen, die sich für das Gemeinwohl einsetzen und ruft dazu auf, das weiter zu tun - \"ganz gleich, wer regiert\".",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T23:01:20+00:00"
-  },
-  {
-   "t": "Hoffnung auf Menschen: Gut genug",
-   "s": "Jedes Weihnachten diskutiert unser Autor mit seiner Mutter, ob der Mensch gut ist oder schlecht. Dieses Jahr fährt er mit Zweifeln zu ihr – doch nicht nur.",
-   "u": "https://taz.de/Hoffnung-auf-Menschen/!6235281/",
-   "q": "taz",
-   "d": "2026-12-23T19:28:00+00:00"
-  },
-  {
-   "t": "Betterplace-Chefin über Sachsen-Anhalt: „Nach der Ministerpräsidentenwahl stiegen die Spenden“",
-   "s": "Seit die AfD Sachsen-Anhalt regiert, gehen mehr Spenden in die Zivilgesellschaft. Eine Rolle spielen dabei Influencer, sagt Theresa Filipovic.",
-   "u": "https://taz.de/Betterplace-Chefin-ueber-Sachsen-Anhalt/!6240621/",
-   "q": "taz",
-   "d": "2026-12-23T19:26:00+00:00"
-  },
-  {
-   "t": "Krieg in der Ukraine: Vorweihnachtliche „Grüße“ aus Moskau",
-   "s": "Kurz vor Inkrafttreten einer Feuerpause überzieht Russland die Ukraine mit Drohnen- und Raketenangriffen. Wieder sind Tote und Verletzte zu beklagen.",
-   "u": "https://taz.de/Krieg-in-der-Ukraine/!6240875/",
-   "q": "taz",
-   "d": "2026-12-23T19:25:00+00:00"
-  },
-  {
-   "t": "Wer die Macht hat in Ostlibyen: Die Libysch-Arabische Nationalarmee bleibt in Familienhand",
-   "s": "Saddam Haftar folgt auf seinen Vater als Chef der ostlibyschen Armee. Das von ihm kontrollierte Gebiet hatte zuletzt weitere internationale Partner gewonnen.",
-   "u": "https://taz.de/Wer-die-Macht-hat-in-Ostlibyen/!6240804/",
-   "q": "taz",
-   "d": "2026-12-23T19:24:00+00:00"
-  },
-  {
-   "t": "Das Jahr 2026 - ein Wendepunkt für die Ukraine?",
-   "s": "Für die Ukraine geht ein verlustreiches Jahr mit Tausenden zivilen Opfern zu Ende. Einer der wichtigsten Verbündeten, die USA, hat sich abgewendet. Zugleich hat die Ukraine ihre militärischen Fähigkeiten ausgebaut. Drei Expertinnen schauen zurück.Gorgis, Elena; Adler, Sabine; Dornblüth, Gesine; Barth, Rebecca",
-   "u": "https://www.deutschlandfunk.de/rueckblick-auf-2026-wendepunkt-fuer-die-ukraine-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-23T18:05:00+00:00"
-  },
-  {
-   "t": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar",
-   "s": "Ab Januar soll es an deutschen Grenzen weniger feste Kontrollen und dafür mehr mobile Fahndungen geben. Der deutsche Kurswechsel kommt beim Nachbarn Polen gut an. Die eigenen Kontrollen hatte Warschau zuletzt verlängert.",
-   "u": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T17:38:26+00:00"
-  },
-  {
-   "t": "Nach Ankündigung des Innenministeriums: Polen begrüßt Änderungen bei deutschen Grenzkontrollen",
-   "s": "Weniger feste Kontrollen, dafür mehr mobile Fahndungen: Der deutsche Kurswechsel bei den Grenzkontrollen kommt beim Nachbarn gut an.",
-   "u": "https://taz.de/Nach-Ankuendigung-des-Innenministeriums/!6240898/",
-   "q": "taz",
-   "d": "2026-12-23T17:06:00+00:00"
   }
  ]
 }

@@ -1,7 +1,49 @@
 {
  "name": "Ausland",
- "updated": "2026-12-25T10:35:38+00:00",
+ "updated": "2026-12-25T20:34:19+00:00",
  "items": [
+  {
+   "t": "EU: Sorgenvoller Blick auf viele Wahlen",
+   "s": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
+   "u": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-25T19:21:23+00:00"
+  },
+  {
+   "t": "Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren",
+   "s": "Bei seiner fünften Weihnachtsansprache sprach König Charles III. über KI, über Menschlichkeit - und über Entfremdung. Auffallend: In den begleitenden Videoschnipseln von Familienmitgliedern kam Prinz Harry nicht vor. Von F. Hoppen.",
+   "u": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html",
+   "q": "Tagesschau",
+   "d": "2026-12-25T18:41:30+00:00"
+  },
+  {
+   "t": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
+   "s": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Von C. Stichler.",
+   "u": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-25T18:09:04+00:00"
+  },
+  {
+   "t": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
+   "s": "Am Weihnachtstag spendet Papst Leo XIV. den Segen \"Urbi et Orbi\". In seiner Ansprache erinnert er an das Leid von Kindern, die in Konflikten aufwachsen - und erklärt, was es aus seiner Sicht für Frieden braucht. Von Anna Giordano.",
+   "u": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-25T14:57:35+00:00"
+  },
+  {
+   "t": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+   "s": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um eine russische, mit Sprengstoff bestückte Rakete. Der russische Botschafter wurde einbestellt.",
+   "u": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-25T14:09:48+00:00"
+  },
+  {
+   "t": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
+   "s": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-25T12:16:07+00:00"
+  },
   {
    "t": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
    "s": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
@@ -36,20 +78,6 @@
    "u": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
    "q": "Tagesschau",
    "d": "2026-12-25T06:40:54+00:00"
-  },
-  {
-   "t": "Gaza-Krieg überschattet Mitternachtsmesse in Bethlehem",
-   "s": "In Bethlehem haben Einheimische und Besucher aus aller Welt die Mitternachtsmesse gefeiert. Trotz festlicher Stimmung überschatteten der Gaza-Krieg und seine Folgen den traditionellen Gottesdienst. Von Bettina Meier.",
-   "u": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-25T06:12:52+00:00"
-  },
-  {
-   "t": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
-   "s": "Am späten Abend hat Papst Leo XIV im Petersdom die Christmette gefeiert. In seiner Predigt formulierte er keine direkten politischen Appelle, zog aber Parallelen zur Gegenwart. Von A. Giordano.",
-   "u": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
-   "q": "Tagesschau",
-   "d": "2026-12-25T01:00:15+00:00"
   },
   {
    "t": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
@@ -136,39 +164,11 @@
    "d": "2026-12-23T22:45:50+00:00"
   },
   {
-   "t": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
-   "s": "In diesem Jahr ist das Klimaphänomen El Niño außergewöhnlich stark. Mehrere Länder Südamerikas berichten von Starkregen und Überschwemmungen. In Peru kamen zahlreiche Menschen ums Leben. Zehntausende in Paraguay mussten ihre Häuser verlassen.",
-   "u": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T20:53:25+00:00"
-  },
-  {
    "t": "Präsidentschaftswahl in Frankreich vorverlegt",
    "s": "Ursprünglich sollte die zweite Rund der Präsidentschaftswahl in Frankreich am 2. Mai stattfinden. Doch es gab Bedenken. Am Tag der Arbeit gibt es traditionell große Demonstrationen. Nun wurde ein neuer Termin bekanntgegeben.",
    "u": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
    "q": "Tagesschau",
    "d": "2026-12-23T17:11:52+00:00"
-  },
-  {
-   "t": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
-   "s": "Die Zahl der Christen in Syrien schrumpft, auch in der neuen Regierung sind sie nicht mehr vertreten. Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich weiterhin nicht. Von Nina Amin.",
-   "u": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T16:29:02+00:00"
-  },
-  {
-   "t": "Finnische Luftwaffe schießt Flugobjekt ab",
-   "s": "Immer wieder kommt es in den baltischen Staaten, aber auch in Finnland zu Luftraumverletzungen. Nun hat die finnische Luftwaffe ein unbekanntes Flugobjekt verfolgt und abgewehrt. Offenbar kam es aus Richtung Russland.",
-   "u": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T16:13:14+00:00"
-  },
-  {
-   "t": "Ungarn erhält neun Milliarden Euro eingefrorene EU-Gelder",
-   "s": "Unter Orban waren EU-Gelder eingefroren worden, nach dem Regierungswechsel fließen sie wieder: Ungarn hat rund neun Milliarden Euro aus Brüssel erhalten. Einen Teil hält die Kommission aber weiterhin zurück.",
-   "u": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T13:49:48+00:00"
   }
  ]
 }
