@@ -1,7 +1,28 @@
 {
  "name": "Inland",
- "updated": "2026-12-26T01:11:31+00:00",
+ "updated": "2026-12-26T10:01:15+00:00",
  "items": [
+  {
+   "t": "Verletzte und eine Tote in der Ukraine: Russische Angriffe nach Weihnachtswaffenruhe",
+   "s": "Kaum ist die Weihnachtswaffenruhe vorbei, greift Russland wieder ukrainische Städte an. Eine Frau wird getötet, in Kiew fällt vielerorts das Wasser aus.",
+   "u": "https://taz.de/Verletzte-und-eine-Tote-in-der-Ukraine/!6240965/",
+   "q": "taz",
+   "d": "2026-12-26T08:52:00+00:00"
+  },
+  {
+   "t": "Jahresrückblick auf taz-Recherchen: Was wurde aus …?",
+   "s": "Russische Spionage, chinesische Vergewaltigerchats und lügende Po­lit­ke­r:in­nen in Sachsen-Anhalt – auch 2026 hat die taz wieder Missstände aufgedeckt. Wie es danach weiterging.",
+   "u": "https://taz.de/Jahresrueckblick-auf-taz-Recherchen/!6239169/",
+   "q": "taz",
+   "d": "2026-12-26T08:18:00+00:00"
+  },
+  {
+   "t": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
+   "s": "Bei KI-Entwicklung legen die USA und China ein hohes Tempo vor. Digitalminister Wildberger warnte aber davor, durch zu viel Regulierung die Entwicklung in Europa auszubremsen. Dann verliere man den Anschluss - und gefährde Jobs.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-26T06:21:22+00:00"
+  },
   {
    "t": "Stadtgespräch aus Härnösand: „Gott ist nicht an Gebäude gebunden“",
    "s": "In einem Dorf in Schweden ziehen die Menschen zum letzten Gottesdienst in ihrer Kirche. Hätte ihr Betrieb nicht gesichert werden können?",
@@ -148,27 +169,6 @@
    "u": "https://taz.de/Nachbarn-voll-Widersprueche-und-Konflikte/!6222294/",
    "q": "taz",
    "d": "2026-12-24T10:19:00+00:00"
-  },
-  {
-   "t": "Handelsstreit: USA pausieren Strafzölle gegen China um weitere sechs Monate",
-   "s": "Der Zollkonflikt zwischen den zwei größten Volkswirtschaften scheint sich vorerst zu entspannen. Doch der Zwist um den Export von KI-Chips geht weiter.",
-   "u": "https://taz.de/Handelsstreit/!6240940/",
-   "q": "taz",
-   "d": "2026-12-24T09:51:00+00:00"
-  },
-  {
-   "t": "Gemeinsames Festmahl gegen die Einsamkeit im Alter",
-   "s": "Ein Weihnachtsfest in Hamburg bringt Seniorinnen und Senioren zusammen. Mit festlichem Essen, Musik und Geschenken soll ein Zeichen gegen Einsamkeit und Altersarmut gesetzt werden. Von Andreas Hilmer.",
-   "u": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-24T09:24:41+00:00"
-  },
-  {
-   "t": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
-   "s": "Der gewaltsame Tod eines Zugbegleiters im Februar hatte bundesweit Entsetzen ausgelöst. Nun zeigen neue Zahlen der deutschen Bahn: Bis Oktober dieses Jahres hat es mehr Angriffe auf Bahn-Beschäftigte gegeben als im Vorjahreszeitraum.",
-   "u": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-24T08:48:06+00:00"
   }
  ]
 }

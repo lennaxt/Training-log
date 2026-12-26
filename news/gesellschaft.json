@@ -1,7 +1,14 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-26T01:11:37+00:00",
+ "updated": "2026-12-26T10:01:19+00:00",
  "items": [
+  {
+   "t": "Verletzte und eine Tote in der Ukraine: Russische Angriffe nach Weihnachtswaffenruhe",
+   "s": "Kaum ist die Weihnachtswaffenruhe vorbei, greift Russland wieder ukrainische Städte an. Eine Frau wird getötet, in Kiew fällt vielerorts das Wasser aus.",
+   "u": "https://taz.de/Verletzte-und-eine-Tote-in-der-Ukraine/!6240965/",
+   "q": "taz",
+   "d": "2026-12-26T08:52:00+00:00"
+  },
   {
    "t": "Stadtgespräch aus Härnösand: „Gott ist nicht an Gebäude gebunden“",
    "s": "In einem Dorf in Schweden ziehen die Menschen zum letzten Gottesdienst in ihrer Kirche. Hätte ihr Betrieb nicht gesichert werden können?",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Vier-Festnahmen-in-Polen/!6240342/",
    "q": "taz",
    "d": "2026-12-21T14:37:00+00:00"
-  },
-  {
-   "t": "Serbien: Ex-Ministerpräsident unter Korruptionsverdacht verhaftet",
-   "s": "Serbiens Ex-Ministerpräsident Vučević wurde wegen Korruptionsverdachts festgenommen. Die Vorwürfe beziehen sich auf seine Zeit als Bürgermeister.",
-   "u": "https://taz.de/Serbien/!6240267/",
-   "q": "taz",
-   "d": "2026-12-21T10:55:00+00:00"
   }
  ]
 }

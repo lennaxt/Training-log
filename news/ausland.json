@@ -1,13 +1,55 @@
 {
  "name": "Ausland",
- "updated": "2026-12-26T01:11:32+00:00",
+ "updated": "2026-12-26T10:01:16+00:00",
  "items": [
+  {
+   "t": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
+   "s": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
+   "q": "Tagesschau",
+   "d": "2026-12-26T09:18:59+00:00"
+  },
+  {
+   "t": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador",
+   "s": "In Ecuador haben starke Regenfälle zu mehreren Erdrutschen geführt. Dabei sind nach offiziellen Angaben mindestens 17 Menschen gestorben. Mehrere südamerikanische Länder leiden an den Folgen von El Niño.",
+   "u": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html",
+   "q": "Tagesschau",
+   "d": "2026-12-26T09:03:27+00:00"
+  },
+  {
+   "t": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
+   "s": "Bei einem Angriff der islamistischen Miliz Boko Haram im Tschad sind nach Militärangaben 56 Soldaten getötet worden. Bei den folgenden Gefechten nahe der Grenze zum Niger seien auch viele Mitglieder der Miliz getötet worden.",
+   "u": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-26T08:38:19+00:00"
+  },
+  {
+   "t": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
+   "s": "Argentinien setzt zunehmend auf den Export von Flüssiggas, gewonnen durch Fracking. Auch Deutschland soll bald zu den Abnehmern zählen. Doch der Sandabbau gefährdet Naturschutzgebiete. Es regt sich Protest. Von Kai Laufen.",
+   "u": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-26T07:49:44+00:00"
+  },
   {
    "t": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
    "s": "Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden.",
    "u": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-25T23:53:00+00:00"
+   "d": "2026-12-26T07:21:56+00:00"
+  },
+  {
+   "t": "Chile schließt Kupfermine wegen Umweltzerstörung",
+   "s": "Chile fördert ein Viertel des weltweiten Kupfers. Doch aus der Mine eines britischen Bergbaukonzerns treten seit Wochen giftige Flüssigkeiten aus. Nun wurde sie geschlossen - und die Staatsanwaltschaft ermittelt gegen den Vorstand.",
+   "u": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-26T02:51:34+00:00"
+  },
+  {
+   "t": "Finnland meldet Luftraumverletzung durch Russland",
+   "s": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
+   "u": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-26T02:51:00+00:00"
   },
   {
    "t": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
@@ -22,13 +64,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
    "q": "Tagesschau",
    "d": "2026-12-25T19:21:23+00:00"
-  },
-  {
-   "t": "Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren",
-   "s": "Bei seiner fünften Weihnachtsansprache sprach König Charles III. über KI, über Menschlichkeit - und über Entfremdung. Auffallend: In den begleitenden Videoschnipseln von Familienmitgliedern kam Prinz Harry nicht vor. Von F. Hoppen.",
-   "u": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html",
-   "q": "Tagesschau",
-   "d": "2026-12-25T18:41:30+00:00"
   },
   {
    "t": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
@@ -134,41 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/ozeanien/australien-weihnachtsfeiern-strand-100.html",
    "q": "Tagesschau",
    "d": "2026-12-24T09:52:06+00:00"
-  },
-  {
-   "t": "Mindestens 25 Bergleute aus überfluteter Goldmine in Bolivien gerettet",
-   "s": "Mehr als 30 Bergleute wurden in Bolivien infolge einer Sturzflut in einer Goldmine eingeschlossen. Einsatzkräfte konnten bisher mindestens 25 Kumpel retten. Das Unglück wird auf die Auswirkungen von El Niño zurückgeführt.",
-   "u": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-24T08:03:46+00:00"
-  },
-  {
-   "t": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
-   "s": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth.",
-   "u": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-24T07:24:37+00:00"
-  },
-  {
-   "t": "Außenhandel: USA und China verlängern Pause im Zollstreit",
-   "s": "Die USA und China verlängern die Pause im Zoll- und Handelsstreit. Nachdem US-Präsident Trump dies ankündigt hatte, bestätigte China später, dass der sogenannte Handelsfrieden bis zum 10. Juli kommenden Jahres dauern soll.",
-   "u": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
-   "q": "Tagesschau",
-   "d": "2026-12-24T05:26:01+00:00"
-  },
-  {
-   "t": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt",
-   "s": "Die UN-Vollversammlung hat die Diplomatin Pollard als kommissarische Generalsekretärin der Vereinten Nationen bestätigt. Vom 1. Januar an hat sie das Amt zwei Monate lang inne.",
-   "u": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-24T04:05:52+00:00"
-  },
-  {
-   "t": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
-   "s": "Die erste von drei zweitägigen Waffenruhen zwischen Russland und der Ukraine ist in Kraft. Beide Seiten warnten sich gegenseitig davor, die Vereinbarung zu brechen. Zuvor hatte es massive russische Angriffe auf ukrainische Städte gegeben.",
-   "u": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T22:45:50+00:00"
   }
  ]
 }
