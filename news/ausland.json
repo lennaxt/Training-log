@@ -1,7 +1,21 @@
 {
  "name": "Ausland",
- "updated": "2026-12-25T20:34:19+00:00",
+ "updated": "2026-12-26T01:11:32+00:00",
  "items": [
+  {
+   "t": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
+   "s": "Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden.",
+   "u": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-25T23:53:00+00:00"
+  },
+  {
+   "t": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
+   "s": "Im Krieg gegen die Ukraine ist die befristete Weihnachts-Waffenruhe am Abend ausgelaufen. Die Feuerpause brachte dem Hinterland der Ukraine weitgehende Ruhe. Viele erlebten ein Weihnachtsfest ohne Angst vor Luftangriffen.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
+   "q": "Tagesschau",
+   "d": "2026-12-25T21:40:36+00:00"
+  },
   {
    "t": "EU: Sorgenvoller Blick auf viele Wahlen",
    "s": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
@@ -22,13 +36,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
    "q": "Tagesschau",
    "d": "2026-12-25T18:09:04+00:00"
-  },
-  {
-   "t": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
-   "s": "Am Weihnachtstag spendet Papst Leo XIV. den Segen \"Urbi et Orbi\". In seiner Ansprache erinnert er an das Leid von Kindern, die in Konflikten aufwachsen - und erklärt, was es aus seiner Sicht für Frieden braucht. Von Anna Giordano.",
-   "u": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-25T14:57:35+00:00"
   },
   {
    "t": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
    "q": "Tagesschau",
    "d": "2026-12-23T22:45:50+00:00"
-  },
-  {
-   "t": "Präsidentschaftswahl in Frankreich vorverlegt",
-   "s": "Ursprünglich sollte die zweite Rund der Präsidentschaftswahl in Frankreich am 2. Mai stattfinden. Doch es gab Bedenken. Am Tag der Arbeit gibt es traditionell große Demonstrationen. Nun wurde ein neuer Termin bekanntgegeben.",
-   "u": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T17:11:52+00:00"
   }
  ]
 }
