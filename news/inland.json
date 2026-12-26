@@ -1,7 +1,70 @@
 {
  "name": "Inland",
- "updated": "2026-12-26T10:01:15+00:00",
+ "updated": "2026-12-26T19:25:28+00:00",
  "items": [
+  {
+   "t": "Diese Änderungen kommen 2027 auf Versicherte zu",
+   "s": "Von Medikamenten bis zum Klinikaufenthalt: Wie viel müssen gesetzlich Krankenversicherte im neuen Jahr draufzahlen? Eine Übersicht über die wichtigsten Änderungen.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-26T16:33:47+00:00"
+  },
+  {
+   "t": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
+   "s": "Wochenlang hat eine Syrerin mit ihrem Kind dafür gekämpft, zu ihrem Ehemann nach Deutschland einzureisen - vergeblich. Die Bundespolizei hat die beiden in einen Flieger nach Damaskus gesetzt.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
+   "q": "Tagesschau",
+   "d": "2026-12-26T15:45:43+00:00"
+  },
+  {
+   "t": "Das kleine Königreich Eswatini und seine eigenwillige Außenpolitik",
+   "s": "Eswatini - das frühere Swasiland - ist die einzige absolute Monarchie Afrikas. Der König kann fast ohne Rechenschaftspflichten seine internationalen Partner wählen. Manche Bündnisse sind alternativlos, andere überraschen.Von David Ehl",
+   "u": "https://www.deutschlandfunk.de/eswatini-swasiland-koenigreich-afrika-aussenpolitik-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-26T15:31:00+00:00"
+  },
+  {
+   "t": "Verwüstete Kanzlei: Antifeministischer Angriff auf Anwältin",
+   "s": "In einer Kanzlei, die gewaltbetroffene Frauen vertritt, wurde eingebrochen und alles verwüstet. Wer das war ist noch unklar, doch das Motiv eindeutig.",
+   "u": "https://taz.de/Verwuestete-Kanzlei/!6240944/",
+   "q": "taz",
+   "d": "2026-12-26T14:38:00+00:00"
+  },
+  {
+   "t": "Rechte Gewalt in Israel: Warnung vor dem Bürgerkrieg",
+   "s": "136 frühere Mandatsträger warnen vor einer Eskalation rechter Gewalt. Sie verurteilen rassistische Hetze und Angriffe auf arabische Bürger Israels.",
+   "u": "https://taz.de/Rechte-Gewalt-in-Israel/!6240967/",
+   "q": "taz",
+   "d": "2026-12-26T13:52:00+00:00"
+  },
+  {
+   "t": "Stellvertretender EKD-Ratsvorsitzender Bilz – \"AfD: Das riecht wie DDR\"",
+   "s": "\"In der DDR wurden alle, die die eigene Überzeugung nicht teilten, benachteiligt\", berichtet Pfarrsohn und stellvertretender EKD-Ratsvorsitzender Tobias Bilz. Schon jetzt versuche die AfD, Andersdenkende zu benachteiligen und gezielt von Geldströmen abzuschneiden.Luisa Meyer",
+   "u": "https://www.deutschlandfunk.de/interview-tobias-bilz-bischof-ev-luth-landeskirche-sachsen-stvtr-ekd-rv-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-26T12:35:00+00:00"
+  },
+  {
+   "t": "Präsidentschaftswahl in Serbien: Nächster Sieg für die Studenten?",
+   "s": "In Serbien gewann eine Studentenliste im Oktober die Mehrheit im Parlament. Jetzt ist ihr Kandidat auch Favorit bei der Präsidentschaftswahl. Der Wahlkampf wird überschattet von der jüngsten Katastrophe in einer Sprengstofffabrik mit vielen Toten.",
+   "u": "https://www.deutschlandfunk.de/serbien-praesidentschaftswahl-102.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-26T12:18:00+00:00"
+  },
+  {
+   "t": "Krankenhausreform trifft Inselklinik: Eine Insel, eine Klinik, keine Notaufnahme?",
+   "s": "Auf Föhr droht: nachts, an Feiertagen, am Wochenende keine Notfallversorgung wie bisher. Was, wenn das Wetter zu schlecht ist für den Rettungsheli?",
+   "u": "https://taz.de/Krankenhausreform-trifft-Inselklinik/!6236246/",
+   "q": "taz",
+   "d": "2026-12-26T10:58:00+00:00"
+  },
+  {
+   "t": "Nach fünf Wochen am Flughafen München: Vierjährige trotz UN-Verbot nach Syrien zurückgeschoben",
+   "s": "Wochenlang hielten die Behörden ein syrisches Kleinkind und seine Mutter in München fest. Entgegen einem Beschluss der UN wurden sie nun ausgeflogen.",
+   "u": "https://taz.de/Deutsche-Migrationspolitik/!6240966/",
+   "q": "taz",
+   "d": "2026-12-26T10:57:00+00:00"
+  },
   {
    "t": "Verletzte und eine Tote in der Ukraine: Russische Angriffe nach Weihnachtswaffenruhe",
    "s": "Kaum ist die Weihnachtswaffenruhe vorbei, greift Russland wieder ukrainische Städte an. Eine Frau wird getötet, in Kiew fällt vielerorts das Wasser aus.",
@@ -60,7 +123,7 @@
   },
   {
    "t": "US-Deportationen nach Eswatini: Abgeschoben in Afrikas absolute Monarchie",
-   "s": "Donald Trump schickt Kubaner, Jamaikaner und Vietnamnesen auch in das Reich Mswatis III. Trotz der Menschenrechtslage dort.",
+   "s": "Donald Trump schickt Kubaner, Jamaikaner und Vietnamesen auch in das Reich Mswatis III. Trotz der Menschenrechtslage dort.",
    "u": "https://taz.de/US-Deportationen-nach-Eswatini/!6235409/",
    "q": "taz",
    "d": "2026-12-25T11:57:00+00:00"
@@ -106,69 +169,6 @@
    "u": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
    "q": "Tagesschau",
    "d": "2026-12-25T08:23:47+00:00"
-  },
-  {
-   "t": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
-   "s": "Sachsen-Anhalts neuer Justizminister Brämer von der AfD hat nach MDR-Informationen einen verurteilten Straftäter als Büroleiter eingestellt. Für den Richterbund ist das ein Alarmsignal, das notfalls auch Schritte der Bundesregierung erfordere.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-24T19:26:32+00:00"
-  },
-  {
-   "t": "Russische Me­di­en­schaffende im Exil: Nackte Angst und pures Entsetzen",
-   "s": "Russischen Jour­na­lis­t*in­nen im lettischen Exil wurde die Aufenthaltserlaubnis annulliert. Schlimmstenfalles droht die Abschiebung nach Russland.",
-   "u": "https://taz.de/Russische-Medienschaffende-im-Exil/!6240947/",
-   "q": "taz",
-   "d": "2026-12-24T16:04:00+00:00"
-  },
-  {
-   "t": "Nach den Explosionen in Serbien: Fragen über Fragen",
-   "s": "Die Ursache für die Explosion in einem Rüstungsbetrieb in Barič ist weiter unklar. Auf ein Unglück deutet nur wenig hin. Hatte Moskau seine Hände im Spiel?",
-   "u": "https://taz.de/Nach-den-Explosionen-in-Serbien/!6240943/",
-   "q": "taz",
-   "d": "2026-12-24T14:16:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Ukraine-Krieg +++: Selenskyj will Waffenruhe verlängern",
-   "s": "Im Ukraine-Krieg soll bis Freitag eine Waffenruhe halten. Der ukrainische Präsident Selenskyj drängt auf eine Verlängerung, der Kreml bremst.",
-   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6240945/",
-   "q": "taz",
-   "d": "2026-12-24T14:01:00+00:00"
-  },
-  {
-   "t": "Tourismus in Nahost: „Wir brauchen die Mitarbeiter aus dem Westjordanland“",
-   "s": "Seit dem 7. Oktober brechen die Tourismuszahlen in der Westbank ein. Hotelier Sami Abu Dayyeh über ängstliche Europäer und palästinensische Servicequalität.",
-   "u": "https://taz.de/Tourismus-in-Nahost/!6239335/",
-   "q": "taz",
-   "d": "2026-12-24T12:27:00+00:00"
-  },
-  {
-   "t": "Vierjährige im Grenzverfahren: UN zwingt Deutschland zur Einhaltung der Kinderrechte",
-   "s": "Rund fünf Wochen hielten die Behörden eine vierjährige Syrerin und ihre Mutter am Münchner Flughafen fest. Jetzt intervenierte ein UN-Ausschuss.",
-   "u": "https://taz.de/Vierjaehrige-im-Grenzverfahren/!6240941/",
-   "q": "taz",
-   "d": "2026-12-24T12:19:00+00:00"
-  },
-  {
-   "t": "Arbeitsmarkt und KI: Chattie, gibt es wirklich noch Jobs?",
-   "s": "Alle reden darüber, dass KI die Menschen überflüssig macht, dabei sitzt diese bisher vor allem in den Köpfen. Das meint nicht nur unsere Autorin.",
-   "u": "https://taz.de/Arbeitsmarkt-und-KI/!6236258/",
-   "q": "taz",
-   "d": "2026-12-24T10:54:00+00:00"
-  },
-  {
-   "t": "Nach Vorwürfen gegen Po­li­zis­t:in­nen: Staatsanwaltschaft ermittelt gegen vermeintliche Augenzeugin",
-   "s": "Eine Rechtsreferendarin hatte Misshandlungsvorwürfe gegen eine Polizeistreife erhoben. Jetzt ist sie selbst wegen falscher Verdächtigung angeklagt.",
-   "u": "https://taz.de/Nach-Vorwuerfen-gegen-Polizistinnen/!6240885/",
-   "q": "taz",
-   "d": "2026-12-24T10:48:00+00:00"
-  },
-  {
-   "t": "Nachbarn voll Widersprüche und Konflikte: Die Grenze der Solidarität",
-   "s": "Indien befestigt die 1.643 Kilometer lange Grenze seines unruhigen Nordostens zum benachbarten Bürgerkriegsland Myanmar mit einem umstrittenen Zaun.",
-   "u": "https://taz.de/Nachbarn-voll-Widersprueche-und-Konflikte/!6222294/",
-   "q": "taz",
-   "d": "2026-12-24T10:19:00+00:00"
   }
  ]
 }

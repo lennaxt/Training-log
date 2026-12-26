@@ -1,11 +1,46 @@
 {
  "name": "Ausland",
- "updated": "2026-12-26T10:01:16+00:00",
+ "updated": "2026-12-26T19:25:28+00:00",
  "items": [
   {
-   "t": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
+   "t": "Selenskyj warnt vor neuen russischen Angriffen",
+   "s": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+   "q": "Tagesschau",
+   "d": "2026-12-26T19:15:12+00:00"
+  },
+  {
+   "t": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
+   "s": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
+   "u": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-26T17:01:02+00:00"
+  },
+  {
+   "t": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
+   "s": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem Bürgerkrieg.",
+   "u": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
+   "q": "Tagesschau",
+   "d": "2026-12-26T16:43:58+00:00"
+  },
+  {
+   "t": "DR Kongo: Zahl der Ebola-Toten steigt auf mehr als 7.000",
+   "s": "Bei dem Ebola-Ausbruch in der Demokratischen Republik Kongo sind inzwischen mehr als 7.000 Menschen ums Leben gekommen. Fast 14.000 bestätigte Fälle wurden registriert. Für den Erregertyp gibt es bislang keine Impfstoffe.",
+   "u": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-26T12:10:16+00:00"
+  },
+  {
+   "t": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
+   "s": "Kommt es zu einem Militärschlag gegen Kuba? Präsident Trump deutete dies wiederholt an. Nun wurde vor der Küste ein Schiff der US-Marine gesichtet - das nährt Spekulationen. Die Menschen in Kuba haben aber andere Sorgen. Von A.Demmer und F. Grieger.",
+   "u": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-26T11:27:32+00:00"
+  },
+  {
+   "t": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
    "s": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
    "q": "Tagesschau",
    "d": "2026-12-26T09:18:59+00:00"
   },
@@ -134,41 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
    "q": "Tagesschau",
    "d": "2026-12-24T16:31:03+00:00"
-  },
-  {
-   "t": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
-   "s": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
-   "u": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-24T14:16:26+00:00"
-  },
-  {
-   "t": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
-   "s": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-24T13:02:08+00:00"
-  },
-  {
-   "t": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
-   "s": "Im Nordwesten Pakistans hat ein Attentäter während einer Trauerfeier in einem Dorf eine Sprengstoffweste gezündet. Noch schwanken die Angaben zu Toten und Verletzten. Auch wer für die Tat verantwortlich ist, ist noch unklar.",
-   "u": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-24T11:51:01+00:00"
-  },
-  {
-   "t": "Italien: Das Krippenspiel in der Höhlenstadt",
-   "s": "Matera in Süditalien ist bekannt für seine Höhlen, die noch in den 1950er-Jahren bewohnt waren. Heute ist die Stadt Touristenziel und Filmkulisse - zur Weihnachtszeit wird sie zu einem großen Krippenspiel. Von T. Kleinjung.",
-   "u": "https://www.tagesschau.de/ausland/europa/italien-matera-krippe-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-24T09:56:52+00:00"
-  },
-  {
-   "t": "Sydney warnt vor ausufernden Weihnachtspartys am Strand",
-   "s": "In Australien treffen sich jedes Jahr Tausende Rucksacktouristen zu Weihnachten am Strand. Zurück bleiben Müllberge und Exkremente. Derart ausufernde Feiern wollen die Behörden in Sydney in diesem Jahr verhindern. Von Jennifer Johnston.",
-   "u": "https://www.tagesschau.de/ausland/ozeanien/australien-weihnachtsfeiern-strand-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-24T09:52:06+00:00"
   }
  ]
 }
