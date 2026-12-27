@@ -1,7 +1,28 @@
 {
  "name": "Ausland",
- "updated": "2026-12-26T19:25:28+00:00",
+ "updated": "2026-12-27T00:50:37+00:00",
  "items": [
+  {
+   "t": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
+   "s": "Der Luftangriff fand nur wenige Kilometer südlich der libanesischen Hauptstadt Beirut statt. Laut israelischer Armee galt er dem Stabschef der Hisbollah. Noch wurde der Tod des hochrangingen Mitglieds der Miliz aber nicht bestätigt.",
+   "u": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+   "q": "Tagesschau",
+   "d": "2026-12-26T23:53:19+00:00"
+  },
+  {
+   "t": "Erneut Proteste gegen Regierung in Israel",
+   "s": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf den Straßen, wieder gibt es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
+   "u": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+   "q": "Tagesschau",
+   "d": "2026-12-26T21:00:34+00:00"
+  },
+  {
+   "t": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
+   "s": "In Nigeria leiden viele Menschen Hunger. Die Verzweiflung ist groß: Zu Weihnachten endet das Gedränge bei Lebensmittelausgaben immer wieder tödlich. In diesem Jahr sterben insgesamt etwa 40 Menschen.",
+   "u": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-26T19:45:20+00:00"
+  },
   {
    "t": "Selenskyj warnt vor neuen russischen Angriffen",
    "s": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
@@ -22,13 +43,6 @@
    "u": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
    "q": "Tagesschau",
    "d": "2026-12-26T16:43:58+00:00"
-  },
-  {
-   "t": "DR Kongo: Zahl der Ebola-Toten steigt auf mehr als 7.000",
-   "s": "Bei dem Ebola-Ausbruch in der Demokratischen Republik Kongo sind inzwischen mehr als 7.000 Menschen ums Leben gekommen. Fast 14.000 bestätigte Fälle wurden registriert. Für den Erregertyp gibt es bislang keine Impfstoffe.",
-   "u": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-26T12:10:16+00:00"
   },
   {
    "t": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
@@ -155,20 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
    "q": "Tagesschau",
    "d": "2026-12-25T06:40:54+00:00"
-  },
-  {
-   "t": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
-   "s": "Die ukrainische Stadt Oleschky war monatelang unter Beschuss und von der Außenwelt abgeschnitten. Iwan Filipows Frau wurde dort beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert. Geblieben ist ihm nur ihr Hund. Von F. Kellermann.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-24T18:00:35+00:00"
-  },
-  {
-   "t": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-   "s": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-   "q": "Tagesschau",
-   "d": "2026-12-24T16:31:03+00:00"
   }
  ]
 }
