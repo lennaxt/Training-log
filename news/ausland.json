@@ -1,20 +1,48 @@
 {
  "name": "Ausland",
- "updated": "2026-12-27T00:50:37+00:00",
+ "updated": "2026-12-27T10:18:45+00:00",
  "items": [
   {
-   "t": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
-   "s": "Der Luftangriff fand nur wenige Kilometer südlich der libanesischen Hauptstadt Beirut statt. Laut israelischer Armee galt er dem Stabschef der Hisbollah. Noch wurde der Tod des hochrangingen Mitglieds der Miliz aber nicht bestätigt.",
+   "t": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+   "s": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
    "u": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
    "q": "Tagesschau",
-   "d": "2026-12-26T23:53:19+00:00"
+   "d": "2026-12-27T10:11:58+00:00"
+  },
+  {
+   "t": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+   "s": "Mehre Tankflugzeuge, ein Kriegsschiff und Drohungen - die US-Regierung erhöht den Druck auf Kuba. Planen die USA einen Angriff? Von den US-Demokraten kommen warnende Worte in Richtung des US-Präsidenten. Kubas Regierung gibt sich entschlossen.",
+   "u": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-27T09:38:33+00:00"
   },
   {
    "t": "Erneut Proteste gegen Regierung in Israel",
-   "s": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf den Straßen, wieder gibt es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
+   "s": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
    "u": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
    "q": "Tagesschau",
-   "d": "2026-12-26T21:00:34+00:00"
+   "d": "2026-12-27T09:37:45+00:00"
+  },
+  {
+   "t": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
+   "s": "Nach dem Wahlsieg der Studentischen Liste stehen die Zeichen in Serbien auf Reform. Heute wählt das Land nun den Vucic-Nachfolger. Auch hier ist der Kandidat der Studentischen Liste klarer Favorit. Von Oliver Soos.",
+   "u": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-27T04:03:54+00:00"
+  },
+  {
+   "t": "El Niño sorgt in Südamerika für Hitzewellen und Überschwemmungen",
+   "s": "Die einen suchen Abkühlung im Wasser, die anderen fliehen vor den Fluten. In mehreren südamerikanischen Ländern sorgt Extremwetter für Hitze und Überschwemmungen. Das Klimaphänomen El Niño hat in diesem Jahr besonders heftige Auswirkungen.",
+   "u": "https://www.tagesschau.de/ausland/amerika/suedamerika-el-nino-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-27T03:51:34+00:00"
+  },
+  {
+   "t": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
+   "s": "Ein Durchbruch kurz vor Jahresende: Die OSZE hat sich auf vier Staaten verständigt, die in den kommenden Jahren rotierend den Vorsitz der Organisation übernehmen. Die Einigung wäre fast am Streit über den Ukraine-Krieg gescheitert.",
+   "u": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-27T01:45:48+00:00"
   },
   {
    "t": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
@@ -141,34 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
    "q": "Tagesschau",
    "d": "2026-12-25T08:33:08+00:00"
-  },
-  {
-   "t": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
-   "s": "Gestrichene Flüge, geflutete oder verschneite Straßen: An den Weihnachtstagen sorgen Unwetter in den USA für große Probleme im Reiseverkehr. Und in einigen Teilen des Landes drohen aufgrund des Starkregens nun noch Sturzfluten.",
-   "u": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-25T08:10:08+00:00"
-  },
-  {
-   "t": "Astronauten im Außeneinsatz zur Reparatur der ISS",
-   "s": "An der Internationalen Raumstation gibt es einen Defekt. Astronauten mussten deshalb an Heiligabend unerwartet zum Außeneinsatz aufbrechen - konnten das Problem aber noch nicht lösen.",
-   "u": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-25T08:05:40+00:00"
-  },
-  {
-   "t": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
-   "s": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.",
-   "u": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-25T07:40:55+00:00"
-  },
-  {
-   "t": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
-   "s": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
-   "u": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
-   "q": "Tagesschau",
-   "d": "2026-12-25T06:40:54+00:00"
   }
  ]
 }

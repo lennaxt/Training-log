@@ -1,7 +1,42 @@
 {
  "name": "Inland",
- "updated": "2026-12-27T00:50:36+00:00",
+ "updated": "2026-12-27T10:18:45+00:00",
  "items": [
+  {
+   "t": "El Niño in Südamerika: Tote in Bolivien, Evakuierungen in Paraguay",
+   "s": "Durch eine Hitzewelle in Bolivien sind 13 Menschen gestorben. Paraguay evakuiert eine Stadt aufgrund des stark steigenden Wasserstandes eines Flusses.",
+   "u": "https://taz.de/El-Nino-in-Suedamerika/!6240985/",
+   "q": "taz",
+   "d": "2026-12-27T09:33:00+00:00"
+  },
+  {
+   "t": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
+   "s": "Gesundheitsminister Linnemann will, dass Kassenpatienten schneller an Facharzttermine kommen - in dringenden Fällen innerhalb von sieben Werktagen. Dem Spitzenverband der gesetzlichen Krankenkassen reicht das nicht: Er macht neue Vorschläge.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-27T09:13:39+00:00"
+  },
+  {
+   "t": "+++ Nachrichten im Nahost-Krieg +++: Hisbollah-Miliz bestätigt Tod von Kommandeur",
+   "s": "Die Hisbollah hat den Tod ihres Generalstabschefs durch einen Luftangriff bestätigt. Bei einer Demo in Tel Aviv kam es am Samstag zu Ausschreitungen.",
+   "u": "https://taz.de/-Nachrichten-im-Nahost-Krieg-/!6240970/",
+   "q": "taz",
+   "d": "2026-12-27T08:06:00+00:00"
+  },
+  {
+   "t": "Lage in Kuba: Regierung schließt Kapitulation vor den USA aus",
+   "s": "Havanna spricht von der Gefahr eines US-Angriffs. Ein US-Kriegsschiff vor der Küste und Tankflugzeuge in Florida haben die Spekulationen geschürt.",
+   "u": "https://taz.de/Lage-in-Kuba/!6240973/",
+   "q": "taz",
+   "d": "2026-12-27T08:04:00+00:00"
+  },
+  {
+   "t": "Bessere Versorgung bei Endometriose: Saarland möchte Modellregion werden",
+   "s": "Endometriose verursacht bei vielen Frauen chronische Schmerzen und viele weitere Symptome. Das Saarland möchte zur Modellregion für eine bessere Versorgung werden. Was hat sich bereits geändert - und was sagen die Betroffenen? Von R. Wehrmann.",
+   "u": "https://www.tagesschau.de/inland/gesellschaft/endometriose-pilotregion-saarland-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-27T07:45:16+00:00"
+  },
   {
    "t": "Diese Änderungen kommen 2027 auf Versicherte zu",
    "s": "Von Medikamenten bis zum Klinikaufenthalt: Wie viel müssen gesetzlich Krankenversicherte im neuen Jahr draufzahlen? Eine Übersicht über die wichtigsten Änderungen.",
@@ -134,41 +169,6 @@
    "u": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html",
    "q": "Tagesschau",
    "d": "2026-12-25T11:30:37+00:00"
-  },
-  {
-   "t": "Tagebuch aus Belarus: Lametta wird ja nicht alt",
-   "s": "Gerade hatten unsere Autorin und ihr Sohn den Christbaum geschmückt, da wurde sie verhaftet. Der Baum blieb stehen – als Symbol der Freiheit.",
-   "u": "https://taz.de/Tagebuch-aus-Belarus/!6238357/",
-   "q": "taz",
-   "d": "2026-12-25T11:17:00+00:00"
-  },
-  {
-   "t": "Demokratische Republik Kongo: Viele Tote bei Fluten und Erdrutschen in Kinshasa",
-   "s": "In der Megastadt sind Armutsviertel in Flussnähe von den schweren Überschwemmungen besonders betroffen. Müll verstopft offene Abwasserkanäle.",
-   "u": "https://taz.de/Demokratische-Republik-Kongo/!6240951/",
-   "q": "taz",
-   "d": "2026-12-25T10:18:00+00:00"
-  },
-  {
-   "t": "Die Rückkehr der Wildkatze: Wie Naturschutz gelingen kann",
-   "s": "Nur 0,6 Prozent der Fläche Deutschlands sind Wildnis. Viele Lebensräume stehen unter Druck. Doch es gibt auch Erfolge: Die Wildkatze breitet sich wieder aus, und an der Havel kehren seltene Arten zurück. Was es dafür braucht.",
-   "u": "https://www.deutschlandfunk.de/naturschutz-landwirtschaft-infrastruktur-wildkatze-wildnis-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-25T10:15:00+00:00"
-  },
-  {
-   "t": "Drohung mit US-Militäreinsatz gegen Kuba: Trump will in den „kommenden Wochen“ Entscheidung treffen",
-   "s": "Der Karibikstaat dürfe keine Waffen besitzen, die offensiv eingesetzt werden könnten, so Trump. Trinidad und Tobago bricht Beziehungen zu Kuba ab.",
-   "u": "https://taz.de/Drohung-mit-US-Militaereinsatz-gegen-Kuba/!6240949/",
-   "q": "taz",
-   "d": "2026-12-25T09:49:00+00:00"
-  },
-  {
-   "t": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
-   "s": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor? Von Nicole Markwald.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-25T08:23:47+00:00"
   }
  ]
 }

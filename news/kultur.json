@@ -1,7 +1,21 @@
 {
  "name": "Kultur",
- "updated": "2026-12-27T00:50:42+00:00",
+ "updated": "2026-12-27T10:18:49+00:00",
  "items": [
+  {
+   "t": "El Niño in Südamerika: Tote in Bolivien, Evakuierungen in Paraguay",
+   "s": "Durch eine Hitzewelle in Bolivien sind 13 Menschen gestorben. Paraguay evakuiert eine Stadt aufgrund des stark steigenden Wasserstandes eines Flusses.",
+   "u": "https://taz.de/El-Nino-in-Suedamerika/!6240985/",
+   "q": "taz",
+   "d": "2026-12-27T09:33:00+00:00"
+  },
+  {
+   "t": "Lage in Kuba: Regierung schließt Kapitulation vor den USA aus",
+   "s": "Havanna spricht von der Gefahr eines US-Angriffs. Ein US-Kriegsschiff vor der Küste und Tankflugzeuge in Florida haben die Spekulationen geschürt.",
+   "u": "https://taz.de/Lage-in-Kuba/!6240973/",
+   "q": "taz",
+   "d": "2026-12-27T08:04:00+00:00"
+  },
   {
    "t": "Richtungswechsel in den USA: Steht das Ende der Trump-Ära an?",
    "s": "Die Demokraten gewinnen die Midterms in den USA, und der Senat schmettert Trumps Veto zu den Epstein-Akten ab. Kein Grund sich darauf auszuruhen.",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Brasiliens-bekanntester-Indigene-ist-tot/!6238619/",
    "q": "taz",
    "d": "2026-12-15T08:35:00+00:00"
-  },
-  {
-   "t": "Amnestie in Venezuela: Übergangspräsidentin Rodríguez begnadigt 1.200 Menschen",
-   "s": "1.200 Menschen werden per Dekret begnadigt, darunter ein Anwalt von Oppositionsführerin Machado. US-Außenminister Rubio begrüßt das als „wichtigen Schritt“.",
-   "u": "https://taz.de/Amnestie-in-Venezuela/!6238615/",
-   "q": "taz",
-   "d": "2026-12-15T07:26:00+00:00"
-  },
-  {
-   "t": "Anti-Gewalt-Maßnahmen in Baltimore: Wie eine Stadt das Morden verlernt",
-   "s": "Nach Jahrzehnten erfolgloser Polizeiarbeit hat Baltimore angefangen, Waffengewalt als Krankheit zu behandeln. Unterwegs mit einem Streitschlichter.",
-   "u": "https://taz.de/Anti-Gewalt-Massnahmen-in-Baltimore/!6234365/",
-   "q": "taz",
-   "d": "2026-12-14T06:16:00+00:00"
   }
  ]
 }
