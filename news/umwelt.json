@@ -1,7 +1,35 @@
 {
  "name": "Umwelt",
- "updated": "2026-12-27T10:18:48+00:00",
+ "updated": "2026-12-27T19:48:49+00:00",
  "items": [
+  {
+   "t": "AfD-Antrag gegen Gebet in Velten: Muslime verboten",
+   "s": "Die brandenburgische Stadt versperrt Muslimen nach einem AfD-Antrag den Zugang zum Bürgerhaus. Auch die evangelische Gemeinde spricht von Ausgrenzung.",
+   "u": "https://taz.de/AfD-Antrag-gegen-Gebet-in-Velten/!6239104/",
+   "q": "taz",
+   "d": "2026-12-27T19:18:00+00:00"
+  },
+  {
+   "t": "Bundeswehrpläne geschrumpft: Kasernenausbau in Aachen wird kleiner als geplant",
+   "s": "Umstrittenes Rüstungsvorhaben wird nach Protest eingedampft: kein Übungsplatz für die Bundeswehr. Die Stadt will trotzdem klagen.",
+   "u": "https://taz.de/Bundeswehrplaene-geschrumpft/!6241000/",
+   "q": "taz",
+   "d": "2026-12-27T15:19:00+00:00"
+  },
+  {
+   "t": "Böller-Debatte: Stimmen für Öffnungsklausel bei Böllerverbot mehren sich",
+   "s": "Wenn schon kein bundesweites Böllerverbot, dann wenigstens Öffnungsklauseln im Sprengstoffrecht für die Länder: Das fordern Polizei, Ärzte und Nabu.",
+   "u": "https://taz.de/Boeller-Debatte/!6241086/",
+   "q": "taz",
+   "d": "2026-12-27T13:44:00+00:00"
+  },
+  {
+   "t": "AfD-Verbotsverfahren im Bundestag: Grüne bereiten Abstimmung zu AfD-Prüfung vor",
+   "s": "Weil es mit dem AfD-Verbot nicht vorangeht, wollen die Grünen im Bundestag ein Gruppenverfahren einleiten. Dabei setzen sie auf Stimmen aus der Union.",
+   "u": "https://taz.de/AfD-Verbotsverfahren-im-Bundestag/!6241019/",
+   "q": "taz",
+   "d": "2026-12-27T10:47:00+00:00"
+  },
   {
    "t": "Verwüstete Kanzlei: Antifeministischer Angriff auf Anwältin",
    "s": "In einer Kanzlei, die gewaltbetroffene Frauen vertritt, wurde eingebrochen und alles verwüstet. Wer das war ist noch unklar, doch das Motiv eindeutig.",
@@ -10,8 +38,8 @@
    "d": "2026-12-26T14:38:00+00:00"
   },
   {
-   "t": "Nach fünf Wochen am Flughafen München: Vierjährige trotz UN-Verbot nach Syrien zurückgeschoben",
-   "s": "Wochenlang hielten die Behörden ein syrisches Kleinkind und seine Mutter in München fest. Entgegen einem Beschluss der UN wurden sie nun ausgeflogen.",
+   "t": "Nach fünf Wochen am Flughafen München: Kinderrechte gelten nicht im Einzelfall",
+   "s": "Wochenlang hielten die Behörden ein syrisches Kleinkind und seine Mutter in München fest. Entgegen einem UN-Ersuchen wurden sie nun ausgeflogen.",
    "u": "https://taz.de/Deutsche-Migrationspolitik/!6240966/",
    "q": "taz",
    "d": "2026-12-26T10:57:00+00:00"
@@ -141,34 +169,6 @@
    "u": "https://taz.de/Friedrich-Merz-gegen-AfD-Verbot/!6235428/",
    "q": "taz",
    "d": "2026-12-22T18:48:00+00:00"
-  },
-  {
-   "t": "Corona in Österreich: Ab 12 oder ab 75?",
-   "s": "Bei der Corona-Impfung liegen die Empfehlungen in Deutschland und Österreich weit auseinander. Dabei spielen auch ökonomische Argumente eine Rolle.",
-   "u": "https://taz.de/Corona-in-Oesterreich/!6240547/",
-   "q": "taz",
-   "d": "2026-12-22T18:47:00+00:00"
-  },
-  {
-   "t": "Streit um AfD-Verbotsverfahren: Was jetzt noch zu prüfen bleibt",
-   "s": "Der Bundeskanzler will keine Bund-Länder-Arbeitsgruppe für ein AfD-Verbot. Der Bundesrat könnte nun auch eigenmächtig handeln.",
-   "u": "https://taz.de/Streit-um-AfD-Verbotsverfahren/!6240709/",
-   "q": "taz",
-   "d": "2026-12-22T18:47:00+00:00"
-  },
-  {
-   "t": "BSW in der Krise: Wagenknecht lässt Spitzenkandidaten in NRW auswechseln",
-   "s": "Mit der Autorin Ulrike Guérot hofft das BSW auf den Einzug in den Landtag von Nordrhein-Westfalen. Den Punkt AfD-Nähe hat diese schon bestens drauf.",
-   "u": "https://taz.de/BSW-in-der-Krise/!6240606/",
-   "q": "taz",
-   "d": "2026-12-22T18:46:00+00:00"
-  },
-  {
-   "t": "Dem Fachkräftemangel zum Trotz: Pflegehelferin in den Irak abgeschoben",
-   "s": "In Schleswig-Holstein wird eine junge Frau nachts abgeholt und ausgeflogen. So etwas wollte die Landesregierung eigentlich vermeiden.",
-   "u": "https://taz.de/Dem-Fachkraeftemangel-zum-Trotz/!6240658/",
-   "q": "taz",
-   "d": "2026-12-22T16:58:00+00:00"
   }
  ]
 }

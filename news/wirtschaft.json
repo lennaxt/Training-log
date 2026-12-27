@@ -1,7 +1,21 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-27T10:18:46+00:00",
+ "updated": "2026-12-27T19:48:47+00:00",
  "items": [
+  {
+   "t": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
+   "s": "Der Pullover ist zu groß, das Küchengerät wird nicht gebraucht oder das gleiche Buch liegt schon im Regal: Nicht jedes Weihnachtsgeschenk ist ein Erfolg. Wie sind die Regeln im Handel - und was die Alternativen, falls umtauschen nicht geht? Von Antonia Marquardt.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-27T16:28:14+00:00"
+  },
+  {
+   "t": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
+   "s": "Deutschlands Industrie droht weiterhin Stellenabbau: Hohe Energiekosten und Bürokratie belasten sie. Investitionen wandern ins Ausland. KI und Start-ups sorgen für Hoffnung - sie könnten neue Arbeitsplätze schaffen.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-27T13:59:27+00:00"
+  },
   {
    "t": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
    "s": "Ramen, Sushi, Matcha: Japanische Ess- und Trinkkultur ist weltweit verbreitet. Nun versuchen sich Winzer in dem ostasiatischen Land mit Wein aus besonders klimaresistenten Trauben. Von Thorsten Iffland.",
@@ -155,20 +169,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html",
    "q": "Tagesschau",
    "d": "2026-12-19T19:27:47+00:00"
-  },
-  {
-   "t": "Wie die VW-Krise Beschäftigten auch eine Chance bieten kann",
-   "s": "Die Autobranche steckt in der Krise. Niedersachsen ist mit dem angeschlagenen VW-Konzern besonders betroffen. Doch für manche Beschäftigte liegt in der Krise auch eine Chance. Von Helmut Eickhoff.",
-   "u": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-19T09:53:39+00:00"
-  },
-  {
-   "t": "Update Wirtschaft vom 18.12.2026",
-   "s": "Update Wirtschaft vom 18.12.2026",
-   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
-   "q": "Tagesschau",
-   "d": "2026-12-18T09:08:15+00:00"
   }
  ]
 }

@@ -1,7 +1,49 @@
 {
  "name": "Ausland",
- "updated": "2026-12-27T10:18:45+00:00",
+ "updated": "2026-12-27T19:48:46+00:00",
  "items": [
+  {
+   "t": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
+   "s": "Seit Monaten erhöht die Trump-Regierung den Druck auf die kubanische Führung. Nun haben die USA ihre militärische Präsenz in der Region offenbar weiter verstärkt. Was deutet auf einen Militäreinsatz hin? Was spricht dagegen?",
+   "u": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-27T19:22:42+00:00"
+  },
+  {
+   "t": "Erneut Tote bei russischen Angriffen in der Ukraine",
+   "s": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+   "q": "Tagesschau",
+   "d": "2026-12-27T19:19:57+00:00"
+  },
+  {
+   "t": "Kamerun: Mehr als 20 Tote bei Konzert in Kamerun",
+   "s": "Tausende Menschen wollten in Kameruns Hauptstadt zu einem Rap-Konzert. Der Andrang wurde unterschätzt, es kam zu einer Massenpanik. Die Zahl der Toten und Verletzten könnte noch steigen.",
+   "u": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-27T18:56:23+00:00"
+  },
+  {
+   "t": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt",
+   "s": "Nach erneuten Ausschreitungen in Tel Aviv verurteilen Premierminister Eisenkot und Staatspräsident Herzog die Gewalt. Der Nationale Sicherheitsrat prüft Maßnahmen, besonders gegen Angriffe auf arabische Israelis.",
+   "u": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-27T18:14:03+00:00"
+  },
+  {
+   "t": "Astronauten beginnen weiteren Außeneinsatz an der ISS",
+   "s": "Ein erster Anlauf war an Heiligabend trotz mehrerer Stunden Arbeit gescheitert - jetzt haben Astronauten der Internationalen Raumstation einen neuen Versuch gestartet, ein defektes Kühlsystem zu reparieren.",
+   "u": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-27T16:10:27+00:00"
+  },
+  {
+   "t": "Felix Dserschinski: Die Rückkehr eines Symbols des \"Roten Terrors\"",
+   "s": "Der \"Eiserne Felix\" war einer der gefürchtetsten Männer der frühen Sowjetunion. Dserschinskis Geheimpolizei verfolgte, folterte und ermordete. Jetzt soll seine 1991 gestürzte Statue wieder an ihren alten Platz in Moskau zurückkehren. Von S. Laack.",
+   "u": "https://www.tagesschau.de/ausland/europa/verehrung-von-felix-dserschinski-in-russland-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-27T15:52:15+00:00"
+  },
   {
    "t": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
    "s": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
@@ -11,7 +53,7 @@
   },
   {
    "t": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
-   "s": "Mehre Tankflugzeuge, ein Kriegsschiff und Drohungen - die US-Regierung erhöht den Druck auf Kuba. Planen die USA einen Angriff? Von den US-Demokraten kommen warnende Worte in Richtung des US-Präsidenten. Kubas Regierung gibt sich entschlossen.",
+   "s": "Tankflugzeuge, ein Kriegsschiff und Drohungen - die US-Regierung erhöht den Druck auf Kuba. Planen die USA einen Angriff? Von den US-Demokraten kommen warnende Worte in Richtung des US-Präsidenten. Kubas Regierung gibt sich entschlossen.",
    "u": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
    "q": "Tagesschau",
    "d": "2026-12-27T09:38:33+00:00"
@@ -36,13 +78,6 @@
    "u": "https://www.tagesschau.de/ausland/amerika/suedamerika-el-nino-100.html",
    "q": "Tagesschau",
    "d": "2026-12-27T03:51:34+00:00"
-  },
-  {
-   "t": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
-   "s": "Ein Durchbruch kurz vor Jahresende: Die OSZE hat sich auf vier Staaten verständigt, die in den kommenden Jahren rotierend den Vorsitz der Organisation übernehmen. Die Einigung wäre fast am Streit über den Ukraine-Krieg gescheitert.",
-   "u": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
-   "q": "Tagesschau",
-   "d": "2026-12-27T01:45:48+00:00"
   },
   {
    "t": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
@@ -134,41 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
    "q": "Tagesschau",
    "d": "2026-12-25T21:40:36+00:00"
-  },
-  {
-   "t": "EU: Sorgenvoller Blick auf viele Wahlen",
-   "s": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
-   "u": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-25T19:21:23+00:00"
-  },
-  {
-   "t": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
-   "s": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Von C. Stichler.",
-   "u": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-25T18:09:04+00:00"
-  },
-  {
-   "t": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
-   "s": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um eine russische, mit Sprengstoff bestückte Rakete. Der russische Botschafter wurde einbestellt.",
-   "u": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-25T14:09:48+00:00"
-  },
-  {
-   "t": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
-   "s": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-25T12:16:07+00:00"
-  },
-  {
-   "t": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-   "s": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
-   "u": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-25T08:33:08+00:00"
   }
  ]
 }

@@ -1,7 +1,147 @@
 {
  "name": "Inland",
- "updated": "2026-12-27T10:18:45+00:00",
+ "updated": "2026-12-27T19:48:46+00:00",
  "items": [
+  {
+   "t": "Russische Rakete über Finnland: Putin testet Europas Grenzen",
+   "s": "Nein, Russlands Raketen und Drohnen fliegen nicht aus Versehen nach Finnland und Osteuropa. Die Ausweitung des russischen Ukrainekrieges ist im Gange.",
+   "u": "https://taz.de/Russische-Rakete-ueber-Finnland/!6240997/",
+   "q": "taz",
+   "d": "2026-12-27T19:23:00+00:00"
+  },
+  {
+   "t": "AfD-Antrag gegen Gebet in Velten: Muslime verboten",
+   "s": "Die brandenburgische Stadt versperrt Muslimen nach einem AfD-Antrag den Zugang zum Bürgerhaus. Auch die evangelische Gemeinde spricht von Ausgrenzung.",
+   "u": "https://taz.de/AfD-Antrag-gegen-Gebet-in-Velten/!6239104/",
+   "q": "taz",
+   "d": "2026-12-27T19:18:00+00:00"
+  },
+  {
+   "t": "Neuer US-Kongress: Zeit für Selbstinszenierung",
+   "s": "Ab dem 3. Januar kontrollieren die Demokraten beide Häuser des Kongresses. Trump hat gedroht, dann zu „Mister Veto“ zu werden.",
+   "u": "https://taz.de/Neuer-US-Kongress/!6241016/",
+   "q": "taz",
+   "d": "2026-12-27T19:16:00+00:00"
+  },
+  {
+   "t": "Trumps Gewalt gegen Migranten: Nur die Kleidung, die sie am Leibe trug",
+   "s": "Katherina, Alan und Beisy hängen in Mexiko-Stadt fest, weil die USA sie nicht haben wollen. Doch es gibt einen Ort, an dem sie willkommen sind.",
+   "u": "https://taz.de/Trumps-Gewalt-gegen-Migranten/!6240175/",
+   "q": "taz",
+   "d": "2026-12-27T19:14:00+00:00"
+  },
+  {
+   "t": "Kommentar: Erderwärmung geht nicht weg, nur weil man sie politisch nicht lösen will",
+   "s": "Was interessiert es die Regierungen in Washington, Moskau und Riad, wenn Inselstaaten untergehen? Die Zerstörung der Welt ist ihnen egal. Bedenklich ist, dass auch die EU und Deutschland auf diesen Kurs einschwenken.Von Ann-Kathrin Büüsker",
+   "u": "https://www.deutschlandfunk.de/kommentar-klimawandel-erderwaermung-politischer-wille-fehlt-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-27T17:25:00+00:00"
+  },
+  {
+   "t": "Russischer Marschflügkörper in Finnland: Provokation oder Versehen?",
+   "s": "Vor Heiligabend schossen finnische Kampfjets über ihrem Land russische Marschflugkörper ab. Das Motiv der Eindringlinge spricht man in Helsinki lieber nicht aus.",
+   "u": "https://taz.de/Russischer-Marschfluegkoerper-in-Finnland/!6241042/",
+   "q": "taz",
+   "d": "2026-12-27T16:50:00+00:00"
+  },
+  {
+   "t": "Rechte Ausschreitungen in Israel: Netanjahus Intifada gefährdet Israel",
+   "s": "Erneut gehen in Israel gewaltbereite Anhänger des Ex-Ministerpräsidenten auf die Straße. Die Polizei scheint mit den jüdischen Fanatikern überfordert.",
+   "u": "https://taz.de/Rechte-Ausschreitungen-in-Israel/!6241076/",
+   "q": "taz",
+   "d": "2026-12-27T16:31:00+00:00"
+  },
+  {
+   "t": "Tourismus auf den Malediven gerettet: Weihnachten ab sofort wieder erlaubt",
+   "s": "Der Inselstaat im Indischen Ozean beruhigt seine Gäste und lässt sie doch noch Weihnachten feiern. Die Malediven sind zu stark vom Tourismus abhängig.",
+   "u": "https://taz.de/Tourismus-auf-den-Malediven-gerettet/!6241072/",
+   "q": "taz",
+   "d": "2026-12-27T15:43:00+00:00"
+  },
+  {
+   "t": "US-Drohgebärden in der Karibik: Mehr als penetrantes Provozieren Kubas?",
+   "s": "Die USA ziehen alle Register, um Kubas autoritäre Führung zur Kapitulation zu zwingen. Doch die Menschen dort wollen über ihre Zukunft mitentscheiden.",
+   "u": "https://taz.de/US-Drohgebaerden-in-der-Karibik/!6241081/",
+   "q": "taz",
+   "d": "2026-12-27T15:32:00+00:00"
+  },
+  {
+   "t": "Bundeswehrpläne geschrumpft: Kasernenausbau in Aachen wird kleiner als geplant",
+   "s": "Umstrittenes Rüstungsvorhaben wird nach Protest eingedampft: kein Übungsplatz für die Bundeswehr. Die Stadt will trotzdem klagen.",
+   "u": "https://taz.de/Bundeswehrplaene-geschrumpft/!6241000/",
+   "q": "taz",
+   "d": "2026-12-27T15:19:00+00:00"
+  },
+  {
+   "t": "Schwere Kämpfe im Osten Sudans: Die Kriege in Sudan und Äthiopien werden zum Flächenbrand",
+   "s": "Sudans RSF-Miliz eröffnet von Äthiopien aus eine neue Kriegsfront. Sudan und Äthiopien werfen sich gegenseitig die Unterstützung von Rebellen vor.",
+   "u": "https://taz.de/Schwere-Kaempfe-im-Osten-Sudans/!6241078/",
+   "q": "taz",
+   "d": "2026-12-27T14:59:00+00:00"
+  },
+  {
+   "t": "+++ Nachrichten im Ukraine-Krieg +++: Russischer Marschflugkörper in finnischem Luftraum",
+   "s": "Finnland bestellt nach Luftraumverletzung den russischen Botschafter ein. Im Norden der Republik Moldau ist eine Drohne niedergegangen.",
+   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6241122/",
+   "q": "taz",
+   "d": "2026-12-27T14:57:00+00:00"
+  },
+  {
+   "t": "Noch schnell tanken vor dem Jahreswechsel?",
+   "s": "Zum Ende des Jahres laufen der \"Tankrabatt\" und die 12-Uhr-Regel aus. Der neue Spritpreisdeckel greift aber erst ab dem 6. Januar. Was bedeutet das für die Preise an der Zapfsäule?",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-27T14:45:22+00:00"
+  },
+  {
+   "t": "Hisbollah-Militärchef getötet: Neue Regierung, alte Ziele",
+   "s": "Die neue israelische Regierung tötet einen hochrangigen Hisbollah-Kommandeur. Das könnte die Proteste gegen die libanesische Regierung weiter anheizen.",
+   "u": "https://taz.de/Hisbollah-Militaerchef-getoetet/!6241045/",
+   "q": "taz",
+   "d": "2026-12-27T14:39:00+00:00"
+  },
+  {
+   "t": "Böller-Debatte: Stimmen für Öffnungsklausel bei Böllerverbot mehren sich",
+   "s": "Wenn schon kein bundesweites Böllerverbot, dann wenigstens Öffnungsklauseln im Sprengstoffrecht für die Länder: Das fordern Polizei, Ärzte und Nabu.",
+   "u": "https://taz.de/Boeller-Debatte/!6241086/",
+   "q": "taz",
+   "d": "2026-12-27T13:44:00+00:00"
+  },
+  {
+   "t": "Gewalt in Israel: Der Zorn findet sein Ziel",
+   "s": "Eine Rechte, die ihre Abwahl nicht verkraftet: Fünf Tage lang werden in Israel Autofahrer, Busfahrer und Passanten angegriffen – weil sie Araber sind.",
+   "u": "https://taz.de/Gewalt-in-Israel/!6235298/",
+   "q": "taz",
+   "d": "2026-12-27T13:42:00+00:00"
+  },
+  {
+   "t": "Russische Angriffe auf die Ukraine: Die Sirenen heulen wieder über Kyjiw",
+   "s": "Nach der Feuerpause fliegen wieder Drohnen und Raketen, Tausende Wohnhäuser sind ohne Strom und Wasser. Selenskyj warnt vor noch größeren Angriffen.",
+   "u": "https://taz.de/Russische-Angriffe-auf-die-Ukraine/!6241040/",
+   "q": "taz",
+   "d": "2026-12-27T11:23:00+00:00"
+  },
+  {
+   "t": "Nationalsozialismus an Grundschulen: „Viele Kinder sind dann empört“",
+   "s": "Die Bildungsreferentin Maud Vogel besucht mit ihrem Bildungsprojekt Schulklassen, um über den Holocaust zu sprechen. Bald sollen die Mittel gekürzt werden.",
+   "u": "https://taz.de/Nationalsozialismus-an-Grundschulen/!6240288/",
+   "q": "taz",
+   "d": "2026-12-27T11:21:00+00:00"
+  },
+  {
+   "t": "Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene",
+   "s": "Bundesweit gibt es wohl vorerst kein Böllerverbot zu Silvester. Unter anderem die Bundesärztekammer fordert deswegen, dass Bundesländer eigene Verbote erlassen können sollen. Dafür bräuchte es eine Änderung im Sprengstoffrecht.",
+   "u": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-27T11:02:27+00:00"
+  },
+  {
+   "t": "AfD-Verbotsverfahren im Bundestag: Grüne bereiten Abstimmung zu AfD-Prüfung vor",
+   "s": "Weil es mit dem AfD-Verbot nicht vorangeht, wollen die Grünen im Bundestag ein Gruppenverfahren einleiten. Dabei setzen sie auf Stimmen aus der Union.",
+   "u": "https://taz.de/AfD-Verbotsverfahren-im-Bundestag/!6241019/",
+   "q": "taz",
+   "d": "2026-12-27T10:47:00+00:00"
+  },
   {
    "t": "El Niño in Südamerika: Tote in Bolivien, Evakuierungen in Paraguay",
    "s": "Durch eine Hitzewelle in Bolivien sind 13 Menschen gestorben. Paraguay evakuiert eine Stadt aufgrund des stark steigenden Wasserstandes eines Flusses.",
@@ -29,146 +169,6 @@
    "u": "https://taz.de/Lage-in-Kuba/!6240973/",
    "q": "taz",
    "d": "2026-12-27T08:04:00+00:00"
-  },
-  {
-   "t": "Bessere Versorgung bei Endometriose: Saarland möchte Modellregion werden",
-   "s": "Endometriose verursacht bei vielen Frauen chronische Schmerzen und viele weitere Symptome. Das Saarland möchte zur Modellregion für eine bessere Versorgung werden. Was hat sich bereits geändert - und was sagen die Betroffenen? Von R. Wehrmann.",
-   "u": "https://www.tagesschau.de/inland/gesellschaft/endometriose-pilotregion-saarland-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-27T07:45:16+00:00"
-  },
-  {
-   "t": "Diese Änderungen kommen 2027 auf Versicherte zu",
-   "s": "Von Medikamenten bis zum Klinikaufenthalt: Wie viel müssen gesetzlich Krankenversicherte im neuen Jahr draufzahlen? Eine Übersicht über die wichtigsten Änderungen.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-26T16:33:47+00:00"
-  },
-  {
-   "t": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
-   "s": "Wochenlang hat eine Syrerin mit ihrem Kind dafür gekämpft, zu ihrem Ehemann nach Deutschland einzureisen - vergeblich. Die Bundespolizei hat die beiden in einen Flieger nach Damaskus gesetzt.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
-   "q": "Tagesschau",
-   "d": "2026-12-26T15:45:43+00:00"
-  },
-  {
-   "t": "Das kleine Königreich Eswatini und seine eigenwillige Außenpolitik",
-   "s": "Eswatini - das frühere Swasiland - ist die einzige absolute Monarchie Afrikas. Der König kann fast ohne Rechenschaftspflichten seine internationalen Partner wählen. Manche Bündnisse sind alternativlos, andere überraschen.Von David Ehl",
-   "u": "https://www.deutschlandfunk.de/eswatini-swasiland-koenigreich-afrika-aussenpolitik-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-26T15:31:00+00:00"
-  },
-  {
-   "t": "Verwüstete Kanzlei: Antifeministischer Angriff auf Anwältin",
-   "s": "In einer Kanzlei, die gewaltbetroffene Frauen vertritt, wurde eingebrochen und alles verwüstet. Wer das war ist noch unklar, doch das Motiv eindeutig.",
-   "u": "https://taz.de/Verwuestete-Kanzlei/!6240944/",
-   "q": "taz",
-   "d": "2026-12-26T14:38:00+00:00"
-  },
-  {
-   "t": "Rechte Gewalt in Israel: Warnung vor dem Bürgerkrieg",
-   "s": "136 frühere Mandatsträger warnen vor einer Eskalation rechter Gewalt. Sie verurteilen rassistische Hetze und Angriffe auf arabische Bürger Israels.",
-   "u": "https://taz.de/Rechte-Gewalt-in-Israel/!6240967/",
-   "q": "taz",
-   "d": "2026-12-26T13:52:00+00:00"
-  },
-  {
-   "t": "Stellvertretender EKD-Ratsvorsitzender Bilz – \"AfD: Das riecht wie DDR\"",
-   "s": "\"In der DDR wurden alle, die die eigene Überzeugung nicht teilten, benachteiligt\", berichtet Pfarrsohn und stellvertretender EKD-Ratsvorsitzender Tobias Bilz. Schon jetzt versuche die AfD, Andersdenkende zu benachteiligen und gezielt von Geldströmen abzuschneiden.Luisa Meyer",
-   "u": "https://www.deutschlandfunk.de/interview-tobias-bilz-bischof-ev-luth-landeskirche-sachsen-stvtr-ekd-rv-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-26T12:35:00+00:00"
-  },
-  {
-   "t": "Präsidentschaftswahl in Serbien: Nächster Sieg für die Studenten?",
-   "s": "In Serbien gewann eine Studentenliste im Oktober die Mehrheit im Parlament. Jetzt ist ihr Kandidat auch Favorit bei der Präsidentschaftswahl. Der Wahlkampf wird überschattet von der jüngsten Katastrophe in einer Sprengstofffabrik mit vielen Toten.",
-   "u": "https://www.deutschlandfunk.de/serbien-praesidentschaftswahl-102.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-26T12:18:00+00:00"
-  },
-  {
-   "t": "Krankenhausreform trifft Inselklinik: Eine Insel, eine Klinik, keine Notaufnahme?",
-   "s": "Auf Föhr droht: nachts, an Feiertagen, am Wochenende keine Notfallversorgung wie bisher. Was, wenn das Wetter zu schlecht ist für den Rettungsheli?",
-   "u": "https://taz.de/Krankenhausreform-trifft-Inselklinik/!6236246/",
-   "q": "taz",
-   "d": "2026-12-26T10:58:00+00:00"
-  },
-  {
-   "t": "Nach fünf Wochen am Flughafen München: Vierjährige trotz UN-Verbot nach Syrien zurückgeschoben",
-   "s": "Wochenlang hielten die Behörden ein syrisches Kleinkind und seine Mutter in München fest. Entgegen einem Beschluss der UN wurden sie nun ausgeflogen.",
-   "u": "https://taz.de/Deutsche-Migrationspolitik/!6240966/",
-   "q": "taz",
-   "d": "2026-12-26T10:57:00+00:00"
-  },
-  {
-   "t": "Verletzte und eine Tote in der Ukraine: Russische Angriffe nach Weihnachtswaffenruhe",
-   "s": "Kaum ist die Weihnachtswaffenruhe vorbei, greift Russland wieder ukrainische Städte an. Eine Frau wird getötet, in Kiew fällt vielerorts das Wasser aus.",
-   "u": "https://taz.de/Verletzte-und-eine-Tote-in-der-Ukraine/!6240965/",
-   "q": "taz",
-   "d": "2026-12-26T08:52:00+00:00"
-  },
-  {
-   "t": "Jahresrückblick auf taz-Recherchen: Was wurde aus …?",
-   "s": "Russische Spionage, chinesische Vergewaltigerchats und lügende Po­lit­ke­r:in­nen in Sachsen-Anhalt – auch 2026 hat die taz wieder Missstände aufgedeckt. Wie es danach weiterging.",
-   "u": "https://taz.de/Jahresrueckblick-auf-taz-Recherchen/!6239169/",
-   "q": "taz",
-   "d": "2026-12-26T08:18:00+00:00"
-  },
-  {
-   "t": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
-   "s": "Bei KI-Entwicklung legen die USA und China ein hohes Tempo vor. Digitalminister Wildberger warnte aber davor, durch zu viel Regulierung die Entwicklung in Europa auszubremsen. Dann verliere man den Anschluss - und gefährde Jobs.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-26T06:21:22+00:00"
-  },
-  {
-   "t": "Stadtgespräch aus Härnösand: „Gott ist nicht an Gebäude gebunden“",
-   "s": "In einem Dorf in Schweden ziehen die Menschen zum letzten Gottesdienst in ihrer Kirche. Hätte ihr Betrieb nicht gesichert werden können?",
-   "u": "https://taz.de/Stadtgespraech-aus-Haernoesand/!6235299/",
-   "q": "taz",
-   "d": "2026-12-25T16:55:00+00:00"
-  },
-  {
-   "t": "Kirchen rufen zu mehr Mitgefühl auf",
-   "s": "Mehr Zusammenhalt, weniger Ausgrenzung - dazu haben die Kirchen zu Weihnachten aufgerufen. Der Vorsitzende der Deutschen Bischofskonferenz beklagte gesellschaftliche Kälte und zunehmende sprachliche Verrohung.",
-   "u": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-25T16:02:39+00:00"
-  },
-  {
-   "t": "Weihnachten in Sucre: Wenn der Grinch dir auf dem Weg zur Toilette begegnet",
-   "s": "Boliviens Bevölkerung ächzt unter den immer weiter steigenden Lebenshaltungskosten. Begegnungen an einer Busbahnhofstoilette zu Weihnachten.",
-   "u": "https://taz.de/Weihnachten-in-Sucre/!6240479/",
-   "q": "taz",
-   "d": "2026-12-25T13:54:00+00:00"
-  },
-  {
-   "t": "Weihnachtsbotschaft des Papstes: Leo XIV. appelliert an Menschlichkeit und warnt vor KI",
-   "s": "Leo XIV. hat am Freitag den traditionellen Segen „Urbi et Orbi“ gespendet. In seiner Ansprache auf dem Petersplatz in Rom verwies er auf Leid, Hunger und Kälte in Konfliktgebieten weltweit.",
-   "u": "https://taz.de/Weihnachtsbotschaft-des-Papstes/!6240955/",
-   "q": "taz",
-   "d": "2026-12-25T13:42:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Ukrainekrieg +++: Weihnachtswaffenruhe laut US-Militär weitgehend stabil",
-   "s": "Forderungen nach Verlängerung lehnt Moskau ab. Russland habe sein Land kurz vor einer Luftraumverletzung durch einen mutmaßlichen Marschflugkörper gewarnt, sagt der finnische Luftwaffenchef.",
-   "u": "https://taz.de/-Nachrichten-im-Ukrainekrieg-/!6240953/",
-   "q": "taz",
-   "d": "2026-12-25T13:01:00+00:00"
-  },
-  {
-   "t": "US-Deportationen nach Eswatini: Abgeschoben in Afrikas absolute Monarchie",
-   "s": "Donald Trump schickt Kubaner, Jamaikaner und Vietnamesen auch in das Reich Mswatis III. Trotz der Menschenrechtslage dort.",
-   "u": "https://taz.de/US-Deportationen-nach-Eswatini/!6235409/",
-   "q": "taz",
-   "d": "2026-12-25T11:57:00+00:00"
-  },
-  {
-   "t": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\"",
-   "s": "In seiner Weihnachtsansprache hat Bundespräsident Steinmeier an den Wert von Dankbarkeit erinnert und die Stärke der Demokratie betont. Vielfalt sei keine Last, sondern Stärke. Von Dietrich Karl Mäurer.",
-   "u": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-25T11:30:37+00:00"
   }
  ]
 }
