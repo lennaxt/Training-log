@@ -1,7 +1,49 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-28T01:06:40+00:00",
+ "updated": "2026-12-28T11:32:51+00:00",
  "items": [
+  {
+   "t": "BA-Chefin Nahles: Arbeitsmarkt bleibt 2027 angespannt",
+   "s": "Der Arbeitsmarkt bleibt wohl auch 2027 angespannt. Das liegt am Stellenabbau der Industrie und zu wenig Ausbildungsplätzen. Mit drei Millionen Arbeitssuchenden rechnet die Bundesagentur für Arbeit.",
+   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T10:09:19+00:00"
+  },
+  {
+   "t": "Marktbericht: DAX tastet sich in Richtung Rekordhoch",
+   "s": "Trotz der US-amerikanischen Angriffe auf Kuba ist der Deutsche Aktienindex mit leichten Gewinnen in den Tag gestartet. Damit setzt sich die vergangene Woche gestartete Jahresendrally weiter fort.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-weihnachten-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T09:05:55+00:00"
+  },
+  {
+   "t": "IW-Verbandsumfrage: Mehr Produktion erwartet - mit weniger Jobs",
+   "s": "Die deutsche Wirtschaft blickt überwiegend positiv ins neue Jahr - das zeigt eine Befragung des Forschungsinstituts IW. Allerdings rechnen die Wirtschaftsverbände mit weniger Investitionen und Arbeitsplätzen. Von David Zajonz.",
+   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/iw-verbandsumfrage-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T09:01:33+00:00"
+  },
+  {
+   "t": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
+   "s": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T07:54:52+00:00"
+  },
+  {
+   "t": "Krankenhausreform aus Sicht der Kassen wirkungslos",
+   "s": "Seit Jahren wird an einer Reform für die Krankenhäuser gearbeitet. Sie soll die Versorgung dort besser und effizienter machen. Aber das verheerende Urteil der Krankenkassen lautet: \"Es ändert sich genau: nichts.\"",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/krankenkassen-kritik-krankenhaus-reform-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T07:04:18+00:00"
+  },
+  {
+   "t": "Bahn rechnet mit zwei Jahren \"Geduldsprobe\" wegen Baustellen",
+   "s": "Durchhalten, weil es besser werden soll: Auch in den kommenden Jahren wird auf wichtigen Bahnstrecken gebaut. Für Fahrgäste heißt das häufig: längere Fahrtzeiten. InfraGO-Chef Nagl lobt aber auch den bisherigen Fortschritt.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/deutsche-bahn-baustellen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T06:46:58+00:00"
+  },
   {
    "t": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
    "s": "Der Pullover ist zu groß, das Küchengerät wird nicht gebraucht oder das gleiche Buch liegt schon im Regal: Nicht jedes Weihnachtsgeschenk ist ein Erfolg. Wie sind die Regeln im Handel - und was die Alternativen, falls umtauschen nicht geht? Von Antonia Marquardt.",
@@ -52,95 +94,11 @@
    "d": "2026-12-23T19:39:24+00:00"
   },
   {
-   "t": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
-   "s": "Die DAX-Unternehmen dürften laut DekaBank im kommenden Jahr rund 58,4 Milliarden Euro an ihre Aktionäre ausschütten - so viel wie noch nie. Spitzenreiter bei den Dividenden bleibt die Allianz.",
-   "u": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T14:16:50+00:00"
-  },
-  {
-   "t": "Niedrigere Ölpreise - mit Folgen an der Tankstelle",
-   "s": "Nachdem die Ölpreise auf dem Weltmarkt fünf Tage in Folge gestiegen waren, entspannen sie sich nun leicht. Davon profitieren vor Weihnachten auch Autofahrer. Der Aktienmarkt reagiert ebenfalls positiv.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T13:00:29+00:00"
-  },
-  {
-   "t": "Statistisches Bundesamt: Wohnimmobilien verbilligen sich leicht",
-   "s": "Häuser und Wohnungen kosteten im dritten Quartal etwas weniger als noch ein Jahr zuvor. Besonders in den Metropolen sanken die Preise, während sie auf dem Land teilweise stiegen.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T10:55:17+00:00"
-  },
-  {
-   "t": "Tesla-Fahrassistent erhält Zulassung in Deutschland",
-   "s": "E-Autos des Herstellers Tesla dürfen ab sofort auch mit dem Fahr-Assistenz-System TAD auf deutschen Straßen unterwegs sein. Es gilt als Vorstufe zu autonomem Fahren. Deutsche Autobauer sind schon einen Schritt weiter.",
-   "u": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T10:19:38+00:00"
-  },
-  {
-   "t": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
-   "s": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren Entwicklern bekannt war.",
-   "u": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T08:53:41+00:00"
-  },
-  {
-   "t": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
-   "s": "Nach dem kurzzeitigen Rücktritt von Konzernchef Huang will der US-Chiphersteller Nvidia auf einen erneuten Ausfall der Geschäftsführung vorbereitet sein. Ein Übergangsteam soll nun für so einen Fall bereitstehen.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T07:36:12+00:00"
-  },
-  {
-   "t": "Wenn Unternehmen für einen guten Zweck spenden",
-   "s": "Deutsche Unternehmen spenden jedes Jahr rund zwei Milliarden Euro. Warum die Firmen solche freiwilligen Zuwendungen leisten - und wer davon besonders profitiert. Von Antonia Marquardt.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/spenden-engagement-wohlfahrt-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T05:45:09+00:00"
-  },
-  {
-   "t": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
-   "s": "In den USA bauen große Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow.",
-   "u": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T05:43:58+00:00"
-  },
-  {
-   "t": "Wie stark steigen Mieten und Hauspreise in den kommenden Jahren?",
-   "s": "Mieten und Kaufpreise werden Wirtschaftsforschern zufolge in den kommenden Jahren weiter steigen - allerdings eher moderat. Doch knapper Wohnraum und fehlende bezahlbare Angebote bleiben ein großes Problem.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/mieten-kaufpreise-haeuser-wohnungen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-22T13:16:39+00:00"
-  },
-  {
    "t": "Arbeitsmarkt: Das Studium verliert an Strahlkraft",
    "s": "Die Arbeitswelt wandelt sich gerade in einem enormen Tempo. In diesem Jahr waren so viele Akademiker arbeitslos wie noch nie zuvor, Berufsanfänger haben es schwer. Hat das Studium ausgedient?",
    "u": "https://www.deutschlandfunk.de/arbeitsmarkt-studium-ausbildung-akademiker-arbeitslosigkeit-ki-100.html",
    "q": "Deutschlandfunk",
    "d": "2026-12-22T13:03:00+00:00"
-  },
-  {
-   "t": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
-   "s": "Im Übernahmekampf mit UniCredit haben vier Vorstände der Commerzbank die Unterzeichnung von Aufhebungsverträgen angeboten. Damit wurde eine weitere Eskalation auf der Hauptversammlung verhindert.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-22T08:30:37+00:00"
-  },
-  {
-   "t": "Frühstartrente für Kinder: Worauf Eltern achten sollten",
-   "s": "Ab Januar zahlt der Staat Kindern zehn Euro monatlich in ein Altersvorsorge-Depot. Verbraucherschützer raten, die Kosten genau zu prüfen. Denn die sind entscheidend für den Erfolg. Von Heidi Radvilas.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/fruehstartrente-aktien-sparen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-22T08:17:52+00:00"
-  },
-  {
-   "t": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
-   "s": "Cyberattacken auf Finanzinstitute nehmen zu. Verbraucher sollten deshalb vorsichtshalber ausreichend Bargeld im Haushalt haben, rät Anneli Tuominen, Bankenaufseherin der Europäischen Zentralbank.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-21T14:53:47+00:00"
   },
   {
    "t": "Kitas: Zwischen Bildungsanspruch und Betreuungsnot",
@@ -150,13 +108,6 @@
    "d": "2026-12-21T09:03:00+00:00"
   },
   {
-   "t": "Wie wirtschaftlich sind Weihnachtsmärkte noch?",
-   "s": "Glühwein, Lebkuchen und Bratwurst lassen auf Weihnachtsmärkten die Kassen klingeln. Doch die Gewinnmargen schrumpfen. Wie rentabel ist das Geschäft noch? Von Oliver Bemelmann und Christoph Mautes.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-20T10:42:44+00:00"
-  },
-  {
    "t": "Weihnachten – Kapitalismus, Kaufrausch und Krise",
    "s": "Weihnachten ist schon längst nicht mehr nur ein religiöses Fest, sondern fest in den Händen der Wegwerf- und Konsumgesellschaft. Doch wann begann der Drang zum weihnachtlichen Massenkonsum – und ändert sich etwas in der Multikrise?",
    "u": "https://www.deutschlandfunk.de/weihnachten-kapitalismus-konsum-geschenke-krise-100.html",
@@ -164,11 +115,60 @@
    "d": "2026-12-20T09:58:00+00:00"
   },
   {
-   "t": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
-   "s": "Die hohen Spritpreise treiben auch die Kosten im Nahverkehr in die Höhe. Ein Brandenburger Landkreis hofft auf neue, klimafreundliche Wasserstoff-Busse. Doch lohnt sich der Umstieg wirklich? Von Tom Garus und Phillip Manske.",
-   "u": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html",
+   "t": "Update Wirtschaft vom 18.12.2026",
+   "s": "Update Wirtschaft vom 18.12.2026",
+   "u": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
    "q": "Tagesschau",
-   "d": "2026-12-19T19:27:47+00:00"
+   "d": "2026-12-18T09:08:15+00:00"
+  },
+  {
+   "t": "Städten und Gemeinden geht das Geld aus",
+   "s": "Viele Kommunen stecken tief in der Finanzkrise, auch weil Bund und Länder Leistungen beschließen, die Städte und Gemeinden bezahlen müssen. Für politische Gestaltung bleibt kaum Geld.",
+   "u": "https://www.deutschlandfunk.de/kommunen-steuern-finanzkrise-schulden-haushaltssperre-konnexitaetsprinzip-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-15T13:46:00+00:00"
+  },
+  {
+   "t": "Kommentar zur Mietrechtskommission: Ein guter Kompromiss",
+   "s": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Allein, dass sich die Mieter, Vermieter und Fachleute in der Kommission einigen konnten, ist bei dem existenziellen Thema ein Erfolg. Der Kompromiss sollte nun nicht zerredet werden.Ein Kommentar von Gudula Geuther",
+   "u": "https://www.deutschlandfunk.de/kommentar-mietrechtskommission-mietpreisbremse-wucher-mieten-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-15T13:17:00+00:00"
+  },
+  {
+   "t": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
+   "s": "Basstölpel statt Beethoven: Die Europäische Zentralbank hat die Motivserie bekannt gegeben, die bald die Euro-Banknoten zieren soll. Zuvor hatten fast zehn Millionen Menschen über die neuen Geldscheine abgestimmt.",
+   "u": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-14T19:15:41+00:00"
+  },
+  {
+   "t": "Bilderstrecke: Die neuen Euro-Geldscheine mit Vögeln im Überblick",
+   "s": "Im Wettbewerb um das Design der dritten Euro-Banknotenserie hat sich der Entwurf des deutschen Ateliers Goppel-Toperngpong zum Thema \"Flüsse und Vögel\" durchgesetzt. Die neuen Scheine im Überblick.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-14T19:15:41+00:00"
+  },
+  {
+   "t": "Frühstartrente: Altersvorsorge ab dem Kindesalter",
+   "s": "Die Frühstartrente kommt: Kindern ab sechs Jahren will der Staat monatlich zehn Euro für die Altersvorsorge zahlen. Die Förderung soll auch den Umgang mit Aktien vermitteln – und die Rente zukunftsfester machen.",
+   "u": "https://www.deutschlandfunk.de/fruehstartrente-altersvorsorge-2027-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-10T15:16:00+00:00"
+  },
+  {
+   "t": "Wasserstoff aus der Erde: Neue Hoffnung für die Energiewende?",
+   "s": "Wasserstoff klimafreundlich herzustellen ist teuer und energieaufwendig. Im Erdinneren könnten sich gewaltige Mengen natürlichen Wasserstoffs befinden. Wie lässt er sich fördern und was könnte er zur Energiewende beitragen?",
+   "u": "https://www.deutschlandfunk.de/natuerlicher-wasserstoff-energiewende-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-10T13:53:00+00:00"
+  },
+  {
+   "t": "Was ist uns die Natur wert?",
+   "s": "Ohne Bestäubung, sauberes Wasser und fruchtbare Böden ginge vielen Unternehmen das Geschäft aus. Trotzdem tauchen diese Leistungen der Natur in keiner Bilanz auf. Sollten sie einen Preis bekommen?",
+   "u": "https://www.deutschlandfunk.de/natur-umweltschutz-biodiversitaet-zertifikate-wirtschaft-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-06T13:42:00+00:00"
   }
  ]
 }

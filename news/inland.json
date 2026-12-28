@@ -1,7 +1,56 @@
 {
  "name": "Inland",
- "updated": "2026-12-28T01:06:38+00:00",
+ "updated": "2026-12-28T11:32:49+00:00",
  "items": [
+  {
+   "t": "+++ Nachrichten im Ukraine-Krieg +++: Tote bei russischen Angriffen auf Saporischschja und Kyjiw",
+   "s": "Russische Angriffe töten nach Ende der Feuerpause mindestens 7 Menschen in der Ukraine. Russland lehnt einen ausgedehnten Waffenstillstand weiter ab.",
+   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6241162/",
+   "q": "taz",
+   "d": "2026-12-28T08:48:00+00:00"
+  },
+  {
+   "t": "Vorläufige Bilanz für 2026: Deutsche Rüstungsexporte erreichen Rekordwert",
+   "s": "Der Ukraine-Krieg treibt die deutschen Rüstungsexporte in die Höhe. Besonders heikel sind aber die Lieferungen in ein anderes Land.",
+   "u": "https://taz.de/Vorlaeufige-Bilanz-fuer-2026/!6241159/",
+   "q": "taz",
+   "d": "2026-12-28T08:45:00+00:00"
+  },
+  {
+   "t": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
+   "s": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T07:54:52+00:00"
+  },
+  {
+   "t": "+++ US-Angriff auf Kuba +++: Kuba verurteilt US-Luftangriffe",
+   "s": "Weltweit werden die US-Militärschläge gegen Kuba als Aggression kritisiert. US-Präsident Donald Trump: Entscheidung zum Angriff war „einfach“.",
+   "u": "https://taz.de/-US-Angriff-auf-Kuba-/!6241155/",
+   "q": "taz",
+   "d": "2026-12-28T07:33:00+00:00"
+  },
+  {
+   "t": "Präsidentenwahl in Serbien: Kandidat der Studentenbewegung gewinnt die Wahl",
+   "s": "Die Prognose ist klar: Der Chemieprofessor Radomir Saičić gewinnt die Präsidentenwahl. Doch der Machtwechsel in Serbien ist noch nicht abgeschlossen.",
+   "u": "https://taz.de/Praesidentenwahl-in-Serbien/!6241154/",
+   "q": "taz",
+   "d": "2026-12-28T07:15:00+00:00"
+  },
+  {
+   "t": "Krankenhausreform aus Sicht der Kassen wirkungslos",
+   "s": "Seit Jahren wird an einer Reform für die Krankenhäuser gearbeitet. Sie soll die Versorgung dort besser und effizienter machen. Aber das verheerende Urteil der Krankenkassen lautet: \"Es ändert sich genau: nichts.\"",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/krankenkassen-kritik-krankenhaus-reform-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T07:04:18+00:00"
+  },
+  {
+   "t": "Schutzstatus für Syrer: Verunsicherung in der syrischen Community",
+   "s": "Der Schutzstatus von Syrern soll verstärkt widerrufen werden - gestützt auf die veränderte Lage in ihrem Heimatland. Ähnliche Ankündigungen gab es bereits in der Vergangenheit. Von C. Kornmeier.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/schutzstatus-syrer-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T05:29:22+00:00"
+  },
   {
    "t": "Russische Rakete über Finnland: Putin testet Europas Grenzen",
    "s": "Nein, Russlands Raketen und Drohnen fliegen nicht aus Versehen nach Finnland und Osteuropa. Die Ausweitung des russischen Ukrainekrieges ist im Gange.",
@@ -39,7 +88,7 @@
   },
   {
    "t": "Russischer Marschflügkörper in Finnland: Provokation oder Versehen?",
-   "s": "Vor Heiligabend schossen finnische Kampfjets über ihrem Land russische Marschflugkörper ab. Das Motiv der Eindringlinge spricht man in Helsinki lieber nicht aus.",
+   "s": "Vor Heiligabend schossen finnische Kampfjets über ihrem Land einen russischen Marschflugkörper ab. Das Motiv der Eindringlinge spricht man in Helsinki lieber nicht aus.",
    "u": "https://taz.de/Russischer-Marschfluegkoerper-in-Finnland/!6241042/",
    "q": "taz",
    "d": "2026-12-27T16:50:00+00:00"
@@ -120,55 +169,6 @@
    "u": "https://taz.de/Russische-Angriffe-auf-die-Ukraine/!6241040/",
    "q": "taz",
    "d": "2026-12-27T11:23:00+00:00"
-  },
-  {
-   "t": "Nationalsozialismus an Grundschulen: „Viele Kinder sind dann empört“",
-   "s": "Die Bildungsreferentin Maud Vogel besucht mit ihrem Bildungsprojekt Schulklassen, um über den Holocaust zu sprechen. Bald sollen die Mittel gekürzt werden.",
-   "u": "https://taz.de/Nationalsozialismus-an-Grundschulen/!6240288/",
-   "q": "taz",
-   "d": "2026-12-27T11:21:00+00:00"
-  },
-  {
-   "t": "Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene",
-   "s": "Bundesweit gibt es wohl vorerst kein Böllerverbot zu Silvester. Unter anderem die Bundesärztekammer fordert deswegen, dass Bundesländer eigene Verbote erlassen können sollen. Dafür bräuchte es eine Änderung im Sprengstoffrecht.",
-   "u": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-27T11:02:27+00:00"
-  },
-  {
-   "t": "AfD-Verbotsverfahren im Bundestag: Grüne bereiten Abstimmung zu AfD-Prüfung vor",
-   "s": "Weil es mit dem AfD-Verbot nicht vorangeht, wollen die Grünen im Bundestag ein Gruppenverfahren einleiten. Dabei setzen sie auf Stimmen aus der Union.",
-   "u": "https://taz.de/AfD-Verbotsverfahren-im-Bundestag/!6241019/",
-   "q": "taz",
-   "d": "2026-12-27T10:47:00+00:00"
-  },
-  {
-   "t": "El Niño in Südamerika: Tote in Bolivien, Evakuierungen in Paraguay",
-   "s": "Durch eine Hitzewelle in Bolivien sind 13 Menschen gestorben. Paraguay evakuiert eine Stadt aufgrund des stark steigenden Wasserstandes eines Flusses.",
-   "u": "https://taz.de/El-Nino-in-Suedamerika/!6240985/",
-   "q": "taz",
-   "d": "2026-12-27T09:33:00+00:00"
-  },
-  {
-   "t": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
-   "s": "Gesundheitsminister Linnemann will, dass Kassenpatienten schneller an Facharzttermine kommen - in dringenden Fällen innerhalb von sieben Werktagen. Dem Spitzenverband der gesetzlichen Krankenkassen reicht das nicht: Er macht neue Vorschläge.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-27T09:13:39+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Nahost-Krieg +++: Hisbollah-Miliz bestätigt Tod von Kommandeur",
-   "s": "Die Hisbollah hat den Tod ihres Generalstabschefs durch einen Luftangriff bestätigt. Bei einer Demo in Tel Aviv kam es am Samstag zu Ausschreitungen.",
-   "u": "https://taz.de/-Nachrichten-im-Nahost-Krieg-/!6240970/",
-   "q": "taz",
-   "d": "2026-12-27T08:06:00+00:00"
-  },
-  {
-   "t": "Lage in Kuba: Regierung schließt Kapitulation vor den USA aus",
-   "s": "Havanna spricht von der Gefahr eines US-Angriffs. Ein US-Kriegsschiff vor der Küste und Tankflugzeuge in Florida haben die Spekulationen geschürt.",
-   "u": "https://taz.de/Lage-in-Kuba/!6240973/",
-   "q": "taz",
-   "d": "2026-12-27T08:04:00+00:00"
   }
  ]
 }

@@ -1,7 +1,21 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-28T01:06:43+00:00",
+ "updated": "2026-12-28T11:32:54+00:00",
  "items": [
+  {
+   "t": "+++ Nachrichten im Ukraine-Krieg +++: Tote bei russischen Angriffen auf Saporischschja und Kyjiw",
+   "s": "Russische Angriffe töten nach Ende der Feuerpause mindestens 7 Menschen in der Ukraine. Russland lehnt einen ausgedehnten Waffenstillstand weiter ab.",
+   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6241162/",
+   "q": "taz",
+   "d": "2026-12-28T08:48:00+00:00"
+  },
+  {
+   "t": "Präsidentenwahl in Serbien: Kandidat der Studentenbewegung gewinnt die Wahl",
+   "s": "Die Prognose ist klar: Der Chemieprofessor Radomir Saičić gewinnt die Präsidentenwahl. Doch der Machtwechsel in Serbien ist noch nicht abgeschlossen.",
+   "u": "https://taz.de/Praesidentenwahl-in-Serbien/!6241154/",
+   "q": "taz",
+   "d": "2026-12-28T07:15:00+00:00"
+  },
   {
    "t": "Russische Rakete über Finnland: Putin testet Europas Grenzen",
    "s": "Nein, Russlands Raketen und Drohnen fliegen nicht aus Versehen nach Finnland und Osteuropa. Die Ausweitung des russischen Ukrainekrieges ist im Gange.",
@@ -11,7 +25,7 @@
   },
   {
    "t": "Russischer Marschflügkörper in Finnland: Provokation oder Versehen?",
-   "s": "Vor Heiligabend schossen finnische Kampfjets über ihrem Land russische Marschflugkörper ab. Das Motiv der Eindringlinge spricht man in Helsinki lieber nicht aus.",
+   "s": "Vor Heiligabend schossen finnische Kampfjets über ihrem Land einen russischen Marschflugkörper ab. Das Motiv der Eindringlinge spricht man in Helsinki lieber nicht aus.",
    "u": "https://taz.de/Russischer-Marschfluegkoerper-in-Finnland/!6241042/",
    "q": "taz",
    "d": "2026-12-27T16:50:00+00:00"
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Sabotage-bei-Ruestungsfirmen/!6240629/",
    "q": "taz",
    "d": "2026-12-22T17:13:00+00:00"
-  },
-  {
-   "t": "Rechtsradikale in Österreich: Jubel für die AfD, Geld für AUF1",
-   "s": "Ein Bericht zeigt Kontakte der FPÖ zu Identitären, Burschenschaften und rechtsextremen Medien. Viele davon führen nach Deutschland, vor allem zur AfD.",
-   "u": "https://taz.de/Rechtsradikale-in-Oesterreich/!6240626/",
-   "q": "taz",
-   "d": "2026-12-22T17:01:00+00:00"
-  },
-  {
-   "t": "Weihnachtskonzerte in der Ukraine: Mit dem Glockenlied gegen den Krieg",
-   "s": "Schauspieler auf der Straße, Weihnachtslieder in der U-Bahn: Im fünften Kriegswinter halten sich die Menschen in Kyjiw an ihrem kulturellen Erbe fest.",
-   "u": "https://taz.de/Weihnachtskonzerte-in-der-Ukraine/!6240622/",
-   "q": "taz",
-   "d": "2026-12-22T14:46:00+00:00"
   }
  ]
 }

@@ -1,7 +1,14 @@
 {
  "name": "Kultur",
- "updated": "2026-12-28T01:06:44+00:00",
+ "updated": "2026-12-28T11:32:55+00:00",
  "items": [
+  {
+   "t": "+++ US-Angriff auf Kuba +++: Kuba verurteilt US-Luftangriffe",
+   "s": "Weltweit werden die US-Militärschläge gegen Kuba als Aggression kritisiert. US-Präsident Donald Trump: Entscheidung zum Angriff war „einfach“.",
+   "u": "https://taz.de/-US-Angriff-auf-Kuba-/!6241155/",
+   "q": "taz",
+   "d": "2026-12-28T07:33:00+00:00"
+  },
   {
    "t": "Neuer US-Kongress: Zeit für Selbstinszenierung",
    "s": "Ab dem 3. Januar kontrollieren die Demokraten beide Häuser des Kongresses. Trump hat gedroht, dann zu „Mister Veto“ zu werden.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Epstein-Akten/!6239288/",
    "q": "taz",
    "d": "2026-12-17T07:03:00+00:00"
-  },
-  {
-   "t": "Eskalation nach Abschiebe-Razzia: US-Grenzbeamter wegen tödlichen Schüssen angeklagt",
-   "s": "Ein Mitarbeiter der U.S. Border Patrol wird wegen Totschlags angeklagt. Er hatte bei einer Abschiebe-Razzia einen Krankenpfleger erschossen.",
-   "u": "https://taz.de/Eskalation-nach-Abschiebe-Razzia/!6238940/",
-   "q": "taz",
-   "d": "2026-12-16T07:20:00+00:00"
   }
  ]
 }
