@@ -1,7 +1,14 @@
 {
  "name": "Kultur",
- "updated": "2026-12-29T00:12:17+00:00",
+ "updated": "2026-12-29T10:59:44+00:00",
  "items": [
+  {
+   "t": "+++ US-Angriff auf Kuba +++: UN-Sicherheitsrat setzt Sondersitzung zu Kuba an",
+   "s": "Nach dem US-Militärschlag gegen Kuba fordern China, Russland und Kuba eine Sondersitzung des UN-Sicherheitsrates. Demokraten erhöhen Druck auf Trump.",
+   "u": "https://taz.de/-US-Angriff-auf-Kuba-/!6241635/",
+   "q": "taz",
+   "d": "2026-12-29T08:10:00+00:00"
+  },
   {
    "t": "US-Angriff auf Kuba: Abwarten in Ungewissheit",
    "s": "Während die kubanische Regierung zwar wortgewaltig auf den US-Angriff reagiert, tut sie erstaunlich wenig. Die Zivilgesellschaft hofft auf eine Wende.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/US-Regierung-ebnet-Weg-fuer-Abschiebung-von-Somaliern-ohne-dauerhaften-Aufenthalt/!6239949/",
    "q": "taz",
    "d": "2026-12-19T08:17:00+00:00"
-  },
-  {
-   "t": "Mord an US-Versicherungschef: Ein Held, der keiner ist",
-   "s": "Luigi Mangione ist zu einer langen Haftstrafe verurteilt worden. Seine Tat löste in den USA eine Debatte über das Gesundheitssystem aus.",
-   "u": "https://taz.de/Mord-an-US-Versicherungschef/!6239782/",
-   "q": "taz",
-   "d": "2026-12-19T07:42:00+00:00"
   }
  ]
 }

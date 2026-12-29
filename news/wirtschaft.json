@@ -1,27 +1,48 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-29T00:12:15+00:00",
+ "updated": "2026-12-29T10:59:42+00:00",
  "items": [
+  {
+   "t": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
+   "s": "Ab Januar fördert der Staat Wertpapiersparpläne als weitere Säule der Altersvorsorge. Das Aktiensparen soll die Riester-Rente ersetzen. Für wen ist das interessant - und was ist zu beachten? Von Bianca von der Au.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-29T09:33:37+00:00"
+  },
+  {
+   "t": "Arbeitsminister Schweitzer hält an abschlagsfreier Frührente fest",
+   "s": "\"Die CDU wollte es auch\": Arbeitsminister Schweitzer will größtenteils an der abschlagsfreien Frührente festhalten. Gegenüber der Union zeigte sich der SPD-Politiker zwar kompromissbereit - auf Basis seines Gesetzentwurfs.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-29T09:20:23+00:00"
+  },
+  {
+   "t": "Marktbericht: Deutsche Aktien trotzen den Unsicherheiten",
+   "s": "Der Angriff der USA auf Kuba hat der Jahresendrally an den Börsen einen Dämpfer verpasst. Trotzdem setzen sich in Frankfurt die Kursgewinne fort.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-29T09:16:03+00:00"
+  },
+  {
+   "t": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
+   "s": "Singapur hat als erstes Land weltweit Anklage gegen Megaspeed erhoben. Dem Unternehmen mit Sitz in Singapur wird vorgeworfen, beim Schmuggel von hochmodernen Nvidia-Chips nach China geholfen zu haben. Von J. Johnston.",
+   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-29T09:04:04+00:00"
+  },
+  {
+   "t": "Verkauf von Feuerwerk für Silvester in Deutschland gestartet",
+   "s": "Schon in der Nacht bildeten sich Schlangen: In Deutschland hat der Verkauf von Feuerwerk begonnen. Während sich Fans von Pyrotechnik für Silvester eindecken, bleiben Forderungen nach einem Böllerverbot aktuell.",
+   "u": "https://www.tagesschau.de/inland/gesellschaft/verkauf-start-feuerwerk-silvester-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-29T06:31:28+00:00"
+  },
   {
    "t": "Wirtschaft vor acht vom 28.12.2026",
    "s": "Wirtschaft vor acht vom 28.12.2026",
    "u": "https://www.tagesschau.de/video/video-1707918.html",
    "q": "Tagesschau",
    "d": "2026-12-28T18:56:52+00:00"
-  },
-  {
-   "t": "Marktbericht: DAX setzt Rally trotz US-Angriffs auf Kuba fort",
-   "s": "Der US-Angriff auf Kuba und neue Spannungen im Chipstreit mit China sorgen für Unsicherheit an den Börsen. Der DAX zeigte sich dennoch robust. Er stieg auf den höchsten Wert seit Mitte November.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T17:15:45+00:00"
-  },
-  {
-   "t": "Flugbegleitende lehnen bisherigen Lufthansa-Tarifkompromiss ab",
-   "s": "Die Tarifeinigung zwischen Lufthansa und der Kabinengewerkschaft UFO ist gescheitert. Nur gut ein Drittel der Mitglieder stimmte dem Paket zu. Nun drohen neue Verhandlungen - und möglicherweise weitere Auseinandersetzungen.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T14:28:32+00:00"
   },
   {
    "t": "Deutschland schafft etwas Wachstum - und wo bleibt die Aufbruchsstimmung?",
@@ -31,11 +52,11 @@
    "d": "2026-12-28T14:13:30+00:00"
   },
   {
-   "t": "Was der US-Angriff auf Kuba für die Finanzmärkte bedeutet",
-   "s": "Der US-Angriff auf Kuba verschärft die geopolitische Lage. Während der DAX recht robust bleibt, geraten Kryptowährungen unter Druck. Was bedeutet die Eskalation für die Finanzmärkte? Von Michelle Goddemeier.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
+   "t": "Was ist beim Böllern erlaubt - und was nicht?",
+   "s": "Privates Feuerwerk steht zunehmend in der Kritik, ist aber weiterhin erlaubt. Wer an Silvester zünden darf, wo es verboten ist, und was passiert, wenn etwas schiefgeht: ein Überblick. Von Nikolai Vack.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-28T12:23:34+00:00"
+   "d": "2026-12-28T11:46:10+00:00"
   },
   {
    "t": "BA-Chefin Nahles: Arbeitsmarkt bleibt 2027 angespannt",
@@ -50,27 +71,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/konjunktur/iw-verbandsumfrage-100.html",
    "q": "Tagesschau",
    "d": "2026-12-28T09:01:33+00:00"
-  },
-  {
-   "t": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
-   "s": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T07:54:52+00:00"
-  },
-  {
-   "t": "Krankenhausreform aus Sicht der Kassen wirkungslos",
-   "s": "Seit Jahren wird an einer Reform für die Krankenhäuser gearbeitet. Sie soll die Versorgung dort besser und effizienter machen. Aber das verheerende Urteil der Krankenkassen lautet: \"Es ändert sich genau: nichts.\"",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/krankenkassen-kritik-krankenhaus-reform-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T07:04:18+00:00"
-  },
-  {
-   "t": "Bahn rechnet mit zwei Jahren \"Geduldsprobe\" wegen Baustellen",
-   "s": "Durchhalten, weil es besser werden soll: Auch in den kommenden Jahren wird auf wichtigen Bahnstrecken gebaut. Für Fahrgäste heißt das häufig: längere Fahrtzeiten. InfraGO-Chef Nagl lobt aber auch den bisherigen Fortschritt.",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/deutsche-bahn-baustellen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T06:46:58+00:00"
   },
   {
    "t": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",

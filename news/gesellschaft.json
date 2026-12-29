@@ -1,7 +1,14 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-29T00:12:17+00:00",
+ "updated": "2026-12-29T10:59:44+00:00",
  "items": [
+  {
+   "t": "+++ Nachrichten im Ukraine-Krieg +++: Weiterer Austausch von Kriegsgefangenen noch diese Woche",
+   "s": "Laut einem russischen Abgeordneten sollen jetzt 1.400 Gefangene freikommen. Putin entschuldigt sich für Luftraumverletzung bei Finnland.",
+   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6241636/",
+   "q": "taz",
+   "d": "2026-12-29T08:36:00+00:00"
+  },
   {
    "t": "Slowakische-russische Beziehungen: Fico sucht Rückhalt im Kreml",
    "s": "Der slowakische Regierungschef Robert Fico macht Russlands Präsident Wladimir Putin seine Aufwartung. Das hat vor allem auch innenpolitische Gründe.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Sprengstofffabrik-in-Serbien/!6240867/",
    "q": "taz",
    "d": "2026-12-23T11:50:00+00:00"
-  },
-  {
-   "t": "Serbien nach der Wahl: Studenten benennen Ex-Banker als Regierungschef",
-   "s": "Dejan Šoškić trat einst aus Protest gegen Eingriffe in die Notenbank zurück. Nun soll der Ex-Gouverneur die neue Regierung führen.",
-   "u": "https://taz.de/Serbien/!6240841/",
-   "q": "taz",
-   "d": "2026-12-23T10:33:00+00:00"
   }
  ]
 }

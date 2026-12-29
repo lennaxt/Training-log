@@ -1,7 +1,42 @@
 {
  "name": "Ausland",
- "updated": "2026-12-29T00:12:13+00:00",
+ "updated": "2026-12-29T10:59:41+00:00",
  "items": [
+  {
+   "t": "In welchen Ländern privates Böllern an Silvester verboten ist",
+   "s": "Zuverlässig wie der Jahreswechsel kommt in Deutschland die Debatte über ein Böllerverbot in der Silvesternacht. Polizei, Ärzte und Rettungsdienste sind dafür - bislang ohne Erfolg. Wie sieht es in anderen Ländern aus? Ein Überblick.",
+   "u": "https://www.tagesschau.de/ausland/europa/silvester-boellerverbote-international-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-29T06:36:44+00:00"
+  },
+  {
+   "t": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
+   "s": "Die Trump-Regierung rechtfertigt die Angriffe auf Kuba mit einer unmittelbaren Bedrohung der USA. Doch Experten können keine Gefahr erkennen, die von dem Inselstaat ausgeht. Auch die Demokraten hegen starke Zweifel. Von Samuel Jackisch.",
+   "u": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-29T06:23:56+00:00"
+  },
+  {
+   "t": "Jedes zwölfte Kind benötigt laut UNICEF humanitäre Hilfe",
+   "s": "Mehr als 200 Millionen Kinder und Jugendliche werden laut UNICEF-Schätzungen im kommenden Jahr auf humanitäre Hilfe angewiesen sein. Besonders in Konfliktgebieten sei die Lage dramatisch. Gleichzeitig werden Hilfsmittel gekürzt.",
+   "u": "https://www.tagesschau.de/ausland/unicef-kinder-humanitaere-hilfe-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-29T03:12:51+00:00"
+  },
+  {
+   "t": "Kein leichtes Jahr für die britische Königsfamilie",
+   "s": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Röhling.",
+   "u": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-29T01:52:48+00:00"
+  },
+  {
+   "t": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus",
+   "s": "In Havanna haben Tausende Menschen gegen die Angriffe der USA demonstriert. In einer kämpferischen Rede wies der kubanische Präsident Vorwürfe zurück, sein Land bedrohe die USA. Gesprächen mit Washington erteilte er eine Absage.",
+   "u": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-29T01:33:06+00:00"
+  },
   {
    "t": "FAQ: Wieso Trump gerade jetzt Kuba angreift",
    "s": "Seit Wochen wurde spekuliert. In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel?",
@@ -36,13 +71,6 @@
    "u": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html",
    "q": "Tagesschau",
    "d": "2026-12-28T16:06:19+00:00"
-  },
-  {
-   "t": "Slowakischer Regierungschef Fico trifft Putin in Moskau",
-   "s": "Der slowakische Regierungschef Fico gilt derzeit als russlandfreundlichster Regierungschef in der EU. Nun hat er erneut Kremlchef Putin getroffen. Dabei warb er für engere Beziehungen mit der EU - und kritisierte die Sanktionen.",
-   "u": "https://www.tagesschau.de/ausland/asien/russland-putin-fico-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T14:16:50+00:00"
   },
   {
    "t": "Angriffe der USA: Was Trump von Kuba verlangt",
@@ -129,13 +157,6 @@
    "d": "2026-12-27T18:56:23+00:00"
   },
   {
-   "t": "Astronauten beginnen weiteren Außeneinsatz an der ISS",
-   "s": "Ein erster Anlauf war an Heiligabend trotz mehrerer Stunden Arbeit gescheitert - jetzt haben Astronauten der Internationalen Raumstation einen neuen Versuch gestartet, ein defektes Kühlsystem zu reparieren.",
-   "u": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-27T16:10:27+00:00"
-  },
-  {
    "t": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
    "s": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
    "u": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
@@ -143,32 +164,11 @@
    "d": "2026-12-27T10:11:58+00:00"
   },
   {
-   "t": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
-   "s": "Tankflugzeuge, ein Kriegsschiff und Drohungen - die US-Regierung erhöht den Druck auf Kuba. Planen die USA einen Angriff? Von den US-Demokraten kommen warnende Worte in Richtung des US-Präsidenten. Kubas Regierung gibt sich entschlossen.",
-   "u": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-27T09:38:33+00:00"
-  },
-  {
    "t": "Erneut Proteste gegen Regierung in Israel",
    "s": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
    "u": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
    "q": "Tagesschau",
    "d": "2026-12-27T09:37:45+00:00"
-  },
-  {
-   "t": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
-   "s": "Nach dem Wahlsieg der Studentischen Liste stehen die Zeichen in Serbien auf Reform. Heute wählt das Land nun den Vucic-Nachfolger. Auch hier ist der Kandidat der Studentischen Liste klarer Favorit. Von Oliver Soos.",
-   "u": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-27T04:03:54+00:00"
-  },
-  {
-   "t": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
-   "s": "In Nigeria leiden viele Menschen Hunger. Die Verzweiflung ist groß: Zu Weihnachten endet das Gedränge bei Lebensmittelausgaben immer wieder tödlich. In diesem Jahr sterben insgesamt etwa 40 Menschen.",
-   "u": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
-   "q": "Tagesschau",
-   "d": "2026-12-26T19:45:20+00:00"
   }
  ]
 }
