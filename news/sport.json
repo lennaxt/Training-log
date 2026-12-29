@@ -1,7 +1,14 @@
 {
  "name": "Sport",
- "updated": "2026-12-29T10:59:45+00:00",
+ "updated": "2026-12-29T21:50:33+00:00",
  "items": [
+  {
+   "t": "Taiwan, die USA und China: Lässt Trump gerade Taiwan fallen?",
+   "s": "Die Regierung in Taipeh weist Äußerungen von US-Präsident Trump zu Taiwan als Teil Chinas zurück. Diese seien nicht hilfreich und überdies falsch.",
+   "u": "https://taz.de/Taiwan-die-USA-und-China/!6241736/",
+   "q": "taz",
+   "d": "2026-12-29T16:09:00+00:00"
+  },
   {
    "t": "Rückkehr nach Bangladesch vereiteilt: Scheikh Hasina muss draußen bleiben",
    "s": "Die frühere langjährige Regierungschefin will trotz ihres Todesurteils nach Bangladesch zurückkehren. Die Regierung lässt sie aber nicht einreisen.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Autokraten-unter-sich/!6234852/",
    "q": "taz",
    "d": "2026-12-01T15:45:00+00:00"
-  },
-  {
-   "t": "Frauen in Afghanistan: Krankenakten ohne Frauennamen?",
-   "s": "Die massive Unterdrückung der Rechte von Frauen unter dem Taliban-Regime ist leider bittere Realität. Trotzdem sollten Berichte überprüft werden.",
-   "u": "https://taz.de/Frauen-in-Afghanistan/!6234508/",
-   "q": "taz",
-   "d": "2026-11-30T18:49:00+00:00"
   }
  ]
 }

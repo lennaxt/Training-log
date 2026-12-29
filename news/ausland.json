@@ -1,13 +1,41 @@
 {
  "name": "Ausland",
- "updated": "2026-12-29T10:59:41+00:00",
+ "updated": "2026-12-29T21:50:29+00:00",
  "items": [
   {
-   "t": "In welchen Ländern privates Böllern an Silvester verboten ist",
-   "s": "Zuverlässig wie der Jahreswechsel kommt in Deutschland die Debatte über ein Böllerverbot in der Silvesternacht. Polizei, Ärzte und Rettungsdienste sind dafür - bislang ohne Erfolg. Wie sieht es in anderen Ländern aus? Ein Überblick.",
-   "u": "https://www.tagesschau.de/ausland/europa/silvester-boellerverbote-international-100.html",
+   "t": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+   "s": "Kurz vor Weihnachten war an der internationalen Raumstation ISS einer der beiden Kühlkreisläufe ausgefallen. Zur Reparatur mussten sich zwei Astronauten dreimal nach draußen wagen. Jetzt ist der Schaden behoben.",
+   "u": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
    "q": "Tagesschau",
-   "d": "2026-12-29T06:36:44+00:00"
+   "d": "2026-12-29T20:35:10+00:00"
+  },
+  {
+   "t": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
+   "s": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
+   "u": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
+   "q": "Tagesschau",
+   "d": "2026-12-29T20:24:21+00:00"
+  },
+  {
+   "t": "Spaniens König beauftragt Chef der konservativen Volkspartei mit Regierungsbildung",
+   "s": "In Spanien steht ein Machtwechsel bevor: König Felipe VI. hat den Konservativen Feijóo mit der Bildung einer Regierung beauftragt. Offen ist, ob die rechtsnationale Partei Vox ihn nur unterstützt oder sogar mitregiert.",
+   "u": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-29T15:38:52+00:00"
+  },
+  {
+   "t": "Auch London distanziert sich von US-Angriffen auf Kuba",
+   "s": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
+   "u": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
+   "q": "Tagesschau",
+   "d": "2026-12-29T14:47:17+00:00"
+  },
+  {
+   "t": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
+   "s": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Jeweils 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
+   "u": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
+   "q": "Tagesschau",
+   "d": "2026-12-29T11:59:20+00:00"
   },
   {
    "t": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
@@ -87,13 +115,6 @@
    "d": "2026-12-28T11:53:56+00:00"
   },
   {
-   "t": "US-Militär hat Ziele in Kuba angegriffen - Militärische Anlagen getroffen",
-   "s": "Seit Tagen verdichteten sich die Zeichen: Nun haben die USA Kuba angegriffen. Im Hafen von Havanna seien militärische Anlagen getroffen worden. Die kubanische Regierung wirft den USA einen Bruch des Völkerrechts vor.",
-   "u": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T11:22:49+00:00"
-  },
-  {
    "t": "Fragen und Antworten zur Lage in Kuba",
    "s": "Eine massive Wirtschaftskrise, Versorgungs- und Energieprobleme sowie der Verlust von wichtigen Verbündeten - auch vor dem US-Angriff befand sich Kuba in einer äußerst schwierigen Lange. Die wichtigsten Fragen und Antworten.",
    "u": "https://www.tagesschau.de/ausland/amerika/hintergrund-kuba-100.html",
@@ -115,13 +136,6 @@
    "d": "2026-12-28T09:14:03+00:00"
   },
   {
-   "t": "US-Chipexporte: Trump unterschreibt nicht - will aber kein Veto",
-   "s": "Der US-Kongress will den Export von KI-Chips nach China strenger kontrollieren - und hat dafür ein Gesetz verabschiedet. Präsident Trump kündigte nun an, nicht zu unterzeichnen. Stoppen will er es aber auch nicht.",
-   "u": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T04:44:17+00:00"
-  },
-  {
    "t": "Kandidat der Studentenliste Saicic gewinnt Präsidentenwahl in Serbien",
    "s": "Im Oktober hatte die Studentenliste schon die Parlamentswahl gewonnen, nun siegte ihr Kandidat Saicic bei der Präsidentenwahl. Nach Jahren unter Machthaber Vucic hoffen viele Serben auf einen Neuanfang. Von Verena Fücker.",
    "u": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
@@ -134,13 +148,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
    "q": "Tagesschau",
    "d": "2026-12-27T23:36:34+00:00"
-  },
-  {
-   "t": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
-   "s": "Seit Monaten erhöht die Trump-Regierung den Druck auf die kubanische Führung. Nun haben die USA ihre militärische Präsenz in der Region offenbar weiter verstärkt. Was deutet auf einen Militäreinsatz hin? Was spricht dagegen?",
-   "u": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-27T20:12:12+00:00"
   },
   {
    "t": "Erneut Tote bei russischen Angriffen in der Ukraine",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
    "q": "Tagesschau",
    "d": "2026-12-27T10:11:58+00:00"
-  },
-  {
-   "t": "Erneut Proteste gegen Regierung in Israel",
-   "s": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
-   "u": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
-   "q": "Tagesschau",
-   "d": "2026-12-27T09:37:45+00:00"
   }
  ]
 }

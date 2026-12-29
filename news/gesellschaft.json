@@ -1,7 +1,21 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-29T10:59:44+00:00",
+ "updated": "2026-12-29T21:50:32+00:00",
  "items": [
+  {
+   "t": "US-Angriff auf Kuba: Europas Fast-Schweigen",
+   "s": "Während Frankreichs Präsident Macron den US-Angriff auf Kuba scharf verurteilt, übt sich die EU in Zurückhaltung. Das liegt auch an der Ukraine.",
+   "u": "https://taz.de/US-Angriff-auf-Kuba/!6241714/",
+   "q": "taz",
+   "d": "2026-12-29T16:00:00+00:00"
+  },
+  {
+   "t": "Russland sperrt Umweltschützer ein: Ukrainischer Meeresforscher zu 14 Jahren Haft verurteilt",
+   "s": "Leonid Pschenitschnow erforschte mehr als vier Jahrzehnte lang die Antarktis. Nun wurde er auf der Krim wegen angeblichen Hochverrats verurteilt.",
+   "u": "https://taz.de/Russland-sperrt-Umweltschuetzer-ein/!6241669/",
+   "q": "taz",
+   "d": "2026-12-29T13:13:00+00:00"
+  },
   {
    "t": "+++ Nachrichten im Ukraine-Krieg +++: Weiterer Austausch von Kriegsgefangenen noch diese Woche",
    "s": "Laut einem russischen Abgeordneten sollen jetzt 1.400 Gefangene freikommen. Putin entschuldigt sich für Luftraumverletzung bei Finnland.",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Regierungsbildung-in-Spanien/!6240890/",
    "q": "taz",
    "d": "2026-12-23T15:19:00+00:00"
-  },
-  {
-   "t": "Demograf über Geburtenrate in Russland: „Das größte Problem ist die Sterblichkeit der Männer“",
-   "s": "Russland befindet sich in einer demografischen Krise, sagt der Demograf Aby Schukjurow. Der Mangel an Männern, die in der Ukraine gestorben sind, sei gravierend.",
-   "u": "https://taz.de/Demograf-ueber-Geburtenrate-in-Russland/!6240681/",
-   "q": "taz",
-   "d": "2026-12-23T11:57:00+00:00"
-  },
-  {
-   "t": "Sprengstofffabrik in Serbien: Drohnen aus Moskau verursachten offenbar Explosion",
-   "s": "Bei der Explosion in Serbien starben 20 Menschen. Laut der „New York Times“ gibt es Hinweise auf eine Beteiligung des russischen Militärgeheimdienstes.",
-   "u": "https://taz.de/Sprengstofffabrik-in-Serbien/!6240867/",
-   "q": "taz",
-   "d": "2026-12-23T11:50:00+00:00"
   }
  ]
 }

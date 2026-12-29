@@ -1,10 +1,31 @@
 {
  "name": "Kultur",
- "updated": "2026-12-29T10:59:44+00:00",
+ "updated": "2026-12-29T21:50:33+00:00",
  "items": [
   {
-   "t": "+++ US-Angriff auf Kuba +++: UN-Sicherheitsrat setzt Sondersitzung zu Kuba an",
-   "s": "Nach dem US-Militärschlag gegen Kuba fordern China, Russland und Kuba eine Sondersitzung des UN-Sicherheitsrates. Demokraten erhöhen Druck auf Trump.",
+   "t": "Proteste in New York gegen US-Angriff: Auf einen Kaffee mit dem Anti-Trump",
+   "s": "Kaum jemand in New York befürwortet den US-Angriff auf Kuba. Selbst UN-Generalsekretär Guterres stimmte sich vorab mit Bürgermeister Zohran Mamdani ab.",
+   "u": "https://taz.de/Proteste-in-New-York-gegen-US-Angriff/!6241705/",
+   "q": "taz",
+   "d": "2026-12-29T16:32:00+00:00"
+  },
+  {
+   "t": "Nach dem US-Angriff auf Kuba: Demokraten kündigen Widerstand an",
+   "s": "Während kaum jemand Trumps Begründung zum Angriff auf Kuba glaubt, äußern Demokraten deutliche Kritik. Eine Anti-Kriegs-Resolution soll Trump aufhalten.",
+   "u": "https://taz.de/Nach-dem-US-Angriff-auf-Kuba/!6241713/",
+   "q": "taz",
+   "d": "2026-12-29T16:01:00+00:00"
+  },
+  {
+   "t": "US-Angriff auf Kuba: Repression gegen Zivilgesellschaft",
+   "s": "Nach dem Angriff der USA auf Kuba will die Regierung in Havanna alle auf ihrer Seite wissen. Oppositionelle und Ak­ti­vis­t*in­nen werden eingeschüchtert.",
+   "u": "https://taz.de/US-Angriff-auf-Kuba/!6241712/",
+   "q": "taz",
+   "d": "2026-12-29T15:24:00+00:00"
+  },
+  {
+   "t": "+++ US-Angriff auf Kuba +++: Großbritannien geht auf Distanz zu Trump",
+   "s": "Nach dem US-Militärschlag setzt der UN-Sicherheitsrat eine Sondersitzung zu Kuba an, auch aus London kommt Kritik an Trump. Grüne fordern Erklärung von Merz.",
    "u": "https://taz.de/-US-Angriff-auf-Kuba-/!6241635/",
    "q": "taz",
    "d": "2026-12-29T08:10:00+00:00"
@@ -148,27 +169,6 @@
    "u": "https://taz.de/Neuer-UN-Generalsekretaer/!6240207/",
    "q": "taz",
    "d": "2026-12-21T08:05:00+00:00"
-  },
-  {
-   "t": "US-Senat blockiert: Trumps Verteidigungshaushalt geht nicht durch",
-   "s": "Der US-Präsident wollte Militärausgaben in Höhe von 1,15 Billionen US-Dollar. Im Kongress scheiterte das an Demokraten und auch eigenen Abgeordneten.",
-   "u": "https://taz.de/US-Senat-blockiert/!6240056/",
-   "q": "taz",
-   "d": "2026-12-20T10:48:00+00:00"
-  },
-  {
-   "t": "Stadtgespräch aus Havanna: Außen Spekulationen, innen ein Haufen Alltagsprobleme",
-   "s": "Die Welt spekuliert über eine drohende US-Invasion in Kuba. Im Land will man sich die Weihnachtsfreude nicht nehmen lassen.",
-   "u": "https://taz.de/Greift-Trump-Kuba-an-Wie-sich-diese-Spekulation-auf-den-Alltag-in-Havanna-auswirkt/!6236330/",
-   "q": "taz",
-   "d": "2026-12-19T12:34:00+00:00"
-  },
-  {
-   "t": "Somalier in den USA: US-Regierung ebnet Weg für Abschiebungen",
-   "s": "Laut Außenministerium ist Somalia eine „terroristische Bedrohung“ für die USA. Damit verschärft die Trump-Regierung den Kurs gegen das ostafrikanische Land.",
-   "u": "https://taz.de/US-Regierung-ebnet-Weg-fuer-Abschiebung-von-Somaliern-ohne-dauerhaften-Aufenthalt/!6239949/",
-   "q": "taz",
-   "d": "2026-12-19T08:17:00+00:00"
   }
  ]
 }

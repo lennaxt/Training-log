@@ -1,13 +1,41 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-29T10:59:42+00:00",
+ "updated": "2026-12-29T21:50:30+00:00",
  "items": [
+  {
+   "t": "Altersarmut trotz Arbeit: Was läuft bei der Rente falsch?",
+   "s": "Mehr als 773.000 Seniorinnen und Senioren in Deutschland sind auf Sozialhilfe angewiesen - ein Höchststand bei der Altersarmut. Dabei ginge es auch anders. Von Christiane Cichy.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-29T18:25:24+00:00"
+  },
+  {
+   "t": "Marktbericht: Jahresendrally im DAX geht langsamer weiter",
+   "s": "Nach sechs Gewinntagen in Folge hat der DAX erneut zugelegt. Die Aufwärtsbewegung fiel am vorletzten Handelstag des Jahres allerdings verhaltener aus. In den USA warten Anleger auf Impulse der Notenbank Fed.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-29T17:43:26+00:00"
+  },
+  {
+   "t": "Insolvenzverfahren für Warenhauskette Galeria beginnt am 1. Januar",
+   "s": "Ursprünglich wollte der Insolvenzverwalter noch vor Weihnachten Klarheit über die Zukunft der Galeria-Standorte. Nun soll der Januar die Entscheidung bringen. Erste Übernahmeangebote von Investoren werden geprüft.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html",
+   "q": "Tagesschau",
+   "d": "2026-12-29T15:01:11+00:00"
+  },
+  {
+   "t": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
+   "s": "Apple, Alphabet, Microsoft und Co. dominieren die Börsen. Neun der zehn wertvollsten Unternehmen der Welt kommen aus den USA. Europas Konzerne verlieren dagegen an Wert. Auch Deutschland fällt zurück.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-29T12:22:59+00:00"
+  },
   {
    "t": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
    "s": "Ab Januar fördert der Staat Wertpapiersparpläne als weitere Säule der Altersvorsorge. Das Aktiensparen soll die Riester-Rente ersetzen. Für wen ist das interessant - und was ist zu beachten? Von Bianca von der Au.",
    "u": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html",
    "q": "Tagesschau",
-   "d": "2026-12-29T09:33:37+00:00"
+   "d": "2026-12-29T11:47:28+00:00"
   },
   {
    "t": "Arbeitsminister Schweitzer hält an abschlagsfreier Frührente fest",
@@ -15,13 +43,6 @@
    "u": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html",
    "q": "Tagesschau",
    "d": "2026-12-29T09:20:23+00:00"
-  },
-  {
-   "t": "Marktbericht: Deutsche Aktien trotzen den Unsicherheiten",
-   "s": "Der Angriff der USA auf Kuba hat der Jahresendrally an den Börsen einen Dämpfer verpasst. Trotzdem setzen sich in Frankfurt die Kursgewinne fort.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-29T09:16:03+00:00"
   },
   {
    "t": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
@@ -148,27 +169,6 @@
    "u": "https://www.deutschlandfunk.de/kommunen-steuern-finanzkrise-schulden-haushaltssperre-konnexitaetsprinzip-100.html",
    "q": "Deutschlandfunk",
    "d": "2026-12-15T13:46:00+00:00"
-  },
-  {
-   "t": "Kommentar zur Mietrechtskommission: Ein guter Kompromiss",
-   "s": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Allein, dass sich die Mieter, Vermieter und Fachleute in der Kommission einigen konnten, ist bei dem existenziellen Thema ein Erfolg. Der Kompromiss sollte nun nicht zerredet werden.Ein Kommentar von Gudula Geuther",
-   "u": "https://www.deutschlandfunk.de/kommentar-mietrechtskommission-mietpreisbremse-wucher-mieten-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-15T13:17:00+00:00"
-  },
-  {
-   "t": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
-   "s": "Basstölpel statt Beethoven: Die Europäische Zentralbank hat die Motivserie bekannt gegeben, die bald die Euro-Banknoten zieren soll. Zuvor hatten fast zehn Millionen Menschen über die neuen Geldscheine abgestimmt.",
-   "u": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T19:15:41+00:00"
-  },
-  {
-   "t": "Bilderstrecke: Die neuen Euro-Geldscheine mit Vögeln im Überblick",
-   "s": "Im Wettbewerb um das Design der dritten Euro-Banknotenserie hat sich der Entwurf des deutschen Ateliers Goppel-Toperngpong zum Thema \"Flüsse und Vögel\" durchgesetzt. Die neuen Scheine im Überblick.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-14T19:15:41+00:00"
   }
  ]
 }
