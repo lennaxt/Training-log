@@ -1,7 +1,133 @@
 {
  "name": "Inland",
- "updated": "2026-12-28T11:32:49+00:00",
+ "updated": "2026-12-29T00:12:13+00:00",
  "items": [
+  {
+   "t": "US-Angriff auf Kuba: Abwarten in Ungewissheit",
+   "s": "Während die kubanische Regierung zwar wortgewaltig auf den US-Angriff reagiert, tut sie erstaunlich wenig. Die Zivilgesellschaft hofft auf eine Wende.",
+   "u": "https://taz.de/US-Angriff-auf-Kuba/!6241225/",
+   "q": "taz",
+   "d": "2026-12-28T18:59:00+00:00"
+  },
+  {
+   "t": "Vonovia-Vorstoß zu Sozialwohnungen: Ein vergiftetes Angebot",
+   "s": "Der Immobilienriese Vonovia schlägt als Alternative zur Vergesellschaftung einkommensabhängige Mieten vor. Für Mie­te­r:in­nen wäre das ein mieser Deal.",
+   "u": "https://taz.de/Vonovia-Vorstoss-zu-Sozialwohnungen/!6241569/",
+   "q": "taz",
+   "d": "2026-12-28T18:59:00+00:00"
+  },
+  {
+   "t": "Rassismus-Expertin zu Sachsen-Anhalt: „Niemand hat ein Patentrezept“",
+   "s": "Natalie Pawlik, Bundesmigrations- und Antirassismusbeauftragte, widerspricht Merz: Nach der Wahl eines AfD-Ministerpräsidenten dürfe man nicht zur Gelassenheit aufrufen.",
+   "u": "https://taz.de/Rassismus-Expertin-zu-Sachsen-Anhalt/!6235314/",
+   "q": "taz",
+   "d": "2026-12-28T18:58:00+00:00"
+  },
+  {
+   "t": "US-Militärschlag gegen Kuba: Angriff ohne Not",
+   "s": "Donald Trump rechtfertigt den US-Schlag gegen Kuba mit herbeifantasierten Gründen. Eine Strategie für die Zukunft haben weder Washington noch Havanna.",
+   "u": "https://taz.de/US-Angriff-auf-Kuba/!6235541/",
+   "q": "taz",
+   "d": "2026-12-28T17:12:00+00:00"
+  },
+  {
+   "t": "US-Reaktionen auf Angriff in Kuba: „Illegale, gefährliche Eskalation“",
+   "s": "Die Regierung Trump begründet den Angriff auf Kuba mit der nationalen Sicherheit. Von Republikanern wie Demokraten kommt scharfe Kritik.",
+   "u": "https://taz.de/US-Reaktionen-auf-Angriff-in-Kuba/!6241227/",
+   "q": "taz",
+   "d": "2026-12-28T16:19:00+00:00"
+  },
+  {
+   "t": "Kuba-Experte zu weiteren Militärschlägen: „Die Bedrohung geht von den USA aus“",
+   "s": "Die USA wollen eine Regierung in Havanna, die sie kontrollieren können. Weitere Militärschläge seien möglich, sagt Experte Hoffmann.",
+   "u": "https://taz.de/Kuba-Experte-zu-weiteren-Militaerschlaegen/!6241229/",
+   "q": "taz",
+   "d": "2026-12-28T16:13:00+00:00"
+  },
+  {
+   "t": "Bomben auf Havanna – Warum greifen die USA Kuba an?",
+   "s": "Die USA haben Kuba angegriffen. Trump begründet das mit einer militärischen Bedrohung der Amerikaner durch kubanische Drohnen, Beweise dafür fehlen. Geht es dem US-Präsidenten tatsächlich um Sicherheit oder hat er andere Pläne? Und: Wie reagiert Kuba?Josephine Schulz",
+   "u": "https://www.deutschlandfunk.de/usa-greifen-kuba-an-102.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-28T16:00:01+00:00"
+  },
+  {
+   "t": "Slowakische-russische Beziehungen: Fico sucht Rückhalt im Kreml",
+   "s": "Der slowakische Regierungschef Robert Fico macht Russlands Präsident Wladimir Putin seine Aufwartung. Das hat vor allem auch innenpolitische Gründe.",
+   "u": "https://taz.de/Slowakische-russische-Beziehungen/!6241250/",
+   "q": "taz",
+   "d": "2026-12-28T15:17:00+00:00"
+  },
+  {
+   "t": "Rückkehr nach Bangladesch vereiteilt: Scheikh Hasina muss draußen bleiben",
+   "s": "Die frühere langjährige Regierungschefin will trotz ihres Todesurteils nach Bangladesch zurückkehren. Die Regierung lässt sie aber nicht einreisen.",
+   "u": "https://taz.de/Rueckkehr-nach-Bangladesch-vereiteilt/!6241251/",
+   "q": "taz",
+   "d": "2026-12-28T15:01:00+00:00"
+  },
+  {
+   "t": "Angriff auf Kuba ist Völkerrechtsbruch: Freie Wahlen darf man nicht herbeibomben",
+   "s": "Die Begründungen von US-Präsident Trump rechtfertigen völkerrechtlich keinen Militärschlag. Die Bundesregierung distanziert sich.",
+   "u": "https://taz.de/Angriff-auf-Kuba-ist-Voelkerrechtsbruch/!6241230/",
+   "q": "taz",
+   "d": "2026-12-28T14:55:00+00:00"
+  },
+  {
+   "t": "US-Angriff auf Kuba: Sechs Explosionen im Hafen von Havanna",
+   "s": "Die USA behaupten, in Havanna eine Fabrik zur Herstellung von Drohnen zerstört zu haben. Kuba nennt den Angriff völkerrechtswidrig und versucht, Proteste zu unterbinden.",
+   "u": "https://taz.de/US-Angriff-auf-Kuba/!6241226/",
+   "q": "taz",
+   "d": "2026-12-28T14:48:00+00:00"
+  },
+  {
+   "t": "Großbritannien: Wie Burnham die Obdachlosigkeit beenden will",
+   "s": "Der britische Premierminister Burnham hat ein großes Versprechen gemacht: Obdachlosigkeit soll der Vergangenheit angehören. Doch ob es seiner Regierung tatsächlich gelingt, die \"Rough Sleeper\" von der Straße zu holen, erscheint fraglich.",
+   "u": "https://www.deutschlandfunk.de/andy-burnham-obdachlosigkeit-grossbritannien-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-28T14:08:00+00:00"
+  },
+  {
+   "t": "Gutachten über Ansgar Schledde: Was die AfD über ihren Niedersachsen-Chef rausgekriegt hat",
+   "s": "Ein Gutachten im Auftrag der AfD-Bundesspitze bestätigt Vorwürfe finanzieller Zweckentfremdung und Postenschiebereien. Angeklagt ist Niedersachsens AfD-Chef auch schon.",
+   "u": "https://taz.de/Gutachten-ueber-Niedersachsens-AfD-Chef/!6240295/",
+   "q": "taz",
+   "d": "2026-12-28T12:33:00+00:00"
+  },
+  {
+   "t": "USA greifen Kuba an: Experten ziehen Parallelen zum Angriff auf Venezuela",
+   "s": "Die USA haben nach Angaben von Präsident Trump Ziele in Kuba angegriffen. Sicherheitsexperten und Politikwissenschaftler vermuten, der US-Präsident wolle einen Regimewechsel auf der Insel ähnlich wie in Venezuela herbeiführen.",
+   "u": "https://www.deutschlandfunk.de/usa-greifen-kuba-an-trump-venezuela-regimewechsel-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-28T12:00:00+00:00"
+  },
+  {
+   "t": "Innenpolitischer Jahresausblick - Wie raus aus dem Reformstau?",
+   "s": "Von der vertagten Rentenreform bis zum Aufstieg der AfD: Im Jahr 2026 geriet die Bundesregierung immer stärker unter Druck. Warum scheitern Kompromisse, was muss sich 2027 ändern? Der Jahresausblick 2027 mit Gästen von „Table Today“ und „Lage der Nation“.Hamberger, Katharina; Sittler, Friederike; Sievert, Sara; Buermey…",
+   "u": "https://www.deutschlandfunk.de/innenpolitischer-jahresausblick-2027-deutschland--reformstau-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-28T12:00:00+00:00"
+  },
+  {
+   "t": "Was ist beim Böllern erlaubt - und was nicht?",
+   "s": "Morgen startet der Verkauf von Pyrotechnik für den Privatgebrauch. Welches Feuerwerk erlaubt ist, wo es verboten ist, und was passiert, wenn etwas schiefgeht: ein Überblick. Von Nikolai Vack.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T11:46:10+00:00"
+  },
+  {
+   "t": "Ausblick auf 2027: Rot-Rot-Grün ist nicht nur in Berlin möglich",
+   "s": "Die Union ist in der Krise und die SPD punktet mit Manuela Schwesig. 2027 sind die Chancen für Mehrheiten links der Mitte so groß wie lange nicht.",
+   "u": "https://taz.de/Ausblick-auf-2027/!6235315/",
+   "q": "taz",
+   "d": "2026-12-28T11:43:00+00:00"
+  },
+  {
+   "t": "Präsidentenwahl in Serbien: Ein überwältigender Sieg",
+   "s": "Radomir Saičić, Kandidat der Studentenbewegung, kommt auf 85 Prozent der Stimmen. Die Wahlbeteiligung fällt mit 34 Prozent auf ein historisches Tief.",
+   "u": "https://taz.de/Praesidentenwahl-in-Serbien/!6241179/",
+   "q": "taz",
+   "d": "2026-12-28T11:40:00+00:00"
+  },
   {
    "t": "+++ Nachrichten im Ukraine-Krieg +++: Tote bei russischen Angriffen auf Saporischschja und Kyjiw",
    "s": "Russische Angriffe töten nach Ende der Feuerpause mindestens 7 Menschen in der Ukraine. Russland lehnt einen ausgedehnten Waffenstillstand weiter ab.",
@@ -17,6 +143,20 @@
    "d": "2026-12-28T08:45:00+00:00"
   },
   {
+   "t": "Die USA greifen militärische Ziele in Kuba an",
+   "s": "Das US-Militär hat nach Angaben von Präsident Trump Kuba angegriffen. Auf Social Media legitimiert er den Angriff als einen Präventivschlag. Drohnen und Raketen sollen in Havanna gebaut worden sein, die eine Bedrohung für die USA dargestellt hätten.Barenberg, Jasper",
+   "u": "https://www.deutschlandfunk.de/usa-greifen-kuba-an-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-28T08:10:52+00:00"
+  },
+  {
+   "t": "Klima-Clinch in der Bundesregierung",
+   "s": "Die Folgen der Erderwärmung waren 2026 so stark spürbar wie nie zuvor. Doch die Bundesregierung bleibt weiter zerstritten, wie es klimapolitisch weitergehen soll. Ein Rückblick auf wichtige Projekte und umstrittene Entscheidungen.Büüsker, Ann-Kathrin; Thoms, Katharina",
+   "u": "https://www.deutschlandfunk.de/reiche-vs-schneider-klima-clinch-in-der-bundesregierung-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-28T08:10:13+00:00"
+  },
+  {
    "t": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
    "s": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
    "u": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
@@ -24,151 +164,11 @@
    "d": "2026-12-28T07:54:52+00:00"
   },
   {
-   "t": "+++ US-Angriff auf Kuba +++: Kuba verurteilt US-Luftangriffe",
-   "s": "Weltweit werden die US-Militärschläge gegen Kuba als Aggression kritisiert. US-Präsident Donald Trump: Entscheidung zum Angriff war „einfach“.",
+   "t": "+++ US-Angriff auf Kuba +++: Hunderte bei Protest vor US-Botschaft",
+   "s": "Weltweit werden die US-Militärschläge gegen Kuba als ungerechtfertigte Aggression kritisiert. In Berlin gehen über 1000 Menschen gegen den Angriff auf die Straße.",
    "u": "https://taz.de/-US-Angriff-auf-Kuba-/!6241155/",
    "q": "taz",
    "d": "2026-12-28T07:33:00+00:00"
-  },
-  {
-   "t": "Präsidentenwahl in Serbien: Kandidat der Studentenbewegung gewinnt die Wahl",
-   "s": "Die Prognose ist klar: Der Chemieprofessor Radomir Saičić gewinnt die Präsidentenwahl. Doch der Machtwechsel in Serbien ist noch nicht abgeschlossen.",
-   "u": "https://taz.de/Praesidentenwahl-in-Serbien/!6241154/",
-   "q": "taz",
-   "d": "2026-12-28T07:15:00+00:00"
-  },
-  {
-   "t": "Krankenhausreform aus Sicht der Kassen wirkungslos",
-   "s": "Seit Jahren wird an einer Reform für die Krankenhäuser gearbeitet. Sie soll die Versorgung dort besser und effizienter machen. Aber das verheerende Urteil der Krankenkassen lautet: \"Es ändert sich genau: nichts.\"",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/krankenkassen-kritik-krankenhaus-reform-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T07:04:18+00:00"
-  },
-  {
-   "t": "Schutzstatus für Syrer: Verunsicherung in der syrischen Community",
-   "s": "Der Schutzstatus von Syrern soll verstärkt widerrufen werden - gestützt auf die veränderte Lage in ihrem Heimatland. Ähnliche Ankündigungen gab es bereits in der Vergangenheit. Von C. Kornmeier.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/schutzstatus-syrer-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T05:29:22+00:00"
-  },
-  {
-   "t": "Russische Rakete über Finnland: Putin testet Europas Grenzen",
-   "s": "Nein, Russlands Raketen und Drohnen fliegen nicht aus Versehen nach Finnland und Osteuropa. Die Ausweitung des russischen Ukrainekrieges ist im Gange.",
-   "u": "https://taz.de/Russische-Rakete-ueber-Finnland/!6240997/",
-   "q": "taz",
-   "d": "2026-12-27T19:23:00+00:00"
-  },
-  {
-   "t": "AfD-Antrag gegen Gebet in Velten: Muslime verboten",
-   "s": "Die brandenburgische Stadt versperrt Muslimen nach einem AfD-Antrag den Zugang zum Bürgerhaus. Auch die evangelische Gemeinde spricht von Ausgrenzung.",
-   "u": "https://taz.de/AfD-Antrag-gegen-Gebet-in-Velten/!6239104/",
-   "q": "taz",
-   "d": "2026-12-27T19:18:00+00:00"
-  },
-  {
-   "t": "Neuer US-Kongress: Zeit für Selbstinszenierung",
-   "s": "Ab dem 3. Januar kontrollieren die Demokraten beide Häuser des Kongresses. Trump hat gedroht, dann zu „Mister Veto“ zu werden.",
-   "u": "https://taz.de/Neuer-US-Kongress/!6241016/",
-   "q": "taz",
-   "d": "2026-12-27T19:16:00+00:00"
-  },
-  {
-   "t": "Trumps Gewalt gegen Migranten: Nur die Kleidung, die sie am Leibe trug",
-   "s": "Katherina, Alan und Beisy hängen in Mexiko-Stadt fest, weil die USA sie nicht haben wollen. Doch es gibt einen Ort, an dem sie willkommen sind.",
-   "u": "https://taz.de/Trumps-Gewalt-gegen-Migranten/!6240175/",
-   "q": "taz",
-   "d": "2026-12-27T19:14:00+00:00"
-  },
-  {
-   "t": "Kommentar: Erderwärmung geht nicht weg, nur weil man sie politisch nicht lösen will",
-   "s": "Was interessiert es die Regierungen in Washington, Moskau und Riad, wenn Inselstaaten untergehen? Die Zerstörung der Welt ist ihnen egal. Bedenklich ist, dass auch die EU und Deutschland auf diesen Kurs einschwenken.Von Ann-Kathrin Büüsker",
-   "u": "https://www.deutschlandfunk.de/kommentar-klimawandel-erderwaermung-politischer-wille-fehlt-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-27T17:25:00+00:00"
-  },
-  {
-   "t": "Russischer Marschflügkörper in Finnland: Provokation oder Versehen?",
-   "s": "Vor Heiligabend schossen finnische Kampfjets über ihrem Land einen russischen Marschflugkörper ab. Das Motiv der Eindringlinge spricht man in Helsinki lieber nicht aus.",
-   "u": "https://taz.de/Russischer-Marschfluegkoerper-in-Finnland/!6241042/",
-   "q": "taz",
-   "d": "2026-12-27T16:50:00+00:00"
-  },
-  {
-   "t": "Rechte Ausschreitungen in Israel: Netanjahus Intifada gefährdet Israel",
-   "s": "Erneut gehen in Israel gewaltbereite Anhänger des Ex-Ministerpräsidenten auf die Straße. Die Polizei scheint mit den jüdischen Fanatikern überfordert.",
-   "u": "https://taz.de/Rechte-Ausschreitungen-in-Israel/!6241076/",
-   "q": "taz",
-   "d": "2026-12-27T16:31:00+00:00"
-  },
-  {
-   "t": "Tourismus auf den Malediven gerettet: Weihnachten ab sofort wieder erlaubt",
-   "s": "Der Inselstaat im Indischen Ozean beruhigt seine Gäste und lässt sie doch noch Weihnachten feiern. Die Malediven sind zu stark vom Tourismus abhängig.",
-   "u": "https://taz.de/Tourismus-auf-den-Malediven-gerettet/!6241072/",
-   "q": "taz",
-   "d": "2026-12-27T15:43:00+00:00"
-  },
-  {
-   "t": "US-Drohgebärden in der Karibik: Mehr als penetrantes Provozieren Kubas?",
-   "s": "Die USA ziehen alle Register, um Kubas autoritäre Führung zur Kapitulation zu zwingen. Doch die Menschen dort wollen über ihre Zukunft mitentscheiden.",
-   "u": "https://taz.de/US-Drohgebaerden-in-der-Karibik/!6241081/",
-   "q": "taz",
-   "d": "2026-12-27T15:32:00+00:00"
-  },
-  {
-   "t": "Bundeswehrpläne geschrumpft: Kasernenausbau in Aachen wird kleiner als geplant",
-   "s": "Umstrittenes Rüstungsvorhaben wird nach Protest eingedampft: kein Übungsplatz für die Bundeswehr. Die Stadt will trotzdem klagen.",
-   "u": "https://taz.de/Bundeswehrplaene-geschrumpft/!6241000/",
-   "q": "taz",
-   "d": "2026-12-27T15:19:00+00:00"
-  },
-  {
-   "t": "Schwere Kämpfe im Osten Sudans: Die Kriege in Sudan und Äthiopien werden zum Flächenbrand",
-   "s": "Sudans RSF-Miliz eröffnet von Äthiopien aus eine neue Kriegsfront. Sudan und Äthiopien werfen sich gegenseitig die Unterstützung von Rebellen vor.",
-   "u": "https://taz.de/Schwere-Kaempfe-im-Osten-Sudans/!6241078/",
-   "q": "taz",
-   "d": "2026-12-27T14:59:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Ukraine-Krieg +++: Russischer Marschflugkörper in finnischem Luftraum",
-   "s": "Finnland bestellt nach Luftraumverletzung den russischen Botschafter ein. Im Norden der Republik Moldau ist eine Drohne niedergegangen.",
-   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6241122/",
-   "q": "taz",
-   "d": "2026-12-27T14:57:00+00:00"
-  },
-  {
-   "t": "Noch schnell tanken vor dem Jahreswechsel?",
-   "s": "Zum Ende des Jahres laufen der \"Tankrabatt\" und die 12-Uhr-Regel aus. Der neue Spritpreisdeckel greift aber erst ab dem 6. Januar. Was bedeutet das für die Preise an der Zapfsäule?",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-27T14:45:22+00:00"
-  },
-  {
-   "t": "Hisbollah-Militärchef getötet: Neue Regierung, alte Ziele",
-   "s": "Die neue israelische Regierung tötet einen hochrangigen Hisbollah-Kommandeur. Das könnte die Proteste gegen die libanesische Regierung weiter anheizen.",
-   "u": "https://taz.de/Hisbollah-Militaerchef-getoetet/!6241045/",
-   "q": "taz",
-   "d": "2026-12-27T14:39:00+00:00"
-  },
-  {
-   "t": "Böller-Debatte: Stimmen für Öffnungsklausel bei Böllerverbot mehren sich",
-   "s": "Wenn schon kein bundesweites Böllerverbot, dann wenigstens Öffnungsklauseln im Sprengstoffrecht für die Länder: Das fordern Polizei, Ärzte und Nabu.",
-   "u": "https://taz.de/Boeller-Debatte/!6241086/",
-   "q": "taz",
-   "d": "2026-12-27T13:44:00+00:00"
-  },
-  {
-   "t": "Gewalt in Israel: Der Zorn findet sein Ziel",
-   "s": "Eine Rechte, die ihre Abwahl nicht verkraftet: Fünf Tage lang werden in Israel Autofahrer, Busfahrer und Passanten angegriffen – weil sie Araber sind.",
-   "u": "https://taz.de/Gewalt-in-Israel/!6235298/",
-   "q": "taz",
-   "d": "2026-12-27T13:42:00+00:00"
-  },
-  {
-   "t": "Russische Angriffe auf die Ukraine: Die Sirenen heulen wieder über Kyjiw",
-   "s": "Nach der Feuerpause fliegen wieder Drohnen und Raketen, Tausende Wohnhäuser sind ohne Strom und Wasser. Selenskyj warnt vor noch größeren Angriffen.",
-   "u": "https://taz.de/Russische-Angriffe-auf-die-Ukraine/!6241040/",
-   "q": "taz",
-   "d": "2026-12-27T11:23:00+00:00"
   }
  ]
 }

@@ -1,7 +1,14 @@
 {
  "name": "Sport",
- "updated": "2026-12-28T11:32:56+00:00",
+ "updated": "2026-12-29T00:12:18+00:00",
  "items": [
+  {
+   "t": "Rückkehr nach Bangladesch vereiteilt: Scheikh Hasina muss draußen bleiben",
+   "s": "Die frühere langjährige Regierungschefin will trotz ihres Todesurteils nach Bangladesch zurückkehren. Die Regierung lässt sie aber nicht einreisen.",
+   "u": "https://taz.de/Rueckkehr-nach-Bangladesch-vereiteilt/!6241251/",
+   "q": "taz",
+   "d": "2026-12-28T15:01:00+00:00"
+  },
   {
    "t": "Tourismus auf den Malediven gerettet: Weihnachten ab sofort wieder erlaubt",
    "s": "Der Inselstaat im Indischen Ozean beruhigt seine Gäste und lässt sie doch noch Weihnachten feiern. Die Malediven sind zu stark vom Tourismus abhängig.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Frauen-in-Afghanistan/!6234508/",
    "q": "taz",
    "d": "2026-11-30T18:49:00+00:00"
-  },
-  {
-   "t": "Die Lage in Afghanistan: Verhängnisvolle Gerüchte um Frauenrechte",
-   "s": "Angeblich dürfen afghanische Frauen nicht mehr ihren eigenen Namen verwenden – ein Hype in den sozialen Medien, der vor allem Rechten nützt.",
-   "u": "https://taz.de/Die-Lage-in-Afghanistan/!6234481/",
-   "q": "taz",
-   "d": "2026-11-30T18:35:00+00:00"
   }
  ]
 }

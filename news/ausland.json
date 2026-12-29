@@ -1,7 +1,63 @@
 {
  "name": "Ausland",
- "updated": "2026-12-28T11:32:50+00:00",
+ "updated": "2026-12-29T00:12:13+00:00",
  "items": [
+  {
+   "t": "FAQ: Wieso Trump gerade jetzt Kuba angreift",
+   "s": "Seit Wochen wurde spekuliert. In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel?",
+   "u": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-angriffe-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T19:02:28+00:00"
+  },
+  {
+   "t": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
+   "s": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.",
+   "u": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T18:57:36+00:00"
+  },
+  {
+   "t": "Kommission soll sich mit Krawallen in Israel befassen",
+   "s": "Immer wieder schlugen zuletzt Proteste gegen die Regierung Eisenkot in Gewalt um. Nun will der Premierminister reagieren. Eine Kommission soll sich mit den Ausschreitungen befassen.",
+   "u": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T17:22:16+00:00"
+  },
+  {
+   "t": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
+   "s": "US-Präsident Trump hat den Angriff auf Ziele in Kuba mit einer direkten Bedrohung durch kubanische Drohnen begründet. Man werde nun Gespräche mit der Regierung in Havanna führen - \"und dann lasst uns sehen, was passiert\".",
+   "u": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T16:41:17+00:00"
+  },
+  {
+   "t": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
+   "s": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
+   "u": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T16:06:19+00:00"
+  },
+  {
+   "t": "Slowakischer Regierungschef Fico trifft Putin in Moskau",
+   "s": "Der slowakische Regierungschef Fico gilt derzeit als russlandfreundlichster Regierungschef in der EU. Nun hat er erneut Kremlchef Putin getroffen. Dabei warb er für engere Beziehungen mit der EU - und kritisierte die Sanktionen.",
+   "u": "https://www.tagesschau.de/ausland/asien/russland-putin-fico-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T14:16:50+00:00"
+  },
+  {
+   "t": "Angriffe der USA: Was Trump von Kuba verlangt",
+   "s": "Offiziell begründete US-Präsident Trump den Militärschlag gegen Kuba mit dessen Raketen- und Drohnenarsenal. Doch zwischen Washington und Havanna gibt es noch weitere Streitpunkte. Von Samuel Jackisch.",
+   "u": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T12:20:38+00:00"
+  },
+  {
+   "t": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen",
+   "s": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was Iran damit zu tun hat.",
+   "u": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T11:53:56+00:00"
+  },
   {
    "t": "US-Militär hat Ziele in Kuba angegriffen - Militärische Anlagen getroffen",
    "s": "Seit Tagen verdichteten sich die Zeichen: Nun haben die USA Kuba angegriffen. Im Hafen von Havanna seien militärische Anlagen getroffen worden. Die kubanische Regierung wirft den USA einen Bruch des Völkerrechts vor.",
@@ -108,67 +164,11 @@
    "d": "2026-12-27T04:03:54+00:00"
   },
   {
-   "t": "El Niño sorgt in Südamerika für Hitzewellen und Überschwemmungen",
-   "s": "Die einen suchen Abkühlung im Wasser, die anderen fliehen vor den Fluten. In mehreren südamerikanischen Ländern sorgt Extremwetter für Hitze und Überschwemmungen. Das Klimaphänomen El Niño hat in diesem Jahr besonders heftige Auswirkungen.",
-   "u": "https://www.tagesschau.de/ausland/amerika/suedamerika-el-nino-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-27T03:51:34+00:00"
-  },
-  {
    "t": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
    "s": "In Nigeria leiden viele Menschen Hunger. Die Verzweiflung ist groß: Zu Weihnachten endet das Gedränge bei Lebensmittelausgaben immer wieder tödlich. In diesem Jahr sterben insgesamt etwa 40 Menschen.",
    "u": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
    "q": "Tagesschau",
    "d": "2026-12-26T19:45:20+00:00"
-  },
-  {
-   "t": "Selenskyj warnt vor neuen russischen Angriffen",
-   "s": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
-   "q": "Tagesschau",
-   "d": "2026-12-26T19:15:12+00:00"
-  },
-  {
-   "t": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
-   "s": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
-   "u": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-26T17:01:02+00:00"
-  },
-  {
-   "t": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
-   "s": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem Bürgerkrieg.",
-   "u": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
-   "q": "Tagesschau",
-   "d": "2026-12-26T16:43:58+00:00"
-  },
-  {
-   "t": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
-   "s": "Kommt es zu einem Militärschlag gegen Kuba? Präsident Trump deutete dies wiederholt an. Nun wurde vor der Küste ein Schiff der US-Marine gesichtet - das nährt Spekulationen. Die Menschen in Kuba haben aber andere Sorgen. Von A.Demmer und F. Grieger.",
-   "u": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-26T11:27:32+00:00"
-  },
-  {
-   "t": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
-   "s": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-26T09:18:59+00:00"
-  },
-  {
-   "t": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador",
-   "s": "In Ecuador haben starke Regenfälle zu mehreren Erdrutschen geführt. Dabei sind nach offiziellen Angaben mindestens 17 Menschen gestorben. Mehrere südamerikanische Länder leiden an den Folgen von El Niño.",
-   "u": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html",
-   "q": "Tagesschau",
-   "d": "2026-12-26T09:03:27+00:00"
-  },
-  {
-   "t": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
-   "s": "Bei einem Angriff der islamistischen Miliz Boko Haram im Tschad sind nach Militärangaben 56 Soldaten getötet worden. Bei den folgenden Gefechten nahe der Grenze zum Niger seien auch viele Mitglieder der Miliz getötet worden.",
-   "u": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
-   "q": "Tagesschau",
-   "d": "2026-12-26T08:38:19+00:00"
   }
  ]
 }

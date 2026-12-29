@@ -1,7 +1,56 @@
 {
  "name": "Umwelt",
- "updated": "2026-12-28T11:32:53+00:00",
+ "updated": "2026-12-29T00:12:16+00:00",
  "items": [
+  {
+   "t": "Vonovia-Vorstoß zu Sozialwohnungen: Ein vergiftetes Angebot",
+   "s": "Der Immobilienriese Vonovia schlägt als Alternative zur Vergesellschaftung einkommensabhängige Mieten vor. Für Mie­te­r:in­nen wäre das ein mieser Deal.",
+   "u": "https://taz.de/Vonovia-Vorstoss-zu-Sozialwohnungen/!6241569/",
+   "q": "taz",
+   "d": "2026-12-28T18:59:00+00:00"
+  },
+  {
+   "t": "Rassismus-Expertin zu Sachsen-Anhalt: „Niemand hat ein Patentrezept“",
+   "s": "Natalie Pawlik, Bundesmigrations- und Antirassismusbeauftragte, widerspricht Merz: Nach der Wahl eines AfD-Ministerpräsidenten dürfe man nicht zur Gelassenheit aufrufen.",
+   "u": "https://taz.de/Rassismus-Expertin-zu-Sachsen-Anhalt/!6235314/",
+   "q": "taz",
+   "d": "2026-12-28T18:58:00+00:00"
+  },
+  {
+   "t": "Flüchtlingspolitik in Niedersachsen: Abschiebung geht vor Härtefall",
+   "s": "Niedersachsen schiebt seit August auch Menschen ab, deren Antrag bei der Härtefallkommission liegt. Der Flüchtlingsrat spricht von radikaler Kehrtwende.",
+   "u": "https://taz.de/Fluechtlingspolitik-in-Niedersachsen/!6241134/",
+   "q": "taz",
+   "d": "2026-12-28T18:00:00+00:00"
+  },
+  {
+   "t": "US-Militärschlag gegen Kuba: Angriff ohne Not",
+   "s": "Donald Trump rechtfertigt den US-Schlag gegen Kuba mit herbeifantasierten Gründen. Eine Strategie für die Zukunft haben weder Washington noch Havanna.",
+   "u": "https://taz.de/US-Angriff-auf-Kuba/!6235541/",
+   "q": "taz",
+   "d": "2026-12-28T17:12:00+00:00"
+  },
+  {
+   "t": "Angriff auf Kuba ist Völkerrechtsbruch: Freie Wahlen darf man nicht herbeibomben",
+   "s": "Die Begründungen von US-Präsident Trump rechtfertigen völkerrechtlich keinen Militärschlag. Die Bundesregierung distanziert sich.",
+   "u": "https://taz.de/Angriff-auf-Kuba-ist-Voelkerrechtsbruch/!6241230/",
+   "q": "taz",
+   "d": "2026-12-28T14:55:00+00:00"
+  },
+  {
+   "t": "Gutachten über Ansgar Schledde: Was die AfD über ihren Niedersachsen-Chef rausgekriegt hat",
+   "s": "Ein Gutachten im Auftrag der AfD-Bundesspitze bestätigt Vorwürfe finanzieller Zweckentfremdung und Postenschiebereien. Angeklagt ist Niedersachsens AfD-Chef auch schon.",
+   "u": "https://taz.de/Gutachten-ueber-Niedersachsens-AfD-Chef/!6240295/",
+   "q": "taz",
+   "d": "2026-12-28T12:33:00+00:00"
+  },
+  {
+   "t": "Ausblick auf 2027: Rot-Rot-Grün ist nicht nur in Berlin möglich",
+   "s": "Die Union ist in der Krise und die SPD punktet mit Manuela Schwesig. 2027 sind die Chancen für Mehrheiten links der Mitte so groß wie lange nicht.",
+   "u": "https://taz.de/Ausblick-auf-2027/!6235315/",
+   "q": "taz",
+   "d": "2026-12-28T11:43:00+00:00"
+  },
   {
    "t": "Vorläufige Bilanz für 2026: Deutsche Rüstungsexporte erreichen Rekordwert",
    "s": "Der Ukraine-Krieg treibt die deutschen Rüstungsexporte in die Höhe. Besonders heikel sind aber die Lieferungen in ein anderes Land.",
@@ -38,8 +87,8 @@
    "d": "2026-12-27T10:47:00+00:00"
   },
   {
-   "t": "Verwüstete Kanzlei: Antifeministischer Angriff auf Anwältin",
-   "s": "In einer Kanzlei, die gewaltbetroffene Frauen vertritt, wurde eingebrochen und alles verwüstet. Wer das war ist noch unklar, doch das Motiv eindeutig.",
+   "t": "Verwüstete Kanzlei: Antifeministischer Angriff auf Anwaltskanzlei",
+   "s": "Unbekannte Täter haben die Kanzlei einer Anwältin in Mannheim verwüstet, die gewaltbetroffene Frauen vertritt. Das Motiv ist eindeutig.",
    "u": "https://taz.de/Verwuestete-Kanzlei/!6240944/",
    "q": "taz",
    "d": "2026-12-26T14:38:00+00:00"
@@ -95,7 +144,7 @@
   },
   {
    "t": "Mit wachsamen Nachbarn unterwegs: Auf Streife",
-   "s": "Ehrenamtliche Sicherheitspartner schauen in Bärenklau nach dem Rechten. Auch im Hennigsdorf soll es das nun geben – auf Antrag der AfD. Unterwegs in Brandenburg.",
+   "s": "Ehrenamtliche Sicherheitspartner schauen in Bärenklau nach dem Rechten. Auch in Hennigsdorf soll es das nun geben – auf Antrag der AfD. Unterwegs in Brandenburg.",
    "u": "https://taz.de/Mit-wachsamen-Nachbarn-unterwegs/!6236313/",
    "q": "taz",
    "d": "2026-12-23T16:56:00+00:00"
@@ -120,55 +169,6 @@
    "u": "https://taz.de/Kinder-die-pflegen/!6236315/",
    "q": "taz",
    "d": "2026-12-23T16:13:00+00:00"
-  },
-  {
-   "t": "Pflegende Angehörige: „Wir müssen sie aus der Kümmerrolle rausholen“",
-   "s": "Schon in jungen Jahren Angehörige zu pflegen, ist eine große Belastung. Pflege­wissen­schaftlerin Sabine Metzing erklärt, wie man Kinder unterstützen könnte.",
-   "u": "https://taz.de/Pflegende-Angehoerige/!6238360/",
-   "q": "taz",
-   "d": "2026-12-23T16:03:00+00:00"
-  },
-  {
-   "t": "Bau-Influencerin über neues Buch: „Ich kann das nicht diesen Arschlöchern überlassen“",
-   "s": "Cindy-Ariana Speich wurde berühmt, weil sie allein ein Haus renoviert hat – und das filmte. Ein Gespräch über Hater und den Mythos der starken Ostfrau.",
-   "u": "https://taz.de/Bau-Influencerin-aus-Sachsen-Anhalt/!6233433/",
-   "q": "taz",
-   "d": "2026-12-23T15:13:00+00:00"
-  },
-  {
-   "t": "Rechtswidrige Razzia nach Stromanschlag: Vermutungen sind kein Verdacht",
-   "s": "Die Polizei hatte nach einem Angriff auf den Technologiepark Berlin-Adlershof vier Linke durchsucht. Das hätte sie nicht gedurft, stellt jetzt das Landgericht klar.",
-   "u": "https://taz.de/Nach-Stromanschlag-in-Berlin/!6240852/",
-   "q": "taz",
-   "d": "2026-12-23T14:42:00+00:00"
-  },
-  {
-   "t": "AfD-Personal in Sachsen-Anhalt: Straftäter startet Job im Justizministerium",
-   "s": "Justizminister Brämer stellt einen vorbestraften Gewalttäter als Büroleiter ein. Der Innenminister sorgt dafür, dass Rechtsextreme Waffenscheine behalten.",
-   "u": "https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6240850/",
-   "q": "taz",
-   "d": "2026-12-23T13:38:00+00:00"
-  },
-  {
-   "t": "Maßnahmen gegen russische Schattenflotte: Kritik an der Bundesregierung auch aus den eigenen Reihen",
-   "s": "Deutschland unternimmt wenig gegen Tanker, die Sanktionen gegen Russland unterlaufen. Sogar aus der Koalition selbst ist die Rede von Appeasement.",
-   "u": "https://taz.de/Massnahmen-gegen-russische-Schattenflotte/!6240845/",
-   "q": "taz",
-   "d": "2026-12-23T12:41:00+00:00"
-  },
-  {
-   "t": "Befristete Arbeitsverträge: Deregulierung wird vor allem junge Menschen treffen",
-   "s": "Laut DGB ist jeder dritte Beschäftigte unter 25 Jahren nur befristet angestellt. Schwarz-Rot will die Regeln für ihre Arbeitsverträge weiter lockern.",
-   "u": "https://taz.de/Befristete-Arbeitsvertraege/!6240802/",
-   "q": "taz",
-   "d": "2026-12-23T08:02:00+00:00"
-  },
-  {
-   "t": "Kritik an Boris Rhein: „Er redet über alles, nur nicht über Hessen“",
-   "s": "Hessens Ministerpräsident blinkt nach rechts, kürzt bei der Integration und seine Partei wird immer unbeliebter. Kein Wunder, meint der Grünen-Fraktionschef.",
-   "u": "https://taz.de/Kritik-an-Boris-Rhein/!6240387/",
-   "q": "taz",
-   "d": "2026-12-23T06:11:00+00:00"
   }
  ]
 }

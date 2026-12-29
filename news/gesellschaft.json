@@ -1,7 +1,21 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-28T11:32:54+00:00",
+ "updated": "2026-12-29T00:12:17+00:00",
  "items": [
+  {
+   "t": "Slowakische-russische Beziehungen: Fico sucht Rückhalt im Kreml",
+   "s": "Der slowakische Regierungschef Robert Fico macht Russlands Präsident Wladimir Putin seine Aufwartung. Das hat vor allem auch innenpolitische Gründe.",
+   "u": "https://taz.de/Slowakische-russische-Beziehungen/!6241250/",
+   "q": "taz",
+   "d": "2026-12-28T15:17:00+00:00"
+  },
+  {
+   "t": "Präsidentenwahl in Serbien: Ein überwältigender Sieg",
+   "s": "Radomir Saičić, Kandidat der Studentenbewegung, kommt auf 85 Prozent der Stimmen. Die Wahlbeteiligung fällt mit 34 Prozent auf ein historisches Tief.",
+   "u": "https://taz.de/Praesidentenwahl-in-Serbien/!6241179/",
+   "q": "taz",
+   "d": "2026-12-28T11:40:00+00:00"
+  },
   {
    "t": "+++ Nachrichten im Ukraine-Krieg +++: Tote bei russischen Angriffen auf Saporischschja und Kyjiw",
    "s": "Russische Angriffe töten nach Ende der Feuerpause mindestens 7 Menschen in der Ukraine. Russland lehnt einen ausgedehnten Waffenstillstand weiter ab.",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Serbien/!6240841/",
    "q": "taz",
    "d": "2026-12-23T10:33:00+00:00"
-  },
-  {
-   "t": "+++ Nachrichten im Ukrainekrieg +++: Wadephul und Rutte warnen vor Tricksereien Russlands",
-   "s": "Bundesaußenminister und Nato-Chef sehen keinen baldigen Frieden. Kurz vor einer Weihnachtswaffenruhe beschießen die Kriegsparteien gegenseitig Städte.",
-   "u": "https://taz.de/-Nachrichten-im-Ukrainekrieg-/!6240799/",
-   "q": "taz",
-   "d": "2026-12-23T08:08:00+00:00"
-  },
-  {
-   "t": "Sabotage bei Rüstungsfirmen: Vom Raunen zur Tat",
-   "s": "Die Sabotage-Einschläge in Europa rücken näher und werden heftiger. Nötige Schutzmaßnahmen gibt es offenbar nicht. Damit hat Putin sein Ziel schon erreicht.",
-   "u": "https://taz.de/Sabotage-bei-Ruestungsfirmen/!6240629/",
-   "q": "taz",
-   "d": "2026-12-22T17:13:00+00:00"
   }
  ]
 }

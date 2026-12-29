@@ -1,10 +1,38 @@
 {
  "name": "Kultur",
- "updated": "2026-12-28T11:32:55+00:00",
+ "updated": "2026-12-29T00:12:17+00:00",
  "items": [
   {
-   "t": "+++ US-Angriff auf Kuba +++: Kuba verurteilt US-Luftangriffe",
-   "s": "Weltweit werden die US-Militärschläge gegen Kuba als Aggression kritisiert. US-Präsident Donald Trump: Entscheidung zum Angriff war „einfach“.",
+   "t": "US-Angriff auf Kuba: Abwarten in Ungewissheit",
+   "s": "Während die kubanische Regierung zwar wortgewaltig auf den US-Angriff reagiert, tut sie erstaunlich wenig. Die Zivilgesellschaft hofft auf eine Wende.",
+   "u": "https://taz.de/US-Angriff-auf-Kuba/!6241225/",
+   "q": "taz",
+   "d": "2026-12-28T18:59:00+00:00"
+  },
+  {
+   "t": "US-Reaktionen auf Angriff in Kuba: „Illegale, gefährliche Eskalation“",
+   "s": "Die Regierung Trump begründet den Angriff auf Kuba mit der nationalen Sicherheit. Von Republikanern wie Demokraten kommt scharfe Kritik.",
+   "u": "https://taz.de/US-Reaktionen-auf-Angriff-in-Kuba/!6241227/",
+   "q": "taz",
+   "d": "2026-12-28T16:19:00+00:00"
+  },
+  {
+   "t": "Kuba-Experte zu weiteren Militärschlägen: „Die Bedrohung geht von den USA aus“",
+   "s": "Die USA wollen eine Regierung in Havanna, die sie kontrollieren können. Weitere Militärschläge seien möglich, sagt Experte Hoffmann.",
+   "u": "https://taz.de/Kuba-Experte-zu-weiteren-Militaerschlaegen/!6241229/",
+   "q": "taz",
+   "d": "2026-12-28T16:13:00+00:00"
+  },
+  {
+   "t": "US-Angriff auf Kuba: Sechs Explosionen im Hafen von Havanna",
+   "s": "Die USA behaupten, in Havanna eine Fabrik zur Herstellung von Drohnen zerstört zu haben. Kuba nennt den Angriff völkerrechtswidrig und versucht, Proteste zu unterbinden.",
+   "u": "https://taz.de/US-Angriff-auf-Kuba/!6241226/",
+   "q": "taz",
+   "d": "2026-12-28T14:48:00+00:00"
+  },
+  {
+   "t": "+++ US-Angriff auf Kuba +++: Hunderte bei Protest vor US-Botschaft",
+   "s": "Weltweit werden die US-Militärschläge gegen Kuba als ungerechtfertigte Aggression kritisiert. In Berlin gehen über 1000 Menschen gegen den Angriff auf die Straße.",
    "u": "https://taz.de/-US-Angriff-auf-Kuba-/!6241155/",
    "q": "taz",
    "d": "2026-12-28T07:33:00+00:00"
@@ -141,34 +169,6 @@
    "u": "https://taz.de/Mord-an-US-Versicherungschef/!6239782/",
    "q": "taz",
    "d": "2026-12-19T07:42:00+00:00"
-  },
-  {
-   "t": "Kongress überstimmt Trump-Veto: Epstein-Gesetz kann in Kraft treten",
-   "s": "Mit klarer Mehrheit kippt der Kongress Trumps Veto gegen das Epstein-Gesetz. Auch aus den eigenen Reihen erfährt der US-Präsident Widerstand.",
-   "u": "https://taz.de/Kongress-ueberstimmt-Trump-Veto/!6239644/",
-   "q": "taz",
-   "d": "2026-12-18T07:45:00+00:00"
-  },
-  {
-   "t": "US-Parlament zu Epstein Files: Dicke Schlappe für Trump",
-   "s": "Das Repräsentantenhaus will die Freigabe bisher geschwärzter Infos in den Epstein Files. Ganze 405 Abgeordnete haben das Veto des Präsidenten überstimmt.",
-   "u": "https://taz.de/US-Parlament-zu-Epstein-Files/!6239400/",
-   "q": "taz",
-   "d": "2026-12-17T16:50:00+00:00"
-  },
-  {
-   "t": "Mord an Jacky Liang: Ein Mord, Rassismus und große Verunsicherung",
-   "s": "In New York City wurde der Mordprozess um den getöteten chinesischen Koch Jacky Liang eröffnet. Donald Trump wettert gegen „rechtlose“ liberale Städte.",
-   "u": "https://taz.de/Mord-an-Jacky-Liang/!6239405/",
-   "q": "taz",
-   "d": "2026-12-17T16:27:00+00:00"
-  },
-  {
-   "t": "Epstein-Akten: Trump legt Veto gegen Gesetz zur Aufarbeitung ein",
-   "s": "Vor einem Jahr unterschrieb Trump unter Druck ein Gesetz zur Freigabe der Epstein-Akten. Einem neuen Gesetz zur Aufarbeitung schiebt er nun einen Riegel vor.",
-   "u": "https://taz.de/Epstein-Akten/!6239288/",
-   "q": "taz",
-   "d": "2026-12-17T07:03:00+00:00"
   }
  ]
 }

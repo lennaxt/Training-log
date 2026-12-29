@@ -1,20 +1,48 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-28T11:32:51+00:00",
+ "updated": "2026-12-29T00:12:15+00:00",
  "items": [
+  {
+   "t": "Wirtschaft vor acht vom 28.12.2026",
+   "s": "Wirtschaft vor acht vom 28.12.2026",
+   "u": "https://www.tagesschau.de/video/video-1707918.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T18:56:52+00:00"
+  },
+  {
+   "t": "Marktbericht: DAX setzt Rally trotz US-Angriffs auf Kuba fort",
+   "s": "Der US-Angriff auf Kuba und neue Spannungen im Chipstreit mit China sorgen für Unsicherheit an den Börsen. Der DAX zeigte sich dennoch robust. Er stieg auf den höchsten Wert seit Mitte November.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T17:15:45+00:00"
+  },
+  {
+   "t": "Flugbegleitende lehnen bisherigen Lufthansa-Tarifkompromiss ab",
+   "s": "Die Tarifeinigung zwischen Lufthansa und der Kabinengewerkschaft UFO ist gescheitert. Nur gut ein Drittel der Mitglieder stimmte dem Paket zu. Nun drohen neue Verhandlungen - und möglicherweise weitere Auseinandersetzungen.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T14:28:32+00:00"
+  },
+  {
+   "t": "Deutschland schafft etwas Wachstum - und wo bleibt die Aufbruchsstimmung?",
+   "s": "Die deutsche Wirtschaft ist nach Jahren der Stagnation zuletzt wieder etwas gewachsen. Trotzdem stellt sich ein Gefühl von Aufbruch und Zuversicht bislang nicht ein. Dabei gäbe es hierfür genug Gründe. Von Anne-Catherine Petry Beck",
+   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/wirtschaftswachstum-optimismus-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T14:13:30+00:00"
+  },
+  {
+   "t": "Was der US-Angriff auf Kuba für die Finanzmärkte bedeutet",
+   "s": "Der US-Angriff auf Kuba verschärft die geopolitische Lage. Während der DAX recht robust bleibt, geraten Kryptowährungen unter Druck. Was bedeutet die Eskalation für die Finanzmärkte? Von Michelle Goddemeier.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-28T12:23:34+00:00"
+  },
   {
    "t": "BA-Chefin Nahles: Arbeitsmarkt bleibt 2027 angespannt",
    "s": "Der Arbeitsmarkt bleibt wohl auch 2027 angespannt. Das liegt am Stellenabbau der Industrie und zu wenig Ausbildungsplätzen. Mit drei Millionen Arbeitssuchenden rechnet die Bundesagentur für Arbeit.",
    "u": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html",
    "q": "Tagesschau",
    "d": "2026-12-28T10:09:19+00:00"
-  },
-  {
-   "t": "Marktbericht: DAX tastet sich in Richtung Rekordhoch",
-   "s": "Trotz der US-amerikanischen Angriffe auf Kuba ist der Deutsche Aktienindex mit leichten Gewinnen in den Tag gestartet. Damit setzt sich die vergangene Woche gestartete Jahresendrally weiter fort.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-weihnachten-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T09:05:55+00:00"
   },
   {
    "t": "IW-Verbandsumfrage: Mehr Produktion erwartet - mit weniger Jobs",
@@ -87,13 +115,6 @@
    "d": "2026-12-24T07:31:18+00:00"
   },
   {
-   "t": "Wirtschaft vor acht vom 23.12.2026",
-   "s": "Wirtschaft vor acht vom 23.12.2026",
-   "u": "https://www.tagesschau.de/video/video-1706374.html",
-   "q": "Tagesschau",
-   "d": "2026-12-23T19:39:24+00:00"
-  },
-  {
    "t": "Arbeitsmarkt: Das Studium verliert an Strahlkraft",
    "s": "Die Arbeitswelt wandelt sich gerade in einem enormen Tempo. In diesem Jahr waren so viele Akademiker arbeitslos wie noch nie zuvor, Berufsanfänger haben es schwer. Hat das Studium ausgedient?",
    "u": "https://www.deutschlandfunk.de/arbeitsmarkt-studium-ausbildung-akademiker-arbeitslosigkeit-ki-100.html",
@@ -148,27 +169,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
    "q": "Tagesschau",
    "d": "2026-12-14T19:15:41+00:00"
-  },
-  {
-   "t": "Frühstartrente: Altersvorsorge ab dem Kindesalter",
-   "s": "Die Frühstartrente kommt: Kindern ab sechs Jahren will der Staat monatlich zehn Euro für die Altersvorsorge zahlen. Die Förderung soll auch den Umgang mit Aktien vermitteln – und die Rente zukunftsfester machen.",
-   "u": "https://www.deutschlandfunk.de/fruehstartrente-altersvorsorge-2027-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-10T15:16:00+00:00"
-  },
-  {
-   "t": "Wasserstoff aus der Erde: Neue Hoffnung für die Energiewende?",
-   "s": "Wasserstoff klimafreundlich herzustellen ist teuer und energieaufwendig. Im Erdinneren könnten sich gewaltige Mengen natürlichen Wasserstoffs befinden. Wie lässt er sich fördern und was könnte er zur Energiewende beitragen?",
-   "u": "https://www.deutschlandfunk.de/natuerlicher-wasserstoff-energiewende-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-10T13:53:00+00:00"
-  },
-  {
-   "t": "Was ist uns die Natur wert?",
-   "s": "Ohne Bestäubung, sauberes Wasser und fruchtbare Böden ginge vielen Unternehmen das Geschäft aus. Trotzdem tauchen diese Leistungen der Natur in keiner Bilanz auf. Sollten sie einen Preis bekommen?",
-   "u": "https://www.deutschlandfunk.de/natur-umweltschutz-biodiversitaet-zertifikate-wirtschaft-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-06T13:42:00+00:00"
   }
  ]
 }
