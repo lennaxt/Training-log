@@ -1,7 +1,14 @@
 {
  "name": "Sport",
- "updated": "2026-12-30T10:47:21+00:00",
+ "updated": "2026-12-30T23:50:18+00:00",
  "items": [
+  {
+   "t": "Nordkorea rüstet auf: Kim hegt „gute Gefühle“ für Trump",
+   "s": "Nordkoreas Machthaber sieht im US-Angriff auf Kuba eine Rechtfertigung für atomare Aufrüstung. Zugleich betont Kim Jong Un sein gutes Verhältnis zu Trump.",
+   "u": "https://taz.de/Kim-hegt-gute-Gefuehle-fuer-Trump/!6241993/",
+   "q": "taz",
+   "d": "2026-12-30T11:59:00+00:00"
+  },
   {
    "t": "Taiwan, die USA und China: Lässt Trump gerade Taiwan fallen?",
    "s": "Die Regierung in Taipeh weist Äußerungen von US-Präsident Trump zu Taiwan als Teil Chinas zurück. Diese seien nicht hilfreich und überdies falsch.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Deutsches-Ex-Kolonalgebiet-im-Suedpazifik/!6232818/",
    "q": "taz",
    "d": "2026-12-02T13:29:00+00:00"
-  },
-  {
-   "t": "Diplomatie von Autokraten: Warum Kim Jong Un mit Pomp in China empfangen wird",
-   "s": "Beim ersten Staatsbesuch eines nordkoreanischen Machthabers in China seit 1982 folgt Kim Jong Uns diplomatischer Aufstieg einem bewährten Muster.",
-   "u": "https://taz.de/Autokraten-unter-sich/!6234852/",
-   "q": "taz",
-   "d": "2026-12-01T15:45:00+00:00"
   }
  ]
 }
