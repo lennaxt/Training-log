@@ -1,10 +1,45 @@
 {
  "name": "Ausland",
- "updated": "2026-12-29T21:50:29+00:00",
+ "updated": "2026-12-30T10:47:14+00:00",
  "items": [
   {
+   "t": "Extremisten oder Staat - wer hat die Macht im Libanon?",
+   "s": "Libanons Regierung steht unter internationalem Druck. Sie soll die Hisbollah entwaffnen. Doch Anhänger der schiitischen Miliz protestieren seit Wochen. Wer hat im Libanon das Gewaltmonopol? Von Sabina Matthay.",
+   "u": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtfrage-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-30T08:20:38+00:00"
+  },
+  {
+   "t": "Nach US-Militärschlag in Kuba: Machtwechsel - aber \"keine Vorherrschaft\"?",
+   "s": "Trump hat wiederholt klar gemacht, dass er den Sturz der kubanischen Führung will. Nun versichert US-Außenminister Rubio: \"Wir wollen keine Vorherrschaft.\" Offenbar gibt es Gespräche mit Kuba - doch wer könnte an die Spitze rücken?",
+   "u": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
+   "q": "Tagesschau",
+   "d": "2026-12-30T06:34:34+00:00"
+  },
+  {
+   "t": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+   "s": "Russland hat nach ukrainischen Angaben in der Nacht wieder Kiew aus der Luft angegriffen. Der ukrainische Präsident Selenskyj hatte zuvor vor einem russischen Großangriff vor einer zweitägigen Feuerpause zum Jahreswechsel gewarnt.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-30T03:59:08+00:00"
+  },
+  {
+   "t": "UN-Sicherheitsrat zu Kuba: Mahnungen, Kritik und Rechtfertigungen",
+   "s": "Wieder einmal ging es im UN-Sicherheitsrat um einen US-Militärschlag, wieder einmal gab es Kritik am Vorgehen der Trump-Regierung - auch von Verbündeten. Der US-Vertreter gab sich unbeeindruckt. Von Martin Ganslmeier.",
+   "u": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-30T02:49:12+00:00"
+  },
+  {
+   "t": "Warum Rubio in der Kuba-Krise viel zu verlieren hat",
+   "s": "US-Außenminister Rubio ist der bekannteste Politiker des Landes mit kubanischen Wurzeln. Allerdings gilt er in Sachen Kuba als eher vorsichtig. Zumal Trumps Kurs für Rubios mögliche Ambitionen schädlich sein könnte. Von Carsten Kühntopp.",
+   "u": "https://www.tagesschau.de/ausland/amerika/usa-kuba-rubio-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-30T00:39:41+00:00"
+  },
+  {
    "t": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
-   "s": "Kurz vor Weihnachten war an der internationalen Raumstation ISS einer der beiden Kühlkreisläufe ausgefallen. Zur Reparatur mussten sich zwei Astronauten dreimal nach draußen wagen. Jetzt ist der Schaden behoben.",
+   "s": "Kurz vor Weihnachten war an der internationalen Raumstation ISS einer der Kühlkreisläufe ausgefallen. Zur Reparatur mussten sich zwei Astronauten dreimal nach draußen wagen. Jetzt ist der Schaden behoben.",
    "u": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
    "q": "Tagesschau",
    "d": "2026-12-29T20:35:10+00:00"
@@ -29,13 +64,6 @@
    "u": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
    "q": "Tagesschau",
    "d": "2026-12-29T14:47:17+00:00"
-  },
-  {
-   "t": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
-   "s": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Jeweils 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
-   "u": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
-   "q": "Tagesschau",
-   "d": "2026-12-29T11:59:20+00:00"
   },
   {
    "t": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
@@ -101,27 +129,6 @@
    "d": "2026-12-28T16:06:19+00:00"
   },
   {
-   "t": "Angriffe der USA: Was Trump von Kuba verlangt",
-   "s": "Offiziell begründete US-Präsident Trump den Militärschlag gegen Kuba mit dessen Raketen- und Drohnenarsenal. Doch zwischen Washington und Havanna gibt es noch weitere Streitpunkte. Von Samuel Jackisch.",
-   "u": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T12:20:38+00:00"
-  },
-  {
-   "t": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen",
-   "s": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was Iran damit zu tun hat.",
-   "u": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T11:53:56+00:00"
-  },
-  {
-   "t": "Fragen und Antworten zur Lage in Kuba",
-   "s": "Eine massive Wirtschaftskrise, Versorgungs- und Energieprobleme sowie der Verlust von wichtigen Verbündeten - auch vor dem US-Angriff befand sich Kuba in einer äußerst schwierigen Lange. Die wichtigsten Fragen und Antworten.",
-   "u": "https://www.tagesschau.de/ausland/amerika/hintergrund-kuba-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T10:30:29+00:00"
-  },
-  {
    "t": "Sheikh Hasina: Bangladesch verweigert Ex-Premier die Einreise",
    "s": "Bangladeschs Ex-Regierungschefin Hasina ist mit der Rückkehr aus dem Exil gescheitert: An der Grenze wurde ihr nach eigenen Angaben die Einreise verweigert. Sie will es im Januar erneut versuchen.",
    "u": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html",
    "q": "Tagesschau",
    "d": "2026-12-27T18:56:23+00:00"
-  },
-  {
-   "t": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
-   "s": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
-   "u": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
-   "q": "Tagesschau",
-   "d": "2026-12-27T10:11:58+00:00"
   }
  ]
 }

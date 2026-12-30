@@ -1,7 +1,21 @@
 {
  "name": "Umwelt",
- "updated": "2026-12-29T21:50:31+00:00",
+ "updated": "2026-12-30T10:47:17+00:00",
  "items": [
+  {
+   "t": "Obdachlosigkeit von EU-Bürgern: Nicht mal die Straße gehört ihnen",
+   "s": "Viele Menschen aus Osteuropa landen hier auf der Straße. Die Innenminister wollen sie abschieben. Über Abschottungspolitik und die Schicksale dahinter.",
+   "u": "https://taz.de/Obdachlosigkeit-von-EU-Buergern/!6241633/",
+   "q": "taz",
+   "d": "2026-12-30T09:58:00+00:00"
+  },
+  {
+   "t": "Eingestürztes Mehrfamilienhaus: Letzte Vermisste tot aus den Trümmern geborgen",
+   "s": "Nach dem Hauseinsturz in Leverkusen sind acht Menschen tot, niemand gilt mehr als vermisst. Auch gibt es neue Erkenntnisse über Tatverdächtigen und -motiv.",
+   "u": "https://taz.de/Letzte-Vermisste-tot-aus-den-Truemmern-geborgen/!6241902/",
+   "q": "taz",
+   "d": "2026-12-30T07:45:00+00:00"
+  },
   {
    "t": "Pilotprojekt zu Endometriose im Saarland: Endlich macht’s mal jemand",
    "s": "Seit einem Jahr erforscht das Saarland Endometriose. Das ist bitter nötig, denn die schmerzhafte Krankheit braucht mehr Aufmerksamkeit.",
@@ -155,20 +169,6 @@
    "u": "https://taz.de/Verwuestete-Kanzlei/!6240944/",
    "q": "taz",
    "d": "2026-12-26T14:38:00+00:00"
-  },
-  {
-   "t": "Nach fünf Wochen am Flughafen München: Kinderrechte gelten nicht im Einzelfall",
-   "s": "Wochenlang hielten die Behörden ein syrisches Kleinkind und seine Mutter in München fest. Entgegen einem UN-Ersuchen wurden sie nun ausgeflogen.",
-   "u": "https://taz.de/Deutsche-Migrationspolitik/!6240966/",
-   "q": "taz",
-   "d": "2026-12-26T10:57:00+00:00"
-  },
-  {
-   "t": "Bundespräsident kurz vor seinem Abgang: Hoffnung! Nie mehr eine Weihnachtsrede von Steinmeier",
-   "s": "Frank-Walter Steinmeier hält seine letzte Fernsehansprache zu den Feiertagen. Überrascht, dass er noch im Amt ist? Sie sind nicht allein.",
-   "u": "https://taz.de/Bundespraesident-kurz-vor-seinem-Abgang/!6235334/",
-   "q": "taz",
-   "d": "2026-12-25T09:58:00+00:00"
   }
  ]
 }

@@ -1,7 +1,42 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-29T21:50:30+00:00",
+ "updated": "2026-12-30T10:47:15+00:00",
  "items": [
+  {
+   "t": "Altersvorsorgedepot: Riester-Alternative für die halbe Bevölkerung",
+   "s": "Die gesetzliche Rente allein reicht vielen Menschen nicht, um ihren Lebensstandard im Alter zu halten. Das neue Altersvorsorgedepot soll es erleichtern, zusätzlich fürs Alter vorzusorgen. Doch wer profitiert davon – und wer kann es sich leisten?",
+   "u": "https://www.deutschlandfunk.de/altersvorsorgedepot-2027-riester-alternative-rente-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-30T09:46:00+00:00"
+  },
+  {
+   "t": "Marktbericht: DAX startet kleinen Endspurt",
+   "s": "Fast sah es so aus, als könnte dem DAX zum Jahresende die Puste ausgehen. Doch allen Unkenrufen zum Trotz konnte der Deutsche Aktienindex zu Handelsbeginn leicht zulegen.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-30T08:58:05+00:00"
+  },
+  {
+   "t": "Wirtschaftsweiser Truger erwartet höhere Steuern",
+   "s": "Auf den Haushalt für 2027 konnte sich die Koalition nur nach langem Ringen mühsam einigen. Doch auch im Jahr darauf müssen Milliardenlücken gestopft werden. Der Wirtschaftsweise Truger hält Steuererhöhungen deshalb für kaum vermeidbar.",
+   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-30T07:06:44+00:00"
+  },
+  {
+   "t": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\"",
+   "s": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen. Ohne Überweisung könnte laut Ärztevertretern eine Gebühr fällig werden. Krankenkassen und Patientenvertreter halten davon wenig.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-30T07:05:29+00:00"
+  },
+  {
+   "t": "Tankstellen rechnen mit Preissprung nach Silvester",
+   "s": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte schnell noch volltanken, rät der Tankstellenverband.",
+   "u": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-30T04:10:26+00:00"
+  },
   {
    "t": "Altersarmut trotz Arbeit: Was läuft bei der Rente falsch?",
    "s": "Mehr als 773.000 Seniorinnen und Senioren in Deutschland sind auf Sozialhilfe angewiesen - ein Höchststand bei der Altersarmut. Dabei ginge es auch anders. Von Christiane Cichy.",
@@ -10,25 +45,11 @@
    "d": "2026-12-29T18:25:24+00:00"
   },
   {
-   "t": "Marktbericht: Jahresendrally im DAX geht langsamer weiter",
-   "s": "Nach sechs Gewinntagen in Folge hat der DAX erneut zugelegt. Die Aufwärtsbewegung fiel am vorletzten Handelstag des Jahres allerdings verhaltener aus. In den USA warten Anleger auf Impulse der Notenbank Fed.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-29T17:43:26+00:00"
-  },
-  {
    "t": "Insolvenzverfahren für Warenhauskette Galeria beginnt am 1. Januar",
    "s": "Ursprünglich wollte der Insolvenzverwalter noch vor Weihnachten Klarheit über die Zukunft der Galeria-Standorte. Nun soll der Januar die Entscheidung bringen. Erste Übernahmeangebote von Investoren werden geprüft.",
    "u": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html",
    "q": "Tagesschau",
    "d": "2026-12-29T15:01:11+00:00"
-  },
-  {
-   "t": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
-   "s": "Apple, Alphabet, Microsoft und Co. dominieren die Börsen. Neun der zehn wertvollsten Unternehmen der Welt kommen aus den USA. Europas Konzerne verlieren dagegen an Wert. Auch Deutschland fällt zurück.",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-29T12:22:59+00:00"
   },
   {
    "t": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
@@ -108,34 +129,6 @@
    "d": "2026-12-27T13:59:27+00:00"
   },
   {
-   "t": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
-   "s": "Ramen, Sushi, Matcha: Japanische Ess- und Trinkkultur ist weltweit verbreitet. Nun versuchen sich Winzer in dem ostasiatischen Land mit Wein aus besonders klimaresistenten Trauben. Von Thorsten Iffland.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-26T07:31:31+00:00"
-  },
-  {
-   "t": "Harry Potter kehrt zurück - diesmal als Serie",
-   "s": "30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden.",
-   "u": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-25T07:17:33+00:00"
-  },
-  {
-   "t": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
-   "s": "Der Spritpreisdeckel löst im kommenden Jahr \"Tankrabatt\" und 12-Uhr-Regel ab. Ob das den gewünschten Effekt hat, stellt die Wirtschaftsweise Schnitzer infrage.",
-   "u": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-24T10:15:40+00:00"
-  },
-  {
-   "t": "Warum Tschechien auf Weihnachtsfilme spezialisiert ist",
-   "s": "Jedes Jahr hat in Tschechien ein neuer Weihnachtsfilm an Heiligabend Premiere - und fährt regelmäßig Rekordquoten ein. Die Produktionen sind aufwändig und Gesprächsstoff im ganzen Land. Von Marianne Allweiss.",
-   "u": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-24T07:31:18+00:00"
-  },
-  {
    "t": "Arbeitsmarkt: Das Studium verliert an Strahlkraft",
    "s": "Die Arbeitswelt wandelt sich gerade in einem enormen Tempo. In diesem Jahr waren so viele Akademiker arbeitslos wie noch nie zuvor, Berufsanfänger haben es schwer. Hat das Studium ausgedient?",
    "u": "https://www.deutschlandfunk.de/arbeitsmarkt-studium-ausbildung-akademiker-arbeitslosigkeit-ki-100.html",
@@ -169,6 +162,13 @@
    "u": "https://www.deutschlandfunk.de/kommunen-steuern-finanzkrise-schulden-haushaltssperre-konnexitaetsprinzip-100.html",
    "q": "Deutschlandfunk",
    "d": "2026-12-15T13:46:00+00:00"
+  },
+  {
+   "t": "Kommentar zur Mietrechtskommission: Ein guter Kompromiss",
+   "s": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Allein, dass sich die Mieter, Vermieter und Fachleute in der Kommission einigen konnten, ist bei dem existenziellen Thema ein Erfolg. Der Kompromiss sollte nun nicht zerredet werden.Ein Kommentar von Gudula Geuther",
+   "u": "https://www.deutschlandfunk.de/kommentar-mietrechtskommission-mietpreisbremse-wucher-mieten-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-15T13:17:00+00:00"
   }
  ]
 }
