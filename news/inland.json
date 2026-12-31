@@ -1,7 +1,70 @@
 {
  "name": "Inland",
- "updated": "2026-12-30T23:50:10+00:00",
+ "updated": "2026-12-31T10:58:12+00:00",
  "items": [
+  {
+   "t": "Podcast „Unser Fenster nach“ endet: Pressefreiheit im Exil: Blick nach Osteuropa und auf 2027",
+   "s": "Die Leiterin der taz-Panterstiftung, Gemma Terés Arilla, und Podcast-Host Tigran Petrosyan sprechen über Belarus, Exiljournalismus und Ziele für 2027.",
+   "u": "https://taz.de/Podcast-Unser-Fenster-nach-endet/!6242287/",
+   "q": "taz",
+   "d": "2026-12-31T10:32:00+00:00"
+  },
+  {
+   "t": "Großspenden an die Parteien 2026: Immerhin beim Kassieren ist die Kanzlerpartei noch Spitze",
+   "s": "Mehr als ein Drittel aller Großspenden ging in diesem Jahr an die CDU. Auf Platz 2 kommt das BSW. Gegenüber dem Vorjahr sank die Spendierlust jedoch deutlich.",
+   "u": "https://taz.de/Grossspenden-an-Parteien-in-diesem-Jahr-Welche-Partei-besonders-abkassierte/!6242268/",
+   "q": "taz",
+   "d": "2026-12-31T10:27:00+00:00"
+  },
+  {
+   "t": "Neujahrsansprache des Bundeskanzlers: Friedrich Merz will 2027 bei Sozialem entschlossen kürzen",
+   "s": "In seiner Ansprache zum neuen Jahr erklärt Merz, dass die Bundesregierung den eingeschlagenen Weg fortsetzen wird. Er ruft zur Zuversicht auf.",
+   "u": "https://taz.de/Neujahrsansprache-des-Bundeskanzlers/!6242310/",
+   "q": "taz",
+   "d": "2026-12-31T10:26:00+00:00"
+  },
+  {
+   "t": "Kampf gegen riskantes Trinken: Was die Regierung ändern will",
+   "s": "Jeder dritte Erwachsene in Deutschland trinkt so viel Alkohol, dass er oder sie mit gesundheitlichen Folgen rechnen muss. Das Gesundheitsministerium will riskantes Trinkverhalten verringern. Aber wie? Von Nicolas Ecker.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-31T10:18:28+00:00"
+  },
+  {
+   "t": "Ende der Unifil-Mission im Libanon: Eine Mission zwischen den Fronten",
+   "s": "Nach fast 50 Jahren endet zum 31. Dezember die Unifil-Mission im Libanon; die Friedenstruppen ziehen 2027 schrittweise ab. Konnten sie ihr Mandat erfüllen?",
+   "u": "https://taz.de/Unifil-Mission-im-Libanon-endet-Wie-geht-es-weiter-Die-wichtigsten-Fragen-und-Antworten/!6241719/",
+   "q": "taz",
+   "d": "2026-12-31T08:44:00+00:00"
+  },
+  {
+   "t": "Explosionen im Libanon: Wer steckt dahinter?",
+   "s": "Anfang der Woche erschütterte eine Detonation Süd-Beirut. Die Hisbollah verwies auf einen Unfall in einer Schuhfabrik. Medien berichten von Drohnenproduktion.",
+   "u": "https://taz.de/Explosionen-im-Libanon/!6241733/",
+   "q": "taz",
+   "d": "2026-12-31T08:35:00+00:00"
+  },
+  {
+   "t": "Jugendorganisation Junge Linke: Zwischen Klassenkampf-Rhetorik und Pizza-Abend",
+   "s": "Vor zwei Jahren spaltete sich der Vorstand der Grünen Jugend ab, um etwas Neues zu gründen. Heute träumen sie groß und arbeiten im Kleinen.",
+   "u": "https://taz.de/Abspaltung-der-Gruenen-Jugend-Was-macht-die-Jugendorganisation-Junge-Linke/!6239096/",
+   "q": "taz",
+   "d": "2026-12-31T08:29:00+00:00"
+  },
+  {
+   "t": "Polizei: Sorge vor gezielten Angriffen auf Einsatzkräfte an Silvester",
+   "s": "Während sich viele auf ausgelassene Silvester-Feiern freuen, stehen Polizei und Rettungskräfte wohl vor einer arbeitsreichen Nacht. Die Polizei warnt vor gezielten Angriffen auf Einsatzkräfte.",
+   "u": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-31T07:46:08+00:00"
+  },
+  {
+   "t": "Höhere Eigenanteile: Warum Patienten künftig mehr zahlen müssen",
+   "s": "Medikamente, Zahnersatz, Krankenhausaufenthalte: Für gesetzlich Versicherte wird 2027 vieles teurer. SPD-Gesundheitspolitiker Christos Pantazis verteidigt die höheren Eigenanteile – sie seien notwendig, um die Krankenkassenbeiträge zu stabilisieren.Schulz, Josephine",
+   "u": "https://www.deutschlandfunk.de/ausblick-gesundheit-2027-interview-pantazis-spd-mdb-gesundheitspolitischer-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2026-12-31T07:11:31+00:00"
+  },
   {
    "t": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
    "s": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
@@ -17,8 +80,8 @@
    "d": "2026-12-30T21:38:30+00:00"
   },
   {
-   "t": "Hauseinsturz in Leverkusen: Verdacht auf Femizid",
-   "s": "In Leverkusen ist ein Haus nach einer Explosion eingestürzt, acht Menschen starben. Beschuldigt wird ein 56-jähriger Mann, dessen Ex-Partnerin im selben Haus lebte.",
+   "t": "Hauseinsturz in Leverkusen: Flammen, Sprengstoff und ein Verdacht",
+   "s": "In der Maria-Terwiel-Straße zieht sich die Feuerwehr langsam zurück. Es bleiben 8 Tote, eine Lücke und die Frage: Sorgte ein Mann, dessen Ex-Partnerin im selben Haus lebte, für den Einsturz?",
    "u": "https://taz.de/Hauseinsturz-in-Leverkusen/!6241956/",
    "q": "taz",
    "d": "2026-12-30T18:51:00+00:00"
@@ -106,69 +169,6 @@
    "u": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html",
    "q": "Tagesschau",
    "d": "2026-12-30T15:38:25+00:00"
-  },
-  {
-   "t": "Nach dem US-Militärschlag gegen Kuba: Trump will den Kommunismus vertreiben und Kuba befreien",
-   "s": "In Mar-a-Lago versammelt der US-Präsident seine amerikanischen Verbündeten zur Solidarität mit seinem Feldzug gegen Kuba. Kritik gibt es bei der UNO.",
-   "u": "https://taz.de/Nach-dem-US-Militaerschlag-gegen-Kuba/!6241946/",
-   "q": "taz",
-   "d": "2026-12-30T15:10:00+00:00"
-  },
-  {
-   "t": "Russische Luftangriffe auf die Ukraine: In einer Nacht alles verloren",
-   "s": "Am vorletzten Tag des Jahres überziehen die Russen Kyjiw und andere Regionen mit massiven Raketenangriffen. Ziele sind Wohnhäuser und die Infrastruktur.",
-   "u": "https://taz.de/Russische-Luftangriffe-auf-die-Ukraine/!6241944/",
-   "q": "taz",
-   "d": "2026-12-30T15:09:00+00:00"
-  },
-  {
-   "t": "Grüne in Bayern verlieren Abgeordneten: Abgang zum Jahresende",
-   "s": "Mehr als vier Jahrzehnte war Cemal Bozoğlu Mitglied der Grünen. Jetzt ist der 65-jährige Landtagsabgeordnete überraschend aus der Partei ausgetreten.",
-   "u": "https://taz.de/Gruene-in-Bayern-verlieren-Abgeordneten/!6242019/",
-   "q": "taz",
-   "d": "2026-12-30T15:04:00+00:00"
-  },
-  {
-   "t": "Debatte um Neujahrskonzert in Österreich: Von Putin ausgezeichnet, von Wien engagiert",
-   "s": "Der Russe Tugan Sokhiev dirigiert am 1. Januar ein Konzert der Wiener Philharmoniker. Er hat sich nie klar von Russlands Krieg gegen die Ukraine distanziert.",
-   "u": "https://taz.de/Debatte-um-Neujahrskonzert-in-Oesterreich/!6241960/",
-   "q": "taz",
-   "d": "2026-12-30T15:03:00+00:00"
-  },
-  {
-   "t": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
-   "s": "Nach der Enthüllung von Plänen für einen Brandanschlag in Baden-Württemberg hat die Bundesanwaltschaft die Ermittlungen an sich gezogen. Sie vermutet Russland dahinter. Die Bundesregierung erwägt diplomatische Schritte.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-30T14:04:02+00:00"
-  },
-  {
-   "t": "Wetterbilanz 2026: Hitzerekorde, Niedrigwasser und Schneechaos",
-   "s": "2026 zeigte extremes Wetter: Rekordwärme mit mehr als 35 Grad und außergewöhnlich viele Sonnenstunden, aber auch ein schneereicher Winter. Insgesamt lag der Niederschlag deutlich unter dem Durchschnitt.",
-   "u": "https://www.tagesschau.de/inland/gesellschaft/wetterbilanz-2026-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-30T13:49:22+00:00"
-  },
-  {
-   "t": "Sanktionen gegen Russland: Wie belastbar ist Europas Gasembargo?",
-   "s": "Die EU will zum 1. Januar russisches Flüssiggas verbannen. Umweltschützer warnen aber davor, dass Gasmangel in Europa Ausnahmen begünstigen könnte.",
-   "u": "https://taz.de/Sanktionen-gegen-Russland/!6241740/",
-   "q": "taz",
-   "d": "2026-12-30T13:09:00+00:00"
-  },
-  {
-   "t": "Jurist Kreß: US-Angriff auf Kuba ist ein “eindeutiger Völkerrechtsverstoß”",
-   "s": "Der Völkerrechtler Claus Kreß ordnet den Angriff der USA auf Kuba als Verstoß gegen das Gewaltverbot im Völkerrecht ein. Zwar gebe es auch ein vorbeugendes Selbstverteidigungsrecht, aber von Kuba sei kein unmittelbarer Angriff zu erwarten gewesen.Heinemann, Christoph",
-   "u": "https://www.deutschlandfunk.de/interview-prof-claus-kress-voelkerrechtler-univ-koeln-berater-anklage-istgh-102.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-30T12:24:00+00:00"
-  },
-  {
-   "t": "Bundesverfassungsgericht sieht Rechte zweier Asylbewerberinnen verletzt",
-   "s": "Das Bundesverfassungsgericht hat den Klagen von zwei Frauen stattgegeben, deren Asylanträge in Grenzverfahren am Frankfurter Flughafen abgelehnt worden waren. Es sah das Grundrecht der Schutzsuchenden auf effektiven Rechtsschutz verletzt.",
-   "u": "https://www.tagesschau.de/inland/bundesverfassungsgericht-asylverfahren-flughafen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-30T12:19:28+00:00"
   }
  ]
 }
