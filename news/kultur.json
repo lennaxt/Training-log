@@ -1,7 +1,28 @@
 {
  "name": "Kultur",
- "updated": "2026-12-31T10:58:19+00:00",
+ "updated": "2026-12-31T21:24:28+00:00",
  "items": [
+  {
+   "t": "Konflikt zwischen USA und Iran: Plant Trump neue Angriffe gegen Iran?",
+   "s": "Laut Berichten könnten neue Militärschläge kommen – schon steigt der Ölpreis um über fünf Prozent. Und Trump sitzt eine Deadline im Nacken.",
+   "u": "https://taz.de/Konflikt-zwischen-USA-und-Iran/!6242331/",
+   "q": "taz",
+   "d": "2026-12-31T16:11:00+00:00"
+  },
+  {
+   "t": "US-Angriff auf Kuba: Völkerrecht war gestern – das hier ist die neue Weltordnung",
+   "s": "Donald Trumps Militärschlag gegen den Karibikstaat reiht sich in ein Schema ein, das nicht nur er verfolgt: Jeder Großmacht ihre Machthemisphäre.",
+   "u": "https://taz.de/US-Angriff-auf-Kuba/!6235951/",
+   "q": "taz",
+   "d": "2026-12-31T15:58:00+00:00"
+  },
+  {
+   "t": "Gentrifizierung in New York City: Abschied mit 60 Umzugskisten",
+   "s": "Fast 30 Jahre lang war ein Loft im Garment District von Manhattan für die Künstlerin Nancy Hwang Atelier und Zuhause. Nun wurde sie verdrängt.",
+   "u": "https://taz.de/Gentrifizierung-in-New-York-City/!6240990/",
+   "q": "taz",
+   "d": "2026-12-31T13:05:00+00:00"
+  },
   {
    "t": "US-Angriff auf Kuba: Kubas Krabbe macht Karriere",
    "s": "Bisher stand Rodríguez Castro im Hintergrund. Jetzt verhandelt Raúl Castros Enkel mit den USA über Kubas Zukunft. Wer ist der Mann, den sie „die Krabbe“ nennen?",
@@ -148,27 +169,6 @@
    "u": "https://taz.de/Drohung-mit-US-Militaereinsatz-gegen-Kuba/!6240949/",
    "q": "taz",
    "d": "2026-12-25T09:49:00+00:00"
-  },
-  {
-   "t": "Handelsstreit: USA pausieren Strafzölle gegen China um weitere sechs Monate",
-   "s": "Der Zollkonflikt zwischen den zwei größten Volkswirtschaften scheint sich vorerst zu entspannen. Doch der Zwist um den Export von KI-Chips geht weiter.",
-   "u": "https://taz.de/Handelsstreit/!6240940/",
-   "q": "taz",
-   "d": "2026-12-24T09:51:00+00:00"
-  },
-  {
-   "t": "Spekulationen über US-Invasion: US-Militär führt Militärmanöver bei Kuba durch",
-   "s": "Seit Längerem gibt es Gerüchte, dass das US-Militär Kuba angreifen könnte. Jetzt gibt es Militärübungen vor der Küste des Inselstaates.",
-   "u": "https://taz.de/Spekulationen-ueber-US-Invasion/!6240803/",
-   "q": "taz",
-   "d": "2026-12-23T08:00:00+00:00"
-  },
-  {
-   "t": "Trump trifft Eisenkot: Vorerst kein Plan für neue Militäraktion gegen Iran",
-   "s": "Thema des ersten Treffens zwischen Trump und Eisenkot war unter anderem der Iran-Krieg. Zu konkreten Schritten äußerten sich beide anschließend nicht.",
-   "u": "https://taz.de/Trump-trifft-Eisenkot/!6240798/",
-   "q": "taz",
-   "d": "2026-12-23T07:28:00+00:00"
   }
  ]
 }

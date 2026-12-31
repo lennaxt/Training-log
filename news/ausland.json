@@ -1,7 +1,49 @@
 {
  "name": "Ausland",
- "updated": "2026-12-31T10:58:13+00:00",
+ "updated": "2026-12-31T21:24:22+00:00",
  "items": [
+  {
+   "t": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+   "s": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
+   "u": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-31T19:18:26+00:00"
+  },
+  {
+   "t": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
+   "s": "Im Atoll Kiritimati begann 2027 bereits um 11 Uhr deutscher Zeit, wenig später folgten weitere Inseln. In Neuseeland, Australien und anderen Ländern wurde das neue Jahr mit gigantischen Feuerwerk-Shows begrüßt.",
+   "u": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html",
+   "q": "Tagesschau",
+   "d": "2026-12-31T17:03:11+00:00"
+  },
+  {
+   "t": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
+   "s": "Weil diesmal ein Russe die Wiener Philharmoniker dirigiert, hat der ukrainische Sender die Übertragung des Neujahrskonzerts abgesagt. Mehrere baltische Länder schließen sich aus Solidarität an. Beim Orchester selbst reagiert man irritiert.",
+   "u": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-31T16:49:39+00:00"
+  },
+  {
+   "t": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
+   "s": "Viele sind gezeichnet von Gewalt und Mangel, doch jetzt überwiegt die Freude: Zum Jahreswechsel wurden weitere Kriegsgefangene ausgetauscht. In Kiew hoffen die Menschen auf eine Nacht ohne Angriffe. Doch die Waffenruhe hält nur bedingt. Von R. Barth.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-31T16:26:13+00:00"
+  },
+  {
+   "t": "CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff",
+   "s": "Ein Bericht der CIA widerlegt offenbar die Argumentation von US-Präsident Trump für den Angriff auf Kuba. Demnach habe keine unmittelbare Gefahr durch kubanische Drohnen bestanden, berichten US-Medien.",
+   "u": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html",
+   "q": "Tagesschau",
+   "d": "2026-12-31T13:55:17+00:00"
+  },
+  {
+   "t": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
+   "s": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen. Insgesamt kamen mehr als 3.400 ukrainische und russische Soldaten frei. Parallel dazu trat eine weitere Waffenruhe in Kraft.",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
+   "q": "Tagesschau",
+   "d": "2026-12-31T11:11:31+00:00"
+  },
   {
    "t": "Libanon: Trotz wachsender Spannungen endet UNIFIL-Mission",
    "s": "Fast 50 Jahre lang haben die Blauhelme die Umsetzung der Waffenruhe zwischen Israel und dem Libanon überwacht. Heute läuft das Mandat aus - trotz der wachsenden Spannungen zwischen den Ländern. Von Sabina Matthay.",
@@ -11,7 +53,7 @@
   },
   {
    "t": "Trump setzt Importverbot für chinesische Autos in Kraft",
-   "s": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesisch Autos in Kraft. China protestiert scharf und wirft den USA Protektionismus vor.",
+   "s": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesische Autos in Kraft. China protestiert scharf und wirft den USA Protektionismus vor.",
    "u": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
    "q": "Tagesschau",
    "d": "2026-12-31T09:39:06+00:00"
@@ -22,13 +64,6 @@
    "u": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-100.html",
    "q": "Tagesschau",
    "d": "2026-12-31T09:01:51+00:00"
-  },
-  {
-   "t": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
-   "s": "Sie wollten in Georgien Silvester feiern und hatten sich mit dem Bus von Diyarbakir aus auf die Reise gemacht. Für mindestens 23 Menschen endete der Ausflug tödlich. Offenbar war der Bus bei Glätte zu schnell gefahren.",
-   "u": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-31T08:09:28+00:00"
   },
   {
    "t": "Argentinien nach drei Jahren Milei: Ein Land der zwei Geschwindigkeiten",
@@ -134,41 +169,6 @@
    "u": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html",
    "q": "Tagesschau",
    "d": "2026-12-30T02:49:12+00:00"
-  },
-  {
-   "t": "Warum Rubio in der Kuba-Krise viel zu verlieren hat",
-   "s": "US-Außenminister Rubio ist der bekannteste Politiker des Landes mit kubanischen Wurzeln. Allerdings gilt er in Sachen Kuba als eher vorsichtig. Zumal Trumps Kurs für Rubios mögliche Ambitionen schädlich sein könnte. Von Carsten Kühntopp.",
-   "u": "https://www.tagesschau.de/ausland/amerika/usa-kuba-rubio-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-30T00:39:41+00:00"
-  },
-  {
-   "t": "Spaniens König beauftragt Chef der konservativen Volkspartei mit Regierungsbildung",
-   "s": "In Spanien steht ein Machtwechsel bevor: König Felipe VI. hat den Konservativen Feijóo mit der Bildung einer Regierung beauftragt. Offen ist, ob die rechtsnationale Partei Vox ihn nur unterstützt oder sogar mitregiert.",
-   "u": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-29T15:38:52+00:00"
-  },
-  {
-   "t": "Kein leichtes Jahr für die britische Königsfamilie",
-   "s": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Röhling.",
-   "u": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-29T01:52:48+00:00"
-  },
-  {
-   "t": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
-   "s": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.",
-   "u": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T18:57:36+00:00"
-  },
-  {
-   "t": "Kommission soll sich mit Krawallen in Israel befassen",
-   "s": "Immer wieder schlugen zuletzt Proteste gegen die Regierung Eisenkot in Gewalt um. Nun will der Premierminister reagieren. Eine Kommission soll sich mit den Ausschreitungen befassen.",
-   "u": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T17:22:16+00:00"
   }
  ]
 }
