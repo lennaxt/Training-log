@@ -1,13 +1,111 @@
 {
  "name": "Inland",
- "updated": "2027-01-01T11:07:02+00:00",
+ "updated": "2027-01-01T21:41:50+00:00",
  "items": [
+  {
+   "t": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+   "s": "Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
+   "u": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+   "q": "Tagesschau",
+   "d": "2027-01-01T19:52:14+00:00"
+  },
+  {
+   "t": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern",
+   "s": "Kommende Woche trifft sich die CSU zu ihrer traditionellen Klausur - und da soll es auch um die Autoindustrie gehen. Um den Verkauf heimischer E-Autos voranzubringen, will die CSU die staatliche Förderung am Produktionsstandort ausrichten.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/csu-e-autos-100.html",
+   "q": "Tagesschau",
+   "d": "2027-01-01T19:41:36+00:00"
+  },
+  {
+   "t": "Kuba nach dem US-Militärschlag: Nach den Bomben",
+   "s": "Der US-Militärangriff trifft Kuba inmitten einer schweren Wirtschaftskrise. Wie blicken die Menschen in Havanna auf die Ereignisse?",
+   "u": "https://taz.de/Kuba-nach-dem-US-Militaerschlag/!6235986/",
+   "q": "taz",
+   "d": "2027-01-01T18:36:00+00:00"
+  },
+  {
+   "t": "AfD und rechtsextreme Identitäre: Unvereinbar vereint",
+   "s": "Laut Unvereinbarkeitsliste dürfte es keine Identitären bei der AfD geben, real ist das längst anders. Das zeigt sich in der AfD-Regierung in Sachsen-Anhalt.",
+   "u": "https://taz.de/AfD-und-rechtsextreme-Identitaere/!6241901/",
+   "q": "taz",
+   "d": "2027-01-01T18:35:00+00:00"
+  },
+  {
+   "t": "Hybride russische Kriegsführung: Angebliche Notärztin in der Ukraine weiter in U-Haft",
+   "s": "Die Aktivistin Valentyna Moloda wurde nach Behauptungen über ein angebliches Foltergefängnis inhaftiert. Ihre Vorwürfe sind aber nicht völlig haltlos.",
+   "u": "https://taz.de/Hybride-russische-Kriegsfuehrung/!6242343/",
+   "q": "taz",
+   "d": "2027-01-01T18:34:00+00:00"
+  },
+  {
+   "t": "Neue private Altersvorsorge: Eine Rente, die stresst",
+   "s": "Die seit Neujahr geltenden Regeln könnten höhere Renditen als „Riester“ bringen. Der Nachteil: Jeder muss zum Rentenexperten in eigener Sache werden.",
+   "u": "https://taz.de/Neue-private-Altersvorsorge/!6242349/",
+   "q": "taz",
+   "d": "2027-01-01T18:33:00+00:00"
+  },
+  {
+   "t": "Debatte über Böllerverbot auch zu Neujahr",
+   "s": "Buntes Feuerwerk und friedliche Feiern, aber auch Verletzungen durch Böller und Angriffe auf Einsatzkräfte - die Silvester-Bilanz fällt gemischt aus. Und auch zu Neujahr wird weiter über ein Böllerverbot diskutiert, das andere Länder haben.",
+   "u": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html",
+   "q": "Tagesschau",
+   "d": "2027-01-01T17:38:20+00:00"
+  },
+  {
+   "t": "Guatemalas Präsident unter Druck: Großer Frust über den zaudernden Arévalo",
+   "s": "Vor drei Jahren startete Guatemalas Präsident als Hoffnungsträger. Ein Jahr vor dem Ende seiner Amtszeit hat er ein massives Glaubwürdigkeitsproblem.",
+   "u": "https://taz.de/Guatemalas-Praesident-unter-Druck/!6242354/",
+   "q": "taz",
+   "d": "2027-01-01T16:39:00+00:00"
+  },
+  {
+   "t": "Expertin über 7. Oktober 2023: „Neue Verbrechen gegen die Menschlichkeit“",
+   "s": "Die Hamas-Verbrechen gegen Frauen und Kinder wurden von einer Zivilkommission dokumentiert. Deren Gründerin Cochav Elkayam-Levy hat klare Forderungen an die neue Regierung in Israel.",
+   "u": "https://taz.de/Expertin-ueber-7-Oktober-2023/!6240005/",
+   "q": "taz",
+   "d": "2027-01-01T16:38:00+00:00"
+  },
+  {
+   "t": "Geflüchtete im südlichen Mittelmeer: Vermisste und Tote zum Jahreswechsel",
+   "s": "Gerade zum Jahreswechsel brechen mehr Migranten von Nordafrika aus nach Europa auf. Viele von ihnen sterben wegen des rauen Wetters, die Dunkelziffer ist hoch.",
+   "u": "https://taz.de/Gefluechtete-im-suedlichen-Mittelmeer/!6242553/",
+   "q": "taz",
+   "d": "2027-01-01T15:25:00+00:00"
+  },
   {
    "t": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
    "s": "Millionen Menschen haben um Mitternacht das Jahr 2027 begrüßt - die größte Silvesterfeier gab es in Berlin. Die Feiern fanden meist friedlich statt, aber es gab auch Zwischenfälle und Festnahmen. Zwei Menschen starben.",
    "u": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
    "q": "Tagesschau",
-   "d": "2027-01-01T10:52:49+00:00"
+   "d": "2027-01-01T14:06:00+00:00"
+  },
+  {
+   "t": "Geheim-Workshop im Innenministerium: Deutsch-amerikanische Regierungs-Anti-Antifa",
+   "s": "Im November tagte im Bundesinnenministerium ein Workshop gegen Linksterrorismus – zusammen mit dem US-Außenministerium. Jetzt werden Details bekannt.",
+   "u": "https://taz.de/Geheim-Workshop-im-Innenministerium/!6242341/",
+   "q": "taz",
+   "d": "2027-01-01T13:47:00+00:00"
+  },
+  {
+   "t": "Todesstrafe in den USA: Gouverneur Newsom scheitert vor Gericht",
+   "s": "Kaliforniens Gouverneur Gavin Newsom wollte alle Todesurteile im Bundesstaat in Haftstrafen umwandeln lassen. Das Oberste Gericht verweigert dies. Das Weiße Haus spottet.",
+   "u": "https://taz.de/Todesstrafe-in-den-USA/!6242371/",
+   "q": "taz",
+   "d": "2027-01-01T11:57:00+00:00"
+  },
+  {
+   "t": "Russischer Dirigent in Wien: Putin will Brücken zerstören und nicht bauen",
+   "s": "Politik und Kunst lassen sich trennen? Das funktioniert nicht in Kriegszeiten. Russland bombardiert auch gezielt Kultureinrichtungen in der Ukraine.",
+   "u": "https://taz.de/Russischer-Dirigent-in-Wien/!6242350/",
+   "q": "taz",
+   "d": "2027-01-01T11:44:00+00:00"
+  },
+  {
+   "t": "Was die AfD im Westen vom Osten lernen will",
+   "s": "2026 war ein Jahr, in dem die AfD so erfolgreich war wie nie - vor allem im Osten. Sie stellt zum ersten Mal eine Landesregierung. Was lernt die Partei daraus für die Wahlen im neuen Jahr, die alle im Westen stattfinden? Von Gabor Halasz.",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/afd-superwahljahr-landtagswahlen-100.html",
+   "q": "Tagesschau",
+   "d": "2027-01-01T11:25:19+00:00"
   },
   {
    "t": "Nachrichten aus dem Nahen Osten: Viele Tote nach Luftangriff auf Gaza",
@@ -22,6 +120,13 @@
    "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6242339/",
    "q": "taz",
    "d": "2027-01-01T09:00:00+00:00"
+  },
+  {
+   "t": "Schlanker Staat, mehr Verwaltung: Das Paradoxon des Bürokratieabbaus",
+   "s": "Privatisierung und Wettbewerb im öffentlichen Dienst schaffen oft mehr Bürokratie, als sie abbauen. Das sind die unbeabsichtigten Folgen einer Politik, die staatliche Leistungen stärker am Markt ausrichtet.Kühl, Stefan",
+   "u": "https://www.deutschlandfunk.de/schlanker-staat-mehr-verwaltung-das-paradox-des-buerokratieabbaus-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2027-01-01T08:30:00+00:00"
   },
   {
    "t": "Schlanker Staat, mehr Verwaltung: Das Paradoxon des Bürokratieabbaus",
@@ -64,111 +169,6 @@
    "u": "https://taz.de/Oppositioneller-Rybakow-ueber-Russland/!6241815/",
    "q": "taz",
    "d": "2026-12-31T16:02:00+00:00"
-  },
-  {
-   "t": "US-Angriff auf Kuba: Völkerrecht war gestern – das hier ist die neue Weltordnung",
-   "s": "Donald Trumps Militärschlag gegen den Karibikstaat reiht sich in ein Schema ein, das nicht nur er verfolgt: Jeder Großmacht ihre Machthemisphäre.",
-   "u": "https://taz.de/US-Angriff-auf-Kuba/!6235951/",
-   "q": "taz",
-   "d": "2026-12-31T15:58:00+00:00"
-  },
-  {
-   "t": "Merz’ Rede zum neuen Jahr: Der Kanzler, der nicht lernen will",
-   "s": "Friedrich Merz baut in seiner Neujahrsansprache keine Brücken. Lösungen gegen den Jobabbau in der Industrie und den Verfall der Demokratie hat er keine.",
-   "u": "https://taz.de/Merz-Rede-zum-neuen-Jahr/!6242323/",
-   "q": "taz",
-   "d": "2026-12-31T15:53:00+00:00"
-  },
-  {
-   "t": "Ausblick 2027: Neues Jahr, neues Glück?",
-   "s": "Von der Frühstartrente über die Mietrechtsreform, Tiktok-Regeln und die Fifa-Wahl bis hin zur documenta: Was sich 2027 ändert und worüber noch gestritten wird.",
-   "u": "https://taz.de/Ausblick-2027/!6241268/",
-   "q": "taz",
-   "d": "2026-12-31T15:49:00+00:00"
-  },
-  {
-   "t": "\"d-you\"-App: Nutzen und Risiken der digitalen Brieftasche",
-   "s": "Die digitale Brieftasche „d-you“ verspricht alle persönlichen Dokumente in einer Smartphone-App – einfach, schnell und sicher. Doch kurz vor dem Start im Januar 2027 wurden Sicherheitslücken bekannt. Die Regierung will nachbessern.",
-   "u": "https://www.deutschlandfunk.de/d-you-app-eudi-wallet-sicherheitsluecken-nutzen-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-31T15:42:00+00:00"
-  },
-  {
-   "t": "Diese positiven Trends brachte 2026",
-   "s": "Neben Krieg und Krisen in Deutschland und der Welt gibt es sie: die guten Nachrichten - und das in fast allen Bereichen unseres Lebens. Trendforscher Eike Wenzel ist sich sogar sicher: Einige positive Kipppunkte sind erreicht. Von Laura Bisch.",
-   "u": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-31T15:29:34+00:00"
-  },
-  {
-   "t": "Kassen zahlen nicht mehr für Globuli: Endlich ist Schluss damit",
-   "s": "Krankenkassen streichen ab Januar homöopathische Leistungen. Höchste Zeit, denn das beendet eine gefährliche Legitimation von Scheinmedizin.",
-   "u": "https://taz.de/Kassen-zahlen-nicht-mehr-fuer-Globuli/!6241816/",
-   "q": "taz",
-   "d": "2026-12-31T15:07:00+00:00"
-  },
-  {
-   "t": "Raketenangriff im Jemen: „Das Schicksal einer ganzen Bevölkerung steht auf dem Spiel“",
-   "s": "Die Huthi-Miliz belagert Taiz. Nun wurde die Stadt im Südwesten des Jemen mit Raketen beschossen. Unter den Verletzten sind mehrere Kinder.",
-   "u": "https://taz.de/Raketenangriff-im-Jemen/!6242313/",
-   "q": "taz",
-   "d": "2026-12-31T13:08:00+00:00"
-  },
-  {
-   "t": "Gentrifizierung in New York City: Abschied mit 60 Umzugskisten",
-   "s": "Fast 30 Jahre lang war ein Loft im Garment District von Manhattan für die Künstlerin Nancy Hwang Atelier und Zuhause. Nun wurde sie verdrängt.",
-   "u": "https://taz.de/Gentrifizierung-in-New-York-City/!6240990/",
-   "q": "taz",
-   "d": "2026-12-31T13:05:00+00:00"
-  },
-  {
-   "t": "Vierjährige aus München rückgeschoben: It’s the system, stupid",
-   "s": "Eine Mutter und ihre Tochter werden nach Syrien abgeschoben. Der Skandal ist nicht der Einzelfall, sondern eine Politik, die Familien keine anderen Wege lässt.",
-   "u": "https://taz.de/Vierjaehrige-aus-Muenchen-rueckgeschoben/!6236033/",
-   "q": "taz",
-   "d": "2026-12-31T11:20:00+00:00"
-  },
-  {
-   "t": "Podcast „Unser Fenster nach“ endet: Pressefreiheit im Exil: Blick nach Osteuropa und auf 2027",
-   "s": "Die Leiterin der taz-Panterstiftung, Gemma Terés Arilla, und Podcast-Host Tigran Petrosyan sprechen über Belarus, Exiljournalismus und Ziele für 2027.",
-   "u": "https://taz.de/Podcast-Unser-Fenster-nach-endet/!6242287/",
-   "q": "taz",
-   "d": "2026-12-31T10:32:00+00:00"
-  },
-  {
-   "t": "Großspenden an die Parteien 2026: Immerhin beim Kassieren ist die Kanzlerpartei noch Spitze",
-   "s": "Mehr als ein Drittel aller Großspenden ging in diesem Jahr an die CDU. Auf Platz 2 kommt das BSW. Gegenüber dem Vorjahr sank die Spendierlust jedoch deutlich.",
-   "u": "https://taz.de/Grossspenden-an-Parteien-in-diesem-Jahr-Welche-Partei-besonders-abkassierte/!6242268/",
-   "q": "taz",
-   "d": "2026-12-31T10:27:00+00:00"
-  },
-  {
-   "t": "Neujahrsansprache des Bundeskanzlers: Friedrich Merz will 2027 bei Sozialem entschlossen kürzen",
-   "s": "In seiner Ansprache zum neuen Jahr erklärt Merz, dass die Bundesregierung den eingeschlagenen Weg fortsetzen wird. Er ruft zur Zuversicht auf.",
-   "u": "https://taz.de/Neujahrsansprache-des-Bundeskanzlers/!6242310/",
-   "q": "taz",
-   "d": "2026-12-31T10:26:00+00:00"
-  },
-  {
-   "t": "Kampf gegen riskantes Trinken: Was die Regierung ändern will",
-   "s": "Jeder dritte Erwachsene in Deutschland trinkt so viel Alkohol, dass er oder sie mit gesundheitlichen Folgen rechnen muss. Das Gesundheitsministerium will riskantes Trinkverhalten verringern. Aber wie? Von Nicolas Ecker.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-31T10:18:28+00:00"
-  },
-  {
-   "t": "Ende der Unifil-Mission im Libanon: Eine Mission zwischen den Fronten",
-   "s": "Nach fast 50 Jahren endet zum 31. Dezember die Unifil-Mission im Libanon; die Friedenstruppen ziehen 2027 schrittweise ab. Konnten sie ihr Mandat erfüllen?",
-   "u": "https://taz.de/Unifil-Mission-im-Libanon-endet-Wie-geht-es-weiter-Die-wichtigsten-Fragen-und-Antworten/!6241719/",
-   "q": "taz",
-   "d": "2026-12-31T08:44:00+00:00"
-  },
-  {
-   "t": "Explosionen im Libanon: Wer steckt dahinter?",
-   "s": "Anfang der Woche erschütterte eine Detonation Süd-Beirut. Die Hisbollah verwies auf einen Unfall in einer Schuhfabrik. Medien berichten von Drohnenproduktion.",
-   "u": "https://taz.de/Explosionen-im-Libanon/!6241733/",
-   "q": "taz",
-   "d": "2026-12-31T08:35:00+00:00"
   }
  ]
 }

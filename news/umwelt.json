@@ -1,7 +1,28 @@
 {
  "name": "Umwelt",
- "updated": "2027-01-01T11:07:09+00:00",
+ "updated": "2027-01-01T21:41:53+00:00",
  "items": [
+  {
+   "t": "AfD und rechtsextreme Identitäre: Unvereinbar vereint",
+   "s": "Laut Unvereinbarkeitsliste dürfte es keine Identitären bei der AfD geben, real ist das längst anders. Das zeigt sich in der AfD-Regierung in Sachsen-Anhalt.",
+   "u": "https://taz.de/AfD-und-rechtsextreme-Identitaere/!6241901/",
+   "q": "taz",
+   "d": "2027-01-01T18:35:00+00:00"
+  },
+  {
+   "t": "Neue private Altersvorsorge: Eine Rente, die stresst",
+   "s": "Die seit Neujahr geltenden Regeln könnten höhere Renditen als „Riester“ bringen. Der Nachteil: Jeder muss zum Rentenexperten in eigener Sache werden.",
+   "u": "https://taz.de/Neue-private-Altersvorsorge/!6242349/",
+   "q": "taz",
+   "d": "2027-01-01T18:33:00+00:00"
+  },
+  {
+   "t": "Geheim-Workshop im Innenministerium: Deutsch-amerikanische Regierungs-Anti-Antifa",
+   "s": "Im November tagte im Bundesinnenministerium ein Workshop gegen Linksterrorismus – zusammen mit dem US-Außenministerium. Jetzt werden Details bekannt.",
+   "u": "https://taz.de/Geheim-Workshop-im-Innenministerium/!6242341/",
+   "q": "taz",
+   "d": "2027-01-01T13:47:00+00:00"
+  },
   {
    "t": "Merz’ Rede zum neuen Jahr: Der Kanzler, der nicht lernen will",
    "s": "Friedrich Merz baut in seiner Neujahrsansprache keine Brücken. Lösungen gegen den Jobabbau in der Industrie und den Verfall der Demokratie hat er keine.",
@@ -148,27 +169,6 @@
    "u": "https://taz.de/Wahl-des-Bundespraesidenten/!6241660/",
    "q": "taz",
    "d": "2026-12-29T13:54:00+00:00"
-  },
-  {
-   "t": "Cem Özdemir als Ministerpräsident: Den Treibsand elegant umtänzeln",
-   "s": "Seit Mai ist Cem Özdemir nun Ministerpräsident von Baden-Württemberg. Mit viel Schwung – aber auch mit Ergebnissen?",
-   "u": "https://taz.de/Cem-Oezdemir-als-Ministerrpraesident/!6240976/",
-   "q": "taz",
-   "d": "2026-12-29T12:12:00+00:00"
-  },
-  {
-   "t": "SPD-Politiker Wiese: Er will die geheime Kanzlerwahl abschaffen",
-   "s": "Die Kanzlerwahl im Bundestag ist bislang geheim. Doch Bür­ge­r:in­nen sollten wissen, wie ihre Abgeordneten abstimmen, meint SPD-Politiker Dirk Wiese.",
-   "u": "https://taz.de/SPD-Politiker-Wiese/!6241657/",
-   "q": "taz",
-   "d": "2026-12-29T09:48:00+00:00"
-  },
-  {
-   "t": "Terminvergabe für Arzttermine: SPD-Fraktion fordert Diskriminierungsverbot",
-   "s": "Privatpatienten sollen bei der Terminvergabe nicht bevorzugt werden, fordert SPD-Gesundheitspolitiker Pantazis. Entscheidend müsse die medizinische Dringlichkeit sein.",
-   "u": "https://taz.de/Terminvergabe-fuer-Arzttermine/!6241667/",
-   "q": "taz",
-   "d": "2026-12-29T09:47:00+00:00"
   }
  ]
 }

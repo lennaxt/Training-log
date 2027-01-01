@@ -1,20 +1,27 @@
 {
  "name": "Wirtschaft",
- "updated": "2027-01-01T11:07:05+00:00",
+ "updated": "2027-01-01T21:41:51+00:00",
  "items": [
   {
-   "t": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
-   "s": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
-   "u": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+   "t": "Mindestlohn auf 14,60 Euro gestiegen",
+   "s": "Seit Mitternacht gilt in Deutschland ein neuer Mindestlohn: Statt wie bisher bei 13,90 Euro liegt er nun bei 14,60 Euro pro Stunde. Gerade im Einzelhandel wird oft nur Mindestlohn gezahlt - von dort kommt Kritik an der Erhöhung.",
+   "u": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
    "q": "Tagesschau",
-   "d": "2027-01-01T09:10:58+00:00"
+   "d": "2027-01-01T14:54:06+00:00"
   },
   {
    "t": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
    "s": "Tanken ist mit Beginn des Jahres teurer geworden. Der sogenannte Tankrabatt und die 12-Uhr-Regel sind mit dem Jahreswechsel ausgelaufen. Die Reaktion an den Tankstellen folgt prompt.",
    "u": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
    "q": "Tagesschau",
-   "d": "2027-01-01T06:59:00+00:00"
+   "d": "2027-01-01T13:16:06+00:00"
+  },
+  {
+   "t": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+   "s": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
+   "u": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+   "q": "Tagesschau",
+   "d": "2027-01-01T09:10:58+00:00"
   },
   {
    "t": "Wie Europas gemeinsame Währung zur Erfolgsgeschichte wurde",
@@ -162,13 +169,6 @@
    "u": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html",
    "q": "Tagesschau",
    "d": "2026-12-28T10:09:19+00:00"
-  },
-  {
-   "t": "IW-Verbandsumfrage: Mehr Produktion erwartet - mit weniger Jobs",
-   "s": "Die deutsche Wirtschaft blickt überwiegend positiv ins neue Jahr - das zeigt eine Befragung des Forschungsinstituts IW. Allerdings rechnen die Wirtschaftsverbände mit weniger Investitionen und Arbeitsplätzen. Von David Zajonz.",
-   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/iw-verbandsumfrage-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T09:01:33+00:00"
   }
  ]
 }

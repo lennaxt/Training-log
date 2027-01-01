@@ -1,7 +1,28 @@
 {
  "name": "Kultur",
- "updated": "2027-01-01T11:07:11+00:00",
+ "updated": "2027-01-01T21:41:54+00:00",
  "items": [
+  {
+   "t": "Kuba nach dem US-Militärschlag: Nach den Bomben",
+   "s": "Der US-Militärangriff trifft Kuba inmitten einer schweren Wirtschaftskrise. Wie blicken die Menschen in Havanna auf die Ereignisse?",
+   "u": "https://taz.de/Kuba-nach-dem-US-Militaerschlag/!6235986/",
+   "q": "taz",
+   "d": "2027-01-01T18:36:00+00:00"
+  },
+  {
+   "t": "Guatemalas Präsident unter Druck: Großer Frust über den zaudernden Arévalo",
+   "s": "Vor drei Jahren startete Guatemalas Präsident als Hoffnungsträger. Ein Jahr vor dem Ende seiner Amtszeit hat er ein massives Glaubwürdigkeitsproblem.",
+   "u": "https://taz.de/Guatemalas-Praesident-unter-Druck/!6242354/",
+   "q": "taz",
+   "d": "2027-01-01T16:39:00+00:00"
+  },
+  {
+   "t": "Todesstrafe in den USA: Gouverneur Newsom scheitert vor Gericht",
+   "s": "Kaliforniens Gouverneur Gavin Newsom wollte alle Todesurteile im Bundesstaat in Haftstrafen umwandeln lassen. Das Oberste Gericht verweigert dies. Das Weiße Haus spottet.",
+   "u": "https://taz.de/Todesstrafe-in-den-USA/!6242371/",
+   "q": "taz",
+   "d": "2027-01-01T11:57:00+00:00"
+  },
   {
    "t": "1 Jahr Zohran Mamdani: Der Star am Demokraten-Himmel",
    "s": "Vor einem Jahr wurde Zohran Mamdani Bürgermeister von New York. Heute ist er einer der beliebtesten Politiker der USA. Wie hat er das geschafft?",
@@ -148,27 +169,6 @@
    "u": "https://taz.de/El-Nino-in-Suedamerika/!6240985/",
    "q": "taz",
    "d": "2026-12-27T09:33:00+00:00"
-  },
-  {
-   "t": "Lage in Kuba: Regierung schließt Kapitulation vor den USA aus",
-   "s": "Havanna spricht von der Gefahr eines US-Angriffs. Ein US-Kriegsschiff vor der Küste und Tankflugzeuge in Florida haben die Spekulationen geschürt.",
-   "u": "https://taz.de/Lage-in-Kuba/!6240973/",
-   "q": "taz",
-   "d": "2026-12-27T08:04:00+00:00"
-  },
-  {
-   "t": "Richtungswechsel in den USA: Steht das Ende der Trump-Ära an?",
-   "s": "Die Demokraten gewinnen die Midterms in den USA, und der Senat schmettert Trumps Veto zu den Epstein-Akten ab. Kein Grund sich darauf auszuruhen.",
-   "u": "https://taz.de/Richtungswechsel-in-den-USA/!6235337/",
-   "q": "taz",
-   "d": "2026-12-25T17:43:00+00:00"
-  },
-  {
-   "t": "Weihnachten in Sucre: Wenn der Grinch dir auf dem Weg zur Toilette begegnet",
-   "s": "Boliviens Bevölkerung ächzt unter den immer weiter steigenden Lebenshaltungskosten. Begegnungen an einer Busbahnhofstoilette zu Weihnachten.",
-   "u": "https://taz.de/Weihnachten-in-Sucre/!6240479/",
-   "q": "taz",
-   "d": "2026-12-25T13:54:00+00:00"
   }
  ]
 }
