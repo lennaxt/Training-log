@@ -1,7 +1,14 @@
 {
  "name": "Gesellschaft",
- "updated": "2026-12-31T21:24:27+00:00",
+ "updated": "2027-01-01T11:07:10+00:00",
  "items": [
+  {
+   "t": "+++ Nachrichten im Ukrainekrieg +++: Selenskyj vergleicht Russland mit einem Huhn",
+   "s": "Der ukrainische Präsident Selenskyj ruft die Bevölkerung zum Durchhalten auf. Im Februar sollen Gripen-Kampfjets an die Ukraine geliefert werden.",
+   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6242339/",
+   "q": "taz",
+   "d": "2027-01-01T09:00:00+00:00"
+  },
   {
    "t": "Oppositioneller Rybakow über Russland: „Die jungen Menschen machen mir Hoffnung“",
    "s": "Der Chef der Oppositionspartei Jabloko, Nikolai Rybakow, über den Krieg gegen die Ukraine, Repressionen in Russland und die Stimmung in seinem Land.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Stadtgespraech-aus-Haernoesand/!6235299/",
    "q": "taz",
    "d": "2026-12-25T16:55:00+00:00"
-  },
-  {
-   "t": "Weihnachtsbotschaft des Papstes: Leo XIV. appelliert an Menschlichkeit und warnt vor KI",
-   "s": "Leo XIV. hat am Freitag den traditionellen Segen „Urbi et Orbi“ gespendet. In seiner Ansprache auf dem Petersplatz in Rom verwies er auf Leid, Hunger und Kälte in Konfliktgebieten weltweit.",
-   "u": "https://taz.de/Weihnachtsbotschaft-des-Papstes/!6240955/",
-   "q": "taz",
-   "d": "2026-12-25T13:42:00+00:00"
   }
  ]
 }

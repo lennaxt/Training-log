@@ -1,7 +1,35 @@
 {
  "name": "Wirtschaft",
- "updated": "2026-12-31T21:24:24+00:00",
+ "updated": "2027-01-01T11:07:05+00:00",
  "items": [
+  {
+   "t": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+   "s": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
+   "u": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+   "q": "Tagesschau",
+   "d": "2027-01-01T09:10:58+00:00"
+  },
+  {
+   "t": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
+   "s": "Tanken ist mit Beginn des Jahres teurer geworden. Der sogenannte Tankrabatt und die 12-Uhr-Regel sind mit dem Jahreswechsel ausgelaufen. Die Reaktion an den Tankstellen folgt prompt.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
+   "q": "Tagesschau",
+   "d": "2027-01-01T06:59:00+00:00"
+  },
+  {
+   "t": "Wie Europas gemeinsame Währung zur Erfolgsgeschichte wurde",
+   "s": "In der Nacht zum 1. Januar 2002 wurde in Deutschland und elf weiteren Staaten erstmals Euro-Bargeld ausgegeben. Heute ist die Gemeinschaftswährung nicht mehr wegzudenken. Von Klaus-Rainer Jackisch.",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/25-jahre-euro-bargeld-100.html",
+   "q": "Tagesschau",
+   "d": "2027-01-01T06:42:01+00:00"
+  },
+  {
+   "t": "USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile",
+   "s": "Im Handelsstreit mit Kanada will die US-Regierung die Einfuhrzölle auf Autos und Autoteile von bisher 25 auf 35 Prozent erhöhen. Kanadas Premier Carney spricht von einemVerstoß gegen Handelsabkommen und droht Maßnahmen an.",
+   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
+   "q": "Tagesschau",
+   "d": "2027-01-01T06:02:13+00:00"
+  },
   {
    "t": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
    "s": "Für deutsche Autobauer war es kein gutes Jahr. Hohe Kosten, sinkende Umsätze, und chinesische Hersteller gewannen Marktanteile. Eigene Fehler verschärfen die Krise - bis 2030 droht weiterer Stellenabbau. Von Heidi Radvilas.",
@@ -80,20 +108,6 @@
    "d": "2026-12-30T09:46:00+00:00"
   },
   {
-   "t": "Wirtschaftsweiser Truger erwartet höhere Steuern",
-   "s": "Auf den Haushalt für 2027 konnte sich die Koalition nur nach langem Ringen mühsam einigen. Doch auch im Jahr darauf müssen Milliardenlücken gestopft werden. Der Wirtschaftsweise Truger hält Steuererhöhungen deshalb für kaum vermeidbar.",
-   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-30T07:06:44+00:00"
-  },
-  {
-   "t": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\"",
-   "s": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen. Ohne Überweisung könnte laut Ärztevertretern eine Gebühr fällig werden. Krankenkassen und Patientenvertreter halten davon wenig.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-30T07:05:29+00:00"
-  },
-  {
    "t": "Tankstellen rechnen mit Preissprung nach Silvester",
    "s": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte schnell noch volltanken, rät der Tankstellenverband.",
    "u": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html",
@@ -108,13 +122,6 @@
    "d": "2026-12-29T18:25:24+00:00"
   },
   {
-   "t": "Insolvenzverfahren für Warenhauskette Galeria beginnt am 1. Januar",
-   "s": "Ursprünglich wollte der Insolvenzverwalter noch vor Weihnachten Klarheit über die Zukunft der Galeria-Standorte. Nun soll der Januar die Entscheidung bringen. Erste Übernahmeangebote von Investoren werden geprüft.",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html",
-   "q": "Tagesschau",
-   "d": "2026-12-29T15:01:11+00:00"
-  },
-  {
    "t": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
    "s": "Ab Januar fördert der Staat Wertpapiersparpläne als weitere Säule der Altersvorsorge. Das Aktiensparen soll die Riester-Rente ersetzen. Für wen ist das interessant - und was ist zu beachten? Von Bianca von der Au.",
    "u": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html",
@@ -127,13 +134,6 @@
    "u": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html",
    "q": "Tagesschau",
    "d": "2026-12-29T09:20:23+00:00"
-  },
-  {
-   "t": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
-   "s": "Singapur hat als erstes Land weltweit Anklage gegen Megaspeed erhoben. Dem Unternehmen mit Sitz in Singapur wird vorgeworfen, beim Schmuggel von hochmodernen Nvidia-Chips nach China geholfen zu haben. Von J. Johnston.",
-   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-29T09:04:04+00:00"
   },
   {
    "t": "Verkauf von Feuerwerk für Silvester in Deutschland gestartet",

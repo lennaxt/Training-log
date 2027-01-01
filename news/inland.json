@@ -1,7 +1,49 @@
 {
  "name": "Inland",
- "updated": "2026-12-31T21:24:22+00:00",
+ "updated": "2027-01-01T11:07:02+00:00",
  "items": [
+  {
+   "t": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
+   "s": "Millionen Menschen haben um Mitternacht das Jahr 2027 begrüßt - die größte Silvesterfeier gab es in Berlin. Die Feiern fanden meist friedlich statt, aber es gab auch Zwischenfälle und Festnahmen. Zwei Menschen starben.",
+   "u": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+   "q": "Tagesschau",
+   "d": "2027-01-01T10:52:49+00:00"
+  },
+  {
+   "t": "Nachrichten aus dem Nahen Osten: Viele Tote nach Luftangriff auf Gaza",
+   "s": "Zivilschutz in Gaza meldet 13 Opfer nach israelischem Angriff. Israel drängt auf Entwaffnung der Hamas. UN-Mandat im Libanon ist ausgelaufen.",
+   "u": "https://taz.de/Nachrichten-aus-dem-Nahen-Osten/!6242351/",
+   "q": "taz",
+   "d": "2027-01-01T10:09:00+00:00"
+  },
+  {
+   "t": "+++ Nachrichten im Ukrainekrieg +++: Selenskyj vergleicht Russland mit einem Huhn",
+   "s": "Der ukrainische Präsident Selenskyj ruft die Bevölkerung zum Durchhalten auf. Im Februar sollen Gripen-Kampfjets an die Ukraine geliefert werden.",
+   "u": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6242339/",
+   "q": "taz",
+   "d": "2027-01-01T09:00:00+00:00"
+  },
+  {
+   "t": "Schlanker Staat, mehr Verwaltung: Das Paradoxon des Bürokratieabbaus",
+   "s": "Privatisierung und Wettbewerb im öffentlichen Dienst schaffen oft mehr Bürokratie, als sie abbauen. Das sind die unbeabsichtigten Folgen einer Politik, die staatliche Leistungen stärker am Markt ausrichtet.Von Stefan Kühl",
+   "u": "https://www.deutschlandfunk.de/schlanker-staat-mehr-verwaltung-das-paradox-des-buerokratieabbaus-102.html",
+   "q": "Deutschlandfunk",
+   "d": "2027-01-01T08:30:00+00:00"
+  },
+  {
+   "t": "1 Jahr Zohran Mamdani: Der Star am Demokraten-Himmel",
+   "s": "Vor einem Jahr wurde Zohran Mamdani Bürgermeister von New York. Heute ist er einer der beliebtesten Politiker der USA. Wie hat er das geschafft?",
+   "u": "https://taz.de/1-Jahr-Zohran-Mamdani/!6235979/",
+   "q": "taz",
+   "d": "2027-01-01T08:24:00+00:00"
+  },
+  {
+   "t": "Kommune 1 – Kampfansage an die Kleinfamilie",
+   "s": "Am 1. Januar 1967 gründet sich in West-Berlin die Kommune 1. Ihr Ziel: nicht nur anders leben, sondern auch die Gesellschaft revolutionieren. Wegen ihrer freien Sexualität und ihren politischen Aktionen genießt die Kommune bis heute Kult-Charakter.Oelze, Sabine",
+   "u": "https://www.deutschlandfunk.de/kommune-1-1968-68er-apo-rainer-langhans-fritz-teufel-uschi-obermaier-100.html",
+   "q": "Deutschlandfunk",
+   "d": "2027-01-01T07:25:00+00:00"
+  },
   {
    "t": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
    "s": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
@@ -31,7 +73,7 @@
    "d": "2026-12-31T15:58:00+00:00"
   },
   {
-   "t": "Merz' Rede zum neuen Jahr: Der Kanzler, der nicht lernen will",
+   "t": "Merz’ Rede zum neuen Jahr: Der Kanzler, der nicht lernen will",
    "s": "Friedrich Merz baut in seiner Neujahrsansprache keine Brücken. Lösungen gegen den Jobabbau in der Industrie und den Verfall der Demokratie hat er keine.",
    "u": "https://taz.de/Merz-Rede-zum-neuen-Jahr/!6242323/",
    "q": "taz",
@@ -39,7 +81,7 @@
   },
   {
    "t": "Ausblick 2027: Neues Jahr, neues Glück?",
-   "s": "Von der Frühstartrente über die Mietrechtsreform, TikTok-Regeln und der Fifa-Wahl bis hin zur documenta: Was sich 2027 ändert und worüber noch gestritten wird.",
+   "s": "Von der Frühstartrente über die Mietrechtsreform, Tiktok-Regeln und die Fifa-Wahl bis hin zur documenta: Was sich 2027 ändert und worüber noch gestritten wird.",
    "u": "https://taz.de/Ausblick-2027/!6241268/",
    "q": "taz",
    "d": "2026-12-31T15:49:00+00:00"
@@ -127,48 +169,6 @@
    "u": "https://taz.de/Explosionen-im-Libanon/!6241733/",
    "q": "taz",
    "d": "2026-12-31T08:35:00+00:00"
-  },
-  {
-   "t": "Jugendorganisation Junge Linke: Zwischen Klassenkampf-Rhetorik und Pizza-Abend",
-   "s": "Vor zwei Jahren spaltete sich der Vorstand der Grünen Jugend ab, um etwas Neues zu gründen. Heute träumen sie groß und arbeiten im Kleinen.",
-   "u": "https://taz.de/Abspaltung-der-Gruenen-Jugend-Was-macht-die-Jugendorganisation-Junge-Linke/!6239096/",
-   "q": "taz",
-   "d": "2026-12-31T08:29:00+00:00"
-  },
-  {
-   "t": "Polizei: Sorge vor gezielten Angriffen auf Einsatzkräfte an Silvester",
-   "s": "Während sich viele auf ausgelassene Silvester-Feiern freuen, stehen Polizei und Rettungskräfte wohl vor einer arbeitsreichen Nacht. Die Polizei warnt vor gezielten Angriffen auf Einsatzkräfte.",
-   "u": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-31T07:46:08+00:00"
-  },
-  {
-   "t": "Höhere Eigenanteile: Warum Patienten künftig mehr zahlen müssen",
-   "s": "Medikamente, Zahnersatz, Krankenhausaufenthalte: Für gesetzlich Versicherte wird 2027 vieles teurer. SPD-Gesundheitspolitiker Christos Pantazis verteidigt die höheren Eigenanteile – sie seien notwendig, um die Krankenkassenbeiträge zu stabilisieren.Schulz, Josephine",
-   "u": "https://www.deutschlandfunk.de/ausblick-gesundheit-2027-interview-pantazis-spd-mdb-gesundheitspolitischer-100.html",
-   "q": "Deutschlandfunk",
-   "d": "2026-12-31T07:11:31+00:00"
-  },
-  {
-   "t": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
-   "s": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart, in Berlin und in Dortmund.",
-   "u": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-30T21:38:30+00:00"
-  },
-  {
-   "t": "Hauseinsturz in Leverkusen: Flammen, Sprengstoff und ein Verdacht",
-   "s": "In der Maria-Terwiel-Straße zieht sich die Feuerwehr langsam zurück. Es bleiben 8 Tote, eine Lücke und die Frage: Sorgte ein Mann, dessen Ex-Partnerin im selben Haus lebte, für den Einsturz?",
-   "u": "https://taz.de/Hauseinsturz-in-Leverkusen/!6241956/",
-   "q": "taz",
-   "d": "2026-12-30T18:51:00+00:00"
-  },
-  {
-   "t": "Geheimdienstreform tritt in Kraft: Verfassungsschutz darf in die Irre führen",
-   "s": "Der Inlandsgeheimdienst hat jetzt neue Befugnisse und kann auch „falsche Informationen“ unterjubeln. Persönliche Diskreditierung ist aber verboten.",
-   "u": "https://taz.de/Geheimdienstreform-tritt-in-Kraft/!6242008/",
-   "q": "taz",
-   "d": "2026-12-30T18:50:00+00:00"
   }
  ]
 }

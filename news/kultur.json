@@ -1,7 +1,14 @@
 {
  "name": "Kultur",
- "updated": "2026-12-31T21:24:28+00:00",
+ "updated": "2027-01-01T11:07:11+00:00",
  "items": [
+  {
+   "t": "1 Jahr Zohran Mamdani: Der Star am Demokraten-Himmel",
+   "s": "Vor einem Jahr wurde Zohran Mamdani Bürgermeister von New York. Heute ist er einer der beliebtesten Politiker der USA. Wie hat er das geschafft?",
+   "u": "https://taz.de/1-Jahr-Zohran-Mamdani/!6235979/",
+   "q": "taz",
+   "d": "2027-01-01T08:24:00+00:00"
+  },
   {
    "t": "Konflikt zwischen USA und Iran: Plant Trump neue Angriffe gegen Iran?",
    "s": "Laut Berichten könnten neue Militärschläge kommen – schon steigt der Ölpreis um über fünf Prozent. Und Trump sitzt eine Deadline im Nacken.",
@@ -162,13 +169,6 @@
    "u": "https://taz.de/Weihnachten-in-Sucre/!6240479/",
    "q": "taz",
    "d": "2026-12-25T13:54:00+00:00"
-  },
-  {
-   "t": "Drohung mit US-Militäreinsatz gegen Kuba: Trump will in den „kommenden Wochen“ Entscheidung treffen",
-   "s": "Der Karibikstaat dürfe keine Waffen besitzen, die offensiv eingesetzt werden könnten, so Trump. Trinidad und Tobago bricht Beziehungen zu Kuba ab.",
-   "u": "https://taz.de/Drohung-mit-US-Militaereinsatz-gegen-Kuba/!6240949/",
-   "q": "taz",
-   "d": "2026-12-25T09:49:00+00:00"
   }
  ]
 }
