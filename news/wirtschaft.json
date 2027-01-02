@@ -1,7 +1,28 @@
 {
  "name": "Wirtschaft",
- "updated": "2027-01-01T21:41:51+00:00",
+ "updated": "2027-01-02T10:25:36+00:00",
  "items": [
+  {
+   "t": "Preisdeckel statt \"Tankrabatt\" - Koalitionspolitiker dämpfen Erwartungen",
+   "s": "Der \"Tankrabatt\" ist Geschichte, stattdessen kommt am 6. Januar der Spritpreisdeckel. Aber Koalitionspolitiker warnen schon, Autofahrer sollten sich aber nicht zu viele Hoffnungen machen.",
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreisdeckel-tanken-wirkung-100.html",
+   "q": "Tagesschau",
+   "d": "2027-01-02T09:05:07+00:00"
+  },
+  {
+   "t": "Robotersteuer: Sinnvoller Ausgleich oder Innovationsbremse?",
+   "s": "Bundeswirtschaftsministerin Reiche will Deutschland bis 2030 zum führenden KI-Standort machen. Während die Branche auf Wachstum hofft, debattieren Fachleute über eine mögliche Automatisierungs- und Robotersteuer. Von Laura Bisch.",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html",
+   "q": "Tagesschau",
+   "d": "2027-01-02T07:59:46+00:00"
+  },
+  {
+   "t": "Altersarmut bedroht Millionen ältere Menschen in der Türkei",
+   "s": "Mehr als zwei Millionen ältere Menschen in der Türkei sind von Armut oder sozialer Ausgrenzung bedroht. Die Rente reicht oft nicht für die Grundbedürfnisse. Von Gabriele Dunkel und Yasemin Öymen.",
+   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.html",
+   "q": "Tagesschau",
+   "d": "2027-01-02T07:02:27+00:00"
+  },
   {
    "t": "Mindestlohn auf 14,60 Euro gestiegen",
    "s": "Seit Mitternacht gilt in Deutschland ein neuer Mindestlohn: Statt wie bisher bei 13,90 Euro liegt er nun bei 14,60 Euro pro Stunde. Gerade im Einzelhandel wird oft nur Mindestlohn gezahlt - von dort kommt Kritik an der Erhöhung.",
@@ -148,27 +169,6 @@
    "u": "https://www.tagesschau.de/inland/gesellschaft/verkauf-start-feuerwerk-silvester-100.html",
    "q": "Tagesschau",
    "d": "2026-12-29T06:31:28+00:00"
-  },
-  {
-   "t": "Deutschland schafft etwas Wachstum - und wo bleibt die Aufbruchsstimmung?",
-   "s": "Die deutsche Wirtschaft ist nach Jahren der Stagnation zuletzt wieder etwas gewachsen. Trotzdem stellt sich ein Gefühl von Aufbruch und Zuversicht bislang nicht ein. Dabei gäbe es hierfür genug Gründe. Von Anne-Catherine Petry Beck",
-   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/wirtschaftswachstum-optimismus-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T14:13:30+00:00"
-  },
-  {
-   "t": "Was ist beim Böllern erlaubt - und was nicht?",
-   "s": "Privates Feuerwerk steht zunehmend in der Kritik, ist aber weiterhin erlaubt. Wer an Silvester zünden darf, wo es verboten ist, und was passiert, wenn etwas schiefgeht: ein Überblick. Von Nikolai Vack.",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T11:46:10+00:00"
-  },
-  {
-   "t": "BA-Chefin Nahles: Arbeitsmarkt bleibt 2027 angespannt",
-   "s": "Der Arbeitsmarkt bleibt wohl auch 2027 angespannt. Das liegt am Stellenabbau der Industrie und zu wenig Ausbildungsplätzen. Mit drei Millionen Arbeitssuchenden rechnet die Bundesagentur für Arbeit.",
-   "u": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html",
-   "q": "Tagesschau",
-   "d": "2026-12-28T10:09:19+00:00"
   }
  ]
 }
